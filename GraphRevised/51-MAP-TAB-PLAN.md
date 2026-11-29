@@ -6,7 +6,7 @@ author: Claude Code (graph1-05), for the curator
 
 # 51 — The Map Tab: a Plan
 
-**Status:** M1 built (2026-11-28, D-186); M2–M4 planned. It touches no fact and no story, so D-182 does not hold it. The questions are in §6.
+**Status:** M1 and M2 built (2026-11-28, D-186); M3–M4 planned. It touches no fact and no story, so D-182 does not hold it. The questions are in §6.
 
 ## 1. Where it stands
 
@@ -182,3 +182,29 @@ The curator said "go ahead and build the map, M1 first", so the §6 questions we
 - At high zoom the 1:10m coast is coarse (the Actium narrows are about 500 m across). A finer cut for small areas can come with M2.
 - The graph labels Corcyra as "Corfu", against the names-of-the-time rule. That is a graph label to fix, not a map one.
 - "Ionian Sea" is a point that pulls the fit westward.
+
+## 8. Built: M2 (2026-11-28)
+
+The curator said "go ahead with map M2". Question 3 (life geography) was taken as M2 is written above: a dotted line in date order, with a button to hide it.
+
+- **Pins carry their facts.**
+  - A pin's size grows with the events held at the place.
+  - A ring marks births or deaths there.
+  - A dashed pin is a place that only proposed facts give.
+  - Lit pins take the place colour of the kind palette (D-187).
+- **The place card on the map.**
+  - A click on a pin opens a panel with the gazetteer record (Pleiades id with the place's name).
+  - It lists what happened there in date order, then who was born or died there, then the site-today links and "Stand here".
+  - An event's year is its own, or the year of the event it is part of, said so ("31 BCE in Battle of Actium").
+  - Each row opens its fact's card.
+- **Standing on a person: places by date.**
+  - Birth, events with a year of their own, and death are numbered and joined by a dotted line, labelled as drawn, not a route. For Antony: Rome 83 BCE, Actium and the Ionian Sea 31 BCE, Alexandria 30 BCE.
+  - The places of events with no year of their own are lit but not numbered.
+- **Standing on an event: its places by phase.**
+  - The event's own places say "where it happened". Its phases' places are labelled "phase 3" or "phases 1, 8, 10".
+  - "Play it" opens the Animation when a scene exists.
+- **The fit** fits what is lit and leaves room for the panel and the tabs.
+
+**Seen while building:**
+- Most of Antony's 180 events have no year of their own, so his numbered places are few. Dating moments by their phase would add more; that needs the phase years in the graph.
+- "Ionian Sea" is a point, so his line zigzags through it in 31 BCE.

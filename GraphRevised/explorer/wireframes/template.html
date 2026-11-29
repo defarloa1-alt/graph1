@@ -215,6 +215,11 @@ a.ext::after { content: " ↗"; font-size: .85em; }
 .map .map-tray { position: absolute; left: var(--s3); bottom: var(--s3); background: var(--surface); z-index: 2; max-width: 40%; }
 .map .map-credit { position: absolute; right: 64px; bottom: var(--s2); font-size: var(--fs-label); color: var(--ink-3); background: var(--surface); padding: 1px 6px; border-radius: var(--r); z-index: 2; }
 .map .map-credit a { color: inherit; }
+.map .map-card { position: absolute; left: var(--s3); top: calc(var(--headH, 78px) + 8px); z-index: 3; width: min(340px, 42%); max-height: calc(100% - var(--headH, 78px) - 200px); overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); box-shadow: 0 2px 10px var(--shadow); padding: 8px 10px; display: flex; flex-direction: column; gap: 5px; font-size: var(--fs-chrome); }
+.map .mc-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.map .mc-list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 2px; }
+.map .mc-list .linkish { text-align: left; }
+.map .mc-act { display: flex; gap: 6px; align-items: center; margin-top: 2px; }
 .map .placeholder { position: absolute; left: 50%; top: var(--s3); transform: translateX(-50%); background: var(--surface); border: 1px dashed var(--ink-3); border-radius: var(--r); padding: 4px 10px; font-family: var(--font-mono); font-size: var(--fs-label); color: var(--ink-2); z-index: 2; text-align: center; max-width: 80%; }
 
 /* right card */
@@ -263,6 +268,22 @@ a.ext::after { content: " ↗"; font-size: .85em; }
 .btn.primary { background: var(--strong); color: var(--on-strong); border-color: var(--strong); }
 .footer { border-top: 1px solid var(--line); padding-top: var(--s2); }
 .footer ul { margin: 4px 0 0; padding-left: 16px; font-size: var(--fs-chrome); color: var(--ink-3); }
+.readmore .lits { display: grid; gap: 6px; }
+.lit { display: grid; gap: 2px; padding: 6px 8px; border: 1px solid var(--line); border-left: 3px solid var(--ink-3); border-radius: var(--r); background: var(--surface); }
+.lit.example { border-style: dashed; border-left-style: solid; }
+.lit.k-fiction, .lit.k-film { border-left-color: var(--lens-religious); }
+.lit.k-ancient { border-left-color: var(--strong); }
+.lit.k-scholarship { border-left-color: var(--k-person); }
+.lit.k-popular { border-left-color: var(--k-place); }
+.lit-kind { font-family: var(--font-mono); font-size: var(--fs-mono); letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); }
+.lit-title { font-size: var(--fs-title); font-weight: 600; }
+.lit-title .linkish { font-weight: 600; font-size: inherit; text-align: left; }
+.lit-by { font-size: var(--fs-small); color: var(--ink-2); }
+.lit-why { font-size: var(--fs-small); }
+.lit-get, .lit-export { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-top: 2px; }
+.lit-get .btn, .lit-export .btn { font-size: var(--fs-label); padding: 1px 6px; }
+.lit-get .btn[disabled] { opacity: .55; cursor: not-allowed; }
+.lit-group { margin-top: 8px; }
 .whenlist { margin: 0; padding-left: 16px; font-size: var(--fs-chrome); }
 
 /* drawer */
@@ -838,6 +859,122 @@ const LENSES = { // mock mapping from lens to predicates; lenses filter claims (
 /* ---------- mock content (designed, not built) ---------- */
 const ANTONY = "chr:entity:mark-antony";
 const ACTIUM = "chr:entity:battle-of-actium";
+
+/* Read more (D-188, mock, 2026-11-29): what has been written, with why it is listed and where to get it.
+   Works already in the graph show live counts from their voices; entries marked "example" are hand-picked
+   to show the design until the literature finder fills the list from catalogues (doc 54). */
+const LIT_ALL = ["chr:entity:battle-of-actium", "chr:entity:mark-antony", "chr:entity:cleopatra", "chr:entity:augustus", "chr:entity:marcus-vipsanius-agrippa"];
+const LITERATURE = [
+  { work: "Plutarch, Life of Antony", kind: "ancient", by: "Plutarch", title: "Life of Antony", year: "c. 100 CE", pd: true, about: LIT_ALL },
+  { work: "Cassius Dio, Roman History", kind: "ancient", by: "Cassius Dio", title: "Roman History, books 50–51", year: "early 3rd century CE", pd: true, about: LIT_ALL },
+  { work: "Velleius Paterculus, Historiae Romanae", kind: "ancient", by: "Velleius Paterculus", title: "Roman History", year: "c. 30 CE", pd: true, about: LIT_ALL },
+  { work: "Virgil, Aeneid", kind: "fiction", form: "epic poem", by: "Virgil", title: "Aeneid", year: "19 BCE", pd: true, about: LIT_ALL, why: ["the shield of Aeneas shows Actium (book 8)", "imagination, not a record"] },
+  { work: "Lange, The Battle of Actium: A Reconsideration", kind: "scholarship", form: "article", by: "Carsten Hjort Lange", title: "The Battle of Actium: A Reconsideration", year: "2011", venue: "Classical Quarterly", doi: "10.1017/s0009838811000139", jstor: "41301557", about: LIT_ALL, why: ["cited 50 times (OpenAlex)"] },
+  { found: "OpenAlex", kind: "scholarship", by: "Carsten Hjort Lange", title: "Res Publica Constituta: Actium, Apollo and the Accomplishment of the Triumviral Assignment", year: "2009", venue: "Brill", doi: "10.1163/ej.9789004175013.i-234", oa: "https://repository.nottingham.ac.uk/bitstreams/cb74c4e5-e1a0-4c39-a1eb-25eccc762428/download", about: LIT_ALL, why: ["cited 178 times (OpenAlex)", "a free copy in the University of Nottingham repository"] },
+  { found: "OpenAlex", kind: "scholarship", form: "chapter", by: "Carsten Hjort Lange", title: "Actium: battle, campaign, turning point", year: "2021", venue: "École française de Rome", doi: "10.4000/books.efr.19477", oa: "https://books.openedition.org/efr/19477", about: LIT_ALL, why: ["free to read at OpenEdition"] },
+  { work: "Syme, The Augustan Aristocracy", kind: "scholarship", by: "Ronald Syme", title: "The Augustan Aristocracy", year: "1986", about: LIT_ALL },
+  { work: "Roller, The World of Juba II and Kleopatra Selene", kind: "scholarship", by: "Duane W. Roller", title: "The World of Juba II and Kleopatra Selene", year: "2003", about: ["chr:entity:cleopatra", "chr:entity:cleopatra-selene-ii", "chr:entity:mark-antony"] },
+  { work: "Broughton, The Magistrates of the Roman Republic", kind: "reference", by: "T. R. S. Broughton", title: "The Magistrates of the Roman Republic", year: "1951–52", about: LIT_ALL },
+  { work: "Strauss, The War That Made the Roman Empire", kind: "popular", by: "Barry Strauss", title: "The War That Made the Roman Empire", year: "2022", about: LIT_ALL, why: ["a narrative history of the Actium campaign"] },
+  { work: "Weigall, The Life and Times of Cleopatra", kind: "popular", by: "Arthur Weigall", title: "The Life and Times of Cleopatra", year: "1914", pd: true, about: LIT_ALL },
+  { work: "Hale, Famous Sea Fights", kind: "popular", by: "John Richard Hale", title: "Famous Sea Fights", year: "1911", pd: true, about: ["chr:entity:battle-of-actium", "chr:entity:marcus-vipsanius-agrippa", "chr:entity:mark-antony"] },
+  { example: true, kind: "fiction", form: "play", by: "William Shakespeare", title: "Antony and Cleopatra", year: "c. 1606", pd: true, about: LIT_ALL, why: ["drawn from Plutarch's Life of Antony, in North's translation"] },
+  { example: true, kind: "fiction", form: "novel", by: "Colleen McCullough", title: "Antony and Cleopatra", year: "2007", about: LIT_ALL, why: ["the last novel of her Masters of Rome series", "prizes and reviews: the finder adds them, each with its source"] },
+  { example: true, kind: "film", form: "film", by: "Joseph L. Mankiewicz (director)", title: "Cleopatra", year: "1963", about: ["chr:entity:battle-of-actium", "chr:entity:cleopatra", "chr:entity:mark-antony"], why: ["stages the battle"] },
+  { example: true, kind: "popular", by: "Adrian Goldsworthy", title: "Antony and Cleopatra", year: "2010", about: ["chr:entity:mark-antony", "chr:entity:cleopatra", "chr:entity:battle-of-actium"], why: ["a dual biography by a historian of the Roman army"] },
+  { found: "OpenAlex", kind: "scholarship", form: "article", by: "W. W. Tarn", title: "The Battle of Actium", year: "1931", venue: "Journal of Roman Studies", doi: "10.2307/296516", jstor: "296516", about: LIT_ALL, why: ["cited 72 times (OpenAlex)"] },
+];
+const LIT_KIND = { ancient: "Ancient source", scholarship: "Scholarship", popular: "History for readers", reference: "Reference", fiction: "Fiction", film: "Film" };
+const LIT_ORDER = {
+  browser: ["popular", "fiction", "film", "ancient"],
+  student: ["ancient", "popular", "scholarship", "fiction", "reference"],
+  scholar: ["scholarship", "ancient", "reference", "popular", "fiction", "film"],
+};
+let LIT_FACTS = null;
+function litFacts() { // facts in the graph resting on each work, overall and per entity they touch
+  if (LIT_FACTS) return LIT_FACTS;
+  LIT_FACTS = new Map();
+  for (const e of DATA.edges) for (const w of new Set((e.voices || []).map(v => v.accordingTo).filter(Boolean))) {
+    const r = LIT_FACTS.get(w) || { all: 0, by: new Map() };
+    r.all++; for (const id of [e.source, e.target]) r.by.set(id, (r.by.get(id) || 0) + 1);
+    LIT_FACTS.set(w, r);
+  }
+  return LIT_FACTS;
+}
+function litUrl(L) { // a text link held in the graph's own quotations, when the work is free to read
+  if (!L.work || !L.pd) return null;
+  for (const e of DATA.edges) for (const v of e.voices || []) if (v.accordingTo === L.work) for (const q of v.quotes || []) if (q.url) return q.url;
+  return null;
+}
+function litEntries(n) {
+  const F = litFacts();
+  return LITERATURE.map(L => {
+    const f = L.work && F.get(L.work);
+    const here = f ? (f.by.get(n.id) || 0) : 0;
+    if (!L.about.includes(n.id) && !here) return null;
+    const node = L.work && DATA.nodes.find(x => x.fullLabel === L.work);
+    const why = [];
+    if (here && S.persona === "browser") why.push("Chrystallum's account draws on it");
+    else if (here) why.push(`${here} fact${here === 1 ? "" : "s"} about ${plainName(n)} rest on it`);
+    else if (f) why.push(`${f.all} fact${f.all === 1 ? "" : "s"} in the graph rest on it`);
+    for (const w of L.why || []) why.push(w);
+    if (L.pd) why.push("free to read: out of copyright");
+    return { ...L, here, all: f ? f.all : 0, node, why };
+  }).filter(Boolean);
+}
+function litQuery(L) { return encodeURIComponent(`${L.title} ${L.by.replace(/ \(.*\)$/, "")}`); }
+function litRow(L) {
+  const kind = L.form && L.kind !== "film" ? `${LIT_KIND[L.kind]} · ${L.form}` : LIT_KIND[L.kind];
+  const free = L.oa || (L.pd ? (litUrl(L) || `https://archive.org/search?query=${litQuery(L)}`) : null);
+  const links = [
+    free ? `<a class="btn" href="${esc(free)}" target="_blank" rel="noopener">Read free ↗</a>` : "",
+    L.jstor ? `<a class="btn" href="https://www.jstor.org/stable/${esc(L.jstor)}" target="_blank" rel="noopener" title="Opens at JSTOR; the full text needs a subscription or your library">JSTOR ↗</a>` : "",
+    L.doi ? `<a class="btn" href="https://doi.org/${esc(L.doi)}" target="_blank" rel="noopener" title="The publisher's page">Publisher ↗</a>` : L.form === "article" ? `<a class="btn" href="https://search.crossref.org/?q=${litQuery(L)}" target="_blank" rel="noopener">Find the article ↗</a>` : "",
+    L.doi && S.persona !== "browser" ? `<button class="btn" data-lit-lib="${esc(L.doi)}" title="Through your own library's subscriptions">My library</button>` : "",
+    L.kind !== "film" && L.kind !== "ancient" && L.form !== "article" && L.form !== "chapter" && !L.doi ? `<a class="btn" href="https://openlibrary.org/search?q=${litQuery(L)}" target="_blank" rel="noopener">Open Library ↗</a>` : "",
+    L.kind !== "ancient" && L.form !== "article" && L.form !== "chapter" && L.kind !== "film" ? `<button class="btn" disabled title="A neutral link by ISBN, once Bookshop.org's linking terms are read (doc 54)">Buy by ISBN</button>` : "",
+  ].join("");
+  return `<div class="lit k-${L.kind}${L.example || L.found ? " example" : ""}">
+    <span class="lit-kind">${esc(kind)}</span>
+    <span class="lit-title">${L.node ? `<button class="linkish" data-stand="${esc(L.node.id)}">${esc(L.title)}</button>` : esc(L.title)}</span>
+    <span class="lit-by">${esc(L.by)} · ${L.venue ? `<i>${esc(L.venue)}</i> · ` : ""}${esc(L.year)}${L.example ? ' <span class="mock">example</span>' : ""}${L.found ? ` <span class="pill dashed" title="Found by the literature finder; not read by our readers yet. It joins the reading queue.">found by ${esc(L.found)}, not read yet</span>` : ""}</span>
+    <span class="lit-why">${L.why.map(esc).join(" · ")}</span>
+    ${links ? `<span class="lit-get">${links}</span>` : ""}
+  </div>`;
+}
+function litPicks(list, persona) {
+  const order = LIT_ORDER[persona] || LIT_ORDER.scholar, max = persona === "browser" ? 4 : 5;
+  const rank = L => (L.here * 3 + L.all) + (L.example || L.found ? -1 : 0) + (L.oa ? 2 : 0);
+  if (persona !== "scholar") { // one of each kind, best first: a mix (doc 54, E1)
+    const out = [];
+    const formPref = L => persona === "browser" ? ({ novel: 3, play: 2 }[L.form] || 0) : 0; // the explorer gets a novel before an epic
+    for (const k of order) { const c = list.filter(L => L.kind === k).sort((a, b) => formPref(b) - formPref(a) || rank(b) - rank(a))[0]; if (c) out.push(c); }
+    return out.slice(0, max);
+  }
+  return list.slice().sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind) || rank(b) - rank(a)).slice(0, max);
+}
+function litBib(L, fmt) {
+  const key = (L.by.split(/[ ,]/).filter(Boolean).pop() || "work").replace(/\W/g, "") + (L.year.match(/\d{3,4}/) || [""])[0];
+  const type = L.form === "article" ? "article" : L.kind === "film" ? "misc" : "book";
+  if (fmt === "bibtex") return `@${type}{${key},\n  author = {${L.by}},\n  title = {${L.title}},\n  year = {${L.year}},${L.venue ? `\n  ${type === "article" ? "journal" : "publisher"} = {${L.venue}},` : ""}${L.doi ? `\n  doi = {${L.doi}},` : ""}\n  note = {${LIT_KIND[L.kind]}${L.form ? ", " + L.form : ""}}\n}`;
+  const ty = { article: "JOUR", misc: "MPCT", book: "BOOK" }[type];
+  return `TY  - ${ty}\nAU  - ${L.by}\nTI  - ${L.title}\nPY  - ${L.year}\n${L.venue ? `${type === "article" ? "JO" : "PB"}  - ${L.venue}\n` : ""}${L.doi ? `DO  - ${L.doi}\n` : ""}N1  - ${LIT_KIND[L.kind]}${L.form ? ", " + L.form : ""}\nER  - `;
+}
+function readMoreBlock(n) {
+  const list = litEntries(n);
+  if (!list.length) return "";
+  const p = S.persona, picks = litPicks(list, p);
+  const rest = list.filter(L => !picks.includes(L));
+  const groups = Object.keys(LIT_KIND).map(k => [k, rest.filter(L => L.kind === k)]).filter(([, g]) => g.length);
+  const lead = p === "browser" ? "To read or watch next" : p === "student" ? "To read next: one of each kind" : "The scholarship first";
+  return `<div class="sec readmore"><span class="label"><span>Read more</span><span>${list.length}</span></span>
+    <span class="muted small">${esc(lead)} <span class="mock">mock</span></span>
+    <div class="lits">${picks.map(litRow).join("")}</div>
+    ${rest.length ? `<details><summary class="small linkish">All ${list.length} works, by kind</summary>${groups.map(([k, g]) => `<div class="lit-group"><span class="label"><span>${esc(LIT_KIND[k])}</span><span>${g.length}</span></span><div class="lits">${g.map(litRow).join("")}</div></div>`).join("")}</details>` : ""}
+    ${p !== "browser" ? `<span class="lit-export small"><button class="btn" data-lit-export="bibtex|${esc(n.id)}">Copy BibTeX</button><button class="btn" data-lit-export="ris|${esc(n.id)}">Copy RIS</button><span class="muted" data-lit-status></span></span>` : ""}
+    <span class="anno"><b>Read more (D-188).</b> Works in the graph show live counts of the facts resting on them. Dashed entries are either hand-picked examples or works the finder found in OpenAlex that our readers have not read yet (they join the reading queue); the literature finder fills the list from library catalogues and open data (doc 54). Fiction and film are shown, labelled; they never state a fact. The buying link waits on Bookshop.org's terms.</span>
+  </div>`;
+}
 const MOCK = {
   buckets: {
     [ANTONY]: ["Roman Civil War (Rome : 43-31 B.C.)", "Battle of Actium (31 B.C.)"],
@@ -1869,6 +2006,7 @@ function familyModel(f) {
 
 /* ---------- actions ---------- */
 function stand(id, { crumb = true } = {}) {
+  S.mapCard = null;
   if (id !== S.focus) { clearInterval(animTimer); S.anim = { i: 0, playing: false }; }
   S.focus = id; S.path = null; S.highlight = null; S.group = null; S.sub = []; S.door = false; S.query = ""; S.openFact = null; S.notesPage = 0;
   if (S.view === "graph") S.view = "card"; // standing on something opens its card; the graph is one click away
@@ -2043,7 +2181,7 @@ function nodeCard(n, stage = false) {
   }).join("")}</div>` : "";
   const side = `${p !== "browser" ? sourcesBlock(n) : ""}
     ${notesSummary(n)}
-    ${p !== "browser" && readMore.length ? `<details class="sec"><summary class="label">Read more (${readMore.length})</summary><ul class="whenlist">${readMore.map(w => `<li>${esc(w.fullLabel)}${w.standingWords ? ` <span class="muted">${esc(w.standingWords)}</span>` : ""}</li>`).join("")}</ul></details>` : ""}
+    ${readMoreBlock(n) || (p !== "browser" && readMore.length ? `<details class="sec"><summary class="label">Read more (${readMore.length})</summary><ul class="whenlist">${readMore.map(w => `<li>${esc(w.fullLabel)}${w.standingWords ? ` <span class="muted">${esc(w.standingWords)}</span>` : ""}</li>`).join("")}</ul></details>` : "")}
     ${p !== "browser" && n.referenceWorks ? `<span class="small muted">Also in ${n.referenceWorks} reference work${n.referenceWorks === 1 ? "" : "s"}</span>` : ""}
     ${p !== "browser" && (n.subjectAccess || []).length ? `<div class="sec"><span class="label"><span>Subject access</span></span>${n.subjectAccess.map(x => `<span class="small">${esc(x.heading)} <span class="muted">via</span> <button class="linkish" data-stand="${esc(x.via)}">${esc(x.viaLabel)}</button></span>`).join("")}<span class="muted small">Library headings of the whole it is part of: how a catalogue finds it.</span></div>` : ""}
     ${p !== "browser" ? elsewhereBlock(n) : ""}`;
@@ -2755,13 +2893,14 @@ function renderMap() {
   $("#stageAnno").innerHTML = S.view === "family"
     ? "<b>Family on the stage.</b> A family tree, top down: grandparents, parents, then the person with siblings to the left and spouses to the right, then children under their known parents. Every line is still a fact with its voices."
     : S.view === "map"
-    ? "<b>Map on the stage.</b> Drag to pan; wheel, pinch or + and − to zoom; ⤢ fits the places near where you stand. Dark pins are those places, the rest are faint; a click opens a place's card. The coastline is today's: in places the ancient one differed. The time slider does not drive the map yet (doc 51, M3)."
+    ? "<b>Map on the stage.</b> Drag to pan; wheel, pinch or + and − to zoom; ⤢ fits the places near where you stand. Lit pins are the places from where you stand: a person's in date order, an event's with its phases. A pin's size is the events held there, a ring marks births or deaths, a dashed pin is a place only proposed facts give. A click opens what happened there. The coastline is today's: in places the ancient one differed. The time slider does not drive the map yet (doc 51, M3)."
     : "<b>Centre stage.</b> You stand on one node; its neighbourhood rings it. One line is one fact, however many sources state it. Click a node or line for its card; double-click a node to stand on it. Provenance never appears as nodes here.";
   if (S.view !== "map") return;
   const W = el.clientWidth || 1000, H = el.clientHeight || 560;
   if (!S.mapView || S.mapFitFor !== S.focus) { S.mapView = mapFit(W, H); S.mapFitFor = S.focus; }
   const v = S.mapView, u = v.w / W, h = H * u, vx = v.cx - v.w / 2, vy = v.cy - h / 2;
-  const near = new Set(projection().nodes.map(n => n.id));
+  const MM = mapModel(), near = MM.lit, PF = new Map();
+  const factsAt = id => { if (!PF.has(id)) PF.set(id, placeFacts(id)); return PF.get(id); };
   // graticule: every 5 degrees, every degree when close
   const step = v.w < 6 ? 1 : 5, grat = [];
   const [lonA, lonB] = [Math.floor(vx / MAP_K / step) * step, Math.ceil((vx + v.w) / MAP_K / step) * step];
@@ -2771,24 +2910,39 @@ function renderMap() {
   // pins, then labels placed greedily in screen space so none overlaps another or a pin
   const placed = DATA.nodes.filter(n => n.kind === "Place" && n.coordinates).map(n => {
     const [x, y] = mproj(n.coordinates.lon, n.coordinates.lat), on = near.has(n.id) || S.sel?.id === n.id;
-    return { n, x, y, on, sel: S.sel?.id === n.id, sx: (x - vx) / u, sy: (y - vy) / u, rank: (S.sel?.id === n.id ? 1e6 : 0) + (on ? 1e3 : 0) + (n.facts || []).length };
+    const f = factsAt(n.id), k = f.events.length;
+    return { n, x, y, on, f, k, sel: S.sel?.id === n.id || S.mapCard === n.id, sx: (x - vx) / u, sy: (y - vy) / u, rank: (S.sel?.id === n.id ? 1e6 : 0) + (on ? 1e3 : 0) + k };
   }).filter(p => p.sx > -40 && p.sx < W + 40 && p.sy > -20 && p.sy < H + 20).sort((a, b) => b.rank - a.rank);
   const boxes = placed.map(p => ({ x0: p.sx - 5, x1: p.sx + 5, y0: p.sy - 5, y1: p.sy + 5 }));
   const hit = b => boxes.some(o => b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0);
   const labels = [];
   for (const p of placed) {
-    const fs = p.on ? 12.5 : 10.5, tw = p.n.fullLabel.length * fs * 0.56, th = fs + 2, r = p.on ? 9 : 7;
+    const tg = p.on && MM.tag.get(p.n.id), text = p.n.fullLabel + (tg ? ` · ${tg}` : "");
+    const fs = p.on ? 12.5 : 10.5, tw = text.length * fs * 0.56, th = fs + 2, r = pinR(p) + 4;
     const tries = [[r, th / 2 - 2, "start"], [-r, th / 2 - 2, "end"], [0, -r - 2, "middle"], [0, r + th - 2, "middle"]];
     for (const [dx, dy, anchor] of tries) {
       const x0 = anchor === "start" ? p.sx + dx : anchor === "end" ? p.sx + dx - tw : p.sx - tw / 2;
       const b = { x0, x1: x0 + tw, y0: p.sy + dy - fs, y1: p.sy + dy + 2 };
       if (b.x0 < 0 || b.x1 > W || b.y0 < 0 || b.y1 > H || hit(b)) continue;
       boxes.push(b);
-      labels.push(`<text data-pin="${esc(p.n.id)}" x="${p.x + dx * u}" y="${p.y + dy * u}" text-anchor="${anchor}" font-size="${fs * u}" font-weight="${p.on ? 700 : 400}" fill="${p.on ? "var(--ink)" : "var(--ink-3)"}" paint-order="stroke" stroke="var(--surface)" stroke-width="${3 * u}">${esc(p.n.fullLabel)}</text>`);
+      labels.push(`<text data-pin="${esc(p.n.id)}" x="${p.x + dx * u}" y="${p.y + dy * u}" text-anchor="${anchor}" font-size="${fs * u}" font-weight="${p.on ? 700 : 400}" fill="${p.on ? "var(--ink)" : "var(--ink-3)"}" paint-order="stroke" stroke="var(--surface)" stroke-width="${3 * u}">${esc(p.n.fullLabel)}${tg ? `<tspan font-weight="400" fill="var(--ink-2)"> · ${esc(tg)}</tspan>` : ""}</text>`);
       break;
     }
   }
-  const pins = placed.slice().reverse().map(p => `<circle data-pin="${esc(p.n.id)}" cx="${p.x}" cy="${p.y}" r="${(p.sel ? 7 : p.on ? 5.5 : 3.5) * u}" fill="${p.on ? "var(--ink)" : "var(--surface)"}" stroke="var(--ink-2)" stroke-width="${(p.sel ? 2.5 : 1.25) * u}"/>`).join("");
+  // a pin's size is the events held there; a ring, births or deaths; dashed, a place no accepted fact gives
+  const lit = kindCol("Place") || "var(--ink)";
+  const pins = placed.slice().reverse().map(p => {
+    const r = pinR(p) * u, dash = p.f.proposedOnly ? `stroke-dasharray="${2.5 * u} ${2 * u}"` : "";
+    const ring = p.f.born.length || p.f.died.length ? `<circle data-pin="${esc(p.n.id)}" cx="${p.x}" cy="${p.y}" r="${r + 3.2 * u}" fill="none" stroke="${p.on ? lit : "var(--ink-3)"}" stroke-width="${1.3 * u}"/>` : "";
+    const num = p.on && p.k > 1 && r / u >= 7 ? `<text data-pin="${esc(p.n.id)}" x="${p.x}" y="${p.y + 3.4 * u}" text-anchor="middle" font-size="${9 * u}" font-weight="700" fill="var(--surface)" pointer-events="none">${p.k}</text>` : "";
+    return `${ring}<circle data-pin="${esc(p.n.id)}" cx="${p.x}" cy="${p.y}" r="${r}" fill="${p.on ? lit : "var(--surface)"}" stroke="${p.sel ? "var(--ink)" : "var(--ink-2)"}" stroke-width="${(p.sel ? 2.5 : 1.25) * u}" ${dash}><title>${esc(p.n.fullLabel)}: ${p.k} event${p.k === 1 ? "" : "s"}${p.f.born.length ? `, ${p.f.born.length} born` : ""}${p.f.died.length ? `, ${p.f.died.length} died` : ""}</title></circle>${num}`;
+  }).join("");
+  // a person's life: stops numbered in date order, joined by a dotted line that no source gives (drawn)
+  const stops = MM.seq.map(st => ({ ...st, n: nodeById.get(st.place) })).filter(st => st.n?.coordinates);
+  const sp = stops.map(st => mproj(st.n.coordinates.lon, st.n.coordinates.lat));
+  const lifeLine = stops.length > 1 && S.mapLine !== false ? `<polyline points="${sp.map(q => q.join(",")).join(" ")}" fill="none" stroke="var(--ink-2)" stroke-width="${1.4 * u}" stroke-dasharray="${1 * u} ${4 * u}" stroke-linecap="round"><title>Drawn, not sourced: the order of the places by date, not a route</title></polyline>` : "";
+  const badges = stops.map((st, i) => { const [x, y] = sp[i], dx = (10 + 9 * (stops.slice(0, i).filter(o => o.place === st.place).length)) * u;
+    return `<g data-sel-fact="${esc(st.fact)}" style="cursor:pointer"><circle cx="${x - dx}" cy="${y - 10 * u}" r="${7 * u}" fill="var(--ink)" stroke="var(--surface)" stroke-width="${1.2 * u}"/><text x="${x - dx}" y="${y - 6.8 * u}" text-anchor="middle" font-size="${9 * u}" font-weight="700" fill="var(--surface)">${i + 1}</text><title>${i + 1}. ${esc(yearText(st.y))}: ${esc(st.what)} (${esc(st.n.fullLabel)})</title></g>`; }).join("");
   // a scale bar: one unit is a degree of latitude, about 111 km
   const km = [10, 20, 50, 100, 200, 500, 1000].find(k => k / 111.2 / u >= 70) || 1000, bar = km / 111.2;
   const sbx = vx + v.w - bar - 72 * u, sby = vy + h - 30 * u; // clear of the zoom buttons
@@ -2797,24 +2951,119 @@ function renderMap() {
   el.innerHTML = `<svg viewBox="${vx} ${vy} ${v.w} ${h}" role="img" aria-label="Map of the places in the graph">
       <path d="${MAP_LAND}" fill="var(--surface)" stroke="var(--ink-3)" stroke-width="${0.8 * u}" stroke-linejoin="round"/>
       <g stroke="var(--line)" stroke-width="${0.6 * u}" fill="var(--ink-3)">${grat.join("")}</g>
-      <g style="cursor:pointer">${pins}${labels.join("")}</g>${scale}</svg>
+      ${lifeLine}<g style="cursor:pointer">${pins}${labels.join("")}</g>${badges}${scale}</svg>
+    ${mapSide(MM, stops, factsAt)}
     ${off.length ? `<div class="tray map-tray"><span class="label">Not on the map · ${off.length}</span>${off.map(n => `<button class="linkish" data-sel-node="${esc(n.id)}">${esc(n.fullLabel)}</button>`).join("")}<span class="muted small">No point in the gazetteer yet (27, fix 4b).</span></div>` : ""}
     <span class="map-credit">${DATA.mapBase ? `${esc(DATA.mapBase.credit)} · places from <a href="https://pleiades.stoa.org" target="_blank" rel="noopener">Pleiades</a>` : "No basemap cut yet: run explorer/wireframes/cut_basemap.py"}</span>`;
+}
+
+/* ---------- what happened where (doc 51, M2) ----------
+   Every mark is a fact: an event that occurred at a place, a person born or died there. A year is the event's own,
+   or else the year of the event it is part of (said so: "in Battle of Actium"). Display only; nothing is stored. */
+const PLACE_LINKS = ["occurred at", "born at", "died at", "produced at"];
+function eventYear(n) {
+  const own = factYear(n, "occurred");
+  if (own) return { y: own[0] };
+  for (const up of ancestry(n.id).reverse()) { const a = factYear(nodeById.get(up), "occurred"); if (a) return { y: a[0], via: nodeById.get(up) }; }
+  return null;
+}
+function placeFacts(id) { // a place's facts, after the filters: events in time order, then births and deaths
+  const out = { events: [], born: [], died: [], made: [] };
+  for (const e of adj.get(id) || []) {
+    if (e.target !== id || !PLACE_LINKS.includes(e.label) || !edgePasses(e)) continue;
+    const o = nodeById.get(e.source); if (!S.kinds.has(o.kind)) continue;
+    const yr = e.label === "occurred at" ? eventYear(o) : e.label === "born at" ? (b => b && { y: b[0] })(factYear(o, "born")) : e.label === "died at" ? (d => d && { y: d[0] })(factYear(o, "died")) : null;
+    const row = { e, o, yr };
+    (e.label === "occurred at" ? out.events : e.label === "born at" ? out.born : e.label === "died at" ? out.died : out.made).push(row);
+  }
+  const byYear = (a, b) => (a.yr ? a.yr.y : 1e9) - (b.yr ? b.yr.y : 1e9);
+  out.events.sort(byYear);
+  out.all = [...out.events, ...out.born, ...out.died, ...out.made];
+  out.proposedOnly = out.all.length > 0 && out.all.every(r => r.e.status === "proposed");
+  return out;
+}
+/* what the map lights from where you stand: a person's places in date order, an event's phases' places, else the neighbours */
+function mapModel() {
+  const F = S.focus, n = nodeById.get(F), lit = new Set(), tag = new Map(), seq = [];
+  const isPlace = id => nodeById.get(id)?.kind === "Place";
+  const placesOf = evId => (adj.get(evId) || []).filter(e => e.label === "occurred at" && e.source === evId && edgePasses(e)).map(e => e.target);
+  if (n.kind === "Place") lit.add(F);
+  if (n.kind === "Person") {
+    // the life: born, events with their own year, died; one stop per place and year, in date order
+    const own = (adj.get(F) || []).filter(e => e.source === F && edgePasses(e));
+    const b = factYear(n, "born"), d = factYear(n, "died");
+    const be = own.find(e => e.label === "born at"), de = own.find(e => e.label === "died at");
+    if (be && b) seq.push({ place: be.target, y: b[0], what: "born", fact: be.id });
+    for (const e of own.filter(e => e.label === "participated in")) {
+      const ev = nodeById.get(e.target), yr = factYear(ev, "occurred");
+      for (const pl of placesOf(ev.id)) {
+        lit.add(pl);
+        if (yr) seq.push({ place: pl, y: yr[0], what: ev.label, fact: e.id });
+      }
+    }
+    if (de && d) seq.push({ place: de.target, y: d[0], what: "died", fact: de.id });
+    seq.sort((p, q) => p.y - q.y);
+    for (let i = seq.length - 1; i > 0; i--) if (seq[i].place === seq[i - 1].place && seq[i].y === seq[i - 1].y) seq.splice(i, 1);
+    seq.forEach(st => lit.add(st.place));
+  } else if (n.kind === "Event") {
+    for (const pl of placesOf(F)) { lit.add(pl); tag.set(pl, "where it happened"); }
+    const inPhases = new Map();
+    phaseList(F).forEach((ph, k) => { for (const pl of phaseData(ph).on) { lit.add(pl.id); if (!inPhases.has(pl.id)) inPhases.set(pl.id, []); inPhases.get(pl.id).push(k + 1); } });
+    for (const [pl, ks] of inPhases) if (!tag.has(pl)) tag.set(pl, ks.length === 1 ? `phase ${ks[0]}` : `phases ${ks.join(", ")}`);
+  }
+  if (!lit.size) for (const m of projection().nodes) if (isPlace(m.id)) lit.add(m.id);
+  return { lit, tag, seq };
+}
+
+const pinR = p => p.sel ? 7.5 : (p.on ? 5 : 3.2) + Math.min(6, 1.7 * Math.sqrt(p.k));
+/* the panel on the map: a place's card when one is chosen, else what the map shows from where you stand */
+function mapSide(MM, stops, factsAt) {
+  const n = nodeById.get(S.focus);
+  const yr = r => r.yr ? `<span class="mono">${esc(yearText(r.yr.y))}</span>${r.yr.via ? `<span class="muted"> in ${esc(r.yr.via.label)}</span>` : ""}` : `<span class="muted">no year</span>`;
+  const row = r => `<li><button class="linkish" data-sel-fact="${esc(r.e.id)}">${esc(r.o.label)}</button>${r.e.status === "proposed" ? ` <span class="pill">proposed</span>` : ""} · ${yr(r)}</li>`;
+  if (S.mapCard && nodeById.has(S.mapCard)) {
+    const pl = nodeById.get(S.mapCard), f = factsAt(pl.id), c = pl.coordinates || {}, pm = /^Pleiades (\d+)$/.exec(c.source || "");
+    const gaz = pm ? `<a href="https://pleiades.stoa.org/places/${pm[1]}" target="_blank" rel="noopener">Pleiades ${pm[1]} (${esc(pl.fullLabel)})</a>` : esc(c.source || "no gazetteer point");
+    const people = [...f.born.map(r => ({ ...r, w: "born" })), ...f.died.map(r => ({ ...r, w: "died" }))];
+    return `<div class="map-card"><div class="mc-head"><b>${esc(pl.fullLabel)}</b><button class="icon" data-map-card="" aria-label="Close">×</button></div>
+      <span class="small muted">Gazetteer: ${gaz}</span>
+      <span class="label">What happened here · ${f.events.length}</span>
+      ${f.events.length ? `<ol class="mc-list">${f.events.slice(0, 40).map(row).join("")}</ol>${f.events.length > 40 ? `<span class="small muted">and ${f.events.length - 40} more</span>` : ""}` : `<span class="small muted">No event held here yet.</span>`}
+      ${people.length ? `<span class="label">Born or died here · ${people.length}</span><ul class="mc-list">${people.map(r => `<li><button class="linkish" data-sel-fact="${esc(r.e.id)}">${esc(r.o.label)}</button> ${r.w} · ${yr(r)}</li>`).join("")}</ul>` : ""}
+      ${f.made.length ? `<span class="label">Made here · ${f.made.length}</span><ul class="mc-list">${f.made.map(row).join("")}</ul>` : ""}
+      ${hereToday(pl)}
+      <span class="mc-act"><button class="btn" data-stand="${esc(pl.id)}">Stand here</button></span></div>`;
+  }
+  if (n.kind === "Person" && stops.length) {
+    return `<div class="map-card"><div class="mc-head"><b>${esc(plainName(n))}: places by date</b></div>
+      <ol class="mc-list">${stops.map(st => `<li><button class="linkish" data-sel-fact="${esc(st.fact)}">${esc(st.what)}</button> · ${esc(st.n.fullLabel)} · <span class="mono">${esc(yearText(st.y))}</span></li>`).join("")}</ol>
+      <span class="small muted">${MM.lit.size - new Set(stops.map(s => s.place)).size} more places, from events with no year of their own, are lit but not numbered. The dotted line joins the places in date order: it is drawn, not a route any source gives.</span>
+      <span class="mc-act"><button class="btn" data-map-line="1" aria-pressed="${S.mapLine !== false}">Line</button></span></div>`;
+  }
+  if (n.kind === "Event" && MM.lit.size) {
+    const ph = phaseList(S.focus).length;
+    return `<div class="map-card"><div class="mc-head"><b>${esc(plainName(n))}: where</b></div>
+      <span class="small">${MM.lit.size} places${ph ? `: where it happened, and where its ${ph} phases' moments took place (labelled by phase)` : ""}.</span>
+      ${SCENES[S.focus] ? `<span class="mc-act"><button class="btn primary" data-view="animation">▶ Play it</button> <span class="small muted">the animation of its campaign and battle</span></span>` : ""}</div>`;
+  }
+  return "";
 }
 
 /* ---------- the map's ground and its movement (doc 51, M1) ---------- */
 const MAP_K = Math.cos(38 * Math.PI / 180); // an equirectangular map, true in scale at 38°N (Actium's latitude)
 const mproj = (lon, lat) => [lon * MAP_K, -lat];
 const MAP_LAND = DATA.mapBase ? DATA.mapBase.rings.map(r => "M" + r.map(([lo, la]) => `${+(lo * MAP_K).toFixed(3)},${-la}`).join("L") + "Z").join("") : "";
-function mapFit(W, H) { // fit the places near where you stand, else every place with a point
-  const near = new Set(projection().nodes.map(n => n.id));
+function mapFit(W, H) { // fit the places lit from where you stand, else every place with a point
+  const near = mapModel().lit;
   const all = DATA.nodes.filter(n => n.kind === "Place" && n.coordinates);
   const pts = (all.filter(n => near.has(n.id)).length >= 2 ? all.filter(n => near.has(n.id)) : all).map(n => mproj(n.coordinates.lon, n.coordinates.lat));
   if (!pts.length) return { cx: 20 * MAP_K, cy: -38, w: 30 };
   const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
   const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-  const w = Math.max(2.5, (x1 - x0) * 1.3, (y1 - y0) * 1.3 * W / H);
-  return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, w };
+  // leave room for the panel at the left and the tabs at the top (screen pixels)
+  const padL = ["Person", "Event"].includes(nodeById.get(S.focus)?.kind) || S.mapCard ? Math.min(370, W * 0.42) : 0, padT = 80;
+  const w = Math.max(2.5, (x1 - x0) * 1.25 * W / (W - padL), (y1 - y0) * 1.25 * W / (H - padT)), u = w / W;
+  return { cx: (x0 + x1) / 2 - padL / 2 * u, cy: (y0 + y1) / 2 - padT / 2 * u, w };
 }
 function mapZoomBy(f, mx, my) { // f > 1 zooms in, about the screen point (mx, my), the centre when not given
   const el = $("#map"), W = el.clientWidth || 1000, H = el.clientHeight || 560, v = S.mapView; if (!v) return;
@@ -2832,7 +3081,7 @@ const mapDrag = { pts: new Map(), moved: false, last: null, dist: 0 };
   const rel = e => { const r = el.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
   el.addEventListener("wheel", e => { e.preventDefault(); const [mx, my] = rel(e); mapZoomBy(Math.pow(1.2, -e.deltaY / 100), mx, my); }, { passive: false });
   el.addEventListener("pointerdown", e => {
-    if (e.target.closest(".map-tray, .map-credit")) return;
+    if (e.target.closest(".map-tray, .map-credit, .map-card")) return;
     mapDrag.pts.set(e.pointerId, rel(e)); mapDrag.moved = false;
     if (mapDrag.pts.size === 2) { const [a, b] = [...mapDrag.pts.values()]; mapDrag.dist = Math.hypot(a[0] - b[0], a[1] - b[1]); }
   });
@@ -3386,7 +3635,7 @@ function goCrumb(i) {
 
 /* ---------- events ---------- */
 document.addEventListener("click", ev => {
-  const t = ev.target.closest("button, [data-pin], [data-tl]"); if (!t) return;
+  const t = ev.target.closest("button, [data-pin], [data-tl], [data-sel-fact]"); if (!t) return;
   const d = t.dataset;
   if (d.screen != null) return showScreen(+d.screen);
   if (t.id === "annoToggle") { $("#app").classList.toggle("annos-on"); renderFlow(); return; }
@@ -3420,6 +3669,7 @@ document.addEventListener("click", ev => {
   if (t.id === "fsBtn") return setFs(!S.fs);
   if (d.chip) return openFilterAt(d.chip === "time" ? "cats" : d.chip);
   if (d.selNode) { select({ type: "node", id: d.selNode }); return; }
+  if (d.selFact) { if (mapDrag.moved) return; select({ type: "edge", id: d.selFact }); return; }
   if (d.animI != null) { S.anim.i = +d.animI; if (S.view !== "animation") { animPlay(false); return setView("animation"); } return renderAnim(); }
   if (d.anim) {
     const len = phaseList(S.focus).length;
@@ -3473,7 +3723,11 @@ document.addEventListener("click", ev => {
   if (d.mock) return addLog(d.mock === "grow" ? "grow" : "new subject", d.mock === "grow" ? `The concierge would check Wikidata for a match, propose the entity, and run the first-contact harvest (25 §10). Not built. <span class="mock">mock</span>` : `The concierge would propose a subject bucket and anchor it to a library heading where one exists (28). Not built. <span class="mock">mock</span>`);
   if (d.undated) { const p = projection(); const u = p.edges.filter(e => !e.years); return addLog("undated", `${u.length} facts here have no date. They stay on the stage whatever the slider says.<ul>${u.slice(0, 8).map(e => `<li><button class="linkish" data-open-edge="${esc(e.id)}">${esc(e.sentence)}</button></li>`).join("")}</ul>`); }
   if (d.tl != null) { const e = window.__tl[+d.tl]; if (e?.id && edgeById.has(e.id)) select({ type: "edge", id: e.id }); return; }
-  if (d.pin) { if (mapDrag.moved) return; select({ type: "node", id: d.pin }); renderMap(); return; }
+  if (d.pin) { if (mapDrag.moved) return; S.mapCard = d.pin; select({ type: "node", id: d.pin }); renderMap(); return; }
+  if (d.mapCard != null) { S.mapCard = d.mapCard || null; renderMap(); return; }
+  if (d.mapLine) { S.mapLine = S.mapLine === false; renderMap(); return; }
+  if (d.litLib != null) return addLog("my library", `<div><b>My library</b> <span class="mock">mock</span>. You set your library's link resolver once (Layout ▾). Each entry with a DOI then opens through your own library's subscriptions, JSTOR included. Nothing passes through Chrystallum.</div><div class="small muted">This entry would open: <span class="mono">&lt;your library's resolver&gt;?id=doi:${esc(d.litLib)}</span></div>`);
+  if (d.litExport != null) { const [fmt, id] = d.litExport.split("|"); const nn = nodeById.get(id); const text = litEntries(nn).map(L => litBib(L, fmt)).join("\n\n"); const st = t.closest(".readmore")?.querySelector("[data-lit-status]"); navigator.clipboard?.writeText(text).then(() => { if (st) st.textContent = `Copied ${fmt === "bibtex" ? "BibTeX" : "RIS"} for ${litEntries(nn).length} works`; }, () => { if (st) st.textContent = "Copying was refused here"; }); return; }
   if (d.copyCites != null) { const text = S.cites.join("\n"); navigator.clipboard?.writeText(text).then(() => { t.textContent = "Copied"; }, () => { t.textContent = "Select and copy the list above"; }); return; }
   if (t.id === "drawerToggle") { S.drawerOpen = !S.drawerOpen; renderDrawer(); return; }
   if (t.id === "zin") { if (S.view === "map") mapZoomBy(1.5); else cy.zoom({ level: cy.zoom() * 1.25, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }); return; }
