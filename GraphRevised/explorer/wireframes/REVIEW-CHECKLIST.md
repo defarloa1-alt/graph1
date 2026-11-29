@@ -47,6 +47,7 @@ Rows marked *mock* are designed but not built; judge the idea, not the content.
 | B8 | Account and Wikipedia buttons | "Read Chrystallum's account", "Read on Wikipedia" | | |
 | B9 | A place's card | Stand on a place (e.g. Actium promontory): its site today, its gazetteer | | |
 | B10 | Read more (D-188, mock) | Actium card, then switch Scholar, Student, Browsing: the picks change (scholarship first; one of each kind; something to read or watch). "All n works, by kind"; Read free, Open Library; Copy BibTeX or RIS (Scholar, Student). "Example" entries are hand-picked; Buy waits on Bookshop.org's terms | | |
+| B11 | How far each source is harvested | Actium card: the small circle by each source and each Read more entry (green read through, amber in part, ring indexed, dot cited but not measured, empty held, dashed found only); hover for the numbers. Ferrero, Orosius, Holmes, Eutropius show as waiting | | |
 
 ## C. Graph
 

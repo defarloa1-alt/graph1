@@ -352,6 +352,18 @@ def load_map_base() -> dict | None:
     return json.loads(MAP_BASE.read_text(encoding="utf-8")) if MAP_BASE.exists() else None
 
 
+def load_coverage() -> dict:
+    """The newest coverage report per event (runs/coverage-*.json, discovery/coverage_report.py --save):
+    event id -> when it ran and, per source, its passages and how far each reader has read them."""
+    out: dict = {}
+    for path in sorted((ROOT / "runs").glob("coverage-*.json"), key=lambda p: p.name):
+        rec = json.loads(path.read_text(encoding="utf-8"))
+        ev = (rec.get("event") or {}).get("id")
+        if ev:
+            out[ev] = {"at": rec.get("at"), "sources": (rec.get("2 sources read") or {}).get("sources", [])}
+    return out
+
+
 def build() -> Path:
     export = json.loads(EXPORT.read_text(encoding="utf-8"))
     nodes = []
@@ -374,7 +386,7 @@ def build() -> Path:
         })
     edges = [trim_fact(e["data"]) for e in export["elements"]["edges"]]
     data = {"generatedBy": export.get("generated_by"), "nodes": nodes, "edges": edges,
-            "images": load_images(), "gallery": load_gallery(), "backdrops": load_backdrops(), "plans": load_plans(), "reach": load_reach(), "sceneSets": load_scenes(), "basemaps": BASEMAPS, "storyboards": load_storyboards(), "phases": load_phases(), "mapBase": load_map_base()}
+            "images": load_images(), "gallery": load_gallery(), "backdrops": load_backdrops(), "plans": load_plans(), "reach": load_reach(), "sceneSets": load_scenes(), "basemaps": BASEMAPS, "storyboards": load_storyboards(), "phases": load_phases(), "mapBase": load_map_base(), "coverage": load_coverage()}
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     page = TEMPLATE.read_text(encoding="utf-8").replace("__GRAPH_DATA__", payload)
     OUTPUT.write_text(page, encoding="utf-8")

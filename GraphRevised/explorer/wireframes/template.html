@@ -268,6 +268,15 @@ a.ext::after { content: " ↗"; font-size: .85em; }
 .btn.primary { background: var(--strong); color: var(--on-strong); border-color: var(--strong); }
 .footer { border-top: 1px solid var(--line); padding-top: var(--s2); }
 .footer ul { margin: 4px 0 0; padding-left: 16px; font-size: var(--fs-chrome); color: var(--ink-3); }
+.hv { display: inline-flex; align-items: center; gap: 4px; font-size: var(--fs-small); color: var(--ink-2); vertical-align: middle; margin-right: 4px; }
+.hv svg { flex: none; }
+.hv .hv-base { fill: none; stroke: var(--ink-3); stroke-width: 1.2; }
+.hv .hv-fill { fill: var(--k-place); }
+.hv .hv-ring { fill: none; stroke: var(--ink-2); stroke-width: 1.3; }
+.hv-found .hv-base { stroke-dasharray: 2 2; }
+.hv-part .hv-fill { fill: var(--lens-economic); }
+.hv-cited .hv-fill { fill: var(--ink-2); }
+.hv .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .readmore .lits { display: grid; gap: 6px; }
 .lit { display: grid; gap: 2px; padding: 6px 8px; border: 1px solid var(--line); border-left: 3px solid var(--ink-3); border-radius: var(--r); background: var(--surface); }
 .lit.example { border-style: dashed; border-left-style: solid; }
@@ -922,6 +931,36 @@ function litEntries(n) {
     return { ...L, here, all: f ? f.all : 0, node, why };
   }).filter(Boolean);
 }
+
+/* How far the agents have harvested each source for the subject (curator, 2026-11-29): from the newest
+   coverage report (discovery/coverage_report.py). The fill is the share of the subject's passages the
+   general reader has read; the outer ring is the indexer; dashed means only found, not held. */
+function coverageFor() { const C = DATA.coverage || {}; return C[S.focus] || C[ACTIUM] || null; }
+function harvestOf(workId, label) {
+  const C = coverageFor();
+  const c = C && C.sources.find(x => x.workId === workId);
+  const cited = label ? ((litFacts().get(label) || {}).all || 0) : 0;
+  if (c) {
+    const g = c.readers.general || {}, ix = c.readers.indexer || {};
+    const read = g.read || 0, of = c.assigned || 0, ixDone = ix.of ? ix.read / ix.of : 0;
+    const state = !of ? "held" : read >= of ? "read" : read ? "part" : ixDone ? "indexed" : "held";
+    const words = { read: `read through: all ${of} passages on the subject`, part: `read ${read} of ${of} passages on the subject`, indexed: `indexed, not read yet: 0 of ${of} passages`, held: `held, not read yet: ${of} passages waiting` }[state];
+    const extra = [ix.of ? `indexer ${ix.read} of ${ix.of} sections` : "", (c.readers.drafter || {}).of ? `drafter ${c.readers.drafter.read} of ${c.readers.drafter.of}` : ""].filter(Boolean).join("; ");
+    return { state, frac: of ? read / of : 0, ring: ixDone, words, title: `${c.voice}: ${words}${extra ? "; " + extra : ""}. Chosen by the ${c.by}. Coverage report, ${String(C.at || "").slice(0, 10)}.` };
+  }
+  if (cited) return { state: "cited", frac: 0, ring: 0, words: `${cited} facts rest on it; how far it is read is not measured yet`, title: `Facts in the graph rest on it, but no coverage report covers it yet.` };
+  if (workId) return { state: "held", frac: 0, ring: 0, words: "in the graph, not read", title: "In the graph as a work; no reader has read it for this subject." };
+  return { state: "found", frac: 0, ring: 0, words: "found, not held", title: "Found by the finder; not held or read yet." };
+}
+function harvestGlyph(h) {
+  const r = 6, c = 8, a = Math.min(h.frac, 0.9999) * 2 * Math.PI;
+  const x = c + r * Math.sin(a), y = c - r * Math.cos(a), big = a > Math.PI ? 1 : 0;
+  const pie = h.frac >= 1 ? `<circle cx="${c}" cy="${c}" r="${r}" class="hv-fill"/>` : h.frac > 0 ? `<path d="M${c},${c} L${c},${c - r} A${r},${r} 0 ${big} 1 ${x.toFixed(2)},${y.toFixed(2)} Z" class="hv-fill"/>` : "";
+  const ringLen = 2 * Math.PI * 7.4;
+  const ring = h.ring ? `<circle cx="${c}" cy="${c}" r="7.4" class="hv-ring" stroke-dasharray="${(ringLen * h.ring).toFixed(1)} ${ringLen.toFixed(1)}" transform="rotate(-90 ${c} ${c})"/>` : "";
+  const dot = h.state === "cited" ? `<circle cx="${c}" cy="${c}" r="1.8" class="hv-fill"/>` : "";
+  return `<span class="hv hv-${h.state}" title="${esc(h.title)}"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="${c}" cy="${c}" r="${r}" class="hv-base"/>${pie}${dot}${ring}</svg><span class="hv-words">${esc(h.words)}</span></span>`;
+}
 function litQuery(L) { return encodeURIComponent(`${L.title} ${L.by.replace(/ \(.*\)$/, "")}`); }
 function litRow(L) {
   const kind = L.form && L.kind !== "film" ? `${LIT_KIND[L.kind]} · ${L.form}` : LIT_KIND[L.kind];
@@ -938,6 +977,7 @@ function litRow(L) {
     <span class="lit-kind">${esc(kind)}</span>
     <span class="lit-title">${L.node ? `<button class="linkish" data-stand="${esc(L.node.id)}">${esc(L.title)}</button>` : esc(L.title)}</span>
     <span class="lit-by">${esc(L.by)} · ${L.venue ? `<i>${esc(L.venue)}</i> · ` : ""}${esc(L.year)}${L.example ? ' <span class="mock">example</span>' : ""}${L.found ? ` <span class="pill dashed" title="Found by the literature finder; not read by our readers yet. It joins the reading queue.">found by ${esc(L.found)}, not read yet</span>` : ""}</span>
+    ${(h => harvestGlyph(h.state === "cited" ? { ...h, words: "how far it is read is not measured yet" } : h))(harvestOf(L.node && L.node.id, L.work))}
     <span class="lit-why">${L.why.map(esc).join(" · ")}</span>
     ${links ? `<span class="lit-get">${links}</span>` : ""}
   </div>`;
@@ -972,7 +1012,7 @@ function readMoreBlock(n) {
     <div class="lits">${picks.map(litRow).join("")}</div>
     ${rest.length ? `<details><summary class="small linkish">All ${list.length} works, by kind</summary>${groups.map(([k, g]) => `<div class="lit-group"><span class="label"><span>${esc(LIT_KIND[k])}</span><span>${g.length}</span></span><div class="lits">${g.map(litRow).join("")}</div></div>`).join("")}</details>` : ""}
     ${p !== "browser" ? `<span class="lit-export small"><button class="btn" data-lit-export="bibtex|${esc(n.id)}">Copy BibTeX</button><button class="btn" data-lit-export="ris|${esc(n.id)}">Copy RIS</button><span class="muted" data-lit-status></span></span>` : ""}
-    <span class="anno"><b>Read more (D-188).</b> Works in the graph show live counts of the facts resting on them. Dashed entries are either hand-picked examples or works the finder found in OpenAlex that our readers have not read yet (they join the reading queue); the literature finder fills the list from library catalogues and open data (doc 54). Fiction and film are shown, labelled; they never state a fact. The buying link waits on Bookshop.org's terms.</span>
+    <span class="anno"><b>Read more (D-188).</b> Works in the graph show live counts of the facts resting on them. Dashed entries are either hand-picked examples or works the finder found in OpenAlex that our readers have not read yet (they join the reading queue); the literature finder fills the list from library catalogues and open data (doc 54). Fiction and film are shown, labelled; they never state a fact. The small circle says how far our agents have read each work for this subject: filled green, read through; amber, read in part; outer ring, indexed; a centre dot, cited but not measured; empty, held but not read; dashed, found only. Hover it for the numbers. The buying link waits on Bookshop.org's terms.</span>
   </div>`;
 }
 const MOCK = {
@@ -2137,7 +2177,8 @@ function sourcesBlock(n) {
   const cands = MOCK.candidates[n.id] || [];
   if (!works.size && !cands.length) return "";
   return `<div class="sec"><span class="label"><span>Sources</span><span>${works.size} read</span></span><div class="sources-list">
-    ${[...works.entries()].sort((a, b) => b[1] - a[1]).map(([w, c]) => `<div class="src"><span>${ext(WORK_URL.get(w), w)}</span><span class="state"><button class="linkish" data-voice="${esc(w)}" title="Show only what ${esc(w)} says">${c} facts</button></span></div>`).join("")}
+    ${[...works.entries()].sort((a, b) => b[1] - a[1]).map(([w, c]) => `<div class="src"><span>${harvestGlyph(harvestOf((DATA.nodes.find(x => x.fullLabel === w) || {}).id, w)).replace('<span class="hv-words">', '<span class="hv-words sr">')}${ext(WORK_URL.get(w), w)}</span><span class="state"><button class="linkish" data-voice="${esc(w)}" title="Show only what ${esc(w)} says">${c} facts</button></span></div>`).join("")}
+    ${(n.id === ACTIUM && coverageFor() ? coverageFor().sources.filter(c => !c.readers.general.read) : []).map(c => { const node = nodeById.get(c.workId); const h = harvestOf(c.workId); return `<div class="src"><span>${harvestGlyph(h).replace('<span class="hv-words">', '<span class="hv-words sr">')}${esc(node ? node.fullLabel : c.voice)}</span><span class="state later">${esc(h.words)}</span></div>`; }).join("")}
     ${cands.map(([w, st]) => `<div class="src"><span>${esc(w)}</span><span class="state later">${esc(st)} <span class="mock">mock</span></span></div>`).join("")}
   </div></div>`;
 }
