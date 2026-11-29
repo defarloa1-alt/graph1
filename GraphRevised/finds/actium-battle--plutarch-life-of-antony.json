@@ -1,13 +1,14 @@
 {
   "inquiry": "chr:inquiry:actium-battle",
-  "inquiryVersion": 7,
+  "inquiryVersion": 11,
   "workId": "chr:entity:plutarch-life-of-antony",
-  "createdAt": "2026-10-15T21:14:56.978022+00:00",
-  "promptVersion": "passage-finder-v1-e9889d16",
+  "createdAt": "2026-11-25T19:39:53.745633+00:00",
+  "lens": null,
+  "promptVersion": "passage-finder-v1-45815417",
   "model": "claude-haiku-5-5",
   "usage": {
     "inputTokens": 50045,
-    "outputTokens": 23234,
+    "outputTokens": 22611,
     "calls": 14
   },
   "batches": [
@@ -45,7 +46,7 @@
       "first": "33.1",
       "attempt": 1,
       "stopReason": "end_turn",
-      "verdicts": 20
+      "verdicts": 21
     },
     {
       "first": "39.2",
@@ -99,10 +100,20 @@
   "passages": 359,
   "nameCandidates": 271,
   "selected": [
-    "16.4",
-    "17.1",
-    "19.1",
+    "6.5",
+    "10.3",
+    "23.1",
+    "24.1",
+    "24.3",
+    "24.5",
+    "24.6",
     "25.1",
+    "25.2",
+    "25.3",
+    "26.1",
+    "26.3",
+    "26.4",
+    "27.1",
     "28.1",
     "29.1",
     "30.1",
@@ -112,16 +123,12 @@
     "31.1",
     "31.2",
     "31.3",
-    "33.1",
     "33.2",
     "33.3",
-    "35.1",
-    "35.2",
-    "35.4",
-    "35.5",
     "36.1",
     "36.3",
     "37.4",
+    "50.4",
     "53.1",
     "53.2",
     "53.3",
@@ -182,19 +189,7 @@
     "69.3",
     "71.1",
     "71.2",
-    "71.3",
     "72.1",
-    "72.2",
-    "72.3",
-    "73.1",
-    "73.2",
-    "73.3",
-    "74.1",
-    "74.3",
-    "75.1",
-    "75.4",
-    "76.1",
-    "76.2",
     "76.3",
     "76.4",
     "76.5",
@@ -227,177 +222,177 @@
     "1.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Antony's ancestry, unrelated to Actium"
+      "why": "Antony's grandfather and father; early family background only"
     },
     "2.1": {
-      "byName": "names 6 in-scope actors",
+      "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Marriages and Cicero hatred, no link to Actium"
+      "why": "Antony's mother and stepfather; unrelated to the event"
     },
     "2.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Lentulus burial dispute, unrelated"
+      "why": "Dispute over Lentulus's burial; unrelated matter"
     },
     "2.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Youthful debts with Curio, earlier period"
+      "why": "Youthful debts and Curio's influence; unrelated to Actium"
     },
     "2.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Clodius alliance and exile, earlier period"
+      "why": "Antony's early political alliances; unrelated to Actium"
     },
     "3.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Syrian campaign against Aristobulus, not Actium"
+      "why": "Campaign against Aristobulus in Judaea; unrelated"
     },
     "3.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Egyptian invasion plans, not tied to Actium"
+      "why": "Ptolemy's bribe and Egypt invasion plan; earlier unrelated episode"
     },
     "3.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Pelusium campaign, earlier Egyptian episode"
+      "why": "Capture of Pelusium in Egypt; earlier unrelated campaign"
     },
     "3.6": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Burial of a former ally, unrelated to Actium"
+      "why": "Antony's treatment of Ptolemy's body; unrelated episode"
     },
     "4.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Antony's personal manner, no bearing on Actium"
+      "why": "Antony's personal manner and soldiers' goodwill; no link to Actium"
     },
     "4.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Anecdote about a gift, unrelated"
+      "why": "Anecdote about a gift of money; unrelated"
     },
     "5.1": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Tribunate and Caesar's civil war lead-up, not Actium"
+      "why": "Antony as Caesar's partisan at Rome; earlier civil war crisis"
     },
     "5.2": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Tribune acts for Caesar in civil war, not Actium"
+      "why": "Antony's tribunate acts for Caesar; earlier civil war"
     },
     "5.3": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Reading of Caesar's letters, civil war era"
+      "why": "Reading of Caesar's letters in the senate; earlier civil war"
     },
     "5.4": {
       "byName": "names 10 in-scope actors",
       "relevant": false,
-      "why": "Senate dispute and flight to Caesar, civil war lead-up"
+      "why": "Senate debate and flight to Caesar; earlier civil war"
     },
     "6.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Cicero's Helen remark on the earlier civil war"
+      "why": "Cicero's Helen comparison about civil war cause; not Actium"
     },
     "6.2": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Caesar's invasion of Italy, earlier war"
+      "why": "Caesar's decision to invade Italy; earlier civil war"
     },
     "6.4": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Caesar's conquest of Rome, earlier war"
+      "why": "Caesar's campaigns and Italy entrusted to Antony; earlier war"
     },
     "6.5": {
       "byName": "names 6 in-scope actors",
-      "relevant": false,
-      "why": "Antony's popularity with soldiers, pre-Actium period"
+      "relevant": true,
+      "why": "Antony's hold on soldiers' loyalty; uncertain lead-up to Actium"
     },
     "6.6": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Caesar's friends' blame, Caesar-era politics"
+      "why": "Caesar's friends' odium and Antony's blame; earlier period"
     },
     "7.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Caesar's 48 BCE crossing from Brundisium, not Actium"
+      "why": "Caesar's 48 BCE Balkan crossing, unrelated to Actium"
     },
     "7.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Antony's 48 BCE Adriatic crossing, unrelated to Actium"
+      "why": "Brundisium naval crossing 48 BCE, unrelated to Actium"
     },
     "7.4": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Storm and capture of Lissus in 48 BCE, not Actium"
+      "why": "Lissus action 48 BCE, unrelated to Actium"
     },
     "8.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Caesarian battles earlier in career, not Actium"
+      "why": "Earlier campaign struggles, no link to Actium"
     },
     "8.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Pharsalus command, decades before Actium"
+      "why": "Pharsalus command, unrelated to Actium"
     },
     "8.3": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Master of Horse after Pharsalus, unrelated to Actium"
+      "why": "Master of Horse office, unrelated to Actium"
     },
     "9.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Dolabella's debt law and Antony's marital suspicion, unrelated"
+      "why": "Dolabella debt law, unrelated domestic politics"
     },
     "9.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Street fighting with Dolabella, unrelated to Actium"
+      "why": "Antony versus Dolabella clash, unrelated to Actium"
     },
     "10.1": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "General discord under Caesar, not tied to Actium"
+      "why": "General discord and soldiery, no tie to Actium"
     },
     "10.2": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Pompey house purchase and African campaign absence, unrelated"
+      "why": "Pompey house purchase, unrelated to Actium"
     },
     "10.3": {
       "byName": "names 8 in-scope actors",
-      "relevant": false,
-      "why": "Marriage to Fulvia; Cleopatra mention is only a passing character remark"
+      "relevant": true,
+      "why": "Fulvia marriage; ties Cleopatra's influence over Antony, a possible lead-up"
     },
     "10.4": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Fulvia anecdote during Spanish campaign, unrelated"
+      "why": "Antony's domestic anecdote with Fulvia, unrelated"
     },
     "10.5": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Fulvia anecdote, unrelated to Actium"
+      "why": "Antony and Fulvia anecdote, unrelated to Actium"
     },
     "11.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Caesar's return from Spain honours, unrelated"
+      "why": "Caesar's return from Spain, unrelated to Actium"
     },
     "11.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Consulship dispute with Dolabella, unrelated"
+      "why": "Consulship and Dolabella dispute, unrelated"
     },
     "11.3": {
       "byName": "names 8 in-scope actors",
@@ -407,7 +402,7 @@
     "12.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Lupercalia prelude to Caesar's murder, not Actium"
+      "why": "Lupercalia festival, unrelated to Actium"
     },
     "12.2": {
       "byName": "names 7 in-scope actors",
@@ -427,337 +422,337 @@
     "13.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Caesar's assassination plot, not Actium"
+      "why": "Caesar's assassination plot, 44 BCE; no tie to Actium"
     },
     "14.1": {
       "byName": "names 9 in-scope actors",
       "relevant": false,
-      "why": "Aftermath of Caesar's death, unrelated to Actium"
+      "why": "Aftermath of Caesar's murder; no tie to Actium"
     },
     "14.2": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Amnesty after Caesar's death, unrelated to Actium"
+      "why": "Senate amnesty after Caesar's death; no tie to Actium"
     },
     "14.3": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Antony's funeral oration, unrelated to Actium"
+      "why": "Antony's funeral eulogy for Caesar; no tie to Actium"
     },
     "15.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Calpurnia and treasure, unrelated to Actium"
+      "why": "Calpurnia's treasure entrusted to Antony; no tie to Actium"
     },
     "15.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Caesar's papers and appointments, unrelated to Actium"
+      "why": "Antony's handling of Caesar's papers; no tie to Actium"
     },
     "15.3": {
       "byName": "names 10 in-scope actors",
       "relevant": false,
-      "why": "Charonitae mockery, unrelated to Actium"
+      "why": "Antony's autocratic consulship; no tie to Actium"
     },
     "16.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Young Caesar's claim to inheritance, no link to Actium"
+      "why": "Octavian's claim on Caesar's estate; no tie to Actium"
     },
     "16.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Antony's insults to young Caesar, distant lead-up only"
+      "why": "Antony's quarrel with Octavian over inheritance; no tie to Actium"
     },
     "16.3": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Early reconciliation of Antony and Octavian, distant lead-up only"
+      "why": "Antony and Octavian's early reconciliation; no tie to Actium"
     },
     "16.4": {
       "byName": "names 7 in-scope actors",
-      "relevant": true,
-      "why": "Renewed Antony-Octavian hatred and rival levies, lead-up to the war"
+      "relevant": false,
+      "why": "Rivalry of Antony and Octavian in Italy; predates Actium"
     },
     "17.1": {
       "byName": "names 8 in-scope actors",
-      "relevant": true,
-      "why": "Senate declares Antony public enemy, lead-up to the Antony-Octavian war"
+      "relevant": false,
+      "why": "Mutina campaign against Antony; earlier war, not Actium"
     },
     "17.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Antony's hardship after Mutina, not Actium"
+      "why": "Antony's flight after Mutina; no tie to Actium"
     },
     "17.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Antony's endurance on the Alps march, not Actium"
+      "why": "Antony's hardships crossing the Alps; no tie to Actium"
     },
     "18.1": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Antony and Lepidus, unrelated to Actium"
+      "why": "Antony's approach to Lepidus's camp; earlier episode, not Actium"
     },
     "18.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Parley with Lepidus's troops, unrelated to Actium"
+      "why": "Antony's parley with Lepidus's soldiers; not Actium"
     },
     "18.3": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Antony wins Lepidus's camp, unrelated to Actium"
+      "why": "Antony takes Lepidus's camp; not Actium"
     },
     "19.1": {
       "byName": "names 8 in-scope actors",
-      "relevant": true,
-      "why": "Triumvirate division of empire, political setup before the final war"
+      "relevant": false,
+      "why": "Triumviral division of the empire, 43 BCE; not Actium"
     },
     "19.2": {
       "byName": "names 12 in-scope actors",
       "relevant": false,
-      "why": "Proscription bargaining, not Actium"
+      "why": "Triumviral proscription bargaining; not Actium"
     },
     "20.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Marriage arrangement and proscriptions, not Actium"
+      "why": "Triumviral marriage pact and proscriptions; not Actium"
     },
     "20.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Cicero's execution and head display, unrelated to Actium"
+      "why": "Cicero's death and severed head, unrelated to Actium"
     },
     "20.3": {
       "byName": "names 5 in-scope actors",
       "relevant": false,
-      "why": "Lucius Caesar's rescue by his sister, unrelated to Actium"
+      "why": "Lucius Caesar's escape, unrelated to Actium"
     },
     "21.1": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "general criticism of the triumvirate, not tied to Actium"
+      "why": "General view of triumvirate rule, not tied to Actium"
     },
     "21.4": {
       "byName": "names 9 in-scope actors",
       "relevant": false,
-      "why": "division of money and army before Philippi, not Actium"
+      "why": "Division of moneys and army before Philippi, not Actium"
     },
     "22.1": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "campaign against Brutus and Cassius at Philippi, a different battle"
+      "why": "Philippi campaign, a different battle"
     },
     "22.3": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "defeat of Cassius at Philippi, a different battle"
+      "why": "Defeat of Cassius at Philippi, a different battle"
     },
     "22.4": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "second Philippi battle and Brutus's death, a different battle"
+      "why": "Second Philippi battle and Brutus's death, a different battle"
     },
     "23.1": {
       "byName": "names 7 in-scope actors",
-      "relevant": false,
-      "why": "Antony raising money in the East for the Parthian plans, not tied to Actium"
+      "relevant": true,
+      "why": "Antony raising eastern money for the later war, lead-up"
     },
     "23.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Antony's conduct toward the Greeks, not tied to Actium"
+      "why": "Antony's conduct toward Greeks, no tie to Actium"
     },
     "24.1": {
       "byName": "names 11 in-scope actors",
-      "relevant": false,
-      "why": "Censorinus left in Greece and Asian wealth, no link to Actium stated"
+      "relevant": true,
+      "why": "Antony's wealth-taking in Asia while Caesar fights, lead-up"
     },
     "24.3": {
       "byName": "names 6 in-scope actors",
-      "relevant": false,
-      "why": "Antony's entry into Ephesus, unrelated to the battle"
+      "relevant": true,
+      "why": "Antony's Ephesus reception, author's reading of his decline"
     },
     "24.5": {
       "byName": "names 6 in-scope actors",
-      "relevant": false,
-      "why": "Hybreas's protest over Asian contributions, no tie to Actium"
+      "relevant": true,
+      "why": "Second levy on Asia funding the coming war, lead-up"
     },
     "24.6": {
       "byName": "names 6 in-scope actors",
-      "relevant": false,
-      "why": "Antony's character and response to Hybreas, no tie to Actium"
+      "relevant": true,
+      "why": "Antony's reaction to Asia's money, lead-up to war"
     },
     "25.1": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "author's reading of Cleopatra's influence as the cause of Antony's downfall and captivity, lead-up to the war"
+      "why": "Cleopatra's influence as lead-up to Antony's downfall and war"
     },
     "25.2": {
       "byName": "names 9 in-scope actors",
-      "relevant": false,
-      "why": "Dellius and Cleopatra's Cilician meeting, not tied to Actium"
+      "relevant": true,
+      "why": "Dellius brings Cleopatra to Antony, lead-up"
     },
     "25.3": {
       "byName": "names 10 in-scope actors",
-      "relevant": false,
-      "why": "Cleopatra's past influence on Caesar and Pompey, not tied to Actium"
+      "relevant": true,
+      "why": "Cleopatra's hopes of winning Antony, lead-up"
     },
     "26.1": {
       "byName": "names 6 in-scope actors",
-      "relevant": false,
-      "why": "Cleopatra's voyage up the Cydnus, not tied to Actium"
+      "relevant": true,
+      "why": "Cleopatra's voyage to meet Antony, lead-up"
     },
     "26.3": {
       "byName": "names 6 in-scope actors",
-      "relevant": false,
-      "why": "Cleopatra's reception at Tarsus, not tied to Actium"
+      "relevant": true,
+      "why": "Cydnus meeting and summons, lead-up"
     },
     "26.4": {
       "byName": "names 6 in-scope actors",
-      "relevant": false,
-      "why": "banquet on Cleopatra's ship, not tied to Actium"
+      "relevant": true,
+      "why": "Antony's feast with Cleopatra, lead-up"
     },
     "27.1": {
       "byName": "names 8 in-scope actors",
-      "relevant": false,
-      "why": "reciprocal feast and banter, not tied to Actium"
+      "relevant": true,
+      "why": "Return feast and Cleopatra's influence on Antony, lead-up"
     },
     "28.1": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Antony neglects Roman war and is drawn to Alexandria, lead-up to the rift"
+      "why": "Antony neglects Parthian threat for Cleopatra; lead-up to Actium"
     },
     "28.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Kitchen anecdote about Antony's dinners, no bearing on the battle"
+      "why": "kitchen anecdote about dinners, unrelated matter"
     },
     "28.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Philotas's tale of dinners, unrelated matter"
+      "why": "cook and physician tale, no bearing on war"
     },
     "28.5": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Sophism at supper with Antony's son, unrelated"
+      "why": "physician sophism anecdote, unrelated"
     },
     "28.6": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Gift of beakers at supper, unrelated"
+      "why": "gift of beakers to Philotas, unrelated"
     },
     "29.1": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's hold over Antony, cause of the later break"
+      "why": "Cleopatra's control over Antony, lead-up to Actium"
     },
     "29.3": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Fishing prank, unrelated to the war"
+      "why": "fishing prank, unrelated matter"
     },
     "29.4": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Fishing joke with Cleopatra, unrelated to the war"
+      "why": "fishing joke, unrelated matter"
     },
     "30.1": {
       "byName": "names 12 in-scope actors",
       "relevant": true,
-      "why": "News of Roman war and Parthian advance prompting Antony's return, lead-up"
+      "why": "news of Italian war and Parthian advance prompting Antony's move"
     },
     "30.2": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Antony turns toward Italy; Fulvia's blame, lead-up to settlement"
+      "why": "Antony turns toward Italy with fleet; lead-up"
     },
     "30.3": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Fulvia's death and move toward reconciliation with Caesar, lead-up"
+      "why": "Fulvia's death enables reconciliation with Caesar; lead-up"
     },
     "30.4": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Division of empire between Antony and Caesar, political background to the war"
+      "why": "division of empire assigning East to Antony; lead-up"
     },
     "31.1": {
       "byName": "names 3 in-scope actors",
       "relevant": true,
-      "why": "Octavia marriage as security for the division, lead-up to the breach"
+      "why": "Octavia marriage as security for the settlement; lead-up"
     },
     "31.2": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "Antony's ties to Cleopatra versus Octavia, seeds of the rupture"
+      "why": "Antony's entanglement with Cleopatra versus Octavia; lead-up"
     },
     "31.3": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Octavia's marriage celebrated, part of the lead-up"
+      "why": "Antony's marriage to Octavia celebrated; lead-up"
     },
     "32.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Sextus Pompeius and piracy, separate episode"
+      "why": "Sextus Pompeius and piracy, unrelated matter"
     },
     "32.2": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Misenum treaty with Pompey, separate episode"
+      "why": "Misenum treaty with Pompey, unrelated"
     },
     "32.3": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Pompey's banquet jibe, unrelated to Actium"
+      "why": "banquet exchange with Pompey, unrelated"
     },
     "32.4": {
       "byName": "names 9 in-scope actors",
       "relevant": false,
-      "why": "Menas's offer to Pompey, unrelated to Actium"
+      "why": "pirate offer to Pompey, unrelated"
     },
     "32.5": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Pompey refuses perjury, unrelated to Actium"
+      "why": "Pompey refuses betrayal, unrelated"
     },
     "33.1": {
       "byName": "names 7 in-scope actors",
-      "relevant": true,
-      "why": "Antony and Caesar's rivalry and friction, a lead-up to the breach"
+      "relevant": false,
+      "why": "Settlement and Parthian arrangements, before the rivalry turned to war"
     },
     "33.2": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Omen that Caesar overshadows Antony, bearing on their rivalry"
+      "why": "Seer's reading of Antony's fortune overshadowed by Caesar, a lead-up to the rupture"
     },
     "33.3": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Repeated omens of Antony losing to Caesar; his departure from Italy"
+      "why": "Omens of Caesar's superiority, read as foreshadowing the rivalry that ended at Actium"
     },
     "33.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian victories by Ventidius at Athens, unrelated to Actium"
+      "why": "Athens feasts after Ventidius's Parthian victory, unrelated"
     },
     "34.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Ventidius's Parthian campaign, unrelated"
+      "why": "Ventidius's Parthian exploit, unrelated to the naval confrontation"
     },
     "34.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Siege of Samosata and Antiochus, unrelated"
+      "why": "Dealings with Antiochus of Commagene, unrelated"
     },
     "34.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Peace with Antiochus, unrelated"
+      "why": "Siege of Samosata and peace terms, unrelated"
     },
     "34.5": {
       "byName": "names 7 in-scope actors",
@@ -767,67 +762,67 @@
     "34.6": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Sossius and Canidius's eastern campaigns, unrelated"
+      "why": "Eastern campaigns of Sossius and Canidius, unrelated"
     },
     "35.1": {
       "byName": "names 9 in-scope actors",
-      "relevant": true,
-      "why": "Antony's hostile return to Italy and rejection at Brundisium, lead-up to breach"
+      "relevant": false,
+      "why": "Antony's approach to Brundisium and Tarentum over Caesar's calumnies, earlier breach not Actium"
     },
     "35.2": {
       "byName": "names 10 in-scope actors",
-      "relevant": true,
-      "why": "Octavia pleads with Caesar amid the breach, lead-up"
+      "relevant": false,
+      "why": "Octavia's plea to her brother, a family matter"
     },
     "35.4": {
       "byName": "names 9 in-scope actors",
-      "relevant": true,
-      "why": "Tarentum agreement between Antony and Caesar, lead-up to the rupture"
+      "relevant": false,
+      "why": "Triumvirate troop and ship exchange, earlier arrangement"
     },
     "35.5": {
       "byName": "names 10 in-scope actors",
-      "relevant": true,
-      "why": "Caesar's war against Pompey and Antony's separation from Octavia, lead-up"
+      "relevant": false,
+      "why": "Caesar's war on Pompey and Antony's return east, unrelated"
     },
     "36.1": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Antony's renewed passion for Cleopatra, a cause of the final conflict"
+      "why": "Renewed passion for Cleopatra, a lead-up to the break with Caesar"
     },
     "36.3": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Honours to Cleopatra and her children cause offence, lead-up"
+      "why": "Honours to Cleopatra and her children, fuelling the propaganda against Antony before Actium"
     },
     "37.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian royal succession and Monaeses, unrelated"
+      "why": "Parthian defectors and Phraates, unrelated"
     },
     "37.2": {
       "byName": "names 9 in-scope actors",
       "relevant": false,
-      "why": "Parthian diplomacy and Crassus standards, unrelated"
+      "why": "Parthian diplomacy and return of standards, unrelated"
     },
     "37.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Army muster for Parthian war, unrelated"
+      "why": "Muster of forces for the Parthian war, unrelated"
     },
     "37.4": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's influence distorting Antony's conduct of war, lead-up theme"
+      "why": "Author's reading that Cleopatra's sway undermined Antony's power, a theme of Actium"
     },
     "39.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Armenian defection in Parthian campaign, unrelated"
+      "why": "Armenian king's desertion in the Parthian war, unrelated"
     },
     "39.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian siege episode, unrelated to Actium"
+      "why": "Parthian campaign, not Actium"
     },
     "39.5": {
       "byName": "names 6 in-scope actors",
@@ -837,442 +832,442 @@
     "39.7": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Decimation during Parthian campaign, unrelated"
+      "why": "Decimation during Parthian campaign"
     },
     "40.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian winter hardship, unrelated"
+      "why": "Parthian siege hardships, not Actium"
     },
     "40.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian truce talks, unrelated"
+      "why": "Parthian truce talk, not Actium"
     },
     "40.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian truce and departure, unrelated"
+      "why": "Parthian withdrawal terms, not Actium"
     },
     "41.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Retreat route via Mardian guide, unrelated"
+      "why": "Retreat from Media, not Actium"
     },
     "41.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian deception on retreat, unrelated"
+      "why": "Mardian guide episode, not Actium"
     },
     "41.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Mardian guide's betrayal, unrelated"
+      "why": "Mardian betrayal on march, not Actium"
     },
     "41.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian river ambush, unrelated"
+      "why": "Parthian river ambush, not Actium"
     },
     "42.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian skirmishes on retreat, unrelated"
+      "why": "Parthian rearguard fighting, not Actium"
     },
     "42.2": {
-      "byName": "names 6 in-scope actors",
-      "relevant": false,
-      "why": "Gallus skirmish, Parthian campaign, unrelated"
-    },
-    "42.4": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Parthian battle mistakes, unrelated"
+      "why": "Gallus episode in Parthian war"
+    },
+    "42.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Battle line error in Parthian war"
     },
     "43.1": {
-      "byName": "names 6 in-scope actors",
+      "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Casualties of Parthian campaign, unrelated"
+      "why": "Casualties of Parthian engagement"
     },
     "43.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Antony's army praised in Parthian context, unrelated"
+      "why": "Praise of Antony's army, Parthian context"
     },
     "44.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian battle harangue, unrelated"
+      "why": "Parthian battle harangue, not Actium"
     },
     "44.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian battle apology, unrelated"
+      "why": "Antony's prayer before Parthian battle"
     },
     "45.6": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Retreat hardship, Xenophon comparison, unrelated"
+      "why": "Retreat hardship, Xenophon comparison"
     },
     "46.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian envoys on retreat, unrelated"
+      "why": "Parthian envoy and route, not Actium"
     },
     "46.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian ambush warning, unrelated"
+      "why": "Mithridates ambush warning, Parthian war"
     },
     "46.4": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Parthian retreat route, unrelated to Actium"
+      "why": "Parthian campaign route warning, unrelated to Actium"
     },
     "47.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian campaign route advice, unrelated"
+      "why": "Parthian retreat guidance, unrelated to Actium"
     },
     "47.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian pursuit during retreat, unrelated"
+      "why": "Parthian pursuit during retreat, unrelated to Actium"
     },
     "47.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian campaign skirmish, unrelated"
+      "why": "Parthian rear-guard fighting, unrelated to Actium"
     },
     "48.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian campaign, Mithridates bribery, unrelated"
+      "why": "Parthian retreat and Mithridates' bribery, unrelated to Actium"
     },
     "48.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Retreat march plunder, unrelated"
+      "why": "Night march losses in Parthian campaign"
     },
     "48.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Retreat confusion, unrelated"
+      "why": "Parthian retreat confusion, unrelated to Actium"
     },
     "48.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Retreat guide's estimate, unrelated"
+      "why": "Parthian retreat river search, unrelated to Actium"
     },
     "48.5": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Army disorder on retreat, unrelated"
+      "why": "Parthian retreat disorder, unrelated to Actium"
     },
     "49.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "River crossing in Parthian campaign, unrelated"
+      "why": "River crossing during Parthian retreat"
     },
     "50.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Parthian campaign losses, unrelated"
+      "why": "Losses in Parthian campaign"
     },
     "50.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Artavasdes's desertion in Parthian campaign, unrelated"
+      "why": "Artavasdes' desertion in Parthian campaign"
     },
     "50.3": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Antony's handling of Artavasdes, unrelated"
+      "why": "Antony's handling of Artavasdes, Parthian campaign"
     },
     "50.4": {
       "byName": "names 8 in-scope actors",
-      "relevant": false,
-      "why": "Armenian triumph at Alexandria, unrelated to Actium"
+      "relevant": true,
+      "why": "Egyptian triumph and Roman offence over Cleopatra, a lead-up to the breach"
     },
     "51.1": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Winter march and Cleopatra at White Village, pre-Actium but not the battle"
+      "why": "Winter march and waiting for Cleopatra, unrelated matter"
     },
     "51.2": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Cleopatra's supplies for soldiers, not tied to the battle"
+      "why": "Cleopatra's supplies at White Village, unrelated matter"
     },
     "52.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Median alliance plans, unrelated"
+      "why": "Median king's quarrel and invitation, unrelated to Actium"
     },
     "52.2": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Antony's Parthian plans, unrelated"
+      "why": "Plans for Median campaign, unrelated to Actium"
     },
     "53.1": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Octavia's sailing gives Caesar pretext for war, lead-up to final conflict"
+      "why": "Caesar's pretext for war over Octavia, lead-up to the Final War"
     },
     "53.2": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Octavia's gifts and troops to Antony, lead-up to rift with Caesar"
+      "why": "Octavia's dispatch of troops and supplies amid the breach, lead-up"
     },
     "53.3": {
       "byName": "names 11 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's rivalry with Octavia; lead-up to the rift"
+      "why": "Cleopatra's rivalry with Octavia over Antony, lead-up to the split"
     },
     "53.4": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's manipulation of Antony before his Parthian plans; lead-up"
+      "why": "Cleopatra's manipulation of Antony before the rift, lead-up"
     },
     "53.5": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "Flatterers vilify Antony; drives the lead-up to war"
+      "why": "Flatterers' campaign turning Antony against Octavia, lead-up"
     },
     "53.6": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Antony's thoughts turn to civil war; lead-up"
+      "why": "Antony yielded to Cleopatra; thoughts turned to civil war"
     },
     "54.1": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Octavia's treatment and Caesar's war justification; lead-up"
+      "why": "Octavia's plea to avoid war between the imperators"
     },
     "54.2": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Octavia's conduct; Antony hated for wronging her; lead-up"
+      "why": "Octavia's conduct damaging Antony's standing, lead-up"
     },
     "54.3": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Alexandria distribution seen as hostile to Rome; lead-up"
+      "why": "Alexandria distribution seen as hostile to Rome, lead-up"
     },
     "54.4": {
       "byName": "names 4 in-scope actors",
       "relevant": true,
-      "why": "Donations to Cleopatra and sons; Caesar's propaganda basis for war"
+      "why": "Antony's territorial grants to Cleopatra's children, cause of hostility"
     },
     "54.6": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Donations' aftermath; Cleopatra as New Isis; lead-up"
+      "why": "Donation ceremony and Cleopatra as New Isis, lead-up"
     },
     "55.1": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Mutual accusations between Caesar and Antony leading to war"
+      "why": "Mutual accusations between Caesar and Antony escalating to war"
     },
     "55.2": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Caesar's replies and Antony's soldiers' claims; lead-up"
+      "why": "Caesar's replies to Antony's charges, lead-up"
     },
     "56.1": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Antony gathers the naval force at Ephesus for the war"
+      "why": "Naval force assembled at Ephesus for the war"
     },
     "56.2": {
       "byName": "names 12 in-scope actors",
       "relevant": true,
-      "why": "Antony's council and Cleopatra's bribery to stay with fleet"
+      "why": "Cleopatra's bribed intercession to stay with the fleet"
     },
     "56.3": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Justification for Cleopatra's presence in the fleet; lead-up"
+      "why": "Arguments for Cleopatra's role in the expedition, lead-up"
     },
     "57.1": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "Antony's movements before the war, Cleopatra's Athens gifts"
+      "why": "Athens stay and Cleopatra's rivalry with Octavia, lead-up"
     },
     "57.2": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Athens honours Cleopatra; Antony orders Octavia out; lead-up"
+      "why": "Antony expels Octavia from his house before the war"
     },
     "57.3": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "Octavia leaves; she fears being blamed as cause of war"
+      "why": "Octavia's departure; Romans' view of the war's cause"
     },
     "58.1": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Caesar's preparations and fear of settling war that summer"
+      "why": "Caesar's preparations and taxes amid Antony's naval buildup"
     },
     "58.2": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "Antony's delay of war; defectors give Caesar Antony's will"
+      "why": "Antony's delay and defection of Titius and Plancus to Caesar"
     },
     "58.4": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Contents of Antony's will used against him; lead-up"
+      "why": "Antony's will and its contents used against him, aftermath"
     },
     "58.5": {
       "byName": "names 9 in-scope actors",
       "relevant": false,
-      "why": "Calvisius charges about Antony's conduct toward Cleopatra, unrelated to the battle"
+      "why": "Calvisius's charges about Cleopatra's favours, pre-war, not the battle"
     },
     "58.6": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Forum scene with Cleopatra's litter, pre-war, not about the battle"
+      "why": "Antony neglecting trial for Cleopatra; pre-war Roman conduct, not the battle"
     },
     "59.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Friends in Rome seek to save Antony from being declared enemy; lead-up only loosely tied"
+      "why": "Roman friends defending Antony in Rome; lead-up politics only"
     },
     "59.2": {
       "byName": "names 10 in-scope actors",
       "relevant": false,
-      "why": "Geminius at supper, Cleopatra's suspicion; no bearing on the battle"
+      "why": "Geminius's mission and Cleopatra's suspicion; pre-war court intrigue"
     },
     "59.3": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Cleopatra's flatterers drive off friends; unrelated episode"
+      "why": "Geminius fleeing to Rome; pre-war court episode"
     },
     "59.4": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "Dellius and Sarmentus anecdote; unrelated to the battle"
+      "why": "Dellius and Silanus leaving Antony's circle; pre-war anecdote"
     },
     "60.1": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Vote of war against Cleopatra, lead-up to the war"
+      "why": "Senate vote to wage war on Cleopatra, lead-up to the war"
     },
     "60.2": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "Portents given before the war, lead-up to the confrontation"
+      "why": "Portents given before the war, lead-up signs"
     },
     "60.3": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Omens including Cleopatra's flagship Antonius, pre-war signs"
+      "why": "Omens of Antony's fortunes including Cleopatra's flagship before the war"
     },
     "61.1": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "Forces assembled for the war, participants and their strength"
+      "why": "Forces assembled for the war, participants' strength"
     },
     "61.3": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Division of territory between Antony and Caesar for the war"
+      "why": "Division of spheres between Antony and Caesar for the war"
     },
     "62.1": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Antony chooses naval decision; lead-up to the sea battle at Actium"
+      "why": "Antony choosing naval decision; crews raised for the battle"
     },
     "62.2": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Caesar's fleet and demand to Antony before the battle"
+      "why": "Caesar's fleet and demands before the engagement at Actium"
     },
     "62.3": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Antony's challenge; Antony anchored off Actium, Caesar's movement to Toruné"
+      "why": "Challenges and Antony lying off Actium; Caesar occupying Toruné"
     },
     "63.1": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Antony's fleet drawn up at mouth of gulf near Actium before engagement"
+      "why": "Antony's fleet drawn up at mouth of gulf near Actium"
     },
     "63.2": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "Caesar outwitted and withdraws; Antony's dispositions during the standoff"
+      "why": "Caesar's withdrawal, water blockade, Domitius defection during the campaign"
     },
     "63.3": {
       "byName": "names 11 in-scope actors",
       "relevant": true,
-      "why": "Defections and naval failures during the campaign at Actium"
+      "why": "Defections of kings and Canidius's land-battle advice during the campaign"
     },
     "63.4": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Canidius advises land battle instead of sea, lead-up to decision"
+      "why": "Canidius's argument about ceding the sea at Actium"
     },
     "63.5": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's insistence on naval decision and her planned flight"
+      "why": "Cleopatra's insistence on naval battle and her flight plans"
     },
     "63.6": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Ambush attempt on Antony between walls near the naval station during the campaign"
+      "why": "Ambush between the walls on Antony during the naval campaign"
     },
     "64.1": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "preparations for the sea battle at Actium"
+      "why": "Antony burns ships and mans the fleet before the sea battle"
     },
     "64.2": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "Antony's mood and orders before the engagement"
+      "why": "centurion's plea and Antony's grim sea-plan as lead-up to battle"
     },
     "65.1": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "the battle begins once the weather clears"
+      "why": "describes the battle's start and the commanders' dispositions"
     },
     "65.2": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "deployment of both fleets and commanders"
+      "why": "describes Caesar's and Antony's battle deployments"
     },
     "65.4": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "positions and advance of the fleets in the battle"
+      "why": "narrates the approach and onset of the engagement"
     },
     "66.1": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "describes the course of the ship fighting"
+      "why": "narrates the close-quarters naval fighting at Actium"
     },
     "66.2": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "describes the close fighting at sea"
+      "why": "narrates the fighting tactics during the battle"
     },
     "66.3": {
       "byName": "names 4 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's squadron breaks out during the battle"
+      "why": "narrates Cleopatra's squadron fleeing mid-battle"
     },
     "66.4": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "Antony's retreat after Cleopatra's ships flee"
+      "why": "narrates Antony following Cleopatra's flight during the battle"
     },
     "67.1": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Antony boards Cleopatra's ship in flight"
+      "why": "Antony boards Cleopatra's ship after the battle breaks"
     },
     "67.2": {
       "byName": "names 8 in-scope actors",
@@ -1282,147 +1277,147 @@
     "67.3": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Eurycles' attack on the fleeing admirals"
+      "why": "Eurycles' attack and capture during the flight from the battle"
     },
     "67.4": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Antony's withdrawal after the defeat"
+      "why": "Antony's withdrawal after the defeat, putting in at Taenarum"
     },
     "67.5": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "aftermath: orders to the army following the defeat"
+      "why": "Antony's orders to his army and news of the fleet's loss after defeat"
     },
     "67.7": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "aftermath: Antony hiding men after the defeat"
+      "why": "Antony's post-defeat arrangements to hide men until surrender"
     },
     "68.1": {
       "byName": "names the event",
       "relevant": true,
-      "why": "end of the naval struggle and losses"
+      "why": "ends the sea fight and reports its losses"
     },
     "68.2": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "news of Antony's flight after the battle"
+      "why": "Antony's flight and abandoned army reported as aftermath"
     },
     "68.3": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "fate of Antony's army after the battle"
+      "why": "army's fate after Antony fled, surrendering to Caesar"
     },
     "68.5": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "news of Antony's defeat reaching a city; tangential but tied to the battle"
+      "why": "news of Antony's defeat reaching Alexandria as aftermath"
     },
     "69.1": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Antony's movements after the defeat; the Philippi digression is unrelated"
+      "why": "Antony's post-defeat solitude after fleeing to Libya; Lucilius digression is unrelated but passage is aftermath"
     },
     "69.2": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Libyan army defection, lead-up to Antony's final defeat"
+      "why": "Antony's forces defect; collapse of his power in the Final War"
     },
     "69.3": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Names Actium and Antony's forces there"
+      "why": "Ties Antony's hopes to his land forces at Actium"
     },
     "69.4": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "Antony's Pharos retreat and Timon comparison, no Actium link"
+      "why": "Antony's exile in Pharos; no link to the battle"
     },
     "70.4": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Timon's tomb inscription, unrelated matter"
+      "why": "Timon's tomb inscription; unrelated"
     },
     "71.1": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Canidius reports loss of forces at Actium"
+      "why": "Canidius reports the loss of forces at Actium"
     },
     "71.2": {
       "byName": "names 3 in-scope actors",
       "relevant": true,
-      "why": "Antony's reaction to Actium losses and desertions"
+      "why": "Post-Actium desertions and Antony's response; borderline"
     },
     "71.3": {
       "byName": "names 9 in-scope actors",
-      "relevant": true,
-      "why": "Post-Actium revelry, aftermath of the defeat"
+      "relevant": false,
+      "why": "Society of Partners in Death; revelry, no link to battle"
     },
     "71.4": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Cleopatra's poison tests, unrelated to the battle"
+      "why": "Cleopatra's poison tests; unrelated"
     },
     "72.1": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Embassy to Caesar after the defections, aftermath"
+      "why": "Embassy to Caesar after desertions; borderline aftermath"
     },
     "72.2": {
       "byName": "names 10 in-scope actors",
-      "relevant": true,
-      "why": "Herod's defection, a lead-up to the collapse"
+      "relevant": false,
+      "why": "Alexas's intrigues with Herod; unrelated"
     },
     "72.3": {
       "byName": "names 7 in-scope actors",
-      "relevant": true,
-      "why": "Alexas' betrayal and Herod, aftermath of defections"
+      "relevant": false,
+      "why": "Alexas's execution; unrelated to battle"
     },
     "73.1": {
       "byName": "names 9 in-scope actors",
-      "relevant": true,
-      "why": "Caesar's terms to Cleopatra after the war's turn"
+      "relevant": false,
+      "why": "Negotiations with Cleopatra; no battle content"
     },
     "73.2": {
       "byName": "names 9 in-scope actors",
-      "relevant": true,
-      "why": "Thyrsus episode during the same negotiations"
+      "relevant": false,
+      "why": "Thyrsus episode; unrelated"
     },
     "73.3": {
       "byName": "names 4 in-scope actors",
-      "relevant": true,
-      "why": "Cleopatra's court to Antony amid the continuing war"
+      "relevant": false,
+      "why": "Birthday feasts; unrelated"
     },
     "74.1": {
       "byName": "names 9 in-scope actors",
-      "relevant": true,
-      "why": "Resumed campaign in the Final War, continuation of the conflict"
+      "relevant": false,
+      "why": "Renewed campaign at Pelusium; later war"
     },
     "74.3": {
       "byName": "names 9 in-scope actors",
-      "relevant": true,
-      "why": "Cavalry battle and desertion in the same war"
+      "relevant": false,
+      "why": "Alexandria cavalry battle; not Actium"
     },
     "75.1": {
       "byName": "names 7 in-scope actors",
-      "relevant": true,
-      "why": "Antony resolves on attack by land and sea, a lead-up to the battle"
+      "relevant": false,
+      "why": "Challenge and final Alexandria attack; not Actium"
     },
     "75.4": {
       "byName": "names 6 in-scope actors",
-      "relevant": true,
-      "why": "Omen of Hercules deserting Antony before the battle"
+      "relevant": false,
+      "why": "Omen of Hercules at Alexandria"
     },
     "76.1": {
       "byName": "names 7 in-scope actors",
-      "relevant": true,
-      "why": "Fleet desertion to Caesar, decisive naval defeat"
+      "relevant": false,
+      "why": "Fleet defection at Alexandria, not Actium"
     },
     "76.2": {
       "byName": "names 8 in-scope actors",
-      "relevant": true,
-      "why": "Cavalry desertion and defeat, Antony's retreat"
+      "relevant": false,
+      "why": "Cavalry desertion and Cleopatra's tomb at Alexandria"
     },
     "76.3": {
       "byName": "names 8 in-scope actors",
@@ -1432,132 +1427,132 @@
     "76.4": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "Antony's suicide after the defeat, aftermath"
+      "why": "Antony's suicide attempt following the defeat"
     },
     "76.5": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Antony's lingering death after the failed suicide"
+      "why": "Antony's failed suicide, end of his fortunes"
     },
     "77.1": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Antony hauled to Cleopatra's tomb, end of the war"
+      "why": "Antony hauled to Cleopatra's tomb after defeat"
     },
     "77.2": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Antony's final ascent to the tomb, narrated end"
+      "why": "Antony's dying hauled up, end of the war's principals"
     },
     "77.3": {
       "byName": "names 6 in-scope actors",
       "relevant": true,
-      "why": "Antony's death scene with Cleopatra"
+      "why": "Antony's death scene following the defeat"
     },
     "78.1": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Caesar learns of Antony's death, aftermath"
+      "why": "News of Antony's death brought to Caesar"
     },
     "78.2": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Caesar's reaction to Antony's death and letters"
+      "why": "Caesar's reaction to Antony's death, aftermath"
     },
     "78.3": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Caesar's orders to take Cleopatra after the war"
+      "why": "Caesar's settlement plans after the war's outcome"
     },
     "78.4": {
       "byName": "names 3 in-scope actors",
       "relevant": true,
-      "why": "Negotiations with Cleopatra at the tomb, aftermath"
+      "why": "Cleopatra's negotiations with Caesar's envoy after defeat"
     },
     "79.1": {
-      "byName": "names 7 in-scope actors",
+      "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "Proculeius enters tomb to secure Cleopatra"
+      "why": "Proculeius's entry into the tomb, war's aftermath"
     },
     "79.2": {
-      "byName": "names 3 in-scope actors",
+      "byName": "names 4 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's attempted suicide thwarted by Proculeius"
+      "why": "Cleopatra's capture attempt, aftermath of the war"
     },
     "81.1": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Execution of Antony's son, aftermath of the war"
+      "why": "Antony's son executed as part of post-war settlement"
     },
     "81.2": {
       "byName": "names 5 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's children and Caesarion, aftermath"
+      "why": "Cleopatra's children and Caesarion, post-war aftermath"
     },
     "82.1": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "Burial of Antony and Cleopatra's death, aftermath"
+      "why": "Burial of Antony and Caesarion's death, aftermath"
     },
     "83.2": {
       "byName": "names 7 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's interview with Caesar after defeat"
+      "why": "Cleopatra's meeting with Caesar after the defeat"
     },
     "83.4": {
       "byName": "names 3 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's plea to Caesar, aftermath of the war"
+      "why": "Cleopatra pleading with Caesar, post-war aftermath"
     },
     "84.1": {
-      "byName": "names 3 in-scope actors",
+      "byName": "names 4 in-scope actors",
       "relevant": true,
-      "why": "Dolabella warns Cleopatra of her removal to Rome"
+      "why": "Caesar's plan to send Cleopatra away, aftermath"
     },
     "84.2": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's libations at Antony's tomb, commemoration"
+      "why": "Cleopatra's libations for Antony, aftermath of defeat"
     },
     "84.3": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's farewell to Antony, commemoration and end"
+      "why": "Cleopatra's farewell to Antony, commemoration of the end"
     },
     "85.2": {
       "byName": "names 3 in-scope actors",
       "relevant": true,
-      "why": "Cleopatra's suicide after Antony's defeat, the war's aftermath"
+      "why": "Cleopatra's death after the defeat, aftermath of Octavian's victory"
     },
     "85.3": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Caesar learns of and investigates Cleopatra's death after the war"
+      "why": "Caesar's reaction to Cleopatra's death, aftermath"
     },
     "86.1": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Narrates the manner of Cleopatra's death, the war's end"
+      "why": "Account of Cleopatra's death, aftermath"
     },
     "86.2": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "Alternative account of Cleopatra's death, the war's end"
+      "why": "Alternative account of Cleopatra's death, aftermath"
     },
     "86.3": {
       "byName": "names 3 in-scope actors",
       "relevant": true,
-      "why": "Caesar's triumph image of Cleopatra, commemoration of the war's outcome"
+      "why": "Aftermath, Caesar's triumph commemorating Cleopatra's death"
     },
     "86.4": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Burial of Cleopatra with Antony and Caesar's reaction, aftermath"
+      "why": "Caesar's response and burial of Cleopatra and Antony, aftermath"
     },
     "86.5": {
       "byName": "names 9 in-scope actors",
       "relevant": true,
-      "why": "Antony's statues torn down, aftermath and commemoration of the defeated side"
+      "why": "Antony's statues torn down after his defeat, aftermath"
     },
     "87.1": {
       "byName": "names 13 in-scope actors",
@@ -1567,17 +1562,17 @@
     "87.2": {
       "byName": "names 4 in-scope actors",
       "relevant": false,
-      "why": "Dynastic marriages of Octavia's family, unrelated to the battle"
+      "why": "Octavia's marriage arrangements, unrelated matter"
     },
     "87.3": {
       "byName": "names 11 in-scope actors",
       "relevant": false,
-      "why": "Later marriages and family arrangements, unrelated to the battle"
+      "why": "Family marriages of Antony's descendants, unrelated"
     },
     "87.4": {
       "byName": "names 12 in-scope actors",
       "relevant": false,
-      "why": "Descendants of Antony and imperial succession, unrelated to the battle"
+      "why": "Later imperial family descent, unrelated to the battle"
     }
   }
 }

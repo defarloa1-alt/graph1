@@ -1,0 +1,1368 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-horace-carmina-odes",
+  "createdAt": "2026-11-26T03:15:47.938114+00:00",
+  "promptVersion": "passage-indexer-v1-7d99f1f4",
+  "model": "claude-haiku-5-5",
+  "predicateRegistryVersion": "predicates-v22",
+  "usage": {
+    "inputTokens": 41774,
+    "cacheReadTokens": 288535,
+    "cacheWriteTokens": 0,
+    "outputTokens": 52548,
+    "calls": 13,
+    "unindexed": []
+  },
+  "passages": 99,
+  "refs": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "1.7",
+    "1.8",
+    "1.9",
+    "1.10",
+    "1.11",
+    "1.12",
+    "1.13",
+    "1.14",
+    "1.15",
+    "1.16",
+    "1.17",
+    "1.18",
+    "1.19",
+    "1.20",
+    "1.21",
+    "1.22",
+    "1.23",
+    "1.24",
+    "1.26",
+    "1.27",
+    "1.28",
+    "1.29",
+    "1.30",
+    "1.31",
+    "1.32",
+    "1.33",
+    "1.34",
+    "1.35",
+    "1.36",
+    "1.37",
+    "1.38",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "2.11",
+    "2.12",
+    "2.13",
+    "2.14",
+    "2.15",
+    "2.16",
+    "2.17",
+    "2.18",
+    "2.19",
+    "2.20",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.10",
+    "3.11",
+    "3.12",
+    "3.13",
+    "3.14",
+    "3.15",
+    "3.16",
+    "3.17",
+    "3.18",
+    "3.19",
+    "3.21",
+    "3.22",
+    "3.23",
+    "3.24",
+    "3.25",
+    "3.26",
+    "3.27",
+    "3.28",
+    "3.29",
+    "3.30",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "4.11",
+    "4.12",
+    "4.13",
+    "4.14",
+    "4.15"
+  ],
+  "matchedAt": "2026-11-26T03:15:48.216580+00:00",
+  "voices": {
+    "added": 0,
+    "evidence": 0,
+    "toDrafter": 0
+  },
+  "classes": {
+    "existingVoice": 0,
+    "existing": 0,
+    "near": 0,
+    "far": 0,
+    "unknownEntity": 51,
+    "newPredicate": 22,
+    "setAside": 1
+  },
+  "triples": {
+    "1.1": [],
+    "1.2": [
+      {
+        "ref": "1.2",
+        "subject_name": "Maia's son",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Maia",
+        "object_id": "",
+        "quotation": "Or Maia's son, if now awhile",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "1.2",
+        "subject_name": "Maia's son",
+        "subject_id": "",
+        "predicate": "avengerOf",
+        "new_predicate": true,
+        "object_name": "Caesar",
+        "object_id": "",
+        "quotation": "Caesar's avenger",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'avengerOf'"
+      }
+    ],
+    "1.3": [
+      {
+        "ref": "1.3",
+        "subject_name": "Helen's brethren",
+        "subject_id": "",
+        "predicate": "siblingOf",
+        "new_predicate": false,
+        "object_name": "Helen",
+        "object_id": "",
+        "quotation": "Thus Helen's brethren, stars of brightest sheen",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "1.4": [],
+    "1.5": [],
+    "1.6": [
+      {
+        "ref": "1.6",
+        "subject_name": "Tydeus' son",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Tydeus",
+        "object_id": "",
+        "quotation": "Or Tydeus' son by Pallas' aid",
+        "lenses": [],
+        "class": "setAside",
+        "why": "the quotation is not in the passage verbatim"
+      }
+    ],
+    "1.7": [
+      {
+        "ref": "1.7",
+        "subject_name": "Teucer",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "his father",
+        "object_id": "",
+        "quotation": "When Teucer fled before his father's frown",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "1.8": [
+      {
+        "ref": "1.8",
+        "subject_name": "Thetis' son",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Thetis",
+        "object_id": "",
+        "quotation": "Did Thetis' son before the dawn of Ilion's fatal day",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "1.8",
+        "subject_name": "Lydia",
+        "subject_id": "",
+        "predicate": "ruinsWithLove",
+        "new_predicate": true,
+        "object_name": "Sybaris",
+        "object_id": "",
+        "quotation": "Why bear so hard on Sybaris, to ruin him with love?",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'ruinsWithLove'"
+      }
+    ],
+    "1.9": [],
+    "1.10": [
+      {
+        "ref": "1.10",
+        "subject_name": "Mercury",
+        "subject_id": "",
+        "predicate": "grandchildOf",
+        "new_predicate": true,
+        "object_name": "Atlas",
+        "object_id": "",
+        "quotation": "Grandson of Atlas, wise of tongue",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'grandchildOf'"
+      }
+    ],
+    "1.11": [],
+    "1.12": [
+      {
+        "ref": "1.12",
+        "subject_name": "Minerva",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Jove",
+        "object_id": "",
+        "quotation": "Yet nearest to her sire's is set Minerva's throne.",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "1.12",
+        "subject_name": "Leda's twins",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Leda",
+        "object_id": "",
+        "quotation": "And Leda's twins, for horses he",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "1.13": [],
+    "1.14": [],
+    "1.15": [],
+    "1.16": [],
+    "1.17": [
+      {
+        "ref": "1.17",
+        "subject_name": "Semele's Thyonian son",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Semele",
+        "object_id": "",
+        "quotation": "Semele's Thyonian son",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "1.18": [],
+    "1.19": [
+      {
+        "ref": "1.19",
+        "subject_name": "Cupid",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Cupid's mother",
+        "object_id": "",
+        "quotation": "Cupid's mother, cruel dame",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "1.19",
+        "subject_name": "Semele's Theban boy",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Semele",
+        "object_id": "",
+        "quotation": "Semele's Theban boy",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "1.20": [],
+    "1.21": [],
+    "1.22": [],
+    "1.23": [],
+    "1.24": [],
+    "1.26": [],
+    "1.27": [],
+    "1.28": [
+      {
+        "ref": "1.28",
+        "subject_name": "Archytas",
+        "subject_id": "",
+        "predicate": "diedAt",
+        "new_predicate": false,
+        "object_name": "Matine shore",
+        "object_id": "",
+        "quotation": "A little dust on Matine shore has spann'd That soaring spirit",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "1.28",
+        "subject_name": "Minos",
+        "subject_id": "",
+        "predicate": "councilFriendOf",
+        "new_predicate": true,
+        "object_name": "Jove",
+        "object_id": "",
+        "quotation": "Minos, made the council-friend of Jove",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'councilFriendOf'"
+      }
+    ],
+    "1.29": [],
+    "1.30": [],
+    "1.31": [],
+    "1.32": [],
+    "1.33": [
+      {
+        "ref": "1.33",
+        "subject_name": "Lycoris",
+        "subject_id": "",
+        "predicate": "lovesFor",
+        "new_predicate": true,
+        "object_name": "Cyrus",
+        "object_id": "",
+        "quotation": "See, narrow-brow'd Lycoris, how she glows For Cyrus",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'lovesFor'"
+      },
+      {
+        "ref": "1.33",
+        "subject_name": "Cyrus",
+        "subject_id": "",
+        "predicate": "turnsAwayFrom",
+        "new_predicate": true,
+        "object_name": "Pholoe",
+        "object_id": "",
+        "quotation": "Cyrus turns away his head To Pholoe's frown",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'turnsAwayFrom'"
+      },
+      {
+        "ref": "1.33",
+        "subject_name": "Glycera",
+        "subject_id": "",
+        "predicate": "jilted",
+        "new_predicate": true,
+        "object_name": "Albius",
+        "object_id": "",
+        "quotation": "the perjured fair Has made a younger choice",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'jilted'"
+      }
+    ],
+    "1.34": [],
+    "1.35": [],
+    "1.36": [
+      {
+        "ref": "1.36",
+        "subject_name": "Numida",
+        "subject_id": "",
+        "predicate": "companionOf",
+        "new_predicate": true,
+        "object_name": "Lamia",
+        "object_id": "",
+        "quotation": "By whose sweet side he grew from boy to man",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'companionOf'"
+      }
+    ],
+    "1.37": [
+      {
+        "ref": "1.37",
+        "subject_name": "Egypt's dame",
+        "subject_id": "chr:entity:cleopatra",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Great Caesar",
+        "object_id": "",
+        "quotation": "Egypt's dame Threaten'd our power in dust to lay",
+        "lenses": [
+          "political",
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "1.37",
+        "subject_name": "Great Caesar",
+        "subject_id": "",
+        "predicate": "pursued",
+        "new_predicate": true,
+        "object_name": "Cleopatra",
+        "object_id": "chr:entity:cleopatra",
+        "quotation": "gave her chase from Italy",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'pursued'"
+      }
+    ],
+    "1.38": [],
+    "2.1": [
+      {
+        "ref": "2.1",
+        "subject_name": "Pollio",
+        "subject_id": "",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Dalmatic field",
+        "object_id": "chr:entity:roman-dalmatae-wars",
+        "quotation": "The hero of Dalmatic field",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "2.1",
+        "subject_name": "Pollio",
+        "subject_id": "",
+        "predicate": "authorOf",
+        "new_predicate": false,
+        "object_name": "Rome's tale",
+        "object_id": "",
+        "quotation": "when your order'd page Has told Rome's tale",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "2.2": [],
+    "2.3": [],
+    "2.4": [
+      {
+        "ref": "2.4",
+        "subject_name": "Tecmessa",
+        "subject_id": "",
+        "predicate": "enslavedBy",
+        "new_predicate": true,
+        "object_name": "Ajax",
+        "object_id": "",
+        "quotation": "Tecmessa's charms enslaved her lord, Stout Ajax, heir of Telamon",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'enslavedBy'"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Briseis",
+        "subject_id": "",
+        "predicate": "heldCaptiveBy",
+        "new_predicate": true,
+        "object_name": "Achilles",
+        "object_id": "",
+        "quotation": "Briseis, long ago, A captive, could Achilles move",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'heldCaptiveBy'"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Atrides",
+        "subject_id": "",
+        "predicate": "wonAsCaptive",
+        "new_predicate": true,
+        "object_name": "the maid",
+        "object_id": "",
+        "quotation": "Atrides, in his pride, adored The maid he won",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'wonAsCaptive'"
+      }
+    ],
+    "2.6": [
+      {
+        "ref": "2.6",
+        "subject_name": "Aulon",
+        "subject_id": "",
+        "predicate": "sacredTo",
+        "new_predicate": true,
+        "object_name": "Bacchus",
+        "object_id": "",
+        "quotation": "Aulon, dear To fruitful Bacchus",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'sacredTo'"
+      }
+    ],
+    "2.7": [
+      {
+        "ref": "2.7",
+        "subject_name": "Pompey",
+        "subject_id": "",
+        "predicate": "friendOf",
+        "new_predicate": true,
+        "object_name": "I",
+        "object_id": "",
+        "quotation": "Pompey, the earliest friend I knew",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'friendOf'"
+      },
+      {
+        "ref": "2.7",
+        "subject_name": "Pompey",
+        "subject_id": "",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Philippi's rout",
+        "object_id": "",
+        "quotation": "With you I shared Philippi's rout",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "2.7",
+        "subject_name": "I",
+        "subject_id": "",
+        "predicate": "savedBy",
+        "new_predicate": true,
+        "object_name": "Mercury",
+        "object_id": "",
+        "quotation": "I was saved by Mercury",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'savedBy'"
+      }
+    ],
+    "2.8": [
+      {
+        "ref": "2.8",
+        "subject_name": "Barine",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "your mother",
+        "object_id": "",
+        "quotation": "'Tis gain to mock your mother's bones",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "2.9": [],
+    "2.10": [],
+    "2.11": [],
+    "2.12": [
+      {
+        "ref": "2.12",
+        "subject_name": "Maecenas",
+        "subject_id": "",
+        "predicate": "mutualLoveWith",
+        "new_predicate": true,
+        "object_name": "Licymnia",
+        "object_id": "",
+        "quotation": "her heart that beats so well To mutual passion true",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'mutualLoveWith'"
+      }
+    ],
+    "2.13": [],
+    "2.14": [],
+    "2.15": [],
+    "2.16": [],
+    "2.17": [],
+    "2.18": [],
+    "2.19": [],
+    "2.20": [
+      {
+        "ref": "2.20",
+        "subject_name": "I",
+        "subject_id": "",
+        "predicate": "friendOf",
+        "new_predicate": true,
+        "object_name": "Maecenas",
+        "object_id": "",
+        "quotation": "I, whom you call Your friend, Maecenas",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'friendOf'"
+      }
+    ],
+    "3.1": [],
+    "3.2": [],
+    "3.3": [
+      {
+        "ref": "3.3",
+        "subject_name": "Juno",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "the people and their perjured lord",
+        "object_id": "",
+        "quotation": "Had doom'd them all to sword and fire",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.3",
+        "subject_name": "Juno",
+        "subject_id": "",
+        "predicate": "siblingOf",
+        "new_predicate": false,
+        "object_name": "Jove",
+        "object_id": "",
+        "quotation": "Jove's sister and his wife",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.3",
+        "subject_name": "Juno",
+        "subject_id": "",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Jove",
+        "object_id": "",
+        "quotation": "Jove's sister and his wife",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.3",
+        "subject_name": "Hector",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "my warriors",
+        "object_id": "",
+        "quotation": "No more repels by Hector's arm My warriors",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.4": [
+      {
+        "ref": "3.4",
+        "subject_name": "Jove",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "giants",
+        "object_id": "",
+        "quotation": "Yet Jove had fear'd the giant rush",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.4",
+        "subject_name": "giants",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Pallas",
+        "object_id": "",
+        "quotation": "'Gainst Pallas' shield",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.4",
+        "subject_name": "Dian",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Orion",
+        "object_id": "",
+        "quotation": "By Dian's maiden dart o'erthrown",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.5": [
+      {
+        "ref": "3.5",
+        "subject_name": "Regulus",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Carthage",
+        "object_id": "",
+        "quotation": "What time he spurn'd the foul disgrace Of peace",
+        "lenses": [
+          "military",
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.6": [
+      {
+        "ref": "3.6",
+        "subject_name": "Pacorus",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Romans",
+        "object_id": "",
+        "quotation": "Now Pacorus and Monaeses twice Have given our unblest arms the foil",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Monaeses",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Romans",
+        "object_id": "",
+        "quotation": "Now Pacorus and Monaeses twice Have given our unblest arms the foil",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Your fathers",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Pyrrhus",
+        "object_id": "",
+        "quotation": "Smote Pyrrhus, smote Antiochus, And Hannibal, the Roman's dread",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Your fathers",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Antiochus",
+        "object_id": "",
+        "quotation": "Smote Pyrrhus, smote Antiochus, And Hannibal, the Roman's dread",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Your fathers",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Hannibal",
+        "object_id": "",
+        "quotation": "Smote Pyrrhus, smote Antiochus, And Hannibal, the Roman's dread",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.7": [],
+    "3.8": [
+      {
+        "ref": "3.8",
+        "subject_name": "The Mede",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Rome",
+        "object_id": "",
+        "quotation": "The Mede, that sought our overturn",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.8",
+        "subject_name": "The Spaniard",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Rome",
+        "object_id": "",
+        "quotation": "our ancient foe, The Spaniard",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.8",
+        "subject_name": "The Dacian hosts",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Rome",
+        "object_id": "",
+        "quotation": "The Dacian hosts are all o'erthrown",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.9": [
+      {
+        "ref": "3.9",
+        "subject_name": "Calais",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Ornytus",
+        "object_id": "",
+        "quotation": "Young Calais, son of Thurian Ornytus",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.10": [],
+    "3.11": [],
+    "3.12": [],
+    "3.13": [],
+    "3.14": [],
+    "3.15": [
+      {
+        "ref": "3.15",
+        "subject_name": "Pholoe",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Chloris",
+        "object_id": "",
+        "quotation": "Daughter Pholoe may succeed, But mother Chloris",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.16": [],
+    "3.17": [
+      {
+        "ref": "3.17",
+        "subject_name": "Aelius",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Lamus",
+        "object_id": "",
+        "quotation": "you trace your line from him",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.17",
+        "subject_name": "Lamus",
+        "subject_id": "",
+        "predicate": "rulesOver",
+        "new_predicate": true,
+        "object_name": "Formiae",
+        "object_id": "",
+        "quotation": "Who stretch'd his sway o'er Formiae",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'rulesOver'"
+      }
+    ],
+    "3.18": [
+      {
+        "ref": "3.18",
+        "subject_name": "a kid",
+        "subject_id": "",
+        "predicate": "sacrificedTo",
+        "new_predicate": true,
+        "object_name": "Faunus",
+        "object_id": "",
+        "quotation": "Each year, thou know'st, a kid must die For thee",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'sacrificedTo'"
+      }
+    ],
+    "3.19": [],
+    "3.21": [],
+    "3.22": [],
+    "3.23": [
+      {
+        "ref": "3.23",
+        "subject_name": "Phidyle",
+        "subject_id": "",
+        "predicate": "worships",
+        "new_predicate": true,
+        "object_name": "Lares",
+        "object_id": "",
+        "quotation": "Soothing your Lares with the gift",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'worships'"
+      }
+    ],
+    "3.24": [],
+    "3.25": [
+      {
+        "ref": "3.25",
+        "subject_name": "this poem",
+        "subject_id": "",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Caesar",
+        "object_id": "",
+        "quotation": "Tuned to tell of Caesar's praise",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.26": [],
+    "3.27": [
+      {
+        "ref": "3.27",
+        "subject_name": "Europa",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "her sire",
+        "object_id": "",
+        "quotation": "\"O my sire!\" she said",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.28": [
+      {
+        "ref": "3.28",
+        "subject_name": "Cynthia",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Latona",
+        "object_id": "",
+        "quotation": "Latona and her Cynthia's arrowy sheen",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "3.29": [],
+    "3.30": [],
+    "4.1": [
+      {
+        "ref": "4.1",
+        "subject_name": "Paullus",
+        "subject_id": "",
+        "predicate": "patronOf",
+        "new_predicate": false,
+        "object_name": "the trembling client",
+        "object_id": "",
+        "quotation": "The trembling client's champion",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "4.2": [],
+    "4.3": [],
+    "4.4": [],
+    "4.5": [],
+    "4.6": [
+      {
+        "ref": "4.6",
+        "subject_name": "Peleus' son",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Peleus",
+        "object_id": "",
+        "quotation": "And Peleus' son",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4.6",
+        "subject_name": "Latona's glorious boy",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Latona",
+        "object_id": "",
+        "quotation": "Sing of Latona's glorious boy",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "4.7": [],
+    "4.8": [
+      {
+        "ref": "4.8",
+        "subject_name": "Tyndareus' offspring",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Tyndareus",
+        "object_id": "",
+        "quotation": "So Tyndareus' offspring shine as stars above",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "4.9": [
+      {
+        "ref": "4.9",
+        "subject_name": "Lollius",
+        "subject_id": "",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "Roman consul",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "A consul, not of one brief year",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "4.11": [
+      {
+        "ref": "4.11",
+        "subject_name": "Maecenas",
+        "subject_id": "",
+        "predicate": "born",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "For my Maecenas counts from thence Each added year",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "4.12": [],
+    "4.13": [
+      {
+        "ref": "4.13",
+        "subject_name": "Lyce",
+        "subject_id": "",
+        "predicate": "succeeded",
+        "new_predicate": true,
+        "object_name": "Cinara",
+        "object_id": "",
+        "quotation": "Who reign'd in Cinara's stead, a fair, fair face",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'succeeded'"
+      }
+    ],
+    "4.14": [
+      {
+        "ref": "4.14",
+        "subject_name": "Drusus",
+        "subject_id": "",
+        "predicate": "servedUnder",
+        "new_predicate": false,
+        "object_name": "Caesar",
+        "object_id": "chr:entity:augustus",
+        "quotation": "Thine was the sword that Drusus drew",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4.14",
+        "subject_name": "Drusus",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Breunian hordes",
+        "object_id": "",
+        "quotation": "When on the Breunian hordes he fell",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4.14",
+        "subject_name": "Drusus",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Genaunian crew",
+        "object_id": "",
+        "quotation": "And storm'd the fierce Genaunian crew",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4.14",
+        "subject_name": "the elder Nero",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Raetian kernes",
+        "object_id": "",
+        "quotation": "in ruin roll'd Stout Raetian kernes of giant frame",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4.14",
+        "subject_name": "Claudius",
+        "subject_id": "chr:entity:claudius",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "grim barbarian's mail-clad host",
+        "object_id": "",
+        "quotation": "So Claudius charged and overthrew The grim barbarian's mail-clad host",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4.14",
+        "subject_name": "Caesar",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Egypt",
+        "object_id": "",
+        "quotation": "Low at thy footstool Egypt lay",
+        "lenses": [
+          "military",
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4.14",
+        "subject_name": "The fierce Sygambrian",
+        "subject_id": "",
+        "predicate": "surrenderedTo",
+        "new_predicate": false,
+        "object_name": "Caesar",
+        "object_id": "chr:entity:augustus",
+        "quotation": "The fierce Sygambrian bends his brow, And drops his arms to worship thee",
+        "lenses": [
+          "military",
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "4.15": [
+      {
+        "ref": "4.15",
+        "subject_name": "Parthians",
+        "subject_id": "",
+        "predicate": "returnedStandardsTo",
+        "new_predicate": true,
+        "object_name": "Rome's almighty Lord",
+        "object_id": "chr:entity:augustus",
+        "quotation": "Given back to Rome's almighty Lord Our standards, torn from Parthian fane",
+        "lenses": [
+          "military",
+          "political",
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'returnedStandardsTo'"
+      },
+      {
+        "ref": "4.15",
+        "subject_name": "the son of Venus",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Venus",
+        "object_id": "",
+        "quotation": "the son Of Venus",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ]
+  }
+}

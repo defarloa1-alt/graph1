@@ -1,0 +1,26 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "fromVersion": 11,
+  "added": [
+    {
+      "work": "Ferrero, The Greatness and Decline of Rome, vol. 4: Rome and Egypt",
+      "workId": "chr:entity:proposed-work-ferrero-the-greatness-and-decline-of-rome-vol-4-rome-and-egypt",
+      "copy": "Internet Archive greatnessdecline0004gugl (1909, OCR)",
+      "reason": "chosen by the curator 2026-11-28 (relayed by graph1-94): a public-domain modern history (English 1908-09) and a historiography voice, read through the Internet Archive reader",
+      "passages": 285,
+      "config": {
+        "type": "archive-ocr",
+        "text": "phase-9-source/archive-greatnessdecline0004gugl.searchtext.txt.gz",
+        "author": "Ferrero",
+        "title": "The Greatness and Decline of Rome, vol. IV: Rome and Egypt",
+        "edition": "tr. H. J. Chaytor; New York: G. P. Putnam's Sons, 1909"
+      }
+    }
+  ],
+  "skipped": [],
+  "toVersion": 12,
+  "plan": "GraphRevised/plans/actium-battle-event-sources-20261128T135300Z.json",
+  "apply": true,
+  "createdAt": "2026-11-28T13:53:00.875687+00:00",
+  "briefs": "deferred: the API usage limit (until 2026-12-01)"
+}

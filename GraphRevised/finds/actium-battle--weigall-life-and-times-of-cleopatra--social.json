@@ -1,0 +1,2407 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:weigall-life-and-times-of-cleopatra",
+  "createdAt": "2026-11-25T20:56:52.604246+00:00",
+  "lens": "social",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 208865,
+    "outputTokens": 35239,
+    "calls": 20
+  },
+  "batches": [
+    {
+      "first": "1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.19",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "3.24",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.18",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "6.14",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "8.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "9.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "10.10",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "11.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "11.26",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "12.18",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "13.18",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.19",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "15.9",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "16.7",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "17.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "17.22",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "18.17",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "19.17",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "20.24",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 9
+    }
+  ],
+  "passages": 465,
+  "nameCandidates": 389,
+  "selected": [
+    "1.1",
+    "1.2",
+    "1.10",
+    "1.12",
+    "1.13",
+    "1.14",
+    "1.15",
+    "1.17",
+    "1.18",
+    "1.19",
+    "2.9",
+    "2.19",
+    "2.20",
+    "2.22",
+    "3.2",
+    "3.3",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.13",
+    "3.15",
+    "3.16",
+    "3.17",
+    "3.18",
+    "3.19",
+    "3.21",
+    "3.22",
+    "3.26",
+    "3.27",
+    "3.28",
+    "3.29",
+    "3.31",
+    "3.32",
+    "3.33",
+    "3.34",
+    "4.1",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "4.10",
+    "4.12",
+    "4.13",
+    "4.15",
+    "4.17",
+    "4.19",
+    "4.21",
+    "5.13",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.7",
+    "6.8",
+    "6.9",
+    "6.12",
+    "6.15",
+    "7.1",
+    "7.4",
+    "7.5",
+    "7.7",
+    "7.8",
+    "7.10",
+    "7.12",
+    "7.13",
+    "7.14",
+    "7.20",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "8.6",
+    "8.7",
+    "8.9",
+    "8.11",
+    "8.12",
+    "8.16",
+    "8.17",
+    "9.1",
+    "9.2",
+    "9.4",
+    "9.6",
+    "9.8",
+    "9.12",
+    "9.13",
+    "9.14",
+    "9.16",
+    "9.17",
+    "9.18",
+    "9.23",
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5",
+    "10.8",
+    "10.13",
+    "10.15",
+    "10.16",
+    "10.17",
+    "10.18",
+    "10.19",
+    "10.20",
+    "10.21",
+    "10.22",
+    "10.23",
+    "10.24",
+    "10.25",
+    "10.26",
+    "10.27",
+    "10.28",
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.6",
+    "11.7",
+    "11.10",
+    "11.17",
+    "11.19",
+    "11.20",
+    "11.22",
+    "11.23",
+    "11.25",
+    "11.28",
+    "12.1",
+    "12.2",
+    "12.3",
+    "12.4",
+    "12.5",
+    "12.6",
+    "12.7",
+    "12.8",
+    "12.9",
+    "12.10",
+    "12.11",
+    "12.12",
+    "12.14",
+    "12.15",
+    "12.16",
+    "12.17",
+    "12.18",
+    "12.19",
+    "12.20",
+    "12.21",
+    "13.1",
+    "13.2",
+    "13.5",
+    "13.6",
+    "13.7",
+    "13.8",
+    "13.9",
+    "13.10",
+    "13.11",
+    "13.12",
+    "13.14",
+    "13.16",
+    "13.17",
+    "13.18",
+    "13.19",
+    "13.20",
+    "14.1",
+    "14.2",
+    "14.3",
+    "14.4",
+    "14.5",
+    "14.6",
+    "14.7",
+    "14.8",
+    "14.9",
+    "14.10",
+    "14.11",
+    "14.12",
+    "14.13",
+    "14.14",
+    "14.16",
+    "14.17",
+    "14.18",
+    "14.19",
+    "14.20",
+    "14.21",
+    "14.22",
+    "14.23",
+    "14.24",
+    "14.25",
+    "14.26",
+    "14.28",
+    "14.29",
+    "14.30",
+    "14.31",
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8",
+    "15.10",
+    "15.11",
+    "15.12",
+    "15.13",
+    "15.14",
+    "15.15",
+    "15.16",
+    "15.17",
+    "15.18",
+    "15.19",
+    "15.20",
+    "15.22",
+    "15.23",
+    "15.24",
+    "16.1",
+    "16.4",
+    "16.5",
+    "16.6",
+    "16.7",
+    "16.8",
+    "16.9",
+    "16.10",
+    "16.11",
+    "16.12",
+    "16.13",
+    "16.14",
+    "16.15",
+    "16.16",
+    "16.17",
+    "16.18",
+    "16.19",
+    "16.20",
+    "16.21",
+    "16.22",
+    "16.23",
+    "16.24",
+    "17.2",
+    "17.3",
+    "17.4",
+    "17.5",
+    "17.6",
+    "17.7",
+    "17.8",
+    "17.9",
+    "17.10",
+    "17.11",
+    "17.12",
+    "17.13",
+    "17.14",
+    "17.15",
+    "17.16",
+    "17.17",
+    "17.18",
+    "17.19",
+    "17.21",
+    "17.22",
+    "17.23",
+    "17.24",
+    "17.25",
+    "17.26",
+    "17.27",
+    "17.28",
+    "18.1",
+    "18.2",
+    "18.3",
+    "18.4",
+    "18.6",
+    "18.7",
+    "18.8",
+    "18.9",
+    "18.11",
+    "18.14",
+    "18.15",
+    "18.16",
+    "18.17",
+    "18.18",
+    "18.19",
+    "18.20",
+    "18.21",
+    "19.1",
+    "19.2",
+    "19.3",
+    "19.4",
+    "19.5",
+    "19.6",
+    "19.7",
+    "19.11",
+    "19.12",
+    "19.13",
+    "19.14",
+    "19.15",
+    "19.16",
+    "19.17",
+    "19.18",
+    "20.1",
+    "20.2",
+    "20.3",
+    "20.4",
+    "20.5",
+    "20.6",
+    "20.7",
+    "20.8",
+    "20.9",
+    "20.10",
+    "20.11",
+    "20.12",
+    "20.14",
+    "20.15",
+    "20.16",
+    "20.20",
+    "20.21",
+    "20.23",
+    "20.24",
+    "20.25",
+    "20.26",
+    "20.28",
+    "20.29",
+    "20.30",
+    "20.31",
+    "20.32"
+  ],
+  "verdicts": {
+    "1.1": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Partisan framing of Antony-Octavian quarrel and loyalty sides"
+    },
+    "1.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's relations with friends' wives; gender and lead-up intimacy"
+    },
+    "1.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "General remarks on reconstructing appearance"
+    },
+    "1.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Physical features and coins; no social tie"
+    },
+    "1.5": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Physical description of face"
+    },
+    "1.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Physical build and bust"
+    },
+    "1.9": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Charm and voice; no tie to the event"
+    },
+    "1.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Status tension with Pompeian Roman nobles; manner toward elites"
+    },
+    "1.11": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Languages and general statecraft"
+    },
+    "1.12": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Relations with Caesar and Antony, marriage, children"
+    },
+    "1.13": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Domestic life, motherhood, Caesarion, aristocratic intrigue"
+    },
+    "1.14": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Patronage ties with Antony, Caesar, and scholars"
+    },
+    "1.15": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Personal companionship with Antony"
+    },
+    "1.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Murder of sister and family violence; kinship and rule"
+    },
+    "1.18": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Temple looting to fund the war; lead-up to Actium"
+    },
+    "1.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Summary of her ties to Caesar, Antony, and children"
+    },
+    "2.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Alexandria's geography and urban setting"
+    },
+    "2.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Status of native Egyptians versus Alexandrian elite"
+    },
+    "2.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Coastal geography and lighthouse"
+    },
+    "2.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Urban topography of Alexandria"
+    },
+    "2.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Alexandrian intermarriage and status groups of the city"
+    },
+    "2.20": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Mercenaries and Gabinian soldiers marrying locals, ordinary soldiers' lives"
+    },
+    "2.22": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Urban populace loyalty, mockery of rulers, sedition"
+    },
+    "2.24": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Population and commerce, economic rather than social"
+    },
+    "3.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Dynasty founding overview, no social relations"
+    },
+    "3.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Macedonian elite identity and status versus Egyptians"
+    },
+    "3.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Royal house's relation to native people, legitimacy and loyalty"
+    },
+    "3.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pharaonic titulature and temple imagery, ideology not social ties"
+    },
+    "3.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Dynastic murders of kin, family ties lead-up to Cleopatra"
+    },
+    "3.7": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Women of the dynasty, disregard of family ties, gender"
+    },
+    "3.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Auletes and early Roman patronage lead-up to Actium"
+    },
+    "3.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Succession, Roman-backed kin, Alexandrian populace acceptance"
+    },
+    "3.13": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Roman attitudes to governors and soldiers absorbed into Egyptian life"
+    },
+    "3.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Selene's sons bribing senators, Roman patronage networks"
+    },
+    "3.16": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Gifts to Pompey to purchase friendship, patronage"
+    },
+    "3.17": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Bribes, Rabirius syndicate, patronage and debt with Romans"
+    },
+    "3.18": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Bribery of Caesar, patronage for royal recognition"
+    },
+    "3.19": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Royal brothers' rivalry and kin fate, Roman annexation"
+    },
+    "3.21": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Sibling and half-sibling kinship within the royal family"
+    },
+    "3.22": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Auletes bribing senators and Pompey's patronage"
+    },
+    "3.24": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Senate deliberations on Auletes' restoration in 55 BCE, too early and not tied to Actium"
+    },
+    "3.26": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Archelaus' patron-client ties to Pompey and Antony's cavalry command in Egypt"
+    },
+    "3.27": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Roman occupying soldiers settling; Cleopatra's youthful meeting with Antony"
+    },
+    "3.28": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Roman creditors and Rabirius tie Rome to Egyptian patronage and debt"
+    },
+    "3.29": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Auletes' will, Pompey as guardian, succession and sibling rivalry"
+    },
+    "3.31": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Siblings' joint rule, eunuch and courtiers' power, Cleopatra's gendered position"
+    },
+    "3.32": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Gabinian troops' settling with local wives, mutiny and loyalty to Rome"
+    },
+    "3.33": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Gabinian soldiers defect to Pompeian cause; Cleopatra and Pompey's son marriage hopes"
+    },
+    "3.34": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's expulsion, fraternal feud, and her mercenary army raised in Syria"
+    },
+    "4.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Pelusium standoff between Cleopatra and Ptolemy; Pompey's arrival at the court"
+    },
+    "4.5": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Alexandrian loyalty to Pompey as patron; Pompeian defeat and clientage"
+    },
+    "4.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Court advisers deciding the fate of Pompey, a patron-client matter"
+    },
+    "4.7": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Councillors weigh loyalty and defection to Pompey versus Caesar"
+    },
+    "4.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pompey's entourage, Septimius, former soldier betrayal, Cornelia's distress"
+    },
+    "4.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Murder of Pompey by former fellow-soldier; freedman and slave companions"
+    },
+    "4.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cornelia witnesses murder; Pompey's body and the crowd on shore"
+    },
+    "4.12": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Pompeian officer Lentulus murdered on arrival with his bodyguard troops"
+    },
+    "4.13": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's reception of Pompey's head, Theodotos' fate, Cornelia and freed partisans"
+    },
+    "4.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's patronage claims over Alexandria and Roman standing with Italians"
+    },
+    "4.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Roman soldiers and renegades in Alexandria; status and mob reaction to Caesar's entry"
+    },
+    "4.18": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alexandrian troop quartering in 48 BCE, not Actium or its lead-up"
+    },
+    "4.19": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Court patronage and royal siblings' dispute, but in the Alexandrian war, not Actium"
+    },
+    "4.20": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's smuggled entry into the Palace; a different episode from Actium"
+    },
+    "4.21": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Caesar and Cleopatra's personal bond, a possible distant lead-up to the later Roman-Egyptian alliance"
+    },
+    "5.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's personal character and sexual reputation; no tie to Actium"
+    },
+    "5.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's ambition and Clodius affair; unrelated to Actium"
+    },
+    "5.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's marriages to Cossutia, Cornelia and Pompeia; no tie to Actium"
+    },
+    "5.9": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's marriage to Calpurnia; kinship but unrelated to Actium"
+    },
+    "5.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's clemency and cruelty in Gaul and elsewhere; no tie to Actium"
+    },
+    "5.13": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's relation to Cleopatra as patron-like figure, a loose lead-up link to Egypt's later role"
+    },
+    "6.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's bond with a Roman dynast, gender and political alliance; possible lead-up to Actium"
+    },
+    "6.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Ptolemy's loyalty and defection in the royal court under Roman arbitration; uncertain bridge to Actium"
+    },
+    "6.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Roman patronage of Alexandrian court and its reception by the populace; uncertain lead-up link"
+    },
+    "6.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Debts of Auletes and Egyptian finances; no social tie to Actium"
+    },
+    "6.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Naval destruction in the Alexandrian war; military, not social, and not Actium"
+    },
+    "6.7": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Romantic attachment between Cleopatra and Caesar; gender and alliance, possible lead-up to Actium"
+    },
+    "6.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's liaison and personal status with Caesar; possible lead-up link to later alliance"
+    },
+    "6.9": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Court factions, defection and assassination among Ptolemaic courtiers; loyalty theme, but different war"
+    },
+    "6.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Water supply and military siege tactics; no social tie to Actium"
+    },
+    "6.12": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Ordinary soldiers and sailors dying in the Heptastadium fight; lived experience, but not Actium"
+    },
+    "6.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Alexandrian campaign relief army; separate war, not Actium"
+    },
+    "6.15": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Handover of Ptolemy, loyalty and defection; unsure link to Cleopatra's line"
+    },
+    "6.16": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Battle and death of Ptolemy in the Alexandrian War"
+    },
+    "6.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's triumphal entry; Alexandrian war, no Actium tie"
+    },
+    "7.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Freedman Rufinus, status groups, Cleopatra's brother; unsure link"
+    },
+    "7.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's stay in Egypt; no tie to Actium"
+    },
+    "7.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's pregnancy and Caesar's paternal ties; family and gender"
+    },
+    "7.5": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Legitimacy of union and child; kinship and marriage ties"
+    },
+    "7.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Divine status claims; not social ties to Actium"
+    },
+    "7.7": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Proposed marriage and Cleopatra's dynastic consort ties; unsure"
+    },
+    "7.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's dynasty and Rome's future; unsure link to later war"
+    },
+    "7.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's past murders of rivals, loyalty and defection; unsure"
+    },
+    "7.11": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's character and royal mode; no social tie to Actium"
+    },
+    "7.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Dynastic succession and royal blood; kinship lead-up to later Antony-Cleopatra"
+    },
+    "7.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's marriage and heirs with Caesar; kinship and gender"
+    },
+    "7.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Paternal feelings and Cleopatra's pregnancy; family and gender"
+    },
+    "7.16": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Nile expedition with troops; unrelated to Actium"
+    },
+    "7.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Nile journey and mutinous troops; separate matter"
+    },
+    "7.18": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Return from Nile journey; no Actium tie"
+    },
+    "7.20": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's plans passed to Cleopatra and Antony; aftermath link"
+    },
+    "8.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Military travel and campaign logistics, no social ties"
+    },
+    "8.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Pompeian leaders' deaths and suicides show loyalty and defeat"
+    },
+    "8.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's family and captive kin Arsinoe and Ganymedes"
+    },
+    "8.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's brother and infant son, family and heir ties"
+    },
+    "8.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Caesar and Cleopatra's marriage-like bond and mistresses"
+    },
+    "8.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Calpurnia's status and Roman elite attitudes to Cleopatra"
+    },
+    "8.7": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Triumph treatment of captive status figures and Pompeian dead"
+    },
+    "8.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's epilepsy, personal health, not social relations"
+    },
+    "8.9": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's status and gendered divine image in Rome"
+    },
+    "8.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Self-deception about divinity, no social tie"
+    },
+    "8.11": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Antony's disgrace, Cato's partisans, popular patronage"
+    },
+    "8.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Popular classes and foreigners' reception of Cleopatra"
+    },
+    "8.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Calendar reform, no social relation"
+    },
+    "8.14": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Eastern campaign geography and trade plans"
+    },
+    "8.16": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Pompey's sons, Antony's reconciliation, civil-war loyalties"
+    },
+    "8.17": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Pardons and office for Brutus and Cassius, defection"
+    },
+    "9.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Senate reduced to instrument, status and patronage shifts"
+    },
+    "9.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Close friends Balbus and Oppius, patron-client advice"
+    },
+    "9.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Capital relocation and city geography"
+    },
+    "9.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleopatra's influence on Caesar, gendered political role"
+    },
+    "9.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Monarchy ambitions, prophecy; no social ties to Actium"
+    },
+    "9.6": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's marriage prospects, heirs, Roman attitudes toward foreign consort"
+    },
+    "9.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's brother's death and her family ties to Cæsar's ambitions"
+    },
+    "9.9": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Royal honours and statues; no kinship or status-group tie to Actium"
+    },
+    "9.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Divine honours and priesthoods; not social relations of participants"
+    },
+    "9.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Status conflict between Cæsar and tribunes, senators; patronage tensions"
+    },
+    "9.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's household, Cicero's dealings with her clients and courtiers"
+    },
+    "9.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Status and foreign Egyptian employees in Roman affairs; Roman attitudes"
+    },
+    "9.16": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's position, Calpurnia's marriage, Cæsar's plans for a wife"
+    },
+    "9.17": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Will, heirs, kin provisions, Cleopatra and Cæsarion family ties"
+    },
+    "9.18": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's personal stake and suspense; marital and dynastic hopes"
+    },
+    "9.21": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Religious ritual interpretation; no social tie to Actium"
+    },
+    "9.22": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Lupercalia diadem episode; political theatre, not kin or patronage"
+    },
+    "9.23": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's departure, personal farewell and gifts from Cæsar"
+    },
+    "10.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's ties to Cleopatra, patron-client falling out with Cæsar"
+    },
+    "10.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Patronage, favourites, Dolabella's marriage and Antony's family ties"
+    },
+    "10.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Cassius's loyalty, pardon and defection against Cæsar"
+    },
+    "10.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Brutus's family ties, pardon, loyalty and defection"
+    },
+    "10.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Brutus's recruitment via brother-in-law and loyalty to conspiracy"
+    },
+    "10.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Conspirators as pardoned friends; Cleopatra's suspense and hopes"
+    },
+    "10.10": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Pre-assassination omens and Calpurnia's dream; no lens-relevant tie to Actium"
+    },
+    "10.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Conspirators' public duties on Ides; not about kinship or patronage"
+    },
+    "10.13": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra, marriage plans and heirs; lead-up to the civil war"
+    },
+    "10.15": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Conspirators' fear, Porcia's distress; loyalty and family anxiety"
+    },
+    "10.16": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's protected status as Caesar's right-hand man; patronage"
+    },
+    "10.17": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Assassination; Casca's promotion, Cassius's spared life; loyalty and defection"
+    },
+    "10.18": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Senators fleeing, Antony disguised; status and fear among elites"
+    },
+    "10.19": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Calpurnia together; widow's request and patron-client role"
+    },
+    "10.20": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Will bequests to citizens and nephews; family heirs and clients"
+    },
+    "10.21": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Crowd, soldiers and women mourning; ordinary participants and family ties"
+    },
+    "10.22": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's position, son's heirship, Calpurnia; kinship and status"
+    },
+    "10.23": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's alliance with Antony over Caesarion; patronage and family claims"
+    },
+    "10.24": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antony's claim on Caesarion's paternity; kinship and political loyalty"
+    },
+    "10.25": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Dolabella and Antony alignment; factional loyalty and provincial assignments"
+    },
+    "10.26": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's age and claims; factions and Antony's kinship politics"
+    },
+    "10.27": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's departure from Rome with son; family and political refuge"
+    },
+    "10.28": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's plans for son and legions' loyalty; family and soldiers"
+    },
+    "11.1": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Octavian rivalry, adoption and low birth; kinship and status"
+    },
+    "11.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Triumvirate, proscriptions, property of victims; status groups and patronage"
+    },
+    "11.3": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Cassius and Brutus defection, Cleopatra's loyalty and heirship rivalry"
+    },
+    "11.4": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Dolabella and Cassius requests; Cleopatra's fleet, loyalty and defection in the civil war"
+    },
+    "11.5": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Philippi aftermath, Octavian's unpopularity, provincial allocation among triumvirs"
+    },
+    "11.6": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony summons Cleopatra via Dellius; patronage and alliance lead-up to Actium"
+    },
+    "11.7": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's prior ties to Antony and court opinion of him as lead-up"
+    },
+    "11.10": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers' devotion and loyalty to Antony, experience of ordinary troops"
+    },
+    "11.11": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Fulvia prank dates to Caesar's Spanish campaign, unrelated to Actium"
+    },
+    "11.12": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Night pranks in Alexandria are personal anecdote, not tied to the war"
+    },
+    "11.13": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Drinking and public speech anecdotes, mainly character, not the event"
+    },
+    "11.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "General character sketch of habits, no tie to the event"
+    },
+    "11.15": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Theatricality and public display, not social relations to the event"
+    },
+    "11.16": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Actors and entourage anecdotes unrelated to the war"
+    },
+    "11.17": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Asian cities and provincials burdened by repeated tribute for Antony's army"
+    },
+    "11.18": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Generosity and debts to friends, no tie to the event"
+    },
+    "11.19": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Domitius Ahenobarbus's defection before Actium; treatment of defeated enemies and Lepidus"
+    },
+    "11.20": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Brief mention of Actium's loss; mainly character, uncertain relevance"
+    },
+    "11.21": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Military exploits in earlier campaigns, not social relations"
+    },
+    "11.22": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Familiarity with soldiers and their devotion, ordinary participants' experience"
+    },
+    "11.23": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Eloquence drew Lepidus's army to Antony, loyalty shift in the wars"
+    },
+    "11.24": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Marriage to Antonia and love affairs unrelated to the event"
+    },
+    "11.25": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Proscription of Cicero, family feud via Dolabella, aftermath of the triumviral war"
+    },
+    "11.26": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's temperament and character, not social ties"
+    },
+    "11.27": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Religion and omens, not social relations"
+    },
+    "11.28": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's approach to Antony; wife Fulvia and gender"
+    },
+    "12.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra seeks Antony's loyalty for herself and her son"
+    },
+    "12.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Status: refusing vassal or suppliant position before Antony"
+    },
+    "12.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Roman and local magnates, crowds, Antony's retinue; status and patronage"
+    },
+    "12.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Enslaved women and status display in the Tarsus arrival"
+    },
+    "12.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's staff and local notables at the meeting; patron-client encounter"
+    },
+    "12.6": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Identification of Cleopatra and Antony with divinities, gender and popular belief"
+    },
+    "12.7": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Gifts of litters, slaves and horses to guests; patronage"
+    },
+    "12.8": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Soldier versus courtier manners; Antony drawn to Cleopatra's alliance"
+    },
+    "12.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Banquet for Roman officers; display to elite clients"
+    },
+    "12.10": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Aim to split Antony and Octavian; Caesarion's dynastic claim"
+    },
+    "12.11": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Cleopatra's personal relationship and the wager; gender"
+    },
+    "12.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Calculation with Plancus, a Roman figure, in the wager"
+    },
+    "12.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Brief dialogue about the wager, no social tie"
+    },
+    "12.14": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Plancus's role; Antony's reaction on women, gender"
+    },
+    "12.15": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Political motive of Cleopatra's display to win Antony's support"
+    },
+    "12.16": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's partnership plan with Antony; Caesar's wife and son"
+    },
+    "12.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Arsinoe's feud with sister Cleopatra; family rivalry and status"
+    },
+    "12.18": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Execution of Arsinoe and Serapion; rival claimants and Antony's patronage of Cleopatra"
+    },
+    "12.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Pretender claiming kinship to Ptolemy XIV; dynastic rivalry and patron-client arrangement with Antony"
+    },
+    "12.20": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Judgement of Cleopatra's cruelty toward rivals; status and royal kinship politics"
+    },
+    "12.21": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's prestige restored through Antony's support; patronage ties before Actium lead-up"
+    },
+    "13.1": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's alliance with Cleopatra and tensions with Octavian; triumviral loyalty"
+    },
+    "13.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers' dissatisfaction with rewards; loyalty to Octavian versus Antony; Fulvia's agents"
+    },
+    "13.3": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Military dispositions in Syria and Parthia; no social tie to Actium"
+    },
+    "13.5": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Antony's family ties: wife Fulvia, brother Lucius; loyalty and defection"
+    },
+    "13.6": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's alliance and patronage of Antony; personal and political bond"
+    },
+    "13.7": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's companions and family simplicity; status and social life"
+    },
+    "13.8": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's adoption of Greek manners; cultural and status identity"
+    },
+    "13.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Marriage motives and dynastic union; gender and widowhood"
+    },
+    "13.10": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Marriage sanctioned; Cleopatra's trust and loyalty to Antony as Caesar's heir"
+    },
+    "13.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Diplomatic and romantic union; marriage as alliance"
+    },
+    "13.12": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Gender roles and disguise; social conduct of the couple"
+    },
+    "13.13": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Recreational anecdotes; no clear tie to event lead-up or social bonds"
+    },
+    "13.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony as president of a society; elite social club and companions"
+    },
+    "13.15": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Banquet menus and dining customs; no tie to kinship, status, or loyalty"
+    },
+    "13.16": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's child, marriage and loyalty; alliance and promise of support"
+    },
+    "13.17": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Patronage of Egyptian court; status and political alliance before the war"
+    },
+    "13.18": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's alliance with Antony, pregnancy, and fear of desertion; family and patronage ties"
+    },
+    "13.19": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antony's departure amid news of wife Fulvia and brother fleeing Italy; kinship and loyalty"
+    },
+    "13.20": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Parting of Antony and Cleopatra, her loneliness and gendered abandonment"
+    },
+    "14.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Birth of twins, Cleopatra's lonely childbirth and abandonment by Antony"
+    },
+    "14.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Antony's flight to Greece, Fulvia and mother Julia fleeing, family and loyalty"
+    },
+    "14.3": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Antony meets Fulvia, her death, and reconciliation with Octavian via marriage politics"
+    },
+    "14.4": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's reaction to Antony's marriage to Octavia; gender, jealousy, patronage"
+    },
+    "14.5": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Sextus Pompeius admitted to peace via marriage alliance; loyalty and status among rivals"
+    },
+    "14.6": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Birth of Antonia, Antony's client kings and provincial status arrangements"
+    },
+    "14.7": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Contrast of Antony's and Octavian's rule; Octavian's family and freedman-origin status"
+    },
+    "14.8": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Public reputation and popular loyalty of Antony and Sextus; Triumph for Ventidius"
+    },
+    "14.9": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Antony abandons Sextus, trading ships for legions; patron-client loyalty and defection"
+    },
+    "14.10": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Antony sends Octavia back to Rome, ending marriage; family ties and gender"
+    },
+    "14.11": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony's renewed ties with Cleopatra, political versus personal loyalty"
+    },
+    "14.12": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's position, desertion, and demand for marriage; gender and loyalty"
+    },
+    "14.13": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's journey to Antioch to meet Antony; alliance and dynastic ties"
+    },
+    "14.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Marriage agreement terms, Cleopatra's bargaining and dynastic claims for her son"
+    },
+    "14.16": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Legal marriage by Egyptian custom versus Roman law; family status"
+    },
+    "14.17": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's titles and status claims in the East; provincial rule"
+    },
+    "14.18": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Succession of Caesarion and Antony's children by Cleopatra; kinship and inheritance"
+    },
+    "14.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's territorial grants to Cleopatra; patronage and client-kingdom ties"
+    },
+    "14.20": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's obligation of resources to Antony; patronage bond"
+    },
+    "14.21": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Cleopatra's marriage and joint coinage; kinship"
+    },
+    "14.22": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Winter at Antioch; Cleopatra's dealings with client king Herod"
+    },
+    "14.23": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's pregnancy and her accompanying Antony; gender and marriage"
+    },
+    "14.24": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Herod's plot against Cleopatra; client loyalty and her influence"
+    },
+    "14.25": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's child and hopes for Caesarion as heir; kinship"
+    },
+    "14.26": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Birth of son; Antony's appeal for funds to soldiers after failure"
+    },
+    "14.28": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Defection of client kings; soldiers' suffering on the retreat"
+    },
+    "14.29": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony's bond with ordinary legionaries; slave Rhamnus's oath"
+    },
+    "14.30": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Ordinary soldiers' losses and exposure during the retreat"
+    },
+    "14.31": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's shame awaiting Cleopatra; ragged men, reliance on her"
+    },
+    "15.1": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's advice; Antony's standing with his men; rivalry with Octavian"
+    },
+    "15.2": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Sextus Pompeius's overtures; lieutenant Domitius's loyalty and defection"
+    },
+    "15.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Pontic king's arrival; Artavasdes's defection; Cleopatra's influence"
+    },
+    "15.4": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Octavia's arrival and marriage tensions; Octavian's troops; Niger's mission"
+    },
+    "15.5": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Octavia versus Cleopatra; marriage loyalty; Armenian betrothal alliance"
+    },
+    "15.6": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's manipulation of Antony away from Octavia; wifely rivalry"
+    },
+    "15.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Artavasdes's betrayal and capture; soldiers' plunder of Armenia"
+    },
+    "15.8": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Dynastic marriage of Alexander Helios; Octavia's position with Octavian"
+    },
+    "15.9": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "geographic and capital-shift argument, not social ties"
+    },
+    "15.10": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "captive king Artavasdes, legionaries' Cæsarian loyalty signs"
+    },
+    "15.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "upper-class and family spectators watching the triumph"
+    },
+    "15.12": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "heading naming Antony's daughter, family tie"
+    },
+    "15.13": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "children's honours, family ties, civilian banquet"
+    },
+    "15.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cæsarion, Senate reaction, loyalty and propaganda"
+    },
+    "15.15": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antony's drinking, popularity and Cleopatra's esteem"
+    },
+    "15.16": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's stance on Antony's Roman identity and gender roles"
+    },
+    "15.17": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "slaves chosen for looks, slave-trade status, court life before war"
+    },
+    "15.18": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Antony's entourage, friend Plancus, gendered court behaviour"
+    },
+    "15.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's subordination to Cleopatra, status and gender"
+    },
+    "15.20": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's family life, children, Octavian's treatment of women"
+    },
+    "15.21": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "plate-gift anecdote unrelated to the war"
+    },
+    "15.22": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Median alliance, royal marriage, eagles and troop exchange"
+    },
+    "15.23": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "veterans' land, spoils, loyalty dispute with Octavian"
+    },
+    "15.24": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Ephesus mobilisation, civilians' pride, Cleopatra's household role"
+    },
+    "16.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "client kings mustering forces at Ephesus"
+    },
+    "16.4": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "client kings' loyalty and reward for backing Antony"
+    },
+    "16.5": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "justification of war via Cæsarion, Cleopatra as wife"
+    },
+    "16.6": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "multinational soldiers, Cleopatra's gendered pride, Ephesians' hailing"
+    },
+    "16.7": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Senators defect to Antony's camp; loyalty and status groups before the war"
+    },
+    "16.8": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Senators resent Cleopatra; Ahenobarbus, Canidius, and patronage ties at camp"
+    },
+    "16.9": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Senatorial factions split over reconciliation; Cleopatra and Antony's loyalty strained"
+    },
+    "16.10": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Divorce of Octavia and vassal kings gathered at Samos; kinship and client rulers"
+    },
+    "16.11": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Antony's dependence on Cleopatra, marital discord, senators pressing republican return"
+    },
+    "16.12": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony's son Antyllus and Octavia's treatment; kinship and rivalry with Caesarion"
+    },
+    "16.13": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Divorce of Octavia and Roman friends' alarm over loyalty of Italian supporters"
+    },
+    "16.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Shift in war justification affecting Roman republican supporters' loyalty"
+    },
+    "16.15": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Athenian honours to Cleopatra; status and subordination of Antony"
+    },
+    "16.16": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's public conduct as Dionysos before Athenian patrons; status display, weakly tied to the war"
+    },
+    "16.17": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Slave-like foot-rubbing and vassal kings slighted; status and gender relations"
+    },
+    "16.18": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Titius and Plancus desert to Octavian; defection and Antony's will"
+    },
+    "16.19": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Deserters' propaganda about Cleopatra's sway over Antony; gender and loyalty"
+    },
+    "16.20": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Geminius sent by Antony's Roman friends; patron-client treatment and warning"
+    },
+    "16.21": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Silanus defects; Italian hunger, army pay, and mutiny risk affecting ordinary soldiers"
+    },
+    "16.22": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Winter camp, restless troops, senators invited back; soldiers' experience and loyalty"
+    },
+    "16.23": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Senators disgusted with Antony and Cleopatra invited to return; defection"
+    },
+    "16.24": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Rowers and sailors dying; peasants and travellers pressed into service; ordinary participants"
+    },
+    "16.25": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Tactical manoeuvres toward Actium with little social content"
+    },
+    "17.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Historiographical preface on interpretation, no social content"
+    },
+    "17.2": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Blockade strategy with Cleopatra and generals' factional disputes and desertion risk"
+    },
+    "17.3": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Deserter Titius and agents turning Greek loyalties against Antony"
+    },
+    "17.4": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's distress and quarrels with Antony; soldiers' low morale"
+    },
+    "17.5": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Senators' and generals' objections to Cleopatra's presence; republican loyalty"
+    },
+    "17.6": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Canidius and Antony urge Cleopatra's departure; marital and patron tension"
+    },
+    "17.7": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's distrust of Antony, divorce fears, and dynastic concerns for Caesarion"
+    },
+    "17.8": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Domitius Ahenobarbus defects over Cleopatra's influence; loyalty and defection"
+    },
+    "17.9": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Desertion blamed on Cleopatra; marital quarrel over her departure"
+    },
+    "17.10": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Client-king and senator defections; executions deterring further desertion"
+    },
+    "17.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Marital hostility and Cleopatra's staged poisoned-cup test of Antony"
+    },
+    "17.12": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Secret departure plan shared with senators and generals; Cleopatra's personal anguish"
+    },
+    "17.13": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's departure seen by provincials and republican demands shaping strategy"
+    },
+    "17.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Undermanned crews and burnt ships; sailors' and soldiers' experience of preparation"
+    },
+    "17.15": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Infantry officer's protest voices soldiers' lived experience and distrust of fleet"
+    },
+    "17.16": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Legionaries embarked; patrons Dellius and Amyntas desert with cavalry"
+    },
+    "17.17": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Dellius's information to Octavian and embarkation of legions; defection context"
+    },
+    "17.18": {
+      "byName": "names 21 in-scope actors",
+      "relevant": true,
+      "why": "Deployment includes Cleopatra's Egyptian squadron; mainly tactical but unsure"
+    },
+    "17.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Cleopatra's emotional quarrel before battle; intimate relationship"
+    },
+    "17.20": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Purely tactical description of ship combat, no social relations"
+    },
+    "17.21": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's fear for Antony and Caesarion; army loyalty under threat"
+    },
+    "17.22": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra resolves to abandon Antony; loyalty, defection, gender"
+    },
+    "17.23": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's feelings as he follows her; marital bond and loyalty"
+    },
+    "17.24": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony abandons his fighting men to follow wife; loyalty and defection"
+    },
+    "17.25": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Eurycles avenges father executed by Antony; kinship and status"
+    },
+    "17.26": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Cleopatra reconcile after defeat; marriage and consolation"
+    },
+    "17.27": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony pays fugitive officers, clients; patronage and surrender of forces"
+    },
+    "17.28": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Legions and cities defect; Antony's adherents massacred; loyalty aftermath"
+    },
+    "18.1": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's calculated withdrawal of support from defeated Antony"
+    },
+    "18.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony as burden to Cleopatra; marriage, suicide norms, social attitudes"
+    },
+    "18.3": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Dynastic succession plans for her sons; family ties"
+    },
+    "18.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra secures loyalty of Alexandrian legions; arrests of citizens"
+    },
+    "18.6": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Dynastic marriage of Alexander Helios; execution of Artavasdes; kinship"
+    },
+    "18.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Flight of treasure and soldiers to a home away from slavery; aftermath"
+    },
+    "18.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Sending sons Alexander and Cæsarion abroad; family and dynastic ties"
+    },
+    "18.9": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony's estrangement and generals' desertion; marital relations"
+    },
+    "18.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Raid on docks; military logistics without social bearing"
+    },
+    "18.11": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's troops surrender; estrangement from Cleopatra; loyalty"
+    },
+    "18.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Subjects heavily taxed and governed firmly; experience of ordinary Egyptians"
+    },
+    "18.15": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Herod's patron-client ties; Alexis's defection; Octavia divorce link"
+    },
+    "18.16": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Disbanded troops' pay unrest in aftermath; borderline, mostly chronology"
+    },
+    "18.17": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Cæsarion's coming of age ties dynastic heirship to family"
+    },
+    "18.18": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Antony's marriage tie and Antyllus's coming of age"
+    },
+    "18.19": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's companions and his demoralised household life"
+    },
+    "18.20": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's personal fate and gendered preparations for death"
+    },
+    "18.21": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleopatra sends her son away; family separation"
+    },
+    "19.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Cleopatra's marital relationship and mutual distrust"
+    },
+    "19.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Embassies on behalf of son and husband; patronage and status"
+    },
+    "19.3": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Freedmen, loyalty, and defection between Antony and Octavian"
+    },
+    "19.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Garrison defiance of Antony reflects loyalty and defection"
+    },
+    "19.5": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Seleucus's wife and children held as hostages; loyalty"
+    },
+    "19.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antyllus's embassy, defection of Turullius, wife's gold"
+    },
+    "19.7": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Loyalty to Antony pitted against Octavian's offer"
+    },
+    "19.8": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Architectural description of the mausoleum, not social"
+    },
+    "19.10": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Inventory of treasures and pyre, no social relations"
+    },
+    "19.11": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Officer defects in gold armour; patronage and loyalty"
+    },
+    "19.12": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Friends weep; soldiers' expectation of a new master"
+    },
+    "19.13": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Followers abandoning Antony, read as omen of desertion"
+    },
+    "19.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Fleet and cavalry desert; households flee; Cleopatra with women"
+    },
+    "19.15": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Mass desertion of sailors and soldiers; ties of friendship"
+    },
+    "19.16": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Slave Eros's loyalty and Antony's and Cleopatra's deaths"
+    },
+    "19.17": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's servants desert him; marital bond with Cleopatra at death"
+    },
+    "19.18": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's grief for husband Antony; his advice to trust Proculeius"
+    },
+    "20.1": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Women attendants' mourning; Cleopatra's fear of capture and dynasty"
+    },
+    "20.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Proculeius as Octavian's agent; patron-client trust and capture of Cleopatra"
+    },
+    "20.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Alexandrian magnates prostrate, status humiliation and pardon after conquest"
+    },
+    "20.4": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Execution of Antyllus, Antony's son, and betrayal by his tutor"
+    },
+    "20.5": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Antony's burial; Cleopatra's grief, loneliness and concern for children"
+    },
+    "20.6": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's maternal concern for children under Octavian's threat"
+    },
+    "20.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's womanhood and Dolabella's turn to her service"
+    },
+    "20.8": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Gendered encounter between Cleopatra and Octavian; her distress"
+    },
+    "20.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Commentary on Cleopatra's femininity and vulnerability as a woman"
+    },
+    "20.10": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra pleads for son's dynasty; Caesar's letters evoke kinship ties"
+    },
+    "20.11": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's personal bond with Julius Caesar; emotional breakdown"
+    },
+    "20.12": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Steward Seleucus betrays her; loyalty and defection among servants"
+    },
+    "20.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Fate of Cæsarion and the dynasty; Dolabella's loyalty to her"
+    },
+    "20.15": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's despair over children's fate and humiliation of exhibition"
+    },
+    "20.16": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's lament at Antony's tomb, marital bond and captivity"
+    },
+    "20.20": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's final preparations; request to be buried beside Antony"
+    },
+    "20.21": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Discovery of deaths; attendants Charmion and Iras at Cleopatra's side"
+    },
+    "20.23": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers and peasant's experience during the suicide inquiry; uncertain but possibly relevant"
+    },
+    "20.24": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's death, faithful women attendants, loyalty and gender"
+    },
+    "20.25": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Cæsarion's execution, tutor's loyalty, royal children's family fate"
+    },
+    "20.26": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Dynastic heirship and kinship claims through Caesar's adoption"
+    },
+    "20.27": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Mainly administrative governance and revenue, little social content"
+    },
+    "20.28": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Treasures used to pay soldiers; seizure of royal lands and Cleopatra's memory"
+    },
+    "20.29": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleopatra's children paraded as captives; status and public humiliation"
+    },
+    "20.30": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Children raised by Octavia, marriages, executions, family ties after war"
+    },
+    "20.31": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Alexandrian artisans and Romans with Egyptian estates; social aftermath, uncertain"
+    },
+    "20.32": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Gendered vilification of Cleopatra's memory and aftermath reception"
+    }
+  }
+}

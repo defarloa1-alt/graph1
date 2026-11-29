@@ -1,0 +1,202 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:wikipedia-en-battle-of-actium",
+  "createdAt": "2026-11-25T20:37:17.730686+00:00",
+  "lens": "economic",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 8658,
+    "outputTokens": 1776,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "0.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.11",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 10
+    }
+  ],
+  "passages": 31,
+  "nameCandidates": 30,
+  "selected": [
+    "0.2",
+    "0.3",
+    "1.1",
+    "1.2",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.1",
+    "2.2",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.12",
+    "2.14",
+    "3.1",
+    "3.2",
+    "3.5",
+    "3.6"
+  ],
+  "verdicts": {
+    "0.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "general overview of battle identity, no economic matter"
+    },
+    "0.2": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "cutting Antony's supply and communications with Egypt, ferrying troops"
+    },
+    "0.3": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "naval blockade and desertion of Antony's army, supply cut-off context"
+    },
+    "0.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "post-war political consolidation, no economic resource matter"
+    },
+    "1.1": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "triumviral alliance renewal and Egypt ties; borderline lead-up"
+    },
+    "1.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's legacy of wealth and inheritance bearing on Octavian's resources"
+    },
+    "1.3": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "titles and propaganda, political rather than financial"
+    },
+    "1.4": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "disputes over spoils, proceeds sent to Rome, and land of Sextus Pompeius"
+    },
+    "1.5": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra furnished large share of fleet; land forces embarkation"
+    },
+    "1.6": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Methone capture, will publication, and war declaration affecting Antony's resources"
+    },
+    "2.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "fleet positioning, winter quarters and blockade of sea routes"
+    },
+    "2.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Greek coastal towns attacked, Cleopatra advising garrisons and fleet withdrawal, supply"
+    },
+    "2.3": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "tactical lead-up to battle, no economic matter"
+    },
+    "2.4": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "battle order of commanders, no economic matter"
+    },
+    "2.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "commander profile commentary, not economic"
+    },
+    "2.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "fleet numbers, desertion and undermanned ships affecting resources"
+    },
+    "2.7": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "ship production and equipment, undermanning from malaria outbreak"
+    },
+    "2.8": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "fleet composition, crew training, and provisioning of Octavian's crews"
+    },
+    "2.9": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "defection of a general with plans, not economic"
+    },
+    "2.10": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "tactical engagement description, no economic matter"
+    },
+    "2.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Naval retreat tactics only, no economic resources"
+    },
+    "2.12": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Burning and capturing ships, loss of naval materials and booty"
+    },
+    "2.13": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Battle formation tactics, no economic resources"
+    },
+    "2.14": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Occupation of Antony's camp and land army's return to lands"
+    },
+    "3.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Octavian arranges land assignations for veterans after the battle"
+    },
+    "3.2": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Antony sends money to Octavian; Cleopatra's gold gift"
+    },
+    "3.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Desertion and combat at Alexandria, no economic matter"
+    },
+    "3.4": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Deaths, funeral and political image, not economic"
+    },
+    "3.5": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Control of Mediterranean trade; Egypt turned into a province"
+    },
+    "3.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Booty from captured warships dedicated in victory monuments"
+    }
+  }
+}

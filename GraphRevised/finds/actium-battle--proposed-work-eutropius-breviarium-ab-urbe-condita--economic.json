@@ -1,0 +1,108 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+  "createdAt": "2026-11-25T20:47:58.420586+00:00",
+  "lens": "economic",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 5241,
+    "outputTokens": 2067,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "7.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 15
+    }
+  ],
+  "passages": 22,
+  "nameCandidates": 15,
+  "selected": [
+    "7.2",
+    "7.3",
+    "7.6",
+    "7.7",
+    "7.9"
+  ],
+  "verdicts": {
+    "7.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Civil war outbreak and military defeat of Antony; no economic matter"
+    },
+    "7.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Proscription of senate and Antony-Octavian alliance; likely confiscations, lead-up"
+    },
+    "7.3": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Division of republic's provinces and resources among triumvirs, Antony's eastern share"
+    },
+    "7.4": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Sextus Pompey's Sicilian war; no economic detail stated"
+    },
+    "7.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa in Aquitania, Parthian war, Crassus; unrelated to Actium"
+    },
+    "7.6": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony's eastern base, Cleopatra alliance, famine and supply losses in Parthian campaign"
+    },
+    "7.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium battle and aftermath: Egypt annexed and placed under a governor"
+    },
+    "7.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Augustus's reign and death; no economic matter tied to Actium"
+    },
+    "7.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Aftermath annexation of Egypt, conquered territories, booty and prisoners"
+    },
+    "7.10": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Gifts from distant peoples and Galatia province; not tied to Actium"
+    },
+    "7.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caligula's reign; unrelated to Actium"
+    },
+    "7.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Claudius's British campaign; unrelated to Actium"
+    },
+    "7.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Nero's reign and death; unrelated to Actium"
+    },
+    "7.20": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Vespasian and Jerusalem triumph; unrelated to Actium"
+    },
+    "7.23": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Domitian's reign; unrelated to Actium"
+    }
+  }
+}

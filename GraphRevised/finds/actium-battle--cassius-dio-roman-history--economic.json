@@ -1,0 +1,1245 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:cassius-dio-roman-history",
+  "createdAt": "2026-11-25T20:33:39.840684+00:00",
+  "lens": "economic",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 32460,
+    "outputTokens": 17820,
+    "calls": 11
+  },
+  "batches": [
+    {
+      "first": "50.1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "50.4.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "50.11.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "50.15.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "50.31.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.2.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.6.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.10.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.14.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.19.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.23.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 17
+    }
+  ],
+  "passages": 371,
+  "nameCandidates": 217,
+  "selected": [
+    "50.1.1",
+    "50.1.3",
+    "50.1.4",
+    "50.1.5",
+    "50.2.2",
+    "50.3.3",
+    "50.3.4",
+    "50.3.5",
+    "50.6.3",
+    "50.6.5",
+    "50.7.3",
+    "50.9.1",
+    "50.11.3",
+    "50.11.4",
+    "50.11.6",
+    "50.12.2",
+    "50.12.4",
+    "50.12.5",
+    "50.13.2",
+    "50.13.4",
+    "50.13.5",
+    "50.13.8",
+    "50.15.4",
+    "50.19.3",
+    "50.20.3",
+    "50.23.2",
+    "50.28.1",
+    "50.28.2",
+    "50.28.4",
+    "50.34.1",
+    "50.35.5",
+    "51.1.2",
+    "51.1.3",
+    "51.1.4",
+    "51.1.5",
+    "51.2.1",
+    "51.2.2",
+    "51.2.3",
+    "51.2.4",
+    "51.2.5",
+    "51.3.1",
+    "51.3.4",
+    "51.4.5",
+    "51.4.6",
+    "51.6.4",
+    "51.7.1",
+    "51.8.1",
+    "51.8.3",
+    "51.8.4",
+    "51.8.6",
+    "51.8.7",
+    "51.9.4",
+    "51.10.2",
+    "51.10.3",
+    "51.11.1",
+    "51.11.3",
+    "51.11.4",
+    "51.15.2",
+    "51.15.4",
+    "51.15.6",
+    "51.15.7",
+    "51.17.1",
+    "51.17.6",
+    "51.17.7",
+    "51.18.1",
+    "51.19.2",
+    "51.21.3",
+    "51.21.5",
+    "51.21.7",
+    "51.21.8",
+    "51.22.2",
+    "51.22.3"
+  ],
+  "verdicts": {
+    "50.1.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "division of government functions and appropriating shared resources"
+    },
+    "50.1.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Sextus, Armenian king and Parthians: military and political, no resource matter"
+    },
+    "50.1.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "demands for half of Lepidus's territory, troops and Italian levies"
+    },
+    "50.1.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "charge of holding Egypt and other countries without lot"
+    },
+    "50.1.5": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "demand for half the spoils and gifts to Cleopatra's children"
+    },
+    "50.2.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "exchange of charges and envoys, no economic matter"
+    },
+    "50.2.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "collecting funds and preparing for war"
+    },
+    "50.2.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "consular speeches and tribune's veto, political"
+    },
+    "50.2.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's absence from the city and political calculation"
+    },
+    "50.2.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "senate meeting with guard and accusations, political"
+    },
+    "50.2.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "consuls leave city for Antony, political"
+    },
+    "50.2.7": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "permission to depart, political"
+    },
+    "50.3.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "defection of Titius and Plancus, political"
+    },
+    "50.3.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "renunciation of Octavia and taking up war, political"
+    },
+    "50.3.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "knowledge of Antony's will and property disposition"
+    },
+    "50.3.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "seized will with bequests read publicly"
+    },
+    "50.3.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "enormous gifts of wealth to Cleopatra's children"
+    },
+    "50.4.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "fear of seat of power moving to Egypt, political"
+    },
+    "50.4.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "public censure of Antony, political"
+    },
+    "50.4.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "votes of pardon and war on Cleopatra, political"
+    },
+    "50.4.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Fetial war rites, no economic matter"
+    },
+    "50.5.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra and Antony's personal conduct, not economic"
+    },
+    "50.6.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Political reproach for declaring war, not economic"
+    },
+    "50.6.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Italian colonies and land charters tied to the war"
+    },
+    "50.6.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Allied regions and client kings supplying Antony's side"
+    },
+    "50.7.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Oath and promise of office restoration, not economic"
+    },
+    "50.7.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Antony sends gold; Caesar pays donatives to soldiers"
+    },
+    "50.8.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Omens of defeat, not economic"
+    },
+    "50.9.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar discovers money sent by Antony in Italy"
+    },
+    "50.9.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Naval movements and intelligence, not economic"
+    },
+    "50.9.4": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Defections and a captured spy, not economic"
+    },
+    "50.9.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Diplomatic letter about landing terms"
+    },
+    "50.9.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Mocking remark about arbitration, not economic"
+    },
+    "50.10.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Consular appointments, not economic"
+    },
+    "50.10.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Omens and a riot, not economic"
+    },
+    "50.10.6": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Urban fire portent; property loss unconnected to the war"
+    },
+    "50.11.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Winter storm damage to fleet, military only"
+    },
+    "50.11.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Crew quality and manpower losses, not economic"
+    },
+    "50.11.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa disrupts merchant shipping and coastal trade"
+    },
+    "50.11.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Choice of Greek bases bears on supply and logistics"
+    },
+    "50.11.6": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Troops told to carry their own supplies; logistics for the campaign"
+    },
+    "50.12.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Fleet movement and strategic aim, no economic matter"
+    },
+    "50.12.2": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Seizure of Corcyra and naval base supports supply lines"
+    },
+    "50.12.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Challenge and parley, military only"
+    },
+    "50.12.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Fortified position and fleet blockade cutting off Antony's supplies"
+    },
+    "50.12.5": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Blockade of Actium by land and sea, disrupting supply"
+    },
+    "50.12.6": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Ship portage feat, no economic content"
+    },
+    "50.12.7": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Geography of Actium, no economic content"
+    },
+    "50.12.8": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's positions and disease, not economic"
+    },
+    "50.13.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Movement to Actium, no economic matter"
+    },
+    "50.13.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Capture of enemy transports disrupts trade and supply"
+    },
+    "50.13.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tactical caution and skirmishes"
+    },
+    "50.13.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cavalry encircling camp implies cutting supplies; Greece and Macedonia diversion"
+    },
+    "50.13.5": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Capture of vessels and cities such as Leucas, Patrae, Corinth; booty and trade"
+    },
+    "50.13.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Defection of Domitius, political"
+    },
+    "50.13.7": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Executions and suspicion, not property or finance"
+    },
+    "50.13.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Securing mercenaries from Macedonia and Thrace, war financing and manpower"
+    },
+    "50.14.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Naval skirmish, military"
+    },
+    "50.14.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Naval battle details, military"
+    },
+    "50.14.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Troop encampment decision, military"
+    },
+    "50.15.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "strategic garrisons and departure plan, no economic matter"
+    },
+    "50.15.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "omens and portents, not economic"
+    },
+    "50.15.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "secret sailing and morale, no resources"
+    },
+    "50.15.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "burning surplus ships and secretly loading valuable possessions"
+    },
+    "50.19.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "naval skill claims, no economic content"
+    },
+    "50.19.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "comparison of naval defeats, not economic"
+    },
+    "50.19.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Sicily's share of empire and force strength, possible resource framing"
+    },
+    "50.20.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "executions of partisans, no financing or property"
+    },
+    "50.20.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "forced money contributions from freedmen and landholders, levies, confiscation-like measures"
+    },
+    "50.20.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "loss of offices and status, not economic"
+    },
+    "50.23.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "embarking associates to prevent mutiny"
+    },
+    "50.23.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "ship construction and materials for the fleet, production"
+    },
+    "50.23.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "towers and troop placement, no economic matter"
+    },
+    "50.25.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's past commands and honours, not economic"
+    },
+    "50.26.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "attitude toward Antony versus Cleopatra, no resources"
+    },
+    "50.26.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "bewitchment and war justification, no economic content"
+    },
+    "50.27.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "mocking titles, no economic content"
+    },
+    "50.28.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Antony's wealth and allies, past conquest of Asian wealth"
+    },
+    "50.28.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "prospect of seizing Antony's wealth as prize, booty"
+    },
+    "50.28.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "wars fought for walls, barren land and Sicily as prizes, land and booty"
+    },
+    "50.31.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Pursuit plan; no economic matter"
+    },
+    "50.31.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Storm damage to fleet; no economic matter"
+    },
+    "50.31.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Troop placement and tactics; no economic matter"
+    },
+    "50.31.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Naval manoeuvre; no economic matter"
+    },
+    "50.31.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Battle manoeuvre; no economic matter"
+    },
+    "50.31.6": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Battle tactics; no economic matter"
+    },
+    "50.32.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ship tactics; no economic matter"
+    },
+    "50.33.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Battle course and Cleopatra's role; no economic matter"
+    },
+    "50.33.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Sailing out in pursuit; no economic matter"
+    },
+    "50.33.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ship combat; no economic matter"
+    },
+    "50.33.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Ship combat; no economic matter"
+    },
+    "50.34.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar avoided fire to gain possession of the money"
+    },
+    "50.35.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Men sought to seize the money from burning ships"
+    },
+    "51.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Battle date and start of sole power; no economic matter"
+    },
+    "51.1.2": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Captured vessels dedicated as booty; festival with food distribution"
+    },
+    "51.1.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "New city founded by dispossessing neighbouring peoples; land"
+    },
+    "51.1.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Captured enemy entrenchments and army pursuit; possible supply and booty"
+    },
+    "51.1.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Subject peoples made terms; possible indemnities, unclear"
+    },
+    "51.2.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cities levied money; princes deprived of land"
+    },
+    "51.2.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Kings deposed and realm confiscated; possible land confiscation"
+    },
+    "51.2.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "territorial kingdom granted as reward for defection from Antony"
+    },
+    "51.2.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "fines imposed on Antony's supporters, a financing and property matter"
+    },
+    "51.2.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "punishment of Antony's adherents may involve property or confiscation"
+    },
+    "51.3.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "dismissed veterans sent home without money or land"
+    },
+    "51.3.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "soldiers' hopes of Egyptian wealth and anger at lacking reward"
+    },
+    "51.3.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "administrative authority of Agrippa and Maecenas, not economic"
+    },
+    "51.3.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "letter cipher and seal, not economic"
+    },
+    "51.4.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Greek affairs and religious Mysteries, no economic matter"
+    },
+    "51.4.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "watching Antony and veteran unrest, not economic"
+    },
+    "51.4.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "return to Italy and consulship, not economic"
+    },
+    "51.4.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "money payments and land assignments to veterans after the war"
+    },
+    "51.4.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "confiscation of Italian land and compensation money for dispossessed"
+    },
+    "51.5.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "fleet movement across isthmus, logistics without clear economic focus"
+    },
+    "51.5.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "flight from Actium and dismissal of associates, not economic"
+    },
+    "51.5.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Cleopatra's staged triumph and killing of nobles, not economic"
+    },
+    "51.5.6": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Antony's failed approach to Scarpus, mainly military"
+    },
+    "51.6.1": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "enrolling youths as leaders, military not economic"
+    },
+    "51.6.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "killing of the boys, not economic"
+    },
+    "51.6.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "bribes of money to Caesar's followers and peace emissaries"
+    },
+    "51.6.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "offer of sceptre and kingdom as diplomacy, not economic"
+    },
+    "51.6.6": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Political offer of pardon and realm, not economic resources"
+    },
+    "51.7.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Burning Red Sea shipping and refusal of aid disrupts trade and supply"
+    },
+    "51.7.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Gladiators' loyalty; no economic matter"
+    },
+    "51.7.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gladiators marching to Egypt; military, not economic"
+    },
+    "51.7.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Gladiators' surrender stance; military"
+    },
+    "51.7.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gladiators' terms and residence grant; not resource-focused"
+    },
+    "51.8.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra promises large sums of money to Caesar"
+    },
+    "51.8.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Surrender of a senator assassin; political"
+    },
+    "51.8.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Timber cut for the fleet; materials supply"
+    },
+    "51.8.4": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Antony sends gold as indemnity-like payment to Caesar"
+    },
+    "51.8.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's treasure stored in tomb, threatened burning"
+    },
+    "51.8.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Caesar aims to keep Cleopatra's money unharmed"
+    },
+    "51.9.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Military occupation of Paraetonium; not economic"
+    },
+    "51.9.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Military approach to Gallus' troops"
+    },
+    "51.9.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Failed assault and naval reverse; military"
+    },
+    "51.9.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Harbour ships burned and sunk; fleet materiel and shipping lost"
+    },
+    "51.9.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Betrayal of Pelusium; primarily political-military"
+    },
+    "51.10.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Cavalry battle; military"
+    },
+    "51.10.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Leaflets promising six thousand sesterces to troops; bribery"
+    },
+    "51.10.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar publicizes the money-bribe offer to soldiers"
+    },
+    "51.10.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "fleet desertion is military, not economic"
+    },
+    "51.10.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "suicide feint, no economic matter"
+    },
+    "51.10.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "message to Antony, no economic matter"
+    },
+    "51.10.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's death, no economic matter"
+    },
+    "51.10.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "tomb outcry, no economic matter"
+    },
+    "51.10.9": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's last moments, no economic matter"
+    },
+    "51.11.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "hopes to purchase pardon and kingdom through money"
+    },
+    "51.11.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar seeks her treasures as spoils"
+    },
+    "51.11.4": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "envoys negotiate terms before seizing her treasure, unclear"
+    },
+    "51.11.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "custody and retinue, no economic matter"
+    },
+    "51.11.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "audience request, no economic matter"
+    },
+    "51.12.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "greeting speech, no economic matter"
+    },
+    "51.12.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "letters read as emotional appeal, no economic matter"
+    },
+    "51.12.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "lament speech, no economic matter"
+    },
+    "51.12.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "flattery and Caesar's reaction, no economic matter"
+    },
+    "51.12.6": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "plea to die with Antony, no economic matter"
+    },
+    "51.12.7": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "plea for burial, no economic matter"
+    },
+    "51.13.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "custody for triumph display, not economic"
+    },
+    "51.13.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "desire to die, no economic matter"
+    },
+    "51.13.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "suicide preparations, no economic matter"
+    },
+    "51.14.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's death by serpents; no economic matter"
+    },
+    "51.14.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's grief and admiration; no economic matter"
+    },
+    "51.15.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Summary of deaths and burial; no economic matter"
+    },
+    "51.15.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony plundering others' property and squandering his own"
+    },
+    "51.15.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's avarice, loosely tied to wealth and the war"
+    },
+    "51.15.5": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Killing of Antyllus and Caesarion; no economic matter"
+    },
+    "51.15.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Kingdom of Egypt's territory reassigned to Juba after the war"
+    },
+    "51.15.7": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Money from Antony's estate and freedmen bequests to heirs"
+    },
+    "51.16.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Punishment and pardon of partisans, hostages; no clear financial matter"
+    },
+    "51.17.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Egypt made tributary; grain supply and wealth considered"
+    },
+    "51.17.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Treasure seized from palace and shrines; fines on the accused"
+    },
+    "51.17.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Two-thirds of property demanded; troops paid from the wealth"
+    },
+    "51.18.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Canal clearing and new city at battle site; possible infrastructure"
+    },
+    "51.18.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Parthian dynastic dissension; no economic matter"
+    },
+    "51.18.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Parthian envoys and hostage diplomacy; no economic matter"
+    },
+    "51.19.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Triumph and arch honours; no economic matter"
+    },
+    "51.19.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Captured ships' beaks used as war spoils for a shrine"
+    },
+    "51.19.3": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Honours, images, and seating privileges; no economic matter"
+    },
+    "51.19.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "News of Antony's death and consul's father; no economic matter"
+    },
+    "51.19.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Thanksgivings and Egyptian triumph; no economic matter"
+    },
+    "51.19.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Honours and tribunician powers, no economic matter"
+    },
+    "51.20.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Oaths and religious honours, not economic"
+    },
+    "51.20.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Closing of Janus and augurium, ceremonial"
+    },
+    "51.20.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Lingering military disturbances, no resource focus"
+    },
+    "51.20.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Sacred precincts dedication, not economic"
+    },
+    "51.20.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Games at Pergamum, not economic"
+    },
+    "51.21.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Travel and consulship, not economic"
+    },
+    "51.21.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sacrifices and honours, not economic"
+    },
+    "51.21.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Gifts to soldiers and cash distribution to people after the war"
+    },
+    "51.21.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Egyptian money circulating, price rise and loan rates falling"
+    },
+    "51.21.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Triumph for unrelated Gallic and German victories"
+    },
+    "51.21.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Egyptian spoils fill the triumphal processions, booty"
+    },
+    "51.21.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Captives and trophies from Egypt displayed, booty; borderline"
+    },
+    "51.21.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Procession order, not economic"
+    },
+    "51.22.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Temple and curia dedications, not economic"
+    },
+    "51.22.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Tarentine statue decked with Egyptian spoils, booty"
+    },
+    "51.22.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian spoils and Cleopatra's adornments dedicated in temples"
+    },
+    "51.22.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Contests and games, not economic"
+    },
+    "51.22.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Dacian envoys and alliance with Antony, not economic"
+    },
+    "51.22.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Spectacle and banquets, not economic"
+    },
+    "51.23.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Statilius Taurus building; no link to Actium or its economy"
+    },
+    "51.23.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Crassus's Thracian war against Dacians; separate war, not Final War"
+    },
+    "51.23.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Crassus's Dentheleti campaign; no tie to Actium"
+    },
+    "51.24.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Bastarnae flight and envoys; unrelated to Actium"
+    },
+    "51.24.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Crassus plying envoys with wine; no economic tie to Actium"
+    },
+    "51.24.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Forest ambush of Bastarnae; military only"
+    },
+    "51.24.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Battle casualties and spolia; no link to Actium"
+    },
+    "51.24.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Siege of Bastarnae survivors; military, unrelated"
+    },
+    "51.24.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Captives distributed as booty, but unrelated to Actium"
+    },
+    "51.25.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Subjugation of Moesians; no Actium connection"
+    },
+    "51.25.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Winter retreat and triumph honours; not tied to Actium"
+    },
+    "51.25.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Renewed Bastarnae conflict; unrelated to Actium"
+    },
+    "51.26.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Getae dynastic conflict; no Actium tie"
+    },
+    "51.26.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Capture of Dapyx; unrelated to Actium"
+    },
+    "51.26.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cave of Ciris, herds seized; separate campaign"
+    },
+    "51.26.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Famine siege of Getae; no Actium link"
+    },
+    "51.26.5": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Genucla assault, recovered standards; not tied to Actium"
+    }
+  }
+}

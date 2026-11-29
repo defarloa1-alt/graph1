@@ -2,10 +2,26 @@
   "_about": "Model budgets (the curator's). A model call needs CHRYSTALLUM_BUDGET set to one of these names; the spend meter (spend_meter.py) refuses any call whose worst-case cost would pass capUSD. Spend is in runs/spend-ledger.jsonl.",
   "budgets": {
     "actium": {
-      "capUSD": "50",
+      "capUSD": "300",
       "opened": "2026-11-13",
       "openedBy": "curator",
-      "note": "Phase 1 of 41-ENDGAME-PLAN: Actium to done. The curator set $50-100; the cap starts at $50, to be raised to $100 by the curator after reviewing what the first $50 bought."
+      "note": "Phase 1 of 41-ENDGAME-PLAN: Actium to done. The curator set $50-100; the cap starts at $50, to be raised to $100 by the curator after reviewing what the first $50 bought.",
+      "raised": [
+        {
+          "from": "50",
+          "to": "150",
+          "at": "2026-11-25",
+          "by": "curator",
+          "why": "D-182: every active lens over every source, and readers for the missing sources"
+        },
+        {
+          "from": "150",
+          "to": "300",
+          "at": "2026-11-25",
+          "by": "curator",
+          "why": "D-182: more sources than first counted (about 17), every active lens over each"
+        }
+      ]
     }
   }
 }

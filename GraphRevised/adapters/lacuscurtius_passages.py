@@ -31,7 +31,7 @@ from .wikidata_statements import REPOSITORY_ROOT
 PATH_LANGUAGES = {"E": "en", "L": "la", "G": "grc"}
 
 REPRODUCES = re.compile(
-    r"This webpage reproduces (?:(?:a|an|the) (?:Book|Part|Chapter)?\s*(?:of )?|one of )(?P<title>.+?) by (?P<author>.+?) "
+    r"This webpage reproduces (?:(?:a|an|the) (?:Book|Part|Chapter)?\s*(?:of )?|one of |part of )(?P<title>.+?) by (?P<author>.+?) "
     r"published in (?P<publication>.+?\d{4})"
 )
 # Some works name no author in the statement ("a section of The Res Gestae ... as published in ...");
@@ -107,10 +107,10 @@ def preserve_page(url: str, directory: Path) -> Path:
 
 
 def load_edition(paths: list[Path], *, translator: str | None = None, language: str | None = None,
-                 author: str | None = None) -> Edition:
+                 author: str | None = None, numbering: str | None = None) -> Edition:
     """Load preserved pages. The language comes from `language` or the page's /Thayer/<letter>/ path;
     the author from the page's statement of what it reproduces, else from `author`."""
-    pages = [_load_page(path) for path in paths]
+    pages = [_load_page(path, numbering) for path in paths]
     if not pages:
         raise ValueError("no pages")
     if language is None:
@@ -175,12 +175,12 @@ def passage_observation(edition: Edition, ref: str) -> dict[str, Any]:
     }
 
 
-def _load_page(path: Path) -> Page:
+def _load_page(path: Path, numbering: str | None = None) -> Page:
     payload = path.read_bytes()
     metadata = json.loads(path.with_suffix(".metadata.json").read_text(encoding="utf-8"))
     if hashlib.sha256(payload).hexdigest() != metadata["contentHash"]:
         raise ValueError(f"{path.name} does not match its recorded hash")
-    parser = _BookParser()
+    parser = _BookParser(headings=numbering == "headings")
     parser.feed(payload.decode("utf-8", "replace"))
     parser.close()
     sections = {ref: _normalize("".join(parts)) for ref, parts in parser.sections.items()}
@@ -196,10 +196,18 @@ def _load_page(path: Path) -> Page:
 
 
 class _BookParser(HTMLParser):
-    """Collect section text, note markers per section, and the endnotes' text."""
+    """Collect section text, note markers per section, and the endnotes' text.
 
-    def __init__(self) -> None:
+    With `headings` (a source config's "numbering": "headings"), chapters are numbered by the page's
+    chapter headings (<a id="XXI">), as the Loeb cites them, and an anchor gives only the section:
+    Thayer's Florus anchors carry the four-book numbering, which restarts within the Loeb's books."""
+
+    HEADING_ID = re.compile(r"^[IVXLC]+$")
+
+    def __init__(self, headings: bool = False) -> None:
         super().__init__(convert_charrefs=True)
+        self.headings = headings
+        self.heading: int | None = None
         self.sections: dict[str, list[str]] = {}
         self.note_refs: dict[str, list[str]] = {}
         self.note_texts: dict[str, str] = {}
@@ -224,11 +232,16 @@ class _BookParser(HTMLParser):
             elif tag == "p" and css == "ivy":
                 self._close_note()
             return
-        if tag == "a" and css == "chapter":
-            self.current = f"{attributes.get('name')}.1"
+        if self.headings and tag == "a" and self.HEADING_ID.match(attributes.get("id", "")):
+            self.heading, self.current = _roman(attributes["id"]), None
+        elif tag == "a" and css == "chapter":
+            self.current = f"{self.heading}.1" if self.headings else f"{attributes.get('name')}.1"
+            if self.headings and self.heading is None:
+                self.current = None
             self._skip(tag)
         elif tag == "a" and css == "sec":
-            self.current = attributes.get("name")
+            name = attributes.get("name") or ""
+            self.current = (f"{self.heading}.{name.rsplit('.', 1)[-1]}" if self.heading is not None else None)                 if self.headings else name
             self._skip(tag)
         elif tag == "span" and css == "pagenum":
             self._skip(tag)
@@ -267,6 +280,15 @@ class _BookParser(HTMLParser):
         if self.note_id:
             self.note_texts[self.note_id] = _normalize("".join(self.note_parts))
         self.note_id, self.note_parts = None, []
+
+
+def _roman(numeral: str) -> int:
+    values = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+    total = 0
+    for i, c in enumerate(numeral):
+        v = values[c]
+        total += -v if i + 1 < len(numeral) and values[numeral[i + 1]] > v else v
+    return total
 
 
 def _plain(html: str) -> str:

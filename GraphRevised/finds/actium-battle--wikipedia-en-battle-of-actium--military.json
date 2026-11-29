@@ -1,0 +1,212 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:wikipedia-en-battle-of-actium",
+  "createdAt": "2026-11-25T19:56:50.081074+00:00",
+  "lens": "military",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 8656,
+    "outputTokens": 2533,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "0.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.11",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 10
+    }
+  ],
+  "passages": 31,
+  "nameCandidates": 30,
+  "selected": [
+    "0.1",
+    "0.2",
+    "0.3",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "2.11",
+    "2.12",
+    "2.13",
+    "2.14",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6"
+  ],
+  "verdicts": {
+    "0.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "names fleet commanders and battle at Actium"
+    },
+    "0.2": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "fleet sizes, Agrippa's naval ferrying, cutting supply routes"
+    },
+    "0.3": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "naval routing, Cleopatra's fleet rescue, pursuit to Alexandria"
+    },
+    "0.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "political honorifics and constitutional change, not forces"
+    },
+    "1.1": {
+      "byName": "names 20 in-scope actors",
+      "relevant": false,
+      "why": "triumvirate politics, no military substance"
+    },
+    "1.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "legions' loyalty, Antony's command, veterans' support"
+    },
+    "1.3": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Antony's command of eastern legions amid political rivalry"
+    },
+    "1.4": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "disputes over enlisting soldiers and sharing troops"
+    },
+    "1.5": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "consuls and senators join Antony; fleet gathered; land forces embarked"
+    },
+    "1.6": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's operations and removal of Antony's legal authority"
+    },
+    "2.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "fleet and army positioning before the battle"
+    },
+    "2.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "troop movements, skirmishes, garrisons, fleet withdrawal plan"
+    },
+    "2.3": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "decision to give battle, fleet maneuvers"
+    },
+    "2.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "fleet dispositions and commanders at the battle"
+    },
+    "2.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "commanders of wings and centre assessed"
+    },
+    "2.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "fleet strength, desertion, disease, ship types"
+    },
+    "2.7": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "warship design, marines, boarding and ramming tactics"
+    },
+    "2.8": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Liburnian ships, crew training, ballista tactics"
+    },
+    "2.9": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "defection bringing battle plans to enemy"
+    },
+    "2.10": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "battle tactics, line extension, engagement sequence"
+    },
+    "2.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's fleet withdrawing from the battle; naval operations and command"
+    },
+    "2.12": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Naval tactics, ship losses, burning ships, oarsmen shortage, escape"
+    },
+    "2.13": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Tactical formation and maneuver of fleets during the battle"
+    },
+    "2.14": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Land army losses, surrender, occupation of camp ending the war"
+    },
+    "3.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Legions and cavalry desert; army strength and pursuit by fleet"
+    },
+    "3.2": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Army under Pinarius, Gallus campaign, Pelusium landing operations"
+    },
+    "3.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Desertions, final battle at Alexandria, failed escape by ship"
+    },
+    "3.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Military funeral with legions marching; fate of Antony's soldiers and triumph"
+    },
+    "3.5": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Naval control of the Mediterranean as consequence of victory; unsure, leaning in"
+    },
+    "3.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Captured warship rams and tropaion commemorating military victory; unsure, leaning in"
+    }
+  }
+}

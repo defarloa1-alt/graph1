@@ -1,0 +1,2136 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-velleius-paterculus-historiae-romanae",
+  "createdAt": "2026-11-25T20:22:41.127405+00:00",
+  "lens": "political",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 67431,
+    "outputTokens": 39811,
+    "calls": 18
+  },
+  "batches": [
+    {
+      "first": "1.7.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.2.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.11.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.20.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.30.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.37.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.43.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.48.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.54.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.61.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.66.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.72.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.79.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.85.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.91.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.101.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.111.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.120.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    }
+  ],
+  "passages": 635,
+  "nameCandidates": 360,
+  "selected": [
+    "2.29.1",
+    "2.29.4",
+    "2.30.1",
+    "2.30.2",
+    "2.30.3",
+    "2.30.4",
+    "2.30.6",
+    "2.31.1",
+    "2.31.2",
+    "2.31.3",
+    "2.31.4",
+    "2.32.1",
+    "2.32.3",
+    "2.33.1",
+    "2.33.2",
+    "2.33.3",
+    "2.34.2",
+    "2.34.3",
+    "2.35.1",
+    "2.36.1",
+    "2.38.3",
+    "2.39.2",
+    "2.41.1",
+    "2.41.2",
+    "2.43.3",
+    "2.43.4",
+    "2.44.1",
+    "2.44.2",
+    "2.44.3",
+    "2.44.4",
+    "2.45.1",
+    "2.45.2",
+    "2.45.3",
+    "2.45.4",
+    "2.46.1",
+    "2.46.2",
+    "2.46.3",
+    "2.46.4",
+    "2.47.2",
+    "2.47.3",
+    "2.47.4",
+    "2.48.1",
+    "2.48.2",
+    "2.48.3",
+    "2.48.4",
+    "2.48.5",
+    "2.49.1",
+    "2.49.2",
+    "2.49.3",
+    "2.49.4",
+    "2.50.1",
+    "2.50.4",
+    "2.51.1",
+    "2.51.3",
+    "2.52.1",
+    "2.52.3",
+    "2.52.4",
+    "2.53.1",
+    "2.53.2",
+    "2.54.1",
+    "2.54.2",
+    "2.54.3",
+    "2.55.1",
+    "2.55.2",
+    "2.55.3",
+    "2.55.4",
+    "2.56.1",
+    "2.56.3",
+    "2.56.4",
+    "2.57.1",
+    "2.58.1",
+    "2.58.2",
+    "2.58.3",
+    "2.59.1",
+    "2.59.3",
+    "2.59.5",
+    "2.60.1",
+    "2.60.2",
+    "2.60.3",
+    "2.60.4",
+    "2.60.5",
+    "2.61.1",
+    "2.61.2",
+    "2.61.3",
+    "2.61.4",
+    "2.62.1",
+    "2.62.2",
+    "2.62.3",
+    "2.62.5",
+    "2.62.6",
+    "2.63.1",
+    "2.63.2",
+    "2.63.3",
+    "2.64.1",
+    "2.64.2",
+    "2.64.3",
+    "2.64.4",
+    "2.65.1",
+    "2.65.2",
+    "2.66.1",
+    "2.66.2",
+    "2.66.3",
+    "2.66.4",
+    "2.67.3",
+    "2.67.4",
+    "2.68.2",
+    "2.68.4",
+    "2.69.1",
+    "2.69.2",
+    "2.69.3",
+    "2.69.5",
+    "2.69.6",
+    "2.70.1",
+    "2.71.1",
+    "2.72.1",
+    "2.72.2",
+    "2.72.3",
+    "2.72.4",
+    "2.73.1",
+    "2.73.2",
+    "2.74.1",
+    "2.74.2",
+    "2.74.3",
+    "2.74.4",
+    "2.75.1",
+    "2.75.3",
+    "2.76.1",
+    "2.76.2",
+    "2.76.3",
+    "2.76.4",
+    "2.77.1",
+    "2.77.2",
+    "2.78.1",
+    "2.78.2",
+    "2.79.1",
+    "2.79.2",
+    "2.79.4",
+    "2.79.5",
+    "2.79.6",
+    "2.80.1",
+    "2.80.2",
+    "2.80.3",
+    "2.80.4",
+    "2.81.3",
+    "2.82.1",
+    "2.82.3",
+    "2.82.4",
+    "2.83.1",
+    "2.83.2",
+    "2.83.3",
+    "2.84.1",
+    "2.84.2",
+    "2.85.1",
+    "2.85.2",
+    "2.85.3",
+    "2.85.4",
+    "2.85.5",
+    "2.85.6",
+    "2.86.2",
+    "2.86.3",
+    "2.87.1",
+    "2.87.2",
+    "2.87.3",
+    "2.88.1",
+    "2.88.2",
+    "2.88.3",
+    "2.89.1",
+    "2.89.2",
+    "2.89.4",
+    "2.90.1",
+    "2.91.1",
+    "2.91.2",
+    "2.91.3",
+    "2.92.1",
+    "2.92.2",
+    "2.93.1",
+    "2.93.2",
+    "2.94.1",
+    "2.94.4",
+    "2.95.1",
+    "2.95.3",
+    "2.96.1",
+    "2.96.2",
+    "2.97.1",
+    "2.98.1",
+    "2.98.2",
+    "2.99.1",
+    "2.99.2",
+    "2.100.4",
+    "2.103.1",
+    "2.103.3",
+    "2.104.1",
+    "2.123.1",
+    "2.123.2",
+    "2.124.2",
+    "2.124.3",
+    "2.124.4",
+    "2.125.5",
+    "2.126.1",
+    "2.126.3",
+    "2.127.1",
+    "2.127.3",
+    "2.128.2",
+    "2.128.3",
+    "2.128.4",
+    "2.129.3"
+  ],
+  "verdicts": {
+    "1.7.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Founding of Capua and Nola; no link to Actium"
+    },
+    "1.8.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Olympic games origin; unrelated to Actium"
+    },
+    "1.9.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Consulship of Aemilius Paulus, 168 BCE; too remote from Actium"
+    },
+    "1.9.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Triumphs over Perseus and Gentius; Macedonian war, not Actium"
+    },
+    "1.10.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Popilius Laenas embassy to Antiochus IV; unrelated"
+    },
+    "1.10.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Family adoptions of Paulus's sons; no tie to Actium"
+    },
+    "1.10.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Censorship of Fulvius Flaccus and Postumius; too early"
+    },
+    "1.11.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Metellus Macedonicus victories; Macedonian war, not Actium"
+    },
+    "1.11.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Metellus building and statues; no political tie to Actium"
+    },
+    "1.12.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Scipio Aemilianus consulship; Third Punic War era, not Actium"
+    },
+    "1.12.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Destruction of Carthage; unrelated to Actium"
+    },
+    "1.12.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Carthaginian wars history; unrelated to Actium"
+    },
+    "1.13.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Cato's death and Corinth's destruction; unrelated"
+    },
+    "1.14.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Colonies and citizenship grants in early Republic; too remote"
+    },
+    "1.15.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Colonies and Cassius's theatre; pre-imperial, not Actium"
+    },
+    "1.15.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Colony foundations in Republic; unrelated to Actium"
+    },
+    "1.17.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Literary survey of oratory; not political to Actium"
+    },
+    "2.1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Building of porticoes; no political tie to Actium"
+    },
+    "2.1.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Numantine wars and treaties; unrelated to Actium"
+    },
+    "2.1.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mancinus surrender at Numantia; unrelated to Actium"
+    },
+    "2.2.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Tiberius Gracchus era; no tie to Actium or Final War"
+    },
+    "2.2.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gracchan agrarian laws and tribunician power, 130s BCE; unrelated to Actium"
+    },
+    "2.3.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Nasica's 133 BCE stand; distant precedent, not tied to Actium"
+    },
+    "2.4.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Attalus's bequest of Asia and Aristonicus revolt; no direct tie to Actium"
+    },
+    "2.4.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Scipio at Numantia; military, unrelated to Actium"
+    },
+    "2.4.5": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Scipio's death, 129 BCE; unrelated matter"
+    },
+    "2.5.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Spanish campaign discipline; military, unrelated to Actium"
+    },
+    "2.6.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gaius Gracchus's ambitions; distant precedent, no tie to Actium"
+    },
+    "2.6.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gaius Gracchus's citizenship and kingship aims; no tie to Actium"
+    },
+    "2.6.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Opimius's killing of Gracchus and Flaccus; 121 BCE, no tie to Actium"
+    },
+    "2.6.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Deaths of the Gracchan faction; no tie to Actium"
+    },
+    "2.7.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Moral reflection on Gracchi deaths; no tie to Actium"
+    },
+    "2.7.5": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Opimian wine anecdote; no political tie to Actium"
+    },
+    "2.8.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Extortion trial in Macedonia; judicial, unrelated to Actium"
+    },
+    "2.8.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Metelli triumphs and consulship coincidences; unrelated"
+    },
+    "2.9.1": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "List of orators; no tie to Actium"
+    },
+    "2.9.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "List of orators and jurists; no tie to Actium"
+    },
+    "2.9.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lucilius and Jugurtha/Marius training; no tie to Actium"
+    },
+    "2.10.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Censorial severity over a house rent; unrelated"
+    },
+    "2.10.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gallic victories and Domitii family; unrelated to Actium"
+    },
+    "2.11.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Jugurthine War, unrelated to Actium or its era"
+    },
+    "2.12.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Marius's Jugurtha triumph, earlier unrelated war"
+    },
+    "2.12.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Domitius priestly election law, unrelated to Actium"
+    },
+    "2.12.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Raudian Plain battle against Cimbri, unrelated"
+    },
+    "2.13.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Drusus's tribunate, pre-Social War, not tied to Actium"
+    },
+    "2.13.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Senate-knight court dispute, unrelated to Actium"
+    },
+    "2.14.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Anecdote about Drusus's house, no political tie to Actium"
+    },
+    "2.15.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Social War outbreak, a different war from Actium"
+    },
+    "2.15.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Social War commanders and casualties, different war"
+    },
+    "2.15.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Metellus Pius's restoration, unrelated to Actium"
+    },
+    "2.16.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Italian rebel commanders in Social War, unrelated"
+    },
+    "2.16.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Minatius Magius's Social War services, unrelated"
+    },
+    "2.16.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Citizenship grant for Social War service, unrelated"
+    },
+    "2.17.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "End of Social War citizenship settlement, different war"
+    },
+    "2.17.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sulla's ancestry and early career, no Actium tie"
+    },
+    "2.18.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mithridatic War loyalties of Rhodians and Mytilene, unrelated"
+    },
+    "2.18.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sulpicius tribunate and Sulla's Mithridatic command, earlier civil conflict"
+    },
+    "2.18.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Sulpicius bill transferring command to Marius, precedent only, not tied to Actium"
+    },
+    "2.19.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sulla's march on Rome and proscription, earlier war, precedent only"
+    },
+    "2.20.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Mutiny killing Quintus Pompeius, Sulla-era, unrelated to Actium"
+    },
+    "2.20.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Cinna's consulship abrogation concerns 87 BCE, unrelated to Actium"
+    },
+    "2.20.5": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Marius's recall from exile, Marian-Cinnan era, too early"
+    },
+    "2.21.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompeius Strabo in the Marsian war, decades before Actium"
+    },
+    "2.21.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Strabo's death during the Social War, unrelated"
+    },
+    "2.21.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Genealogy of the Pompeii, no bearing on the event"
+    },
+    "2.22.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Marius's return and massacres, Sullan-era civil war"
+    },
+    "2.22.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Killing of the orator Marcus Antonius, unrelated to Actium"
+    },
+    "2.24.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Fimbria's usurpation against Mithridates, Sullan-era"
+    },
+    "2.24.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Tribunician prosecutions under Sulla, earlier war"
+    },
+    "2.25.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Sulla's conduct after victory, earlier civil war"
+    },
+    "2.26.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Carbo and Marius the younger at Praeneste, Sullan war"
+    },
+    "2.26.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Damasippus's murders in Rome, Sullan-era violence"
+    },
+    "2.28.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Sullan party victories in Italy, earlier war"
+    },
+    "2.29.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Pompey raising a private army without state authority; lead-up pattern of Pompeian power"
+    },
+    "2.29.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pompey's rivalry with equals in a free state; faction tension leading toward later civil wars"
+    },
+    "2.29.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's military training under his father, no political decision"
+    },
+    "2.30.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Triumphs and extraordinary commands in Spain; Pompey's power and its basis"
+    },
+    "2.30.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pompey's triumph before consulship; power held by irregular right"
+    },
+    "2.30.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Senate's consideration of Caesar's absent candidacy; Caesar-Pompey rivalry leading to the civil wars"
+    },
+    "2.30.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pompey restoring tribunician power; constitutional change feeding later conflict"
+    },
+    "2.30.6": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Crassus named first citizen by consent; political standing, though not tied to Actium"
+    },
+    "2.31.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pompey's standing beyond a citizen; precedent for concentrated power"
+    },
+    "2.31.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Gabinius law grants one man near-total command; extraordinary-power precedent"
+    },
+    "2.31.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Extraordinary power to a praetor; precedent, though a different Antonius"
+    },
+    "2.31.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Reflects on legitimacy of extraordinary powers and senatorial opposition"
+    },
+    "2.32.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Catulus opposes one-man power in an assembly vote; constitutional legitimacy"
+    },
+    "2.32.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Constitutional change in jury allocation between senate and equites"
+    },
+    "2.32.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Naval and military campaign against pirates; no office or constitutional question"
+    },
+    "2.33.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Popular law assigns Pompey the Mithridatic command over Lucullus"
+    },
+    "2.33.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Rivalry and mutual charges between commanders over power and command"
+    },
+    "2.33.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pompey's pursuit and resignation of offices and powers"
+    },
+    "2.33.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lucullus's building and extravagance; no power or decision"
+    },
+    "2.34.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Military conquest of Crete; no political power question"
+    },
+    "2.34.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Triumphs and popular standing of generals against Pompey's unpopularity"
+    },
+    "2.34.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Consul Cicero detects conspiracy; exercise of office against opposition"
+    },
+    "2.35.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Senate meeting where official action was taken against conspirators"
+    },
+    "2.35.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Character portrait of Cato; no office or decision"
+    },
+    "2.36.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cicero's consulship linked to birth of Augustus; aftermath legitimacy"
+    },
+    "2.36.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Literary and oratorical talent; no political matter"
+    },
+    "2.37.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Military campaign against Mithridates; no power or constitutional question"
+    },
+    "2.37.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's Armenian campaign, Mithridatic war, unrelated to Actium"
+    },
+    "2.37.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Armenian king's submission to Pompey, decades before Actium"
+    },
+    "2.37.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's eastern settlement and provincial organisation, unrelated to Actium"
+    },
+    "2.38.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Sicily and Africa provincial conquest history, no tie to Actium"
+    },
+    "2.38.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Janus closure as Augustan peace propaganda, aftermath declaration"
+    },
+    "2.38.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Spanish conquest history, no tie to Actium"
+    },
+    "2.38.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Provincial conquest history, no tie to Actium"
+    },
+    "2.38.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cyprus and Crete provincial history, no tie to Actium"
+    },
+    "2.39.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Gallic conquest history, no tie to Actium"
+    },
+    "2.39.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Augustus annexing Egypt, direct aftermath of Actium"
+    },
+    "2.39.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Tiberian conquests, not tied to Actium"
+    },
+    "2.40.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pompey's eastern campaigns, unrelated to Actium"
+    },
+    "2.40.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's return from the east, a different crisis"
+    },
+    "2.40.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Honours for Pompey by tribunes, unrelated to Actium"
+    },
+    "2.40.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Optimate opposition to Pompey, unrelated to Actium"
+    },
+    "2.41.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Julian lineage underpinning Octavian's claim, lead-up legitimacy"
+    },
+    "2.41.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Marian and Cinnan factional ties, lead-up to Caesarian faction"
+    },
+    "2.42.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's early Bithynian episode, unrelated to Actium"
+    },
+    "2.43.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Early priesthood contest and annulled acts, unrelated to Actium"
+    },
+    "2.43.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Factional contests and pontifex maximus election, lead-up to Caesar's rise"
+    },
+    "2.43.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's aedileship and praetorship: political rise, restoring Marius monuments and proscribed children's rights against nobles"
+    },
+    "2.44.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Formation of the First Triumvirate, a political partnership that shaped the later civil wars"
+    },
+    "2.44.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Motives behind the triumviral alliance and ratification of Pompey's eastern acts"
+    },
+    "2.44.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Pompey's marriage to Julia cementing the alliance between Caesar and Pompey"
+    },
+    "2.44.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's consular law on Campania land, Bibulus's obstruction, and Gallic command assignment"
+    },
+    "2.45.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Clodius's tribunician law exiling Cicero, a decision by a magistrate against a political rival"
+    },
+    "2.45.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Exile of Cicero and suspicion that Caesar and Pompey were involved"
+    },
+    "2.45.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cicero's restoration by senate decree and tribune Milo's action, a political decision"
+    },
+    "2.45.4": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Clodius's law sending Cato to Cyprus with praetorian authority, a political removal by law"
+    },
+    "2.46.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Second consulship of Pompey and Crassus, won by unfair means and assigned provinces"
+    },
+    "2.46.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Pompey's law extending Caesar's provincial command and assigning Syria to Crassus"
+    },
+    "2.46.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Tribunes' ineffectual attempt to detain Crassus, a constitutional check on a magistrate"
+    },
+    "2.46.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Cassius as quaestor holding Syria for Rome after Crassus's death, a command and allegiance matter tied to later Republican politics"
+    },
+    "2.47.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Mainly military tallies and feats in Gaul, with no office, alliance, or decision"
+    },
+    "2.47.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Death of Julia ends the Caesar-Pompey coalition, a shift in alliances"
+    },
+    "2.47.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Pompey's sole consulship with senatorial assent and electoral reform, reconciling with optimates"
+    },
+    "2.47.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Clodius's killing by Milo and the political trial influenced by Pompey"
+    },
+    "2.48.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Pompey's Spanish provinces and the disbanding-armies dispute that sparked civil war"
+    },
+    "2.48.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Reflection on Pompey's standing as foremost citizen before the outbreak of war"
+    },
+    "2.48.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Curio's tribunician actions that kindled the civil war"
+    },
+    "2.48.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Shifting factional allegiance between Pompey and Caesar before the war"
+    },
+    "2.48.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Truce broken by Curio; diplomacy before the civil war"
+    },
+    "2.48.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Praise of statesmen who died before the wars; no decision or power tied to the event"
+    },
+    "2.49.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Consuls and outbreak of civil war"
+    },
+    "2.49.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Senatorial authority versus soldiers' loyalty; source of legitimacy"
+    },
+    "2.49.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Peace offers, consuls and Cato's stance on the republic's terms"
+    },
+    "2.49.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Senate decree on Caesar's status and candidacy; Rubicon decision"
+    },
+    "2.50.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Release of Domitius and terms with defeated commanders; negotiation"
+    },
+    "2.50.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Surrender of Pompeian commanders and their return to Pompey"
+    },
+    "2.51.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Pompey gathers provincial legions and client kings' forces"
+    },
+    "2.51.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Purely military siege operations without political content"
+    },
+    "2.51.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Balbus's conferences with consul and his rise to offices by right"
+    },
+    "2.52.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Pompey's decision to pursue against others' counsel"
+    },
+    "2.52.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pharsalus framed as clash of heads of state"
+    },
+    "2.52.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's policy of quarter to defeated Pompeians"
+    },
+    "2.53.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pompey's flight with ex-consuls; choice of client-king alliances"
+    },
+    "2.53.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian court envoys and diplomatic handling of Pompey"
+    },
+    "2.53.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Chronological dating dispute about Pompey's age"
+    },
+    "2.54.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian king's loyalty and plots against Caesar"
+    },
+    "2.54.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "African alliance of Juba and Scipio against Caesar"
+    },
+    "2.54.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Cato yields command to Scipio by rank; Pompeian faction alignment"
+    },
+    "2.55.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Pompeian armies hold Africa; Caesarian-Pompeian opposition"
+    },
+    "2.55.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Spanish war against Pompey's son; Pompeian faction reinforcements"
+    },
+    "2.55.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's personal command and authority over wavering troops"
+    },
+    "2.55.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Death of Pompeian leaders ends opposition faction"
+    },
+    "2.56.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's return and pardons consolidate power after victory"
+    },
+    "2.56.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's supreme power, assassination, conspirators' offices and grievances"
+    },
+    "2.56.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's royal crown offer; propaganda over kingship"
+    },
+    "2.57.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Advisers urge holding power by arms; legitimacy of rule"
+    },
+    "2.58.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Praetorship and consul-designate offices held by conspirators"
+    },
+    "2.58.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Conspirators seize Capitol; consul summons senate; tyrant rhetoric"
+    },
+    "2.58.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Dolabella seizes fasces; consul acts as guarantor of peace"
+    },
+    "2.59.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's will adopts Octavius; succession and legitimacy"
+    },
+    "2.59.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Octavius honoured with pontificate; Caesar's favour and standing"
+    },
+    "2.59.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Centurions and generals offer military support to Octavius"
+    },
+    "2.60.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Octavius assuming Caesar's name; claim to inheritance of power"
+    },
+    "2.60.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Octavius's resolve to pursue highest political goal"
+    },
+    "2.60.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Consul Antony's hostile dealings with Octavius; plot accusations"
+    },
+    "2.60.4": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Dolabella seize public funds, forge grants; despotism"
+    },
+    "2.60.5": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Provincial assignments in Gaul and Syria-area; Antony-Dolabella rivalry"
+    },
+    "2.61.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony's tyranny and Octavian's rise against senate authority"
+    },
+    "2.61.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Veterans and legions defect to Caesar amid senate feeling"
+    },
+    "2.61.3": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Senate grants Octavian propraetorian command against Antony"
+    },
+    "2.61.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Mutina campaign, Antony's flight, consuls' deaths in the war"
+    },
+    "2.62.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Senate resolutions honouring Caesar; shifting Pompeian politics"
+    },
+    "2.62.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senate confirms Brutus and Cassius in unauthorised provinces"
+    },
+    "2.62.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Brutus and Cassius manifestos, provinces, and assumed authority"
+    },
+    "2.62.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senate snubs Caesar in dealings with his army"
+    },
+    "2.62.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cicero's political opinion on how to treat Caesar"
+    },
+    "2.63.1": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus's office and Antony's seizure of his army"
+    },
+    "2.63.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus and Antony's alliance; Plancus and Pollio hand over armies"
+    },
+    "2.63.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Plancus's shifting allegiance; Pollio's loyalty to Julian party"
+    },
+    "2.64.1": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Decimus Brutus's defection and death at Antony's hands"
+    },
+    "2.64.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Decimus Brutus's treason against Caesar and its political meaning"
+    },
+    "2.64.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's and Cannutius's speeches against Antony as propaganda"
+    },
+    "2.64.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Proscription and senate declaring Lepidus a public enemy"
+    },
+    "2.65.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Letters and terms of agreement among Lepidus, Caesar, Antony"
+    },
+    "2.65.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Triumvirate partnership in power and Caesar's consulship"
+    },
+    "2.66.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Triumviral proscription declarations as political decisions"
+    },
+    "2.66.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's protest against proscription; Cicero's killing"
+    },
+    "2.66.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's proscription and murder of consul Cicero within the triumvirate; power and office"
+    },
+    "2.66.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's death under Antony's triumviral domination; legitimacy of power"
+    },
+    "2.67.3": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Proscription lists of Antony's kin and Lepidus; triumviral power"
+    },
+    "2.67.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Consuls Lepidus and Plancus triumph; office and propaganda in triumviral era"
+    },
+    "2.68.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Introduces Caelius's personal debts and character; no office or decision"
+    },
+    "2.68.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Praetor's debt law defied senate and consul; senatorial authority and sedition"
+    },
+    "2.68.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Milo's death at Compsa; personal fate, not political decision"
+    },
+    "2.68.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Tribunes charge Caesar with seeking kingship; constitutional legitimacy of power"
+    },
+    "2.69.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Governor Dolabella and Trebonius in Asia; provincial command and succession"
+    },
+    "2.69.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cassius seizes legions and provinces; imperator acclamation and command"
+    },
+    "2.69.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Brutus gains legions by transfer of allegiance; faction and command power"
+    },
+    "2.69.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Pedian law banishing Caesar's assassins; senate and magistrate decree"
+    },
+    "2.69.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Assassins' commands and campaigns before Philippi; faction lead-up"
+    },
+    "2.70.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Battle of Philippi between Caesarian and Republican factions in the civil wars"
+    },
+    "2.70.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cassius's death anecdote; personal, not political decision"
+    },
+    "2.70.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cassius's suicide reaction; personal, no political content"
+    },
+    "2.71.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Messalla chooses Caesar's clemency over command; loyalty and allegiance"
+    },
+    "2.71.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Roll of noble deaths in battle; no political decision"
+    },
+    "2.72.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "End of Brutus's party; faction defeat and its political consequence"
+    },
+    "2.72.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Comparison of who should rule as emperor, Caesar versus Antony; legitimacy of rule"
+    },
+    "2.72.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Domitius leads a party and flees with ships after Philippi, a faction leader's fate"
+    },
+    "2.72.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Murcus joins Sextus Pompey; Pompey seizes Sicily, a rival power alignment"
+    },
+    "2.73.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Character portrait of rival leader Sextus Pompey, bearing on his power"
+    },
+    "2.73.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Senate recalls Sextus, restores property, entrusts coast; senatorial decision"
+    },
+    "2.74.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's postwar position and Caesar's return to a troubled Italy"
+    },
+    "2.74.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Consul Lucius Antonius raises army; land settlement grievances and faction"
+    },
+    "2.74.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Fulvia's armed faction and Perusine siege; Plancus's support for Antony"
+    },
+    "2.74.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Storming of Perusia and release of Antonius; Perusine war outcome"
+    },
+    "2.75.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Campanian revolt led by ex-praetor Nero as protector of dispossessed"
+    },
+    "2.75.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Livia's flight with Nero to Sicily during the war, linking to Sextus and Augustus"
+    },
+    "2.76.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Velleius's grandfather as judge and Pompeian/Republican partisan of Nero"
+    },
+    "2.76.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Fulvia's departure, Pollio winning Domitius to Antony; alliance shifts"
+    },
+    "2.76.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Pollio's service to Antony; Brundisium peace arrangement"
+    },
+    "2.76.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Salvidienus's ambition for power, consulship and designs against Caesar"
+    },
+    "2.77.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Peace at Misenum with Pompey, a diplomatic settlement among triumvirs"
+    },
+    "2.77.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Treaty terms over Sicily and Achaea; amnesty; Murcus executed"
+    },
+    "2.78.1": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's marriage to Octavia as alliance; Labienus and Parthian threat"
+    },
+    "2.78.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's Illyrian campaigns preparing army for the coming war; unsure"
+    },
+    "2.78.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Spanish governor's punishment of a centurion, unrelated to the war or power contest"
+    },
+    "2.79.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Caesar resolves on naval war; Agrippa appointed to build fleet"
+    },
+    "2.79.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Livia marriage alliance and Caesar's war on Pompey"
+    },
+    "2.79.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Sicilian naval war commands under Agrippa and Cornificius; borderline military"
+    },
+    "2.79.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Pompey seeks Antony's aid, then is killed on Antony's orders"
+    },
+    "2.79.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Public execration of Titius over Pompey's killing; political reaction"
+    },
+    "2.80.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus annexes Pompey's army; loyalty and power shifts"
+    },
+    "2.80.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Lepidus claims victory and delays, contesting Caesar's authority"
+    },
+    "2.80.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus orders Caesar out of Sicily; Caesar seizes legion eagle"
+    },
+    "2.80.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus stripped of position and submits to Caesar"
+    },
+    "2.81.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Naval crown, Caesar's public honours and Apollo temple after war"
+    },
+    "2.82.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony's independent eastern command and rivalry context"
+    },
+    "2.82.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Purely military Parthian losses and rescue"
+    },
+    "2.82.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Antony styles retreat a victory; seizes Armenian king by deceit"
+    },
+    "2.82.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Antony's resolve to make war on Rome; self-declared Liber propaganda"
+    },
+    "2.83.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Plancus defects from Antony to Caesar"
+    },
+    "2.83.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Plancus's desertion and Titius following his example"
+    },
+    "2.83.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Senate debate attacking Antony; political invective"
+    },
+    "2.84.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium set in consulship; party morale and defections"
+    },
+    "2.84.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Client kings and generals defect; Agrippa's campaigns against Antony's allies"
+    },
+    "2.85.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Decisive battle framed as for the world's safety"
+    },
+    "2.85.2": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Assignment of fleet and army commands on both sides"
+    },
+    "2.85.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony abandons his command to follow Cleopatra, a question of command legitimacy at Actium"
+    },
+    "2.85.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar addresses the enemy troops by words, a propaganda and persuasion move during the battle"
+    },
+    "2.85.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Surrender of forces on Caesar's promise of pardon, a decision with political terms"
+    },
+    "2.85.6": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Questions whose will Antony served, bearing on power and allegiance after Actium"
+    },
+    "2.86.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's clemency after victory, pledges of pardon and the triumvirate's conduct"
+    },
+    "2.86.3": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Pollio refuses Caesar's call to the war, an alliance and opposition matter"
+    },
+    "2.87.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's pursuit to Alexandria ends the civil wars; Antony's death in the aftermath"
+    },
+    "2.87.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Pardons and killings of former opponents, Antony's acts against Brutus and Sextus Pompey"
+    },
+    "2.87.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Deaths of Brutus, Cassius and assassins after the war, aftermath of the civil wars"
+    },
+    "2.88.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Lepidus plots Caesar's assassination on his return, a post-Actium factional threat"
+    },
+    "2.88.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Maecenas holds the city guard, an office with power in the aftermath"
+    },
+    "2.88.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Suppression of Lepidus's plot to avert renewed civil war"
+    },
+    "2.89.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's return to Rome, reception, triumphs and spectacles as displays of power"
+    },
+    "2.89.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Claims of benefactions to the republic and Roman people, a political declaration"
+    },
+    "2.89.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Senate revision, laws and the consulship, constitutional change after the war"
+    },
+    "2.90.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa raised to consulship and tribunician power, offices granted after the war"
+    },
+    "2.90.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Early Spanish campaigns of the Second Punic War, unrelated to Actium"
+    },
+    "2.90.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Historical Spanish wars under Viriathus, Numantia and Sertorius, unconnected to the event"
+    },
+    "2.90.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Provincial peace and routine governorships, not tied to Actium or its aftermath"
+    },
+    "2.91.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Parthian return of standards and conferral of the title Augustus by the senate"
+    },
+    "2.91.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Plot to assassinate Caesar; opposition to the ruler's power"
+    },
+    "2.91.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Egnatius's plot against Caesar and his aedileship, praetorship and consulship bid"
+    },
+    "2.92.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Consul acting alone while Caesar is absent; provincial regulation"
+    },
+    "2.92.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Sole consul's conduct of elections and tax-collection oversight"
+    },
+    "2.93.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Marcellus as likely successor in power; rivalry with Agrippa"
+    },
+    "2.93.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's return and marriage to Julia, succession politics"
+    },
+    "2.94.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Tiberius begins public office as quaestor; dynastic household ties"
+    },
+    "2.94.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Tiberius sent with army; Armenian kingship granted by Rome"
+    },
+    "2.95.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar assigns command of war to Nero and Drusus"
+    },
+    "2.95.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Censorship of Plancus and Paulus, an office exercised poorly"
+    },
+    "2.96.1": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's death; adoption of grandsons as succession heirs"
+    },
+    "2.96.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Pannonian war command given to Nero; threat to Italy"
+    },
+    "2.97.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Germanic disaster prompts Caesar's decision to leave city for Gaul"
+    },
+    "2.98.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Thracian rebellion put down by Caesar's lieutenant; provincial command"
+    },
+    "2.98.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Piso's lieutenancy and restoration of provincial order under Caesar"
+    },
+    "2.99.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Tiberius's consulships and sharing of tribunician power with Augustus"
+    },
+    "2.99.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Tiberius's withdrawal and its link to succession of Gaius and Lucius"
+    },
+    "2.100.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Gladiatorial show and household scandal; no power or office matter"
+    },
+    "2.100.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Son of defeated Antony pardoned and given offices; Actium aftermath"
+    },
+    "2.100.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Julia's adultery and banishment; moral scandal rather than power"
+    },
+    "2.101.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Gaius's eastern tour and Parthian meeting, unrelated to Actium"
+    },
+    "2.101.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Personal recollection of the Parthian meeting, no link to Actium"
+    },
+    "2.102.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Lollius plot against Gaius, a later court matter not tied to Actium"
+    },
+    "2.102.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gaius's Armenian campaign and wounding, unrelated to Actium"
+    },
+    "2.102.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Gaius's personal decline and death, no political link to Actium"
+    },
+    "2.103.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Tiberius's return and Augustan succession, constitutional aftermath of Actium"
+    },
+    "2.103.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Grant of tribunician power and adoption, constitutional change by right"
+    },
+    "2.104.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Adoption formula 'for reasons of state', declaration of political decision"
+    },
+    "2.104.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Germanic war under Vinicius, unrelated to Actium's war"
+    },
+    "2.104.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Military service in Germany, unrelated to Actium"
+    },
+    "2.105.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Germanic campaigns, unrelated to Actium"
+    },
+    "2.105.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Germanic campaign timing, unrelated to Actium"
+    },
+    "2.106.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Germanic military achievements, unrelated to Actium"
+    },
+    "2.106.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fleet and Elbe campaign, unrelated to Actium"
+    },
+    "2.107.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Germanic envoy meeting Caesar, no political bearing on Actium"
+    },
+    "2.107.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Return of legions from Germany, unrelated to Actium"
+    },
+    "2.109.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Planned Marcomannic campaign, unrelated to Actium"
+    },
+    "2.110.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Danubian campaign plans, unrelated to Actium"
+    },
+    "2.110.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pannonian revolt, a different war"
+    },
+    "2.110.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pannonian revolt devastation, military not political"
+    },
+    "2.111.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pannonian revolt levies, unrelated to Actium"
+    },
+    "2.111.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tiberius's command in Pannonian war, not Actium"
+    },
+    "2.111.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Velleius's cavalry service in Pannonia, unrelated matter"
+    },
+    "2.112.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pannonian campaign against barbarians, unrelated"
+    },
+    "2.112.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa Postumus's disgrace, not tied to Actium"
+    },
+    "2.113.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Pannonian army size; civil wars mentioned only in passing"
+    },
+    "2.114.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tiberius's care for soldiers in German-Pannonian war"
+    },
+    "2.114.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tiberius's command discipline in Pannonian campaign"
+    },
+    "2.114.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Lepidus given command in Pannonian winter quarters"
+    },
+    "2.115.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Dalmatian war assistance, unrelated to Actium"
+    },
+    "2.115.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Lepidus's Dalmatian-Pannonian march, unrelated"
+    },
+    "2.115.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Dalmatian tribes pacified, unrelated"
+    },
+    "2.116.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Military honours and triumphs under Tiberius, unrelated"
+    },
+    "2.116.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Personal death of Silianus, unrelated"
+    },
+    "2.117.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "News of Varus's defeat in Germany, unrelated"
+    },
+    "2.119.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Varus disaster in Germany, unrelated"
+    },
+    "2.119.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Conduct of officers at Teutoburg, unrelated"
+    },
+    "2.119.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Varus's body and burial, unrelated"
+    },
+    "2.120.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Augustus response to Germanic disaster, unrelated"
+    },
+    "2.120.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Asprenas and Varus's dead property, unrelated"
+    },
+    "2.120.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Military valour at Aliso in Germany, unrelated to Actium or its settlement"
+    },
+    "2.121.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Triumph over Pannonians and Dalmatians, a later unrelated war"
+    },
+    "2.122.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tiberius's triumphs over Armenia and Raeti, unrelated campaigns"
+    },
+    "2.123.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Augustus arranging succession via Tiberius and Germanicus; power transfer from the principate"
+    },
+    "2.123.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Augustus's death and handover of joint work; principate succession"
+    },
+    "2.124.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senate and people pressing Tiberius to accept the principate; constitutional legitimacy"
+    },
+    "2.124.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "First imperial act is regulating the comitia; constitutional change"
+    },
+    "2.124.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's candidates named for praetorship by Augustus and Tiberius; electoral power"
+    },
+    "2.125.5": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Provincial commands in Spain and Illyricum under imperial appointees; authority and command"
+    },
+    "2.126.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Deification of Julius Caesar as declared policy and legitimating propaganda"
+    },
+    "2.126.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Pax Augusta and order under the regime; propaganda of legitimacy"
+    },
+    "2.127.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Rulers' use of helpers such as Agrippa; Augustan associates and offices"
+    },
+    "2.127.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Sejanus as associate in the burdens of the principate; power-sharing"
+    },
+    "2.128.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Consulships and honours for new men, a lead-in to the Sejanus defence of merit"
+    },
+    "2.128.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Honours and offices granted to men of merit; power conferred by public favour"
+    },
+    "2.128.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senate and people summon Sejanus as instrument of imperial security; decisions of the body"
+    },
+    "2.129.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Rhascupolis affair with Thrace, unrelated foreign matter"
+    },
+    "2.129.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Senatorial rating and senate sanction; constitutional status, though much is unrelated"
+    },
+    "2.130.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Public buildings and restoration of monuments, not political power"
+    },
+    "2.130.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Family scandal involving Julia, personal and unrelated to Actium"
+    }
+  }
+}

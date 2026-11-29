@@ -1,7 +1,7 @@
 """The passage finder: which passages of a whole work the reader should read for an event inquiry.
 
     python -m GraphRevised.discovery.passage_finder GraphRevised/inquiries/actium-battle.json
-        [--source <workId>] [--model claude-haiku-5-5] [--batch 20]
+        [--source <workId>] [--lens economic] [--model claude-haiku-5-5] [--batch 20]
 
 Inquiries name whole works (18 §20) and the reader finds passages itself; for
 a long work most passages say nothing about the event. Two steps, both
@@ -16,6 +16,12 @@ recorded, before the reader runs with --found:
 
 A passage the model does not return is kept. The finds are workflow files in
 GraphRevised/finds/, one per inquiry source; the reader records which it used.
+
+With --lens (D-182), the finder looks for that lens's passages too: a passage that names one
+in-scope person or force is a candidate as well (the economic side of a war seldom names two), and
+the model judges whether it bears on the event through the lens, by the lens's own statement of
+relevance (curation/lenses.json). The lens's finds go to their own file; a lens reading reads the
+event's finds and its lens's together.
 """
 
 from __future__ import annotations
@@ -53,6 +59,16 @@ Return one verdict for every passage, with its ref exactly as given and a reason
 """
 
 
+LENS_PROMPT = """\
+You screen passages of a historical source for a reader agent that will draft claims about one \
+event through one lens. For each passage, say whether it bears on the event through this lens: \
+{relevance} The passage must tie the matter to the event, its lead-up, the war it belongs to, or its \
+aftermath; the same people in an unrelated matter do not count. When you are unsure, answer relevant: \
+the reader makes the final judgement, and a missed passage is lost. Return one verdict for every \
+passage, with its ref exactly as given and a reason of a few words.
+"""
+
+
 class Verdict(BaseModel):
     ref: str
     relevant: bool
@@ -83,17 +99,18 @@ def actor_terms(inquiry: Inquiry) -> dict[str, list[re.Pattern]]:
     return terms
 
 
-def name_candidates(texts: dict[str, str], event: list[re.Pattern], actors: dict[str, list[re.Pattern]]) -> dict[str, str]:
-    """Refs that name the event or two different in-scope actors, with why; and the passages on either
-    side of one that names the event, since a scene often names its event once (a poem's battle scene)."""
+def name_candidates(texts: dict[str, str], event: list[re.Pattern], actors: dict[str, list[re.Pattern]],
+                    min_actors: int = 2) -> dict[str, str]:
+    """Refs that name the event or two different in-scope actors (one, for a lens), with why; and the
+    passages on either side of one that names the event, since a scene often names its event once."""
     found = {}
     for ref, text in texts.items():
         if any(p.search(text) for p in event):
             found[ref] = "names the event"
             continue
         named = [entity for entity, patterns in actors.items() if any(p.search(text) for p in patterns)]
-        if len(named) >= 2:
-            found[ref] = f"names {len(named)} in-scope actors"
+        if len(named) >= min_actors:
+            found[ref] = f"names {len(named)} in-scope actor" + ("s" if len(named) > 1 else "")
     refs = list(texts)
     for index, ref in enumerate(refs):
         if found.get(ref) == "names the event":
@@ -102,10 +119,13 @@ def name_candidates(texts: dict[str, str], event: list[re.Pattern], actors: dict
     return found
 
 
-def screen(client, model: str, event: dict[str, Any], batch: list[tuple[str, str]]) -> tuple[FinderOutput | None, dict]:
-    user = (f"Event: {event['label']} ({event.get('description') or ''})\n\nPassages:\n"
+def screen(client, model: str, event: dict[str, Any], batch: list[tuple[str, str]],
+           lens: dict[str, Any] | None = None) -> tuple[FinderOutput | None, dict]:
+    user = (f"Event: {event['label']} ({event.get('description') or ''})\n"
+            + (f"Lens: {lens['label']}: {lens['purpose']}\n" if lens else "") + "\nPassages:\n"
             + "\n\n".join(f"[{ref}] {text}" for ref, text in batch))
-    response = client.beta.messages.parse(model=model, max_tokens=8000, system=SYSTEM_PROMPT,
+    system = LENS_PROMPT.format(relevance=lens["relevance"]) if lens else SYSTEM_PROMPT
+    response = client.beta.messages.parse(model=model, max_tokens=8000, system=system,
                                           messages=[{"role": "user", "content": user}], output_format=FinderOutput)
     meta = {"model": response.model, "stopReason": response.stop_reason, "inputTokens": response.usage.input_tokens,
             "outputTokens": response.usage.output_tokens}
@@ -115,19 +135,48 @@ def screen(client, model: str, event: dict[str, Any], batch: list[tuple[str, str
 PROMPT_VERSION = prompt_version("passage-finder-v1", SYSTEM_PROMPT, screen, event_terms, actor_terms, name_candidates)
 
 
-def finds_path(inquiry_id: str, work_id: str, directory: Path = FINDS_DIRECTORY) -> Path:
-    return directory / f"{inquiry_id.rsplit(':', 1)[-1]}--{work_id.rsplit(':', 1)[-1]}.json"
+LENS_PROMPT_VERSION = prompt_version("passage-finder-lens-v1", LENS_PROMPT, screen, event_terms, actor_terms,
+                                     name_candidates)
+LENSES = GRAPH_REVISED / "curation" / "lenses.json"
 
 
-def load_finds(inquiry_id: str, work_id: str, directory: Path = FINDS_DIRECTORY) -> dict[str, Any] | None:
-    path = finds_path(inquiry_id, work_id, directory)
+def load_lens(lens_id: str) -> dict[str, Any]:
+    lenses = {l["id"]: l for l in json.loads(LENSES.read_text(encoding="utf-8"))["lenses"]}
+    if lens_id not in lenses or not lenses[lens_id].get("relevance"):
+        raise ValueError(f"no lens {lens_id!r} with a statement of relevance in {LENSES.name}")
+    return lenses[lens_id]
+
+
+def finds_path(inquiry_id: str, work_id: str, directory: Path = FINDS_DIRECTORY, lens: str | None = None) -> Path:
+    suffix = f"--{lens}" if lens else ""
+    return directory / f"{inquiry_id.rsplit(':', 1)[-1]}--{work_id.rsplit(':', 1)[-1]}{suffix}.json"
+
+
+def load_finds(inquiry_id: str, work_id: str, directory: Path = FINDS_DIRECTORY,
+               lens: str | None = None) -> dict[str, Any] | None:
+    path = finds_path(inquiry_id, work_id, directory, lens)
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
-def find(client, model: str, inquiry: Inquiry, source: PassageSource, event: dict[str, Any], batch_size: int) -> dict[str, Any]:
+def lens_refs(inquiry_id: str, work_id: str, lens: str | None, all_refs: list[str],
+              directory: Path = FINDS_DIRECTORY) -> list[str] | None:
+    """What a reading reads with --found: the event's finds, and the lens's own when it has them, in the
+    work's order. None when the event has no finds."""
+    event = load_finds(inquiry_id, work_id, directory)
+    if event is None:
+        return None
+    chosen = set(event["selected"])
+    extra = load_finds(inquiry_id, work_id, directory, lens) if lens else None
+    if extra:
+        chosen |= set(extra["selected"])
+    return [ref for ref in all_refs if ref in chosen]
+
+
+def find(client, model: str, inquiry: Inquiry, source: PassageSource, event: dict[str, Any], batch_size: int,
+         lens: dict[str, Any] | None = None) -> dict[str, Any]:
     refs = source.refs(None)
     texts = {ref: source.observation(ref)["passageText"] for ref in refs}
-    candidates = name_candidates(texts, event_terms(event["label"]), actor_terms(inquiry))
+    candidates = name_candidates(texts, event_terms(event["label"]), actor_terms(inquiry), 1 if lens else 2)
     verdicts: dict[str, dict[str, Any]] = {}
     usage = {"inputTokens": 0, "outputTokens": 0, "calls": 0}
     batches = []
@@ -135,7 +184,7 @@ def find(client, model: str, inquiry: Inquiry, source: PassageSource, event: dic
     for start in range(0, len(ordered), batch_size):
         batch = [(ref, texts[ref]) for ref in ordered[start:start + batch_size]]
         for attempt in (1, 2):  # an empty or unparsed answer is retried once, then its passages are kept
-            output, meta = screen(client, model, event, batch)
+            output, meta = screen(client, model, event, batch, lens)
             usage = {k: usage[k] + meta.get(k, 0) for k in ("inputTokens", "outputTokens")} | {"calls": usage["calls"] + 1}
             batches.append({"first": batch[0][0], "attempt": attempt, "stopReason": meta["stopReason"],
                             "verdicts": len(output.verdicts) if output else 0})
@@ -150,7 +199,8 @@ def find(client, model: str, inquiry: Inquiry, source: PassageSource, event: dic
     selected = [ref for ref in ordered if verdicts[ref]["relevant"]]
     return {
         "inquiry": inquiry.id, "inquiryVersion": inquiry.version, "workId": inquiry.work_id,
-        "createdAt": datetime.now(timezone.utc).isoformat(), "promptVersion": PROMPT_VERSION, "model": model,
+        "createdAt": datetime.now(timezone.utc).isoformat(), "lens": lens["id"] if lens else None,
+        "promptVersion": LENS_PROMPT_VERSION if lens else PROMPT_VERSION, "model": model,
         "usage": usage, "batches": batches, "passages": len(refs), "nameCandidates": len(ordered), "selected": selected,
         "verdicts": {ref: {"byName": candidates[ref], **verdicts[ref]} for ref in ordered},
     }
@@ -162,7 +212,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--source", help="only the source with this workId")
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--batch", type=int, default=DEFAULT_BATCH)
+    parser.add_argument("--lens", help="also find this lens's passages (curation/lenses.json), into their own file")
     args = parser.parse_args(argv)
+    lens = load_lens(args.lens) if args.lens else None
 
     driver = GraphDatabase.driver(
         localdb.uri(),
@@ -182,8 +234,8 @@ def main(argv: list[str] | None = None) -> int:
     for inquiry in inquiries:
         if args.source and inquiry.work_id != args.source:
             continue
-        found = find(client, args.model, inquiry, open_source(inquiry.source, GRAPH_REVISED), event, args.batch)
-        path = finds_path(inquiry.id, inquiry.work_id)
+        found = find(client, args.model, inquiry, open_source(inquiry.source, GRAPH_REVISED), event, args.batch, lens)
+        path = finds_path(inquiry.id, inquiry.work_id, lens=lens["id"] if lens else None)
         path.write_bytes((json.dumps(found, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
         print(f"{inquiry.work_id}: {found['passages']} passages, {found['nameCandidates']} by name, "
               f"{len(found['selected'])} selected ({found['usage']['calls']} calls, {found['usage']['inputTokens']} in, "

@@ -1,0 +1,112 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+  "createdAt": "2026-11-25T20:28:38.551480+00:00",
+  "lens": "political",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 5242,
+    "outputTokens": 1660,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "7.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 15
+    }
+  ],
+  "passages": 22,
+  "nameCandidates": 15,
+  "selected": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.6",
+    "7.7",
+    "7.8",
+    "7.9",
+    "7.10"
+  ],
+  "verdicts": {
+    "7.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony declared enemy by senate; consuls sent against him; Octavian's legitimacy as Caesar's heir"
+    },
+    "7.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's forced consulship, march on Rome, alliance with Antony and Lepidus, proscriptions"
+    },
+    "7.3": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Philippi and division of the republic among the triumvirs, lead-up to Actium"
+    },
+    "7.4": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Sicilian war and peace made by Octavian and Antony, alliance and diplomacy"
+    },
+    "7.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa in Aquitania and Ventidius's Parthian victories lack a tie to Actium's political contest"
+    },
+    "7.6": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony's divorce of Octavia, marriage to Cleopatra, and eastern power precede Actium"
+    },
+    "7.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium itself, Cleopatra's ambition to rule Rome, Antony's defeat and desperation"
+    },
+    "7.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's sole rule after the triumviral period and his consulships, aftermath of Actium"
+    },
+    "7.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Civil wars ended, Egypt annexed, Augustan settlement of the empire's power"
+    },
+    "7.10": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Augustus's divine honours, client kings, and Galatia made a province; legitimacy of his rule"
+    },
+    "7.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caligula's reign is a later, unrelated succession rather than Actium's aftermath"
+    },
+    "7.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Claudius's British war and reign are unrelated to Actium's political matters"
+    },
+    "7.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Nero's fall and death concern a later dynasty, not the Actium contest"
+    },
+    "7.20": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Vespasian and Titus's reigns are unrelated to Actium's power struggle"
+    },
+    "7.23": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Domitian's tyranny and wars are unrelated to Actium"
+    }
+  }
+}

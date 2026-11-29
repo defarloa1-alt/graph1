@@ -1,0 +1,299 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:hale-famous-sea-fights",
+  "createdAt": "2026-11-25T20:53:56.631714+00:00",
+  "lens": "social",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 14963,
+    "outputTokens": 4670,
+    "calls": 3
+  },
+  "batches": [
+    {
+      "first": "1.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.20",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.32",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 7
+    }
+  ],
+  "passages": 847,
+  "nameCandidates": 47,
+  "selected": [
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.7",
+    "2.12",
+    "2.14",
+    "2.15",
+    "2.16",
+    "2.17",
+    "2.19",
+    "2.22",
+    "2.24",
+    "2.25",
+    "2.26",
+    "2.27",
+    "2.28",
+    "2.29",
+    "2.30",
+    "2.31",
+    "2.32",
+    "2.33",
+    "2.34",
+    "2.36"
+  ],
+  "verdicts": {
+    "1.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "General history of piracy, unrelated to Actium"
+    },
+    "1.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Trireme oar mechanics, unrelated to Actium"
+    },
+    "1.54": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Mycale and Salamis campaign, a different war"
+    },
+    "2.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "General framing of the battle's political outcome, not social relations"
+    },
+    "2.2": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Antony's abandonment of Octavia, Roman loyalty to Octavian, patriotic indignation"
+    },
+    "2.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Eastern allies and provincial legions, Western versus Eastern loyalties"
+    },
+    "2.4": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Experienced Liburnian crews versus hastily recruited landsmen"
+    },
+    "2.5": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's indolence under Cleopatra's influence, court life, command failures"
+    },
+    "2.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Mule-drivers and labourers enlisted as rowers, sickness among ordinary crews"
+    },
+    "2.9": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Mainly logistics and blockade tactics, little social content"
+    },
+    "2.10": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Army landing and march, operational only"
+    },
+    "2.11": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Camp layout and fortifications, operational detail"
+    },
+    "2.12": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's presence in the fleet, a gendered court display"
+    },
+    "2.13": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Geography and temple name, no social relations"
+    },
+    "2.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Allied dissension, Romans resenting the queen, kinglets defecting, deserters"
+    },
+    "2.15": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Sickness and supply shortage felt by the army, councils of war"
+    },
+    "2.16": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Canidius's counsel overruled under Cleopatra's influence, loyalty to the fleet"
+    },
+    "2.17": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Centurion's loyal appeal to Antony, soldiers' experience of battle"
+    },
+    "2.18": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Sortie and sailing of the fleet, battle narrative only"
+    },
+    "2.19": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Ordinary soldiers waiting anxiously on the hills, participant experience"
+    },
+    "2.20": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Fleet positioning and tactics only"
+    },
+    "2.21": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Hesitation and tactical intent, no social matter"
+    },
+    "2.22": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Crews' experience under fire; mixed Roman and allied squadrons"
+    },
+    "2.23": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Ramming and oar-breaking tactics"
+    },
+    "2.24": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleopatra's sail signal; veterans watching; defection"
+    },
+    "2.25": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's flight and allied squadron; loyalty and defection"
+    },
+    "2.26": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony abandons comrades and followers for Cleopatra"
+    },
+    "2.27": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's escape aided by Egyptian rearguard; loyalty"
+    },
+    "2.28": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Antony's shame; women and slaves at Cleopatra's court"
+    },
+    "2.29": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Crews desert, drive ashore, join spectators; lived experience"
+    },
+    "2.30": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Burning and drowning of ordinary crews in the aftermath"
+    },
+    "2.31": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Ordinary men's disappointed hopes of plunder"
+    },
+    "2.32": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Canidius's army defects to Octavian after desertions"
+    },
+    "2.33": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Allies' desertion, Cleopatra's failed rally, her death"
+    },
+    "2.34": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Octavian's rank and status after the war"
+    },
+    "2.35": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Monuments and games, no social relations"
+    },
+    "2.36": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Fleet loyalty rewarded; naval service in peacetime"
+    },
+    "3.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "General reflection on naval warfare, not this event"
+    },
+    "3.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Medieval Norse naval war, unrelated"
+    },
+    "4.31": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Medieval French-English naval defeat, unrelated"
+    },
+    "4.32": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Lepanto tactics; Actium only as tactical precedent, no social content"
+    },
+    "5.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "General Ottoman history, no link to Actium"
+    },
+    "5.67": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lepanto voyage; Actium mentioned only as distant memory, no social tie"
+    },
+    "5.78": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto battle opening; Actium cited only for tactics"
+    },
+    "5.79": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Lepanto fighting; Actium cited only for tactics"
+    },
+    "5.80": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto kinship and loyalty, but no tie to Actium"
+    },
+    "8.24": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Battle of the Saintes, unrelated to Actium"
+    }
+  }
+}

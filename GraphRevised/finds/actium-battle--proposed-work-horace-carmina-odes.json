@@ -1,0 +1,54 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-horace-carmina-odes",
+  "createdAt": "2026-11-25T19:46:32.146452+00:00",
+  "lens": null,
+  "promptVersion": "passage-finder-v1-45815417",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 3595,
+    "outputTokens": 852,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "1.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 5
+    }
+  ],
+  "passages": 99,
+  "nameCandidates": 5,
+  "selected": [
+    "1.6"
+  ],
+  "verdicts": {
+    "1.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Addressed to Agrippa, alludes to his trophies won by flood, possibly the naval victory at Actium"
+    },
+    "1.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Catalogue of gods and Roman heroes; no mention of Actium"
+    },
+    "3.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Regulus and Carthage exemplum on Roman honour; unrelated to Actium"
+    },
+    "3.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Celebrates Augustus's return from Spain; not Actium"
+    },
+    "4.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pindar and Iulus Antonius; Sygambrian triumph, not Actium"
+    }
+  }
+}

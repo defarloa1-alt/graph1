@@ -1,0 +1,1228 @@
+{
+  "runId": "front-door-battle-of-actium-20261125T163946Z",
+  "calls": {
+    "P01": {
+      "worker": "manual",
+      "instructions": "Read the rights for ORBIS at its own site (https://orbis.stanford.edu/). Quote them in curation/sources.json under orbis, with the page and the date; set its rights class and nonCommercial; register it if they allow. Answer with the class, or with 'not usable' and why."
+    },
+    "P02": {
+      "worker": "manual",
+      "instructions": "Read the rights for Epigraphik-Datenbank Clauss-Slaby (EDCS) at its own site (https://db.edcs.eu/). Quote them in curation/sources.json under edcs, with the page and the date; set its rights class and nonCommercial; register it if they allow. Answer with the class, or with 'not usable' and why."
+    },
+    "P03": {
+      "worker": "manual",
+      "instructions": "Read the rights for Nomisma.org at its own site (https://nomisma.org/). Quote them in curation/sources.json under nomisma, with the page and the date; set its rights class and nonCommercial; register it if they allow. Answer with the class, or with 'not usable' and why."
+    },
+    "P04": {
+      "worker": "manual",
+      "instructions": "Read the rights for Online Coins of the Roman Empire (OCRE) at its own site (https://numismatics.org/ocre/). Quote them in curation/sources.json under ocre, with the page and the date; set its rights class and nonCommercial; register it if they allow. Answer with the class, or with 'not usable' and why."
+    },
+    "P05": {
+      "worker": "manual",
+      "instructions": "Read the rights for Seshat at its own site (https://seshatdatabank.info/). Quote them in curation/sources.json under seshat, with the page and the date; set its rights class and nonCommercial; register it if they allow. Answer with the class, or with 'not usable' and why."
+    },
+    "P06": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json"
+      ]
+    },
+    "P07": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json"
+      ]
+    },
+    "P08": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json"
+      ]
+    },
+    "P09": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json"
+      ]
+    },
+    "P10": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json"
+      ]
+    },
+    "P11": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json"
+      ]
+    },
+    "P12": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:plutarch-life-of-antony",
+        "--lens",
+        "military"
+      ]
+    },
+    "P13": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:cassius-dio-roman-history",
+        "--lens",
+        "military"
+      ]
+    },
+    "P14": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:hale-famous-sea-fights",
+        "--lens",
+        "military"
+      ]
+    },
+    "P15": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:weigall-life-and-times-of-cleopatra",
+        "--lens",
+        "military"
+      ]
+    },
+    "P16": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:wikipedia-en-battle-of-actium",
+        "--lens",
+        "military"
+      ]
+    },
+    "P17": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-virgil-aeneid",
+        "--lens",
+        "military"
+      ]
+    },
+    "P18": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-strabo-geography",
+        "--lens",
+        "military"
+      ]
+    },
+    "P19": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-velleius-paterculus-historiae-romanae",
+        "--lens",
+        "military"
+      ]
+    },
+    "P20": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+        "--lens",
+        "military"
+      ]
+    },
+    "P21": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-horace-carmina-odes",
+        "--lens",
+        "military"
+      ]
+    },
+    "P22": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-josephus-jewish-antiquities",
+        "--lens",
+        "military"
+      ]
+    },
+    "P23": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-suetonius-divus-augustus",
+        "--lens",
+        "military"
+      ]
+    },
+    "P24": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-florus-epitome-of-roman-history",
+        "--lens",
+        "military"
+      ]
+    },
+    "P25": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+        "--lens",
+        "military"
+      ]
+    },
+    "P26": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+        "--lens",
+        "military"
+      ]
+    },
+    "P27": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:plutarch-life-of-antony",
+        "--lens",
+        "political"
+      ]
+    },
+    "P28": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:cassius-dio-roman-history",
+        "--lens",
+        "political"
+      ]
+    },
+    "P29": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:hale-famous-sea-fights",
+        "--lens",
+        "political"
+      ]
+    },
+    "P30": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:weigall-life-and-times-of-cleopatra",
+        "--lens",
+        "political"
+      ]
+    },
+    "P31": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:wikipedia-en-battle-of-actium",
+        "--lens",
+        "political"
+      ]
+    },
+    "P32": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-virgil-aeneid",
+        "--lens",
+        "political"
+      ]
+    },
+    "P33": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-strabo-geography",
+        "--lens",
+        "political"
+      ]
+    },
+    "P34": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-velleius-paterculus-historiae-romanae",
+        "--lens",
+        "political"
+      ]
+    },
+    "P35": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+        "--lens",
+        "political"
+      ]
+    },
+    "P36": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-horace-carmina-odes",
+        "--lens",
+        "political"
+      ]
+    },
+    "P37": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-josephus-jewish-antiquities",
+        "--lens",
+        "political"
+      ]
+    },
+    "P38": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-suetonius-divus-augustus",
+        "--lens",
+        "political"
+      ]
+    },
+    "P39": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-florus-epitome-of-roman-history",
+        "--lens",
+        "political"
+      ]
+    },
+    "P40": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+        "--lens",
+        "political"
+      ]
+    },
+    "P41": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+        "--lens",
+        "political"
+      ]
+    },
+    "P42": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:plutarch-life-of-antony",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P43": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:cassius-dio-roman-history",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P44": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:hale-famous-sea-fights",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P45": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:weigall-life-and-times-of-cleopatra",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P46": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:wikipedia-en-battle-of-actium",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P47": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-virgil-aeneid",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P48": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-strabo-geography",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P49": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-velleius-paterculus-historiae-romanae",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P50": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P51": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-horace-carmina-odes",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P52": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-josephus-jewish-antiquities",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P53": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-suetonius-divus-augustus",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P54": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-florus-epitome-of-roman-history",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P55": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P56": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+        "--lens",
+        "economic"
+      ]
+    },
+    "P57": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:plutarch-life-of-antony",
+        "--lens",
+        "social"
+      ]
+    },
+    "P58": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:cassius-dio-roman-history",
+        "--lens",
+        "social"
+      ]
+    },
+    "P59": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:hale-famous-sea-fights",
+        "--lens",
+        "social"
+      ]
+    },
+    "P60": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:weigall-life-and-times-of-cleopatra",
+        "--lens",
+        "social"
+      ]
+    },
+    "P61": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:wikipedia-en-battle-of-actium",
+        "--lens",
+        "social"
+      ]
+    },
+    "P62": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-virgil-aeneid",
+        "--lens",
+        "social"
+      ]
+    },
+    "P63": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-strabo-geography",
+        "--lens",
+        "social"
+      ]
+    },
+    "P64": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-velleius-paterculus-historiae-romanae",
+        "--lens",
+        "social"
+      ]
+    },
+    "P65": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+        "--lens",
+        "social"
+      ]
+    },
+    "P66": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-horace-carmina-odes",
+        "--lens",
+        "social"
+      ]
+    },
+    "P67": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-josephus-jewish-antiquities",
+        "--lens",
+        "social"
+      ]
+    },
+    "P68": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-suetonius-divus-augustus",
+        "--lens",
+        "social"
+      ]
+    },
+    "P69": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-florus-epitome-of-roman-history",
+        "--lens",
+        "social"
+      ]
+    },
+    "P70": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+        "--lens",
+        "social"
+      ]
+    },
+    "P71": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+        "--lens",
+        "social"
+      ]
+    },
+    "P72": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:plutarch-life-of-antony",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P73": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:cassius-dio-roman-history",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P74": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:hale-famous-sea-fights",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P75": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:weigall-life-and-times-of-cleopatra",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P76": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:wikipedia-en-battle-of-actium",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P77": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-virgil-aeneid",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P78": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-strabo-geography",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P79": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-velleius-paterculus-historiae-romanae",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P80": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P81": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-horace-carmina-odes",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P82": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-josephus-jewish-antiquities",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P83": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-suetonius-divus-augustus",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P84": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-florus-epitome-of-roman-history",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P85": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P86": {
+      "worker": "GraphRevised.discovery.passage_finder",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+        "--lens",
+        "religious"
+      ]
+    },
+    "P87": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-horace-carmina-odes",
+        "--found",
+        "--unread",
+        "--submit"
+      ]
+    },
+    "P88": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-josephus-jewish-antiquities",
+        "--found",
+        "--unread",
+        "--submit"
+      ]
+    },
+    "P89": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-suetonius-divus-augustus",
+        "--found",
+        "--unread",
+        "--submit"
+      ]
+    },
+    "P90": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-florus-epitome-of-roman-history",
+        "--found",
+        "--unread",
+        "--submit"
+      ]
+    },
+    "P91": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+        "--found",
+        "--unread",
+        "--submit"
+      ]
+    },
+    "P92": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+        "--found",
+        "--unread",
+        "--submit"
+      ]
+    },
+    "P93": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-horace-carmina-odes",
+        "--found",
+        "--unread",
+        "--lens",
+        "military",
+        "--submit"
+      ]
+    },
+    "P94": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-josephus-jewish-antiquities",
+        "--found",
+        "--unread",
+        "--lens",
+        "military",
+        "--submit"
+      ]
+    },
+    "P95": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-suetonius-divus-augustus",
+        "--found",
+        "--unread",
+        "--lens",
+        "military",
+        "--submit"
+      ]
+    },
+    "P96": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-florus-epitome-of-roman-history",
+        "--found",
+        "--unread",
+        "--lens",
+        "military",
+        "--submit"
+      ]
+    },
+    "P97": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+        "--found",
+        "--unread",
+        "--lens",
+        "military",
+        "--submit"
+      ]
+    },
+    "P98": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+        "--found",
+        "--unread",
+        "--lens",
+        "military",
+        "--submit"
+      ]
+    },
+    "P99": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:cassius-dio-roman-history",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P100": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:hale-famous-sea-fights",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P101": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:weigall-life-and-times-of-cleopatra",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P102": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:wikipedia-en-battle-of-actium",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P103": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-virgil-aeneid",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P104": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-strabo-geography",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P105": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-velleius-paterculus-historiae-romanae",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P106": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P107": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-horace-carmina-odes",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P108": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-josephus-jewish-antiquities",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P109": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-suetonius-divus-augustus",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P110": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-florus-epitome-of-roman-history",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P111": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P112": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+        "--found",
+        "--unread",
+        "--lens",
+        "political",
+        "--submit"
+      ]
+    },
+    "P113": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:plutarch-life-of-antony",
+        "--found",
+        "--unread",
+        "--lens",
+        "economic",
+        "--submit"
+      ]
+    },
+    "P114": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:cassius-dio-roman-history",
+        "--found",
+        "--unread",
+        "--lens",
+        "economic",
+        "--submit"
+      ]
+    },
+    "P115": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:hale-famous-sea-fights",
+        "--found",
+        "--unread",
+        "--lens",
+        "economic",
+        "--submit"
+      ]
+    },
+    "P116": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:weigall-life-and-times-of-cleopatra",
+        "--found",
+        "--unread",
+        "--lens",
+        "economic",
+        "--submit"
+      ]
+    },
+    "P117": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:wikipedia-en-battle-of-actium",
+        "--found",
+        "--unread",
+        "--lens",
+        "economic",
+        "--submit"
+      ]
+    },
+    "P118": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-virgil-aeneid",
+        "--found",
+        "--unread",
+        "--lens",
+        "economic",
+        "--submit"
+      ]
+    },
+    "P119": {
+      "worker": "GraphRevised.proposals.passage_reader",
+      "arguments": [
+        "GraphRevised/inquiries/actium-battle.json",
+        "--source",
+        "chr:entity:proposed-work-strabo-geography",
+        "--found",
+        "--unread",
+        "--lens",
+        "economic",
+        "--submit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:wikipedia-en-battle-of-actium",
+  "createdAt": "2026-11-25T21:16:21.732052+00:00",
+  "lens": "religious",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 8700,
+    "outputTokens": 2138,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "0.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.11",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 10
+    }
+  ],
+  "passages": 31,
+  "nameCandidates": 30,
+  "selected": [
+    "1.6",
+    "3.4",
+    "3.5",
+    "3.6"
+  ],
+  "verdicts": {
+    "0.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "naval battle narrative, no religious matter"
+    },
+    "0.2": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "campaign movements, no religious matter"
+    },
+    "0.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "desertion and rout, no religious matter"
+    },
+    "0.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "aftermath political honorifics, not religious rite"
+    },
+    "1.1": {
+      "byName": "names 20 in-scope actors",
+      "relevant": false,
+      "why": "triumvirate politics, no religious matter"
+    },
+    "1.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's legacy and loyalty, not religious"
+    },
+    "1.3": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Caesarion kingship claims, not divine association"
+    },
+    "1.4": {
+      "byName": "names 18 in-scope actors",
+      "relevant": false,
+      "why": "mutual political grievances, no religious matter"
+    },
+    "1.5": {
+      "byName": "names 20 in-scope actors",
+      "relevant": false,
+      "why": "consuls defect, no religious matter"
+    },
+    "1.6": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "proclamation of war against Cleopatra, a declaration of war ritual"
+    },
+    "2.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "winter positioning, no religious matter"
+    },
+    "2.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "skirmishes and troop movements, no religious matter"
+    },
+    "2.3": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "trumpet signal is tactical, not ritual"
+    },
+    "2.4": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "fleet dispositions, no religious matter"
+    },
+    "2.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "commander status analysis, no religious matter"
+    },
+    "2.6": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "fleet numbers and desertion, no religious matter"
+    },
+    "2.7": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "ship design and tactics, no religious matter"
+    },
+    "2.8": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's ships and crews, no religious matter"
+    },
+    "2.9": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "defection of a general, no religious matter"
+    },
+    "2.10": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "battle engagement, no religious matter"
+    },
+    "2.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Naval retreat and wind; no omen or divine framing"
+    },
+    "2.12": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Naval rout and burning ships; no religious matter"
+    },
+    "2.13": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Carter's tactical reconstruction; no religious matter"
+    },
+    "2.14": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Aftermath of fighting and surrender; no religious matter"
+    },
+    "3.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Political and army consequences; no religious matter"
+    },
+    "3.2": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Gifts and negotiations; no religious matter"
+    },
+    "3.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Final battle and Antony's death; no religious matter"
+    },
+    "3.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Public military funeral, mourning day, triple triumph as commemoration"
+    },
+    "3.5": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Augustus title and victory's consolidation; possible sacral commemoration, unsure"
+    },
+    "3.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Nicopolis founding, tropaia, dedications to Apollo, Neptune, Mars"
+    }
+  }
+}

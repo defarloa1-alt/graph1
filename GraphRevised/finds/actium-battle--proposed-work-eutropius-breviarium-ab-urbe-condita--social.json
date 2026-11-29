@@ -1,0 +1,111 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+  "createdAt": "2026-11-25T21:08:08.864512+00:00",
+  "lens": "social",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 5264,
+    "outputTokens": 1665,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "7.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 15
+    }
+  ],
+  "passages": 22,
+  "nameCandidates": 15,
+  "selected": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.6",
+    "7.7",
+    "7.8",
+    "7.10"
+  ],
+  "verdicts": {
+    "7.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's war; Octavian as adopted heir; family ties and loyalty"
+    },
+    "7.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's defection to Lepidus; Octavian's adoption-based vengeance and proscriptions"
+    },
+    "7.3": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Philippi aftermath; Lucius Antonius as brother; loyalty and divided republic"
+    },
+    "7.4": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Sextus Pompey war with defeated Republicans defecting; triumviral lead-up"
+    },
+    "7.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa and Ventidius campaigns unconnected to Actium"
+    },
+    "7.6": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony divorces Octavia, marries Cleopatra; kinship, gender, defection before Actium"
+    },
+    "7.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium itself; Cleopatra's influence; desertion of Antony's supporters to Augustus"
+    },
+    "7.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Aftermath; Augustus honours and favours his friends, patronage and loyalty"
+    },
+    "7.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Foreign conquests and stepsons, not tied to Actium or its participants"
+    },
+    "7.10": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Aftermath; client kings, Roman dress, and succession within the family"
+    },
+    "7.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caligula's reign, unrelated to Actium"
+    },
+    "7.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Claudius and Britain, unrelated to Actium"
+    },
+    "7.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Nero's end, unrelated to Actium"
+    },
+    "7.20": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Vespasian and Titus, unrelated to Actium"
+    },
+    "7.23": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Domitian, unrelated to Actium"
+    }
+  }
+}

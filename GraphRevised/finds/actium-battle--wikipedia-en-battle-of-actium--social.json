@@ -1,0 +1,207 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:wikipedia-en-battle-of-actium",
+  "createdAt": "2026-11-25T20:57:17.230003+00:00",
+  "lens": "social",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 8704,
+    "outputTokens": 3172,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "0.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.11",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 10
+    }
+  ],
+  "passages": 31,
+  "nameCandidates": 30,
+  "selected": [
+    "0.3",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.2",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.11",
+    "2.12",
+    "2.13",
+    "2.14",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5"
+  ],
+  "verdicts": {
+    "0.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "General overview of the battle's parties and date, no social content"
+    },
+    "0.2": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Troop numbers and logistics, no kinship, status, or loyalty content"
+    },
+    "0.3": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Portions of Antony's army desert and defect to Octavian"
+    },
+    "0.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Political consolidation and honorifics, not social ties in the event"
+    },
+    "1.1": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "Antony abandons Octavian's sister Octavia, a marriage tie tied to the rivalry"
+    },
+    "1.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's adoption and veterans' loyalty as patronage bases"
+    },
+    "1.3": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Antony's partnership with Cleopatra and status claims for Caesarion"
+    },
+    "1.4": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Mutual complaints over loyalty, authority and Cleopatra connection"
+    },
+    "1.5": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "Senators and consuls defect to Antony; Octavia divorced"
+    },
+    "1.6": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Antony's deposition and defection framing, possibly via will and status loss"
+    },
+    "2.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Winter positioning and fleet placement, no social content"
+    },
+    "2.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's influence over Antony and Egyptian contingent weight"
+    },
+    "2.3": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Battle decision and tactics, no social relation"
+    },
+    "2.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Commanders' status, senators and Cleopatra's squadron roles"
+    },
+    "2.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Former consuls and lower-profile officers as status groups"
+    },
+    "2.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Desertion and disease among Antony's ordinary participants"
+    },
+    "2.7": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Undermanned rowing crews hit by malaria, lived experience"
+    },
+    "2.8": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Crew training, nourishment and rest as lived conditions"
+    },
+    "2.9": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "General Dellius defects to Octavian with battle plans"
+    },
+    "2.10": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Tactical sequence of the engagement, no social content"
+    },
+    "2.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's withdrawal from an allied commander's battle is a loyalty question"
+    },
+    "2.12": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Oarsmen lost, ships deserted, Antony's flight and captured crews"
+    },
+    "2.13": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony abandons his force; Cleopatra's presence and loyalty of fleet"
+    },
+    "2.14": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Fate of land army: surrender, submission, and retreat of soldiers"
+    },
+    "3.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Legions and cavalry desert Antony; his legal status as fugitive"
+    },
+    "3.2": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Desertions, Antony's son sent as envoy, Cleopatra's offer to abdicate"
+    },
+    "3.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Further desertions, Antony's death in Cleopatra's arms"
+    },
+    "3.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Killing of Caesarion and Antyllus; family fates; legions at funeral"
+    },
+    "3.5": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Egypt's conversion to a province changes provincial status; weak link"
+    },
+    "3.6": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Commemorative city and monuments; no social relations involved"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-virgil-aeneid",
+  "createdAt": "2026-11-25T20:16:59.579891+00:00",
+  "lens": "political",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 6303,
+    "outputTokens": 1505,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "1.272",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 327,
+  "nameCandidates": 8,
+  "selected": [
+    "1.272",
+    "3.278",
+    "6.756",
+    "8.608",
+    "8.671",
+    "8.729"
+  ],
+  "verdicts": {
+    "1.272": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Jupiter's prophecy grants Caesar's line boundless power; legitimacy and propaganda, though not tied to Actium directly"
+    },
+    "3.258": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Harpy omen and voyage narrative; no office, power, or political decision"
+    },
+    "3.278": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium shore festivities and trophy; borderline commemoration of the victory"
+    },
+    "3.294": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Helenus's rule in Greece and Andromache's remarriage; unrelated to the war or Actium"
+    },
+    "6.756": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Prophecy of Augustus's sovereign power, golden age, and Roman destiny; legitimacy propaganda"
+    },
+    "8.608": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Shield history of Roman constitutional conflicts, oaths, Cato's judgment; propaganda, borderline to Actium"
+    },
+    "8.671": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Shield depicts Actium: Augustus backed by Senate and People, Antony and Cleopatra's opposition"
+    },
+    "8.729": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Closing on the shield of Actium and the destined deeds of Aeneas's sons; propaganda, borderline"
+    }
+  }
+}

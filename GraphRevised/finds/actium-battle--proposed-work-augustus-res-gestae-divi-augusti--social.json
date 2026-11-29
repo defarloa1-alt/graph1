@@ -1,0 +1,185 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+  "createdAt": "2026-11-25T21:02:55.580383+00:00",
+  "lens": "social",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 6511,
+    "outputTokens": 2826,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "1.1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "5.14G.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 754,
+  "nameCandidates": 28,
+  "selected": [
+    "3.16.1",
+    "3.17.1",
+    "5.5L.3",
+    "5.5L.4",
+    "5.5L.5",
+    "5.14G.1",
+    "5.25.1",
+    "5.5L.9",
+    "5.27.1",
+    "6.6L.16",
+    "6.34.1"
+  ],
+  "verdicts": {
+    "1.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "preface listing acts, no social tie to Actium"
+    },
+    "1.1G.14": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "early career and senate honours, no Actium link"
+    },
+    "1.5.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "grain supply and offices, unrelated to the war"
+    },
+    "1.6.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "offices and tribunician power, no Actium tie"
+    },
+    "2.8.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "census and senate roll, not tied to the war"
+    },
+    "2.10.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "religious honours and priesthood, no Actium tie"
+    },
+    "2.11.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "altar to Fortuna Redux, unrelated to the war"
+    },
+    "2.12.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "return from Spain and Gaul, no Actium tie"
+    },
+    "3.14.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "sons' honours, family but not tied to Actium"
+    },
+    "3.16.1": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "veteran land settlements and gratuities, possible civil-war aftermath for soldiers"
+    },
+    "3.17.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "military treasury for veterans, aftermath of soldiers' service"
+    },
+    "3.18.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "grain and tax tickets for civilians, no war tie"
+    },
+    "4.19.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "building list, no social tie"
+    },
+    "4.20.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "building works, no social tie"
+    },
+    "4.21.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "temples from war spoils, no social tie"
+    },
+    "4.4L.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "fragment on games, unrelated"
+    },
+    "4.22.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "games and shows, no Actium tie"
+    },
+    "5.5L.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "surrender of slaves to masters, status and loyalty possibly tied to war"
+    },
+    "5.5L.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Italy's oath and demand for him as leader after Actium, loyalty"
+    },
+    "5.5L.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "provinces swear the same oath, provincial loyalty in war aftermath"
+    },
+    "5.14G.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Fragment of a numeral, possibly the priest or senator count; too truncated to judge, so kept for the reader"
+    },
+    "5.25.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Slaves returned to masters, Italian and provincial oaths of allegiance, senators serving under Augustus at Actium"
+    },
+    "5.5L.9": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Fragment on provinces and their neighbours; provincial status unclear but possibly relevant"
+    },
+    "5.27.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Client kingship and dynastic handover through stepson; provincial annexation and loyalty, though not directly tied to Actium"
+    },
+    "6.6L.16": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Fragment on senatorial honour for merit, status recognition; fragmentary, so uncertain"
+    },
+    "6.34.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Settlement after civil war, senate and people's recognition, precedence and status of Augustus among colleagues"
+    },
+    "6.S2.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "List of building works, no social relations"
+    },
+    "6.S3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Restoration of temples, theatres, and roads; no social relations"
+    }
+  }
+}

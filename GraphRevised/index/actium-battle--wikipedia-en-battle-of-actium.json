@@ -1,0 +1,1522 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:wikipedia-en-battle-of-actium",
+  "createdAt": "2026-11-25T22:25:19.816859+00:00",
+  "promptVersion": "passage-indexer-v1-2a0e2a76",
+  "model": "claude-haiku-5-5",
+  "predicateRegistryVersion": "predicates-v22",
+  "usage": {
+    "inputTokens": 7303,
+    "cacheReadTokens": 66585,
+    "cacheWriteTokens": 22195,
+    "outputTokens": 39935,
+    "calls": 4,
+    "unindexed": []
+  },
+  "passages": 31,
+  "refs": [
+    "0.1",
+    "0.2",
+    "0.3",
+    "0.4",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "2.11",
+    "2.12",
+    "2.13",
+    "2.14",
+    "2.15",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6"
+  ],
+  "matchedAt": "2026-11-25T22:28:12.920588+00:00",
+  "classes": {
+    "existingVoice": 35,
+    "existing": 0,
+    "near": 27,
+    "far": 1,
+    "unknownEntity": 13,
+    "newPredicate": 18,
+    "setAside": 0
+  },
+  "triples": {
+    "0.1": [
+      {
+        "ref": "0.1",
+        "subject_name": "Marcus Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "Octavian's maritime fleet",
+        "object_id": "chr:entity:octavian-fleet-at-actium",
+        "quotation": "Octavian's maritime fleet, led by Marcus Agrippa",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "0.1",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "the combined fleets of Mark Antony and Cleopatra",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "0.1",
+        "subject_name": "Cleopatra",
+        "subject_id": "chr:entity:cleopatra",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "the combined fleets of Mark Antony and Cleopatra",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "0.1",
+        "subject_name": "Battle of Actium",
+        "subject_id": "chr:entity:battle-of-actium",
+        "predicate": "occurredAt",
+        "new_predicate": false,
+        "object_name": "Ionian Sea",
+        "object_id": "chr:entity:ionian-sea",
+        "quotation": "took place on 2 September 31 BC in the Ionian Sea",
+        "lenses": [],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "0.1",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "over a decade of rivalry between Octavian and Mark Antony",
+        "lenses": [
+          "political"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      }
+    ],
+    "0.2": [
+      {
+        "ref": "0.2",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "hadStrength",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "Mark Antony possessed 500 ships and 70,000 infantry",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "0.2",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "hadStrength",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "Octavian, with 400 ships and 80,000 infantry",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "0.2",
+        "subject_name": "Marcus Vipsanius Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "Octavian's navy",
+        "object_id": "",
+        "quotation": "his navy successfully ferried troops across the Adriatic Sea under the command of Agrippa",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "0.3": [
+      {
+        "ref": "0.3",
+        "subject_name": "portions of Antony's army",
+        "subject_id": "",
+        "predicate": "defectedTo",
+        "new_predicate": false,
+        "object_name": "Octavian",
+        "object_id": "chr:entity:augustus",
+        "quotation": "saw portions desert and flee to Octavian's side",
+        "lenses": [
+          "military",
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "0.3",
+        "subject_name": "Octavian's fleet at Actium",
+        "subject_id": "chr:entity:octavian-fleet-at-actium",
+        "predicate": "routed",
+        "new_predicate": true,
+        "object_name": "Antony's fleet",
+        "object_id": "chr:entity:antony-fleet-at-actium",
+        "quotation": "was eventually routed by Octavian's fleet of smaller, more maneuverable ships",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'routed'"
+      },
+      {
+        "ref": "0.3",
+        "subject_name": "Cleopatra's fleet",
+        "subject_id": "chr:entity:cleopatra-squadron-at-actium",
+        "predicate": "rescued",
+        "new_predicate": true,
+        "object_name": "Antony and his remaining forces",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "Antony and his remaining forces were spared only due to a last-ditch effort by Cleopatra's fleet",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'rescued'"
+      },
+      {
+        "ref": "0.3",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Alexandria",
+        "object_id": "chr:entity:battle-of-alexandria",
+        "quotation": "defeated their forces in Alexandria on 1 August 30 BC",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "0.3",
+        "subject_name": "Battle of Alexandria",
+        "subject_id": "chr:entity:battle-of-alexandria",
+        "predicate": "occurredAt",
+        "new_predicate": false,
+        "object_name": "Alexandria",
+        "object_id": "chr:entity:alexandria",
+        "quotation": "defeated their forces in Alexandria on 1 August 30 BC",
+        "lenses": [],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "0.3",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "died",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "Octavian pursued them and defeated their forces in Alexandria on 1 August 30 BC—after which Antony and Cleopatra took their own lives",
+        "lenses": [],
+        "class": "near",
+        "why": "matches a fact but does not validate as a bare triple (deferred: undated: died expects a time)"
+      },
+      {
+        "ref": "0.3",
+        "subject_name": "Cleopatra",
+        "subject_id": "chr:entity:cleopatra",
+        "predicate": "died",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "after which Antony and Cleopatra took their own lives",
+        "lenses": [],
+        "class": "near",
+        "why": "matches a fact but does not validate as a bare triple (deferred: undated: died expects a time)"
+      }
+    ],
+    "0.4": [
+      {
+        "ref": "0.4",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus-q211804",
+        "quotation": "in 27 BC was awarded the title of Augustus (\"revered\") by the Roman Senate",
+        "lenses": [
+          "political"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      }
+    ],
+    "1.1": [
+      {
+        "ref": "1.1",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "memberOf",
+        "new_predicate": false,
+        "object_name": "Second Triumvirate",
+        "object_id": "chr:entity:second-triumvirate",
+        "quotation": "The alliance among Octavian, Mark Antony and Lepidus, commonly known as the Second Triumvirate",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "1.1",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "memberOf",
+        "new_predicate": false,
+        "object_name": "Second Triumvirate",
+        "object_id": "chr:entity:second-triumvirate",
+        "quotation": "The alliance among Octavian, Mark Antony and Lepidus, commonly known as the Second Triumvirate",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "1.1",
+        "subject_name": "Lepidus",
+        "subject_id": "chr:entity:lepidus",
+        "predicate": "memberOf",
+        "new_predicate": false,
+        "object_name": "Second Triumvirate",
+        "object_id": "chr:entity:second-triumvirate",
+        "quotation": "The alliance among Octavian, Mark Antony and Lepidus, commonly known as the Second Triumvirate",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "1.1",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Octavia Minor",
+        "object_id": "chr:entity:octavia-the-younger",
+        "quotation": "his wife, Octavian's sister Octavia Minor",
+        "lenses": [
+          "social"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "1.1",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "siblingOf",
+        "new_predicate": false,
+        "object_name": "Octavia Minor",
+        "object_id": "chr:entity:octavia-the-younger",
+        "quotation": "Octavian's sister Octavia Minor",
+        "lenses": [
+          "social"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "1.1",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "partnerOf",
+        "new_predicate": true,
+        "object_name": "Cleopatra",
+        "object_id": "chr:entity:cleopatra",
+        "quotation": "to start a long-term romance with Cleopatra",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'partnerOf'"
+      },
+      {
+        "ref": "1.1",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "stepparentOf",
+        "new_predicate": true,
+        "object_name": "Caesarion",
+        "object_id": "chr:entity:caesarion",
+        "quotation": "becoming Caesarion's de facto stepfather",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'stepparentOf'"
+      },
+      {
+        "ref": "1.1",
+        "subject_name": "Caesarion",
+        "subject_id": "chr:entity:caesarion",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "the professed son of Julius Caesar and Queen Cleopatra VII of Egypt",
+        "lenses": [
+          "social"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "1.1",
+        "subject_name": "Caesarion",
+        "subject_id": "chr:entity:caesarion",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Cleopatra",
+        "object_id": "chr:entity:cleopatra",
+        "quotation": "the professed son of Julius Caesar and Queen Cleopatra VII of Egypt",
+        "lenses": [
+          "social"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "1.1",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "Octavian and the majority of the Roman Senate saw Antony as leading a separatist movement",
+        "lenses": [
+          "political"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      }
+    ],
+    "1.2": [
+      {
+        "ref": "1.2",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "adoptedBy",
+        "new_predicate": false,
+        "object_name": "Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "by which he was officially adopted as Caesar's only son",
+        "lenses": [
+          "social"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "1.2",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "magister equitum",
+        "object_id": "chr:entity:magister-equitum",
+        "quotation": "the most important and most successful senior officer in Caesar's army (magister equitum)",
+        "lenses": [
+          "military",
+          "political"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "1.2",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Liberators' Civil War",
+        "object_id": "chr:entity:liberators-civil-war",
+        "quotation": "Both Octavian and Antony had fought against their common enemies in the Liberators' civil war",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "1.2",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Liberators' Civil War",
+        "object_id": "chr:entity:liberators-civil-war",
+        "quotation": "Both Octavian and Antony had fought against their common enemies in the Liberators' civil war",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "1.2",
+        "subject_name": "Liberators' Civil War",
+        "subject_id": "chr:entity:liberators-civil-war",
+        "predicate": "triggeredBy",
+        "new_predicate": false,
+        "object_name": "assassination of Julius Caesar",
+        "object_id": "chr:entity:assassination-of-julius-caesar",
+        "quotation": "the Liberators' civil war that followed the assassination of Caesar",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "1.3": [
+      {
+        "ref": "1.3",
+        "subject_name": "Caesarion",
+        "subject_id": "chr:entity:caesarion",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "King of Kings",
+        "object_id": "chr:entity:king-of-kings",
+        "quotation": "giving him the title \"King of the Kings\"",
+        "lenses": [
+          "political",
+          "religious"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "1.4": [
+      {
+        "ref": "1.4",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "deposed",
+        "new_predicate": true,
+        "object_name": "Lepidus",
+        "object_id": "chr:entity:lepidus",
+        "quotation": "exceeded his powers in deposing Lepidus",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'deposed'"
+      },
+      {
+        "ref": "1.4",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "tookOverTerritoryOf",
+        "new_predicate": true,
+        "object_name": "Sextus Pompeius",
+        "object_id": "chr:entity:sextus-pompey",
+        "quotation": "in taking over the countries held by Sextus Pompeius",
+        "lenses": [
+          "political",
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'tookOverTerritoryOf'"
+      },
+      {
+        "ref": "1.4",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "executed",
+        "new_predicate": true,
+        "object_name": "Sextus Pompeius",
+        "object_id": "chr:entity:sextus-pompey",
+        "quotation": "that his execution of Sextus Pompeius was illegal",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'executed'"
+      },
+      {
+        "ref": "1.4",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "The causes of mutual dissatisfaction between the two had been accumulating",
+        "lenses": [
+          "political"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      }
+    ],
+    "1.5": [
+      {
+        "ref": "1.5",
+        "subject_name": "Gnaeus Domitius Ahenobarbus",
+        "subject_id": "chr:entity:gnaeus-domitius-ahenobarbus",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "both consuls, Gnaeus Domitius Ahenobarbus and Gaius Sosius, allied with Antony",
+        "lenses": [
+          "political"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "1.5",
+        "subject_name": "Gaius Sosius",
+        "subject_id": "chr:entity:gaius-sosius",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "both consuls, Gnaeus Domitius Ahenobarbus and Gaius Sosius, allied with Antony",
+        "lenses": [
+          "political"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "1.5",
+        "subject_name": "one-third of the Senate",
+        "subject_id": "",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "one-third of the Senate and both consuls, Gnaeus Domitius Ahenobarbus and Gaius Sosius, allied with Antony",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "1.5",
+        "subject_name": "Publius Canidius Crassus",
+        "subject_id": "chr:entity:publius-canidius-crassus",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "Antony's land forces",
+        "object_id": "chr:entity:antony-army-at-actium",
+        "quotation": "embarked under Publius Canidius Crassus",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      }
+    ],
+    "1.6": [
+      {
+        "ref": "1.6",
+        "subject_name": "Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "captured",
+        "new_predicate": false,
+        "object_name": "Methone",
+        "object_id": "chr:entity:proposed-place-methone",
+        "quotation": "his general Agrippa captured Methone",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "1.6",
+        "subject_name": "the Senate",
+        "subject_id": "",
+        "predicate": "deprivedOfAuthority",
+        "new_predicate": true,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "In issuing a declaration of war, the Senate deprived Antony of any legal authority",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'deprivedOfAuthority'"
+      },
+      {
+        "ref": "1.6",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Cleopatra",
+        "object_id": "chr:entity:cleopatra",
+        "quotation": "Octavian procured a proclamation of war against Cleopatra",
+        "lenses": [
+          "political"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      }
+    ],
+    "2.1": [],
+    "2.2": [],
+    "2.3": [
+      {
+        "ref": "2.3",
+        "subject_name": "Antony was forced to give the word to attack",
+        "subject_id": "",
+        "predicate": "triggeredBy",
+        "new_predicate": false,
+        "object_name": "Octavian ordered his vessels to steer to the right and pass the enemy's ships",
+        "object_id": "",
+        "quotation": "For fear of being surrounded, Antony was forced to give the word to attack.",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "2.4": [
+      {
+        "ref": "2.4",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "Antony's fleet",
+        "object_id": "chr:entity:antony-fleet-at-actium",
+        "quotation": "He led them through the straits towards the open sea.",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "Octavian's fleet",
+        "object_id": "chr:entity:octavian-fleet-at-actium",
+        "quotation": "led by the experienced admiral Agrippa",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "left wing of the fleet",
+        "object_id": "chr:entity:octavian-fleet-at-actium-left-wing",
+        "quotation": "commanding from the left wing of the fleet",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Lucius Arruntius",
+        "subject_id": "chr:entity:lucius-arruntius",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the centre of Octavian's fleet",
+        "object_id": "chr:entity:octavian-fleet-at-actium-centre",
+        "quotation": "Lucius Arruntius the centre",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Marcus Lurius",
+        "subject_id": "chr:entity:marcus-lurius",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the right of Octavian's fleet",
+        "object_id": "chr:entity:octavian-fleet-at-actium-right-wing",
+        "quotation": "Marcus Lurius the right",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Titus Statilius Taurus",
+        "subject_id": "chr:entity:titus-statilius-taurus",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "Octavian's armies",
+        "object_id": "chr:entity:octavian-army-at-actium",
+        "quotation": "Titus Statilius Taurus commanded Octavian's armies",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the Antonian fleet's right wing",
+        "object_id": "chr:entity:antony-fleet-at-actium-right-wing",
+        "quotation": "Antony and Lucius Gellius Poplicola commanded the Antonian fleet's right wing",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Lucius Gellius Poplicola",
+        "subject_id": "chr:entity:lucius-gellius-poplicola",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the Antonian fleet's right wing",
+        "object_id": "chr:entity:antony-fleet-at-actium-right-wing",
+        "quotation": "Antony and Lucius Gellius Poplicola commanded the Antonian fleet's right wing",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Marcus Octavius",
+        "subject_id": "",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the centre of the Antonian fleet",
+        "object_id": "chr:entity:antony-fleet-at-actium-centre",
+        "quotation": "Marcus Octavius and Marcus Insteius commanded the centre",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Marcus Insteius",
+        "subject_id": "chr:entity:marcus-insteius",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the centre of the Antonian fleet",
+        "object_id": "chr:entity:antony-fleet-at-actium-centre",
+        "quotation": "Marcus Octavius and Marcus Insteius commanded the centre",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Gaius Sosius",
+        "subject_id": "chr:entity:gaius-sosius",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the Antonian fleet's left wing",
+        "object_id": "chr:entity:antony-fleet-at-actium-left-wing",
+        "quotation": "while Gaius Sosius commanded the left wing",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Publius Canidius Crassus",
+        "subject_id": "chr:entity:publius-canidius-crassus",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the triumvir's land forces",
+        "object_id": "chr:entity:antony-army-at-actium",
+        "quotation": "Publius Canidius Crassus commanded the triumvir's land forces",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Antony's fleet",
+        "subject_id": "chr:entity:antony-fleet-at-actium",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "The two fleets met outside the Gulf of Actium on the morning of 2 September",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Octavian's fleet",
+        "subject_id": "chr:entity:octavian-fleet-at-actium",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "The two fleets met outside the Gulf of Actium on the morning of 2 September",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Octavian's fleet",
+        "subject_id": "chr:entity:octavian-fleet-at-actium",
+        "predicate": "hadStrength",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "Octavian's fleet had 400 galleys",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "2.4",
+        "subject_name": "Antony's fleet",
+        "subject_id": "chr:entity:antony-fleet-at-actium",
+        "predicate": "hadStrength",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "Antony's fleet had 250 larger galleys",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "2.5": [],
+    "2.6": [
+      {
+        "ref": "2.6",
+        "subject_name": "Antony's fleet",
+        "subject_id": "chr:entity:antony-fleet-at-actium",
+        "predicate": "hadStrength",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "It is estimated that Antony had around 140 ships, to Octavian's 260.",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "2.6",
+        "subject_name": "Octavian's fleet",
+        "subject_id": "chr:entity:octavian-fleet-at-actium",
+        "predicate": "hadStrength",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "It is estimated that Antony had around 140 ships, to Octavian's 260.",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "2.6",
+        "subject_name": "Antony's fleet",
+        "subject_id": "chr:entity:antony-fleet-at-actium",
+        "predicate": "hadStrength",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "Antony had shown up to Actium with a much larger force of around 500 ships",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "2.6",
+        "subject_name": "Antony's fleet",
+        "subject_id": "chr:entity:antony-fleet-at-actium",
+        "predicate": "instanceOf",
+        "new_predicate": false,
+        "object_name": "quinquereme",
+        "object_id": "chr:entity:type-quinquereme",
+        "quotation": "quinqueremes with smaller quadriremes",
+        "lenses": [
+          "military"
+        ],
+        "class": "far",
+        "why": "new, an end outside the event's one-hop scope"
+      }
+    ],
+    "2.7": [],
+    "2.8": [],
+    "2.9": [
+      {
+        "ref": "2.9",
+        "subject_name": "Quintus Dellius",
+        "subject_id": "chr:entity:quintus-dellius",
+        "predicate": "defectedTo",
+        "new_predicate": false,
+        "object_name": "Octavian",
+        "object_id": "chr:entity:augustus",
+        "quotation": "one of Antony's generals, Quintus Dellius, defected to Octavian",
+        "lenses": [
+          "military",
+          "social"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "2.10": [
+      {
+        "ref": "2.10",
+        "subject_name": "Octavian's fleet put to sea",
+        "subject_id": "",
+        "predicate": "triggeredBy",
+        "new_predicate": false,
+        "object_name": "Antony was forced to extend his line from the protection of the shore and finally engage the enemy",
+        "object_id": "",
+        "quotation": "Seeing this, Octavian's fleet put to sea.",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "2.10",
+        "subject_name": "Antony was forced to attack",
+        "subject_id": "",
+        "predicate": "triggeredBy",
+        "new_predicate": false,
+        "object_name": "Octavian refused to be drawn out",
+        "object_id": "",
+        "quotation": "Octavian refused to be drawn out, so Antony was forced to attack",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "2.10",
+        "subject_name": "Octavian's fleet",
+        "subject_id": "chr:entity:octavian-fleet-at-actium",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "By about noon the fleets were in formation",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      }
+    ],
+    "2.11": [
+      {
+        "ref": "2.11",
+        "subject_name": "Cleopatra's fleet",
+        "subject_id": "chr:entity:cleopatra-squadron-at-actium",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "Cleopatra's fleet, in the rear, retreated to the open sea without engaging.",
+        "lenses": [
+          "military"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      }
+    ],
+    "2.12": [],
+    "2.13": [
+      {
+        "ref": "2.13",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the ships on the northern part of the formation",
+        "object_id": "",
+        "quotation": "Eventually Antony sent the ships on the northern part of the formation to attack.",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "2.14": [
+      {
+        "ref": "2.14",
+        "subject_name": "Antony's camp was occupied",
+        "subject_id": "",
+        "predicate": "resultedIn",
+        "new_predicate": false,
+        "object_name": "the war",
+        "object_id": "chr:entity:final-war-of-the-roman-republic",
+        "quotation": "Antony's camp was occupied, bringing an end to the war.",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "2.15": [],
+    "3.1": [],
+    "3.2": [
+      {
+        "ref": "3.2",
+        "subject_name": "Antyllus",
+        "subject_id": "chr:entity:marcus-antonius-antyllus",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "his eldest son Antyllus",
+        "lenses": [
+          "social"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "3.2",
+        "subject_name": "Pinarius",
+        "subject_id": "chr:entity:lucius-pinarius",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the army stationed near Paraetonium",
+        "object_id": "",
+        "quotation": "the army stationed near Paraetonium under Pinarius",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.2",
+        "subject_name": "Gallus",
+        "subject_id": "chr:entity:proposed-person-gaius-cornelius-gallus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "Antony was defeated by Gallus",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "3.3": [
+      {
+        "ref": "3.3",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Alexandria",
+        "object_id": "chr:entity:battle-of-alexandria",
+        "quotation": "a minor victory at Alexandria on 31 July 30 BC",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "3.3",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Octavian",
+        "object_id": "chr:entity:augustus",
+        "quotation": "in which he was decisively beaten",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "3.4": [
+      {
+        "ref": "3.4",
+        "subject_name": "Caesarion",
+        "subject_id": "chr:entity:caesarion",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "the son of Julius Caesar and Cleopatra, Caesarion",
+        "lenses": [
+          "social"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "3.4",
+        "subject_name": "Caesarion",
+        "subject_id": "chr:entity:caesarion",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Cleopatra",
+        "object_id": "chr:entity:cleopatra",
+        "quotation": "the son of Julius Caesar and Cleopatra, Caesarion",
+        "lenses": [
+          "social"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "3.4",
+        "subject_name": "Antyllus",
+        "subject_id": "chr:entity:marcus-antonius-antyllus",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "the elder son of Antony and Fulvia, Antyllus",
+        "lenses": [
+          "social"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "3.4",
+        "subject_name": "Antyllus",
+        "subject_id": "chr:entity:marcus-antonius-antyllus",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Fulvia",
+        "object_id": "",
+        "quotation": "the elder son of Antony and Fulvia, Antyllus",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.4",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "pardoned",
+        "new_predicate": true,
+        "object_name": "many of his opponents",
+        "object_id": "",
+        "quotation": "he was given credit for pardoning many of his opponents",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'pardoned'"
+      },
+      {
+        "ref": "3.4",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "celebratedTriumphFor",
+        "new_predicate": true,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "the second for the Battle of Actium",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'celebratedTriumphFor'"
+      }
+    ],
+    "3.5": [
+      {
+        "ref": "3.5",
+        "subject_name": "Battle of Actium",
+        "subject_id": "chr:entity:battle-of-actium",
+        "predicate": "ledTo",
+        "new_predicate": false,
+        "object_name": "Roman Empire",
+        "object_id": "chr:entity:roman-empire",
+        "quotation": "marked Rome's transition from republic to empire",
+        "lenses": [
+          "political"
+        ],
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
+      },
+      {
+        "ref": "3.5",
+        "subject_name": "Ptolemaic Kingdom",
+        "subject_id": "chr:entity:ptolemaic-kingdom",
+        "predicate": "becameRomanProvince",
+        "new_predicate": true,
+        "object_name": "Roman province",
+        "object_id": "",
+        "quotation": "turning it into a Roman province",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'becameRomanProvince'"
+      }
+    ],
+    "3.6": [
+      {
+        "ref": "3.6",
+        "subject_name": "Nicopolis",
+        "subject_id": "chr:entity:nicopolis",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "To commemorate his victory, Octavian founded the nearby city of Nicopolis",
+        "lenses": [
+          "religious"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Nicopolis",
+        "subject_id": "chr:entity:nicopolis",
+        "predicate": "locatedIn",
+        "new_predicate": true,
+        "object_name": "Epirus",
+        "object_id": "chr:entity:epirus",
+        "quotation": "on the southernmost promontory of Epirus",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'locatedIn'"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Nicopolis",
+        "subject_id": "chr:entity:nicopolis",
+        "predicate": "situatedOpposite",
+        "new_predicate": true,
+        "object_name": "Actium",
+        "object_id": "chr:entity:actium-promontory",
+        "quotation": "opposite Actium at the mouth of the Ambracian Gulf",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'situatedOpposite'"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Campsite Memorial",
+        "subject_id": "",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "To commemorate his victory",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Campsite Memorial",
+        "subject_id": "",
+        "predicate": "locatedNear",
+        "new_predicate": true,
+        "object_name": "Nicopolis",
+        "object_id": "chr:entity:nicopolis",
+        "quotation": "On a hill just north of the newly founded Nicopolis",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'locatedNear'"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Campsite Memorial",
+        "subject_id": "",
+        "predicate": "dedicatedTo",
+        "new_predicate": true,
+        "object_name": "Neptune, Mars, and Apollo",
+        "object_id": "",
+        "quotation": "a tropaion dedicated to Neptune, Mars, and Apollo",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'dedicatedTo'"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Actian dekanaia",
+        "subject_id": "",
+        "predicate": "locatedIn",
+        "new_predicate": true,
+        "object_name": "Actium",
+        "object_id": "chr:entity:actium-promontory",
+        "quotation": "At the cape of Actium",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'locatedIn'"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "captured",
+        "new_predicate": false,
+        "object_name": "ten warships from his enemy's fleet",
+        "object_id": "",
+        "quotation": "a whole set of ten warships captured from his enemy's fleet",
+        "lenses": [
+          "military",
+          "economic"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Octavian",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "invoked",
+        "new_predicate": true,
+        "object_name": "Apollo Aktios",
+        "object_id": "",
+        "quotation": "Apollo Aktios was a deity whom Octavian repeatedly invoked",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'invoked'"
+      },
+      {
+        "ref": "3.6",
+        "subject_name": "Temple of Apollo Aktios",
+        "subject_id": "",
+        "predicate": "renovatedAfter",
+        "new_predicate": true,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "the temple was renovated and enlarged following his victory",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'renovatedAfter'"
+      }
+    ]
+  },
+  "voices": {
+    "added": 0,
+    "evidence": 0,
+    "toDrafter": 2
+  }
+}

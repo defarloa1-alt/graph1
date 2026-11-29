@@ -1,0 +1,143 @@
+{
+  "workId": "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 10,
+  "createdAt": "2026-11-25T16:25:25.946921+00:00",
+  "promptVersion": "source-brief-v3-f710a1ff",
+  "readingRulesVersion": 2,
+  "model": "claude-opus-5-5",
+  "stopReason": "end_turn",
+  "inputTokens": 107040,
+  "outputTokens": 2177,
+  "requestId": "req_011ChPxVKoSBX72wFnJFx4Pg",
+  "sample": {
+    "refs": [
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8",
+      "7.9",
+      "7.10",
+      "7.11",
+      "7.12",
+      "7.13",
+      "7.14",
+      "7.15",
+      "7.16",
+      "7.17",
+      "7.18",
+      "7.19",
+      "7.20",
+      "7.22",
+      "7.23"
+    ],
+    "characters": 20026,
+    "budget": 60000
+  },
+  "conventions": [
+    {
+      "kind": "naming",
+      "rule": "The bare name Caesar denotes Julius Caesar in some sentences and the young heir (the in-scope Augustus) in others, sometimes within one passage; decide from context each time which man is meant before linking it.",
+      "why": "Linking every Caesar to Julius Caesar, or every Caesar to Augustus, would misattribute acts across two different people.",
+      "evidence": [
+        {
+          "ref": "7.1",
+          "quotation": "After the assassination of Caesar"
+        },
+        {
+          "ref": "7.1",
+          "quotation": "the three armies in consequence became subject to Caesar only"
+        },
+        {
+          "ref": "7.2",
+          "quotation": "Lepidus, who had been master of the horse to Caesar"
+        },
+        {
+          "ref": "7.2",
+          "quotation": "By the mediation of Lepidus, Caesar shortly after made peace with Antony"
+        }
+      ]
+    },
+    {
+      "kind": "naming",
+      "rule": "The author calls the heir by later titles and in varying combinations (Octavianus, Augustus, and compound forms) even for events before he bore the imperial title; link all these forms to the in-scope Augustus and do not read the title as dating the event.",
+      "why": "The retrospective title could otherwise be taken as evidence of when an act happened or as a different person.",
+      "evidence": [
+        {
+          "ref": "7.1",
+          "quotation": "this is the same who was afterwards called Augustus"
+        },
+        {
+          "ref": "7.3",
+          "quotation": "Caesar Octavianus Augustus, therefore, and Mark Antony"
+        },
+        {
+          "ref": "7.7",
+          "quotation": "He was defeated by Augustus in the remarkable and celebrated sea-fight at Actium"
+        }
+      ]
+    },
+    {
+      "kind": "naming",
+      "rule": "Antony the triumvir and his brother Lucius Antonius both appear as consuls; only the man the source ties to Cleopatra and the sea-fight is the in-scope Mark Antony.",
+      "why": "A consul named Antonius is not automatically the triumvir.",
+      "evidence": [
+        {
+          "ref": "7.3",
+          "quotation": "But the consul Lucius Antonius, the brother of him who had fought with Caesar"
+        },
+        {
+          "ref": "7.1",
+          "quotation": "and Antony, the consul, being of Caesar's party"
+        }
+      ]
+    },
+    {
+      "kind": "dating",
+      "rule": "Times are given as years from the founding of the city, as years counted from a consulship or reign, or as ages, often hedged as approximate; keep these in the source's wording and do not convert them to BCE dates yourself.",
+      "why": "Conversion from these reckonings is the reader's inference, not the source's statement.",
+      "evidence": [
+        {
+          "ref": "7.1",
+          "quotation": "in about the seven hundred and ninth year of the city"
+        },
+        {
+          "ref": "7.8",
+          "quotation": "returned to Rome in the twelfth year after he had been elected consul"
+        }
+      ]
+    },
+    {
+      "kind": "stance",
+      "rule": "This is a late, highly compressed imperial abridgement favourable to Augustus that reduces the battle and its aftermath to a sentence; draft only what it states, without inferring commanders, forces, or phases it does not name, and record its moral judgements on motive and blame as interpretation notes rather than as events.",
+      "why": "The author assigns cause to a character's ambition and praises the victor; these are readings, not narrated steps.",
+      "evidence": [
+        {
+          "ref": "7.7",
+          "quotation": "at the instigation of his wife Cleopatra, the queen of Egypt, who aspired with a womanish ambition to reign at Rome"
+        },
+        {
+          "ref": "7.8",
+          "quotation": "considered in most respects, and not without reason, to resemble a divinity"
+        }
+      ]
+    },
+    {
+      "kind": "apparatus",
+      "rule": "Names set in full capitals mark the start of a new reign in this edition's typography; treat them as ordinary names, not as emphasis or headings carrying claims.",
+      "why": "The capitalisation is presentational and adds no content.",
+      "evidence": [
+        {
+          "ref": "7.8",
+          "quotation": "OCTAVIANUS AUGUSTUS returned to Rome"
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "notes": "The sample covers the Actium episode only in a single compressed sentence; most passages concern later emperors and are out of scope for this inquiry."
+}

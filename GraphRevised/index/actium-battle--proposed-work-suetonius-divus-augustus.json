@@ -1,0 +1,3774 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-suetonius-divus-augustus",
+  "createdAt": "2026-11-26T05:04:10.339713+00:00",
+  "promptVersion": "passage-indexer-v1-7d99f1f4",
+  "model": "claude-haiku-5-5",
+  "predicateRegistryVersion": "predicates-v22",
+  "usage": {
+    "inputTokens": 45904,
+    "cacheReadTokens": 288535,
+    "cacheWriteTokens": 0,
+    "outputTokens": 102067,
+    "calls": 14,
+    "unindexed": []
+  },
+  "passages": 99,
+  "refs": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99"
+  ],
+  "matchedAt": "2026-11-26T05:04:10.830065+00:00",
+  "voices": {
+    "added": 8,
+    "evidence": 9,
+    "toDrafter": 0
+  },
+  "classes": {
+    "existingVoice": 0,
+    "existing": 17,
+    "near": 20,
+    "far": 4,
+    "unknownEntity": 84,
+    "newPredicate": 106,
+    "setAside": 0
+  },
+  "triples": {
+    "1": [],
+    "2": [],
+    "3": [
+      {
+        "ref": "3",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Caius Octavius",
+        "object_id": "",
+        "quotation": "His father Caius Octavius was",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "4": [
+      {
+        "ref": "4",
+        "subject_name": "the elder Octavia",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Caius Octavius",
+        "object_id": "",
+        "quotation": "leaving behind him a daughter, the elder Octavia, by Ancharia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4",
+        "subject_name": "Octavia the Younger",
+        "subject_id": "chr:entity:octavia-the-younger",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Atia",
+        "object_id": "chr:entity:atia",
+        "quotation": "Octavia the younger, as well as Augustus, by Atia",
+        "lenses": [
+          "social"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))",
+        "voice": "chr:assertion:octavia-the-younger:child-of:atia:q080416dc4e"
+      },
+      {
+        "ref": "4",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Atia",
+        "object_id": "chr:entity:atia",
+        "quotation": "Octavia the younger, as well as Augustus, by Atia",
+        "lenses": [
+          "social"
+        ],
+        "class": "far",
+        "why": "new, an end outside the event's one-hop scope"
+      },
+      {
+        "ref": "4",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "siblingOf",
+        "new_predicate": false,
+        "object_name": "Octavia the Younger",
+        "object_id": "chr:entity:octavia-the-younger",
+        "quotation": "Octavia the younger, as well as Augustus, by Atia",
+        "lenses": [
+          "social"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (4 voice(s))",
+        "voice": "chr:assertion:augustus:sibling-of:octavia-the-younger:q080416dc4e"
+      },
+      {
+        "ref": "4",
+        "subject_name": "Atia",
+        "subject_id": "chr:entity:atia",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Marcus Atius Balbus",
+        "object_id": "",
+        "quotation": "Atia, who was the daughter of Marcus Atius Balbus",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4",
+        "subject_name": "Julia",
+        "subject_id": "",
+        "predicate": "siblingOf",
+        "new_predicate": false,
+        "object_name": "Caius Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "Julia, sister to Caius Julius Caesar",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "4",
+        "subject_name": "Marcus Atius Balbus",
+        "subject_id": "",
+        "predicate": "relatedTo",
+        "new_predicate": true,
+        "object_name": "Pompey the Great",
+        "object_id": "",
+        "quotation": "By the mother's side he was nearly related to Pompey the Great",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'relatedTo'"
+      }
+    ],
+    "5": [
+      {
+        "ref": "5",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "born",
+        "new_predicate": false,
+        "object_name": "",
+        "object_id": "",
+        "quotation": "Augustus was born in the consulship of Marcus Tullius Cicero and Caius Antonius",
+        "lenses": [],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "5",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "bornAt",
+        "new_predicate": false,
+        "object_name": "Palatine Hill",
+        "object_id": "",
+        "quotation": "in the quarter of the Palatine Hill",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "5",
+        "subject_name": "a chapel dedicated to him",
+        "subject_id": "",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "a chapel dedicated to him, and built a little after his death",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "6": [],
+    "7": [
+      {
+        "ref": "7",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "surnameGiven",
+        "new_predicate": true,
+        "object_name": "Thurinus",
+        "object_id": "",
+        "quotation": "the surname of Thurinus was given him",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'surnameGiven'"
+      },
+      {
+        "ref": "7",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "adoptedBy",
+        "new_predicate": false,
+        "object_name": "Caius Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "the former in compliance with the will of his great-uncle",
+        "lenses": [
+          "social"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "8": [
+      {
+        "ref": "8",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "nephewOf",
+        "new_predicate": true,
+        "object_name": "Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "Upon his uncle's expedition to Spain",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'nephewOf'"
+      },
+      {
+        "ref": "8",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "namedHeirOf",
+        "new_predicate": true,
+        "object_name": "Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "he was appointed his heir",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'namedHeirOf'"
+      },
+      {
+        "ref": "8",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "stepchildOf",
+        "new_predicate": true,
+        "object_name": "Marcius Philippus",
+        "object_id": "",
+        "quotation": "his step-father, Marcius Philippus",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'stepchildOf'"
+      },
+      {
+        "ref": "8",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "he first held the government in conjunction with Mark Antony and Marcus Lepidus",
+        "lenses": [
+          "political"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))",
+        "voice": "chr:assertion:augustus:allied-with:mark-antony:q080416dc4e"
+      },
+      {
+        "ref": "8",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Marcus Lepidus",
+        "object_id": "chr:entity:lepidus",
+        "quotation": "he first held the government in conjunction with Mark Antony and Marcus Lepidus",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "9": [
+      {
+        "ref": "9",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "He was engaged in five civil wars, namely, those of Modena, Philippi, Perugia, Sicily, and Actium",
+        "lenses": [
+          "military"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (9 voice(s))",
+        "voice": "chr:assertion:augustus:participated-in:battle-of-actium:q080416dc4e"
+      },
+      {
+        "ref": "9",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "the first and last of which were against Antony",
+        "lenses": [
+          "political",
+          "military"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (9 voice(s))",
+        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+      },
+      {
+        "ref": "9",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Brutus and Cassius",
+        "object_id": "",
+        "quotation": "the second against Brutus and Cassius",
+        "lenses": [
+          "political",
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "9",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Lucius Antonius",
+        "object_id": "",
+        "quotation": "the third against Lucius Antonius",
+        "lenses": [
+          "military",
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "9",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Sextus Pompeius",
+        "object_id": "chr:entity:sextus-pompey",
+        "quotation": "the fourth against Sextus Pompeius",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "9",
+        "subject_name": "Lucius Antonius",
+        "subject_id": "",
+        "predicate": "siblingOf",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "the third against Lucius Antonius, the triumvir's brother",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "10": [
+      {
+        "ref": "10",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "nephewOf",
+        "new_predicate": true,
+        "object_name": "Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "revenging the murder of his uncle",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'nephewOf'"
+      },
+      {
+        "ref": "10",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "consul",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "the consul, Mark Antony",
+        "lenses": [
+          "political"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (6 voice(s))",
+        "voice": "chr:assertion:mark-antony:held-position:roman-consul:q080416dc4e"
+      },
+      {
+        "ref": "10",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "opposing him in his suit",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "10",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "defectedTo",
+        "new_predicate": false,
+        "object_name": "party of the nobles",
+        "object_id": "",
+        "quotation": "he went over to the party of the nobles",
+        "lenses": [
+          "political",
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "10",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "the troops he had gathered",
+        "object_id": "",
+        "quotation": "Being now commissioned by the senate to command the troops he had gathered",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "11": [],
+    "12": [
+      {
+        "ref": "12",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "fined",
+        "new_predicate": true,
+        "object_name": "the Nursini",
+        "object_id": "",
+        "quotation": "he fined the Nursini in a large sum of money",
+        "lenses": [
+          "economic",
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'fined'"
+      }
+    ],
+    "13": [
+      {
+        "ref": "13",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "Having entered into a confederacy with Antony and Lepidus",
+        "lenses": [
+          "political"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))",
+        "voice": "chr:assertion:augustus:allied-with:mark-antony:q080416dc4e"
+      },
+      {
+        "ref": "13",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Lepidus",
+        "object_id": "chr:entity:lepidus",
+        "quotation": "Having entered into a confederacy with Antony and Lepidus",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "14": [
+      {
+        "ref": "14",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Lucius Antony",
+        "object_id": "",
+        "quotation": "obliged Lucius Antony, who, presuming upon his own authority as consul, and his brother's power, was raising new commotions",
+        "lenses": [
+          "political",
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "15": [
+      {
+        "ref": "15",
+        "subject_name": "altar",
+        "subject_id": "",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "an altar raised to Julius Caesar",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "16": [
+      {
+        "ref": "16",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Pompey",
+        "object_id": "chr:entity:sextus-pompey",
+        "quotation": "He soon commenced the Sicilian war",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "16",
+        "subject_name": "Demochares",
+        "subject_id": "",
+        "predicate": "servedUnder",
+        "new_predicate": false,
+        "object_name": "Pompey",
+        "object_id": "chr:entity:sextus-pompey",
+        "quotation": "Demochares and Apollophanes, Pompey's admirals",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "16",
+        "subject_name": "Apollophanes",
+        "subject_id": "",
+        "predicate": "servedUnder",
+        "new_predicate": false,
+        "object_name": "Pompey",
+        "object_id": "chr:entity:sextus-pompey",
+        "quotation": "Demochares and Apollophanes, Pompey's admirals",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "16",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "banished",
+        "new_predicate": true,
+        "object_name": "Lepidus",
+        "object_id": "chr:entity:lepidus",
+        "quotation": "banished him for life to Circeii",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'banished'"
+      }
+    ],
+    "17": [
+      {
+        "ref": "17",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "The alliance between him and Antony, which had always been precarious",
+        "lenses": [
+          "political"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))",
+        "voice": "chr:assertion:augustus:allied-with:mark-antony:q080416dc4e"
+      },
+      {
+        "ref": "17",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "he defeated him in a naval engagement near Actium",
+        "lenses": [
+          "military",
+          "political"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (9 voice(s))",
+        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+      },
+      {
+        "ref": "17",
+        "subject_name": "Caius Sosius",
+        "subject_id": "chr:entity:gaius-sosius",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "consul",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "Caius Sosius and Titus Domitius, at that time consuls",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "17",
+        "subject_name": "Titus Domitius",
+        "subject_id": "",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "consul",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "Caius Sosius and Titus Domitius, at that time consuls",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "17",
+        "subject_name": "people of Bologna",
+        "subject_id": "",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "joining in the association with the rest of Italy to support his cause",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "17",
+        "subject_name": "Caesario",
+        "subject_id": "chr:entity:caesarion",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Cleopatra",
+        "object_id": "chr:entity:cleopatra",
+        "quotation": "Caesario, Cleopatra's son by Caesar",
+        "lenses": [
+          "social"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (5 voice(s))",
+        "voice": "chr:assertion:caesarion:child-of:cleopatra:q080416dc4e"
+      },
+      {
+        "ref": "17",
+        "subject_name": "Caesario",
+        "subject_id": "chr:entity:caesarion",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Julius Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "Caesario, Cleopatra's son by Caesar",
+        "lenses": [
+          "social"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "18": [
+      {
+        "ref": "18",
+        "subject_name": "Nicopolis",
+        "subject_id": "chr:entity:nicopolis",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "To perpetuate the glory of his victory at Actium, he built the city of Nicopolis",
+        "lenses": [
+          "religious"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "19": [
+      {
+        "ref": "19",
+        "subject_name": "Julia",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "his daughter Julia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "19",
+        "subject_name": "Telephus",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Octavius",
+        "object_id": "chr:entity:augustus",
+        "quotation": "proposed to fall both upon Octavius and the senate",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "20": [
+      {
+        "ref": "20",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "the Dalmatian war",
+        "object_id": "chr:entity:roman-dalmatae-wars",
+        "quotation": "He conducted in person only two foreign wars; the Dalmatian",
+        "lenses": [
+          "military"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "20",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "the Cantabrian war",
+        "object_id": "",
+        "quotation": "and, after Antony's final defeat, the Cantabrian",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "21": [
+      {
+        "ref": "21",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "conquered",
+        "new_predicate": true,
+        "object_name": "Cantabria",
+        "object_id": "",
+        "quotation": "He conquered, however, partly in person, and partly by his lieutenants, Cantabria, Aquitania and Pannonia",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'conquered'"
+      },
+      {
+        "ref": "21",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "conquered",
+        "new_predicate": true,
+        "object_name": "Aquitania",
+        "object_id": "",
+        "quotation": "He conquered, however, partly in person, and partly by his lieutenants, Cantabria, Aquitania and Pannonia",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'conquered'"
+      },
+      {
+        "ref": "21",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "conquered",
+        "new_predicate": true,
+        "object_name": "Pannonia",
+        "object_id": "",
+        "quotation": "He conquered, however, partly in person, and partly by his lieutenants, Cantabria, Aquitania and Pannonia",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'conquered'"
+      },
+      {
+        "ref": "21",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "conquered",
+        "new_predicate": true,
+        "object_name": "Dalmatia",
+        "object_id": "",
+        "quotation": "Dalmatia, with all Illyricum and Rhaetia",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'conquered'"
+      },
+      {
+        "ref": "21",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "conquered",
+        "new_predicate": true,
+        "object_name": "Rhaetia",
+        "object_id": "",
+        "quotation": "Dalmatia, with all Illyricum and Rhaetia",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'conquered'"
+      }
+    ],
+    "22": [
+      {
+        "ref": "22",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "triumphedFor",
+        "new_predicate": true,
+        "object_name": "Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "He had also three curule triumphs for his several victories in Dalmatia, Actium, and Alexandria",
+        "lenses": [
+          "military",
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'triumphedFor'"
+      }
+    ],
+    "23": [
+      {
+        "ref": "23",
+        "subject_name": "Varus",
+        "subject_id": "",
+        "predicate": "commanded",
+        "new_predicate": false,
+        "object_name": "three legions",
+        "object_id": "",
+        "quotation": "that of Varus threatened the security of the empire itself; three legions, with the commander",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "23",
+        "subject_name": "Lollius",
+        "subject_id": "",
+        "predicate": "servedUnder",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "twice in Germany, under his lieutenants Lollius and Varus",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "23",
+        "subject_name": "Varus",
+        "subject_id": "",
+        "predicate": "servedUnder",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "twice in Germany, under his lieutenants Lollius and Varus",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "23",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "madeVowTo",
+        "new_predicate": true,
+        "object_name": "Jupiter, Optimus, Maximus",
+        "object_id": "",
+        "quotation": "He made a vow to celebrate the great games in honour of Jupiter, Optimus, Maximus",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'madeVowTo'"
+      }
+    ],
+    "24": [
+      {
+        "ref": "24",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "disbanded",
+        "new_predicate": true,
+        "object_name": "tenth legion",
+        "object_id": "",
+        "quotation": "The tenth legion becoming mutinous, he disbanded it with ignominy",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'disbanded'"
+      },
+      {
+        "ref": "24",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "decimated",
+        "new_predicate": true,
+        "object_name": "cohorts",
+        "object_id": "",
+        "quotation": "The cohorts which yielded their ground in time of action, he decimated",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'decimated'"
+      }
+    ],
+    "25": [
+      {
+        "ref": "25",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "awardedDecoration",
+        "new_predicate": true,
+        "object_name": "M. Agrippa",
+        "object_id": "chr:entity:marcus-vipsanius-agrippa",
+        "quotation": "He presented M. Agrippa, after the naval engagement in the Sicilian war, with a sea-green banner.",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'awardedDecoration'"
+      }
+    ],
+    "26": [
+      {
+        "ref": "26",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "consulship",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "He seized the consulship in the twentieth year of his age",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "26",
+        "subject_name": "Caius",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "his two sons, Caius and Lucius",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "26",
+        "subject_name": "Lucius",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "his two sons, Caius and Lucius",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "27": [
+      {
+        "ref": "27",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "memberOf",
+        "new_predicate": false,
+        "object_name": "triumvirate for settling the commonwealth",
+        "object_id": "chr:entity:second-triumvirate",
+        "quotation": "he acted as one of the triumvirate for settling the commonwealth",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "27",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "proscribed",
+        "new_predicate": true,
+        "object_name": "Caius Toranius",
+        "object_id": "",
+        "quotation": "even proscribed Caius Toranius, his guardian",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'proscribed'"
+      },
+      {
+        "ref": "27",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "advancedToRank",
+        "new_predicate": true,
+        "object_name": "T. Vinius Philopoemen",
+        "object_id": "",
+        "quotation": "he advanced T. Vinius Philopoemen to the equestrian rank",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'advancedToRank'"
+      },
+      {
+        "ref": "27",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "ordered",
+        "new_predicate": true,
+        "object_name": "Pinarius",
+        "object_id": "",
+        "quotation": "he ordered him to be stabbed before his eyes",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'ordered'"
+      },
+      {
+        "ref": "27",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "ordered",
+        "new_predicate": true,
+        "object_name": "Quintus Gallius",
+        "object_id": "",
+        "quotation": "ordered him to be put to death",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'ordered'"
+      },
+      {
+        "ref": "27",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "heldPower",
+        "new_predicate": false,
+        "object_name": "tribunitian power",
+        "object_id": "",
+        "quotation": "He accepted of the tribunitian power for life",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "27",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "heldPower",
+        "new_predicate": false,
+        "object_name": "supervision of morality and observance of the laws",
+        "object_id": "",
+        "quotation": "He also had the supervision of morality and observance of the laws, for life",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "28": [
+      {
+        "ref": "28",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "he had often charged him with being the obstacle to its restoration",
+        "lenses": [
+          "political"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (9 voice(s))",
+        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+      }
+    ],
+    "29": [
+      {
+        "ref": "29",
+        "subject_name": "temple of Mars the Avenger",
+        "subject_id": "",
+        "predicate": "builtInFulfilmentOfVow",
+        "new_predicate": true,
+        "object_name": "war of Philippi",
+        "object_id": "",
+        "quotation": "The temple of Mars was built in fulfilment of a vow made during the war of Philippi",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'builtInFulfilmentOfVow'"
+      },
+      {
+        "ref": "29",
+        "subject_name": "temple of Jupiter Tonans",
+        "subject_id": "",
+        "predicate": "builtInAcknowledgmentOf",
+        "new_predicate": true,
+        "object_name": "escape from a great danger in his Cantabrian expedition",
+        "object_id": "",
+        "quotation": "in acknowledgment of his escape from a great danger in his Cantabrian expedition",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'builtInAcknowledgmentOf'"
+      },
+      {
+        "ref": "29",
+        "subject_name": "amphitheatre",
+        "subject_id": "",
+        "predicate": "builtBy",
+        "new_predicate": true,
+        "object_name": "Statilius Taurus",
+        "object_id": "chr:entity:titus-statilius-taurus",
+        "quotation": "an amphitheatre by Statilius Taurus",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'builtBy'"
+      },
+      {
+        "ref": "29",
+        "subject_name": "several other noble edifices",
+        "subject_id": "",
+        "predicate": "builtBy",
+        "new_predicate": true,
+        "object_name": "Marcus Agrippa",
+        "object_id": "chr:entity:marcus-vipsanius-agrippa",
+        "quotation": "several other noble edifices by Marcus Agrippa",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'builtBy'"
+      },
+      {
+        "ref": "29",
+        "subject_name": "temple of Saturn",
+        "subject_id": "",
+        "predicate": "builtBy",
+        "new_predicate": true,
+        "object_name": "Munatius Plancus",
+        "object_id": "",
+        "quotation": "a temple of Saturn by Munatius Plancus",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'builtBy'"
+      }
+    ],
+    "30": [
+      {
+        "ref": "30",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "deposited",
+        "new_predicate": true,
+        "object_name": "cell of the temple of Jupiter Capitolinus",
+        "object_id": "",
+        "quotation": "he deposited in the cell of the temple of Jupiter Capitolinus, sixteen thousand pounds of gold",
+        "lenses": [
+          "religious",
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'deposited'"
+      }
+    ],
+    "31": [
+      {
+        "ref": "31",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "Pontifex Maximus",
+        "object_id": "",
+        "quotation": "The office of Pontifex Maximus, of which he could not decently deprive Lepidus as long as he lived, he assumed as soon as he was dead.",
+        "lenses": [
+          "political",
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "31",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "destroyed",
+        "new_predicate": true,
+        "object_name": "prophetical books",
+        "object_id": "",
+        "quotation": "he committed to the flames",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'destroyed'"
+      },
+      {
+        "ref": "31",
+        "subject_name": "month Sextilis",
+        "subject_id": "",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "called the month Sextilis, by his own name, August",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "31",
+        "subject_name": "killing of Caius Caesar",
+        "subject_id": "chr:entity:assassination-of-julius-caesar",
+        "predicate": "occurredAt",
+        "new_predicate": false,
+        "object_name": "senate-house",
+        "object_id": "",
+        "quotation": "the senate-house, in which Caius Caesar had been killed",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "31",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "removed",
+        "new_predicate": true,
+        "object_name": "statue of Pompey",
+        "object_id": "",
+        "quotation": "He likewise removed the statue of Pompey from the senate-house",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'removed'"
+      }
+    ],
+    "32": [
+      {
+        "ref": "32",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "suppressed",
+        "new_predicate": true,
+        "object_name": "banditti",
+        "object_id": "",
+        "quotation": "The banditti he quelled by establishing posts of soldiers",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'suppressed'"
+      },
+      {
+        "ref": "32",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "dissolved",
+        "new_predicate": true,
+        "object_name": "associations",
+        "object_id": "",
+        "quotation": "all associations, those only excepted which were of ancient standing, and recognised by the laws, were dissolved",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'dissolved'"
+      },
+      {
+        "ref": "32",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "burnt",
+        "new_predicate": true,
+        "object_name": "notes of those long in arrear with the treasury",
+        "object_id": "",
+        "quotation": "He burnt all the notes of those who had been a long time in arrear with the treasury",
+        "lenses": [
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'burnt'"
+      },
+      {
+        "ref": "32",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "addedJudgeClass",
+        "new_predicate": true,
+        "object_name": "Ducenarii",
+        "object_id": "",
+        "quotation": "he added a fourth, consisting of persons of inferior order, who were called Ducenarii",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'addedJudgeClass'"
+      }
+    ],
+    "33": [
+      {
+        "ref": "33",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "assignedAppeals",
+        "new_predicate": true,
+        "object_name": "the praetor of the city",
+        "object_id": "",
+        "quotation": "All appeals in causes between inhabitants of Rome, he assigned every year to the praetor of the city",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'assignedAppeals'"
+      }
+    ],
+    "34": [
+      {
+        "ref": "34",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "abrogated",
+        "new_predicate": true,
+        "object_name": "some laws",
+        "object_id": "",
+        "quotation": "Some laws he abrogated, and he made some new ones",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'abrogated'"
+      },
+      {
+        "ref": "34",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "enacted",
+        "new_predicate": true,
+        "object_name": "the sumptuary law",
+        "object_id": "",
+        "quotation": "such as the sumptuary law, that relating to adultery and the violation of chastity",
+        "lenses": [
+          "political",
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'enacted'"
+      }
+    ],
+    "35": [
+      {
+        "ref": "35",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "conductedScrutinyWith",
+        "new_predicate": true,
+        "object_name": "Agrippa",
+        "object_id": "chr:entity:marcus-vipsanius-agrippa",
+        "quotation": "the last was conducted by himself and Agrippa",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'conductedScrutinyWith'"
+      }
+    ],
+    "36": [],
+    "37": [
+      {
+        "ref": "37",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "revivedOffice",
+        "new_predicate": true,
+        "object_name": "censor",
+        "object_id": "",
+        "quotation": "He revived the office of censor, which had been long disused",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'revivedOffice'"
+      },
+      {
+        "ref": "37",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "increasedNumberOf",
+        "new_predicate": true,
+        "object_name": "praetors",
+        "object_id": "",
+        "quotation": "increased the number of praetors",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'increasedNumberOf'"
+      }
+    ],
+    "38": [
+      {
+        "ref": "38",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "grantedTriumphTo",
+        "new_predicate": true,
+        "object_name": "above thirty generals",
+        "object_id": "",
+        "quotation": "having granted to above thirty generals the honour of the greater triumph",
+        "lenses": [
+          "military",
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'grantedTriumphTo'"
+      },
+      {
+        "ref": "38",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "appointedTribune",
+        "new_predicate": true,
+        "object_name": "sons of senators",
+        "object_id": "",
+        "quotation": "he not only gave them the rank of military tribunes in the legions",
+        "lenses": [
+          "military",
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'appointedTribune'"
+      }
+    ],
+    "39": [],
+    "40": [
+      {
+        "ref": "40",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "nominated",
+        "new_predicate": true,
+        "object_name": "others from the equestrian order",
+        "object_id": "",
+        "quotation": "he nominated others from the equestrian order",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'nominated'"
+      },
+      {
+        "ref": "40",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "conductedCensus",
+        "new_predicate": true,
+        "object_name": "the Roman people",
+        "object_id": "",
+        "quotation": "He took the census of the Roman people street by street",
+        "lenses": [
+          "political",
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'conductedCensus'"
+      },
+      {
+        "ref": "40",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "distributedMoneyTo",
+        "new_predicate": true,
+        "object_name": "the freedmen of the Fabian and Scaptian tribes",
+        "object_id": "",
+        "quotation": "distributed to the freedmen of the Fabian and Scaptian tribes, in which he himself was enrolled, a thousand sesterces each",
+        "lenses": [
+          "economic",
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'distributedMoneyTo'"
+      },
+      {
+        "ref": "40",
+        "subject_name": "Tiberius",
+        "subject_id": "",
+        "predicate": "interceded with",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "When Tiberius interceded with him for the freedom of Rome",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'interceded with'"
+      },
+      {
+        "ref": "40",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "refused",
+        "new_predicate": true,
+        "object_name": "Livia",
+        "object_id": "",
+        "quotation": "he refused it, but offered to release him from payment of taxes",
+        "lenses": [
+          "social",
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'refused'"
+      },
+      {
+        "ref": "40",
+        "subject_name": "Livia",
+        "subject_id": "",
+        "predicate": "askedFavourFrom",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "when Livia begged the freedom of the city for a tributary Gaul",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'askedFavourFrom'"
+      },
+      {
+        "ref": "40",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "enacted",
+        "new_predicate": true,
+        "object_name": "none who had been put in chains or tortured",
+        "object_id": "",
+        "quotation": "he likewise enacted that none who had been put in chains or tortured, should ever obtain the freedom of the city in any degree",
+        "lenses": [
+          "social",
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'enacted'"
+      }
+    ],
+    "41": [],
+    "42": [
+      {
+        "ref": "42",
+        "subject_name": "Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "sonInLawOf",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "My son-in-law, Agrippa,",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'sonInLawOf'"
+      }
+    ],
+    "43": [],
+    "44": [
+      {
+        "ref": "44",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "high-priest",
+        "object_id": "",
+        "quotation": "the office of high-priest",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "45": [
+      {
+        "ref": "45",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "adoptedBy",
+        "new_predicate": false,
+        "object_name": "Caesar",
+        "object_id": "chr:entity:julius-caesar",
+        "quotation": "his father, Caesar",
+        "lenses": [
+          "social"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "46": [
+      {
+        "ref": "46",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "foundedColonies",
+        "new_predicate": true,
+        "object_name": "twenty-eight colonies",
+        "object_id": "",
+        "quotation": "planting in it no less than twenty-eight colonies",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'foundedColonies'"
+      }
+    ],
+    "47": [
+      {
+        "ref": "47",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Sextus Pompeius",
+        "object_id": "chr:entity:sextus-pompey",
+        "quotation": "After forcing Sextus Pompeius to take refuge in those provinces",
+        "lenses": [
+          "military",
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "47",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "administered",
+        "new_predicate": true,
+        "object_name": "the more important provinces",
+        "object_id": "",
+        "quotation": "reserved for his own administration",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'administered'"
+      }
+    ],
+    "48": [],
+    "49": [
+      {
+        "ref": "49",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "distributedForces",
+        "new_predicate": true,
+        "object_name": "legions and auxiliary troops",
+        "object_id": "",
+        "quotation": "he distributed the legions and auxiliary troops throughout the several provinces",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'distributedForces'"
+      },
+      {
+        "ref": "49",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "stationedAt",
+        "new_predicate": true,
+        "object_name": "Misenum",
+        "object_id": "",
+        "quotation": "He stationed a fleet at Misenum",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'stationedAt'"
+      },
+      {
+        "ref": "49",
+        "subject_name": "another fleet",
+        "subject_id": "",
+        "predicate": "stationedAt",
+        "new_predicate": true,
+        "object_name": "Ravenna",
+        "object_id": "",
+        "quotation": "and another at Ravenna",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'stationedAt'"
+      },
+      {
+        "ref": "49",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "dismissed",
+        "new_predicate": true,
+        "object_name": "the Spanish guard",
+        "object_id": "",
+        "quotation": "he dismissed the Spanish guard",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'dismissed'"
+      },
+      {
+        "ref": "49",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "instituted",
+        "new_predicate": true,
+        "object_name": "a military exchequer",
+        "object_id": "",
+        "quotation": "he instituted a military exchequer",
+        "lenses": [
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'instituted'"
+      },
+      {
+        "ref": "49",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "appropriatedTaxesTo",
+        "new_predicate": true,
+        "object_name": "military exchequer",
+        "object_id": "",
+        "quotation": "appropriated new taxes to that object",
+        "lenses": [
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'appropriatedTaxesTo'"
+      },
+      {
+        "ref": "49",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "established",
+        "new_predicate": true,
+        "object_name": "posts",
+        "object_id": "",
+        "quotation": "he established posts",
+        "lenses": [
+          "military"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'established'"
+      }
+    ],
+    "50": [],
+    "51": [
+      {
+        "ref": "51",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "pardoned",
+        "new_predicate": true,
+        "object_name": "persons of the adverse party",
+        "object_id": "",
+        "quotation": "how many and what persons of the adverse party he pardoned",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'pardoned'"
+      },
+      {
+        "ref": "51",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "punished",
+        "new_predicate": true,
+        "object_name": "Junius Novatus",
+        "object_id": "",
+        "quotation": "he thought it sufficient to punish Junius Novatus and Cassius Patavinus",
+        "lenses": [
+          "political",
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'punished'"
+      },
+      {
+        "ref": "51",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "punished",
+        "new_predicate": true,
+        "object_name": "Cassius Patavinus",
+        "object_id": "",
+        "quotation": "he thought it sufficient to punish Junius Novatus and Cassius Patavinus",
+        "lenses": [
+          "political",
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'punished'"
+      }
+    ],
+    "52": [
+      {
+        "ref": "52",
+        "subject_name": "tripods",
+        "subject_id": "",
+        "predicate": "consecratedTo",
+        "new_predicate": true,
+        "object_name": "Palatine Apollo",
+        "object_id": "",
+        "quotation": "which he consecrated to the Palatine Apollo",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'consecratedTo'"
+      }
+    ],
+    "53": [
+      {
+        "ref": "53",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "visited",
+        "new_predicate": true,
+        "object_name": "Gallus Terrinius",
+        "object_id": "",
+        "quotation": "he paid him a visit",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'visited'"
+      }
+    ],
+    "54": [
+      {
+        "ref": "54",
+        "subject_name": "Antistius Labeo",
+        "subject_id": "",
+        "predicate": "nominated",
+        "new_predicate": true,
+        "object_name": "Marcus Lepidus",
+        "object_id": "",
+        "quotation": "nominated Marcus Lepidus, who had formerly been Augustus's enemy",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'nominated'"
+      },
+      {
+        "ref": "54",
+        "subject_name": "Marcus Lepidus",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "who had formerly been Augustus's enemy",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "55": [],
+    "56": [
+      {
+        "ref": "56",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "canvassedFor",
+        "new_predicate": true,
+        "object_name": "the candidates of his nomination",
+        "object_id": "",
+        "quotation": "went round the tribes, with the candidates of his nomination",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'canvassedFor'"
+      },
+      {
+        "ref": "56",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "votedIn",
+        "new_predicate": true,
+        "object_name": "his tribe",
+        "object_id": "",
+        "quotation": "He likewise gave his own vote in his tribe",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'votedIn'"
+      },
+      {
+        "ref": "56",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "preventedPassingOf",
+        "new_predicate": true,
+        "object_name": "an act restraining liberties taken in people's wills",
+        "object_id": "",
+        "quotation": "he prevented the senate from passing an act",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'preventedPassingOf'"
+      },
+      {
+        "ref": "56",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "advocatedFor",
+        "new_predicate": true,
+        "object_name": "Asprenas Nonius",
+        "object_id": "",
+        "quotation": "he took his seat amongst his advocates for several hours",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'advocatedFor'"
+      },
+      {
+        "ref": "56",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "patronOf",
+        "new_predicate": false,
+        "object_name": "Scutarius",
+        "object_id": "",
+        "quotation": "He likewise appeared for his clients",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "57": [],
+    "58": [
+      {
+        "ref": "58",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "curedBy",
+        "new_predicate": true,
+        "object_name": "Antonius Musa",
+        "object_id": "",
+        "quotation": "the physician Antonius Musa, who had cured him of a dangerous illness",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'curedBy'"
+      },
+      {
+        "ref": "58",
+        "subject_name": "temple of Jupiter Olympius at Athens",
+        "subject_id": "",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "consecrate it to his Genius",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "58",
+        "subject_name": "The kings, his friends and allies",
+        "subject_id": "",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "The kings, his friends and allies",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "58",
+        "subject_name": "Caesarea",
+        "subject_id": "",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "to which they gave the name of Caesarea",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "58",
+        "subject_name": "games",
+        "subject_id": "",
+        "predicate": "commemorates",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "instituted games, to be celebrated to his honour",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "59": [
+      {
+        "ref": "59",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "siblingOf",
+        "new_predicate": false,
+        "object_name": "Octavia the Younger",
+        "object_id": "chr:entity:octavia-the-younger",
+        "quotation": "his sister Octavia",
+        "lenses": [
+          "social"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (4 voice(s))",
+        "voice": "chr:assertion:augustus:sibling-of:octavia-the-younger:q080416dc4e"
+      }
+    ],
+    "60": [
+      {
+        "ref": "60",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "betrothedTo",
+        "new_predicate": true,
+        "object_name": "daughter of Publius Servilius Isauricus",
+        "object_id": "",
+        "quotation": "He was contracted when very young to the daughter of Publius Servilius Isauricus",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'betrothedTo'"
+      },
+      {
+        "ref": "60",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Claudia",
+        "object_id": "chr:entity:claudia",
+        "quotation": "he married Antony's step-daughter Claudia",
+        "lenses": [
+          "social"
+        ],
+        "class": "far",
+        "why": "new, an end outside the event's one-hop scope"
+      },
+      {
+        "ref": "60",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "divorcedFrom",
+        "new_predicate": true,
+        "object_name": "Claudia",
+        "object_id": "",
+        "quotation": "he divorced her untouched",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'divorcedFrom'"
+      },
+      {
+        "ref": "60",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Scribonia",
+        "object_id": "",
+        "quotation": "took to wife Scribonia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "60",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Livia Drusilla",
+        "object_id": "",
+        "quotation": "immediately took Livia Drusilla",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "60",
+        "subject_name": "Livia Drusilla",
+        "subject_id": "",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Tiberius Nero",
+        "object_id": "",
+        "quotation": "from her husband Tiberius Nero",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "60",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "upon his reconciliation with Antony after their first rupture",
+        "lenses": [
+          "political"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))",
+        "voice": "chr:assertion:augustus:allied-with:mark-antony:q080416dc4e"
+      },
+      {
+        "ref": "60",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "after their first rupture",
+        "lenses": [
+          "political"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (9 voice(s))",
+        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+      },
+      {
+        "ref": "60",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Fulvia",
+        "object_id": "",
+        "quotation": "a difference arising with his mother-in-law Fulvia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "61": [
+      {
+        "ref": "61",
+        "subject_name": "Julia",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "By Scribonia he had a daughter named Julia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "61",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "givenInMarriageTo",
+        "new_predicate": true,
+        "object_name": "Marcellus",
+        "object_id": "",
+        "quotation": "He gave his daughter Julia in the first instance to Marcellus",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'givenInMarriageTo'"
+      },
+      {
+        "ref": "61",
+        "subject_name": "Marcellus",
+        "subject_id": "chr:entity:marcellus",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Octavia the Younger",
+        "object_id": "chr:entity:octavia-the-younger",
+        "quotation": "Marcellus, his sister's son",
+        "lenses": [
+          "social"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (4 voice(s))",
+        "voice": "chr:assertion:marcellus:child-of:octavia-the-younger:q080416dc4e"
+      },
+      {
+        "ref": "61",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "givenInMarriageTo",
+        "new_predicate": true,
+        "object_name": "Marcus Agrippa",
+        "object_id": "chr:entity:marcus-vipsanius-agrippa",
+        "quotation": "after his death, to Marcus Agrippa",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'givenInMarriageTo'"
+      },
+      {
+        "ref": "61",
+        "subject_name": "Marcus Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "one of the Marcellas",
+        "object_id": "",
+        "quotation": "Agrippa was married to one of the Marcellas",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "61",
+        "subject_name": "Tiberius",
+        "subject_id": "",
+        "predicate": "stepSonOf",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "selecting Tiberius for his step-son",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'stepSonOf'"
+      }
+    ],
+    "62": [
+      {
+        "ref": "62",
+        "subject_name": "Caius",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Julia",
+        "object_id": "",
+        "quotation": "He had three grandsons by Agrippa and Julia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "62",
+        "subject_name": "Lucius",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Julia",
+        "object_id": "",
+        "quotation": "He had three grandsons by Agrippa and Julia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "62",
+        "subject_name": "Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Julia",
+        "object_id": "",
+        "quotation": "He had three grandsons by Agrippa and Julia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "62",
+        "subject_name": "Julia",
+        "subject_id": "",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Lucius Paulus",
+        "object_id": "",
+        "quotation": "Julia he married to Lucius Paulus",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "62",
+        "subject_name": "Agrippina",
+        "subject_id": "",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Germanicus",
+        "object_id": "chr:entity:germanicus",
+        "quotation": "and Agrippina to Germanicus",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "62",
+        "subject_name": "Caius",
+        "subject_id": "",
+        "predicate": "adoptedBy",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "Caius and Lucius he adopted at home",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "62",
+        "subject_name": "Lucius",
+        "subject_id": "",
+        "predicate": "adoptedBy",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "Caius and Lucius he adopted at home",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "63": [
+      {
+        "ref": "63",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "banished",
+        "new_predicate": true,
+        "object_name": "the two Julias",
+        "object_id": "",
+        "quotation": "he banished them both",
+        "lenses": [
+          "political",
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'banished'"
+      },
+      {
+        "ref": "63",
+        "subject_name": "Caius",
+        "subject_id": "",
+        "predicate": "diedAt",
+        "new_predicate": false,
+        "object_name": "Lycia",
+        "object_id": "",
+        "quotation": "the former dying in Lycia",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "63",
+        "subject_name": "Lucius",
+        "subject_id": "",
+        "predicate": "diedAt",
+        "new_predicate": false,
+        "object_name": "Marseilles",
+        "object_id": "",
+        "quotation": "the latter at Marseilles",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "63",
+        "subject_name": "Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "adoptedBy",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "His third grandson Agrippa, with his step-son Tiberius, he adopted in the forum",
+        "lenses": [
+          "political",
+          "social"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "63",
+        "subject_name": "Tiberius",
+        "subject_id": "",
+        "predicate": "adoptedBy",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "His third grandson Agrippa, with his step-son Tiberius, he adopted in the forum",
+        "lenses": [
+          "political",
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "63",
+        "subject_name": "Agrippa",
+        "subject_id": "",
+        "predicate": "confinedAt",
+        "new_predicate": true,
+        "object_name": "Surrentum",
+        "object_id": "",
+        "quotation": "confined him at Surrentum",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'confinedAt'"
+      },
+      {
+        "ref": "63",
+        "subject_name": "Agrippa",
+        "subject_id": "",
+        "predicate": "transportedTo",
+        "new_predicate": true,
+        "object_name": "an island",
+        "object_id": "",
+        "quotation": "he transported to an island",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'transportedTo'"
+      }
+    ],
+    "64": [
+      {
+        "ref": "64",
+        "subject_name": "Salvidienus Rufus",
+        "subject_id": "",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "Roman consul",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "whom he raised to the consulship",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "64",
+        "subject_name": "Cornelius Gallus",
+        "subject_id": "chr:entity:proposed-person-gaius-cornelius-gallus",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "prefect in Egypt",
+        "object_id": "",
+        "quotation": "whom he made prefect in Egypt",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "64",
+        "subject_name": "Salvidienus Rufus",
+        "subject_id": "",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "engaged in plotting a rebellion",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "64",
+        "subject_name": "Agrippa",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
+        "predicate": "retiredTo",
+        "new_predicate": true,
+        "object_name": "Mitylene",
+        "object_id": "",
+        "quotation": "retired to Mitylene",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'retiredTo'"
+      }
+    ],
+    "65": [
+      {
+        "ref": "65",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "patronOf",
+        "new_predicate": false,
+        "object_name": "Licinus",
+        "object_id": "",
+        "quotation": "He advanced many of his freedmen to posts of honour and great importance, as Licinus, Enceladus, and others",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "65",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "patronOf",
+        "new_predicate": false,
+        "object_name": "Enceladus",
+        "object_id": "",
+        "quotation": "He advanced many of his freedmen to posts of honour and great importance, as Licinus, Enceladus, and others",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "65",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "patronOf",
+        "new_predicate": false,
+        "object_name": "Proculus",
+        "object_id": "",
+        "quotation": "Proculus, one of his most favourite freedmen",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "65",
+        "subject_name": "Thallus",
+        "subject_id": "",
+        "predicate": "secretaryOf",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "his secretary, Thallus",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'secretaryOf'"
+      },
+      {
+        "ref": "65",
+        "subject_name": "Diomedes",
+        "subject_id": "",
+        "predicate": "stewardOf",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "his steward, Diomedes",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'stewardOf'"
+      },
+      {
+        "ref": "65",
+        "subject_name": "Cosmus",
+        "subject_id": "",
+        "predicate": "slaveOf",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "when his slave, Cosmus, had reflected bitterly upon him",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'slaveOf'"
+      },
+      {
+        "ref": "65",
+        "subject_name": "Caius",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "the tutor and other attendants of his son Caius",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "66": [
+      {
+        "ref": "66",
+        "subject_name": "Lucius Antony",
+        "subject_id": "",
+        "predicate": "siblingOf",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "Lucius Antony, likewise Mark's brother",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "67": [
+      {
+        "ref": "67",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Livia",
+        "object_id": "",
+        "quotation": "the precipitate marriage of Livia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "67",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Scribonia",
+        "object_id": "",
+        "quotation": "he had divorced Scribonia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "67",
+        "subject_name": "Mark Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Cleopatra",
+        "object_id": "chr:entity:cleopatra",
+        "quotation": "She is my wife.",
+        "lenses": [
+          "social"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "67",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "opposed",
+        "new_predicate": false,
+        "object_name": "Mark Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "before they came to an open rupture",
+        "lenses": [
+          "political"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (9 voice(s))",
+        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+      }
+    ],
+    "68": [
+      {
+        "ref": "68",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Supper of the Twelve Gods",
+        "object_id": "",
+        "quotation": "A private entertainment which he gave, commonly called the Supper of the Twelve Gods",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "69": [
+      {
+        "ref": "69",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "taking of Alexandria",
+        "object_id": "",
+        "quotation": "upon the taking of Alexandria",
+        "lenses": [
+          "military",
+          "economic"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "70": [
+      {
+        "ref": "70",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "residedAt",
+        "new_predicate": true,
+        "object_name": "Roman Forum",
+        "object_id": "",
+        "quotation": "He lived at first near the Roman Forum",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'residedAt'"
+      },
+      {
+        "ref": "70",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "residedAt",
+        "new_predicate": true,
+        "object_name": "Palatine Hill",
+        "object_id": "",
+        "quotation": "He afterwards moved to the Palatine Hill",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'residedAt'"
+      },
+      {
+        "ref": "70",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "residedAt",
+        "new_predicate": true,
+        "object_name": "house of Maecenas",
+        "object_id": "",
+        "quotation": "he commonly took up his residence in the house of Maecenas",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'residedAt'"
+      },
+      {
+        "ref": "70",
+        "subject_name": "Julia",
+        "subject_id": "",
+        "predicate": "grandchildOf",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "some which had been raised at a vast expense by his grand-daughter, Julia",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'grandchildOf'"
+      }
+    ],
+    "71": [],
+    "72": [],
+    "73": [
+      {
+        "ref": "73",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "celebrated",
+        "new_predicate": true,
+        "object_name": "Saturnalia",
+        "object_id": "",
+        "quotation": "Festivals and holidays he usually celebrated very expensively",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'celebrated'"
+      }
+    ],
+    "74": [
+      {
+        "ref": "74",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "writtenTo",
+        "new_predicate": true,
+        "object_name": "Tiberius",
+        "object_id": "",
+        "quotation": "my dear Tiberius",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'writtenTo'"
+      }
+    ],
+    "75": [],
+    "76": [],
+    "77": [
+      {
+        "ref": "77",
+        "subject_name": "Julius Marathus",
+        "subject_id": "",
+        "predicate": "freedmanOf",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "Julius Marathus, his freedman",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'freedmanOf'"
+      }
+    ],
+    "78": [],
+    "79": [
+      {
+        "ref": "79",
+        "subject_name": "Antonius Musa",
+        "subject_id": "",
+        "predicate": "treated",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "Antonius Musa directed the use of those which were cold",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'treated'"
+      }
+    ],
+    "80": [],
+    "81": [],
+    "82": [
+      {
+        "ref": "82",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "war of Modena",
+        "object_id": "",
+        "quotation": "In the war of Modena",
+        "lenses": [
+          "military"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "82",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Livia",
+        "object_id": "",
+        "quotation": "his wife Livia",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "83": [
+      {
+        "ref": "83",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "authorOf",
+        "new_predicate": false,
+        "object_name": "Rescript to Brutus respecting Cato",
+        "object_id": "",
+        "quotation": "Rescript to Brutus respecting Cato",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "83",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "authorOf",
+        "new_predicate": false,
+        "object_name": "Exhortations to Philosophy",
+        "object_id": "",
+        "quotation": "Exhortations to Philosophy",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "83",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "authorOf",
+        "new_predicate": false,
+        "object_name": "History of his own Life",
+        "object_id": "",
+        "quotation": "History of his own Life",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "83",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "authorOf",
+        "new_predicate": false,
+        "object_name": "Sicily",
+        "object_id": "",
+        "quotation": "one book written by him in hexameter verse",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "83",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "authorOf",
+        "new_predicate": false,
+        "object_name": "Book of Epigrams",
+        "object_id": "",
+        "quotation": "There is also a book of Epigrams",
+        "lenses": [],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "84": [
+      {
+        "ref": "84",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "friendOf",
+        "new_predicate": true,
+        "object_name": "Maecenas",
+        "object_id": "",
+        "quotation": "his friend Maecenas",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'friendOf'"
+      },
+      {
+        "ref": "84",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "grandparentOf",
+        "new_predicate": true,
+        "object_name": "Agrippina",
+        "object_id": "",
+        "quotation": "his grand-daughter, Agrippina",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'grandparentOf'"
+      }
+    ],
+    "85": [],
+    "86": [],
+    "87": [
+      {
+        "ref": "87",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "taughtBy",
+        "new_predicate": true,
+        "object_name": "Apollodorus of Pergamus",
+        "object_id": "",
+        "quotation": "having had Apollodorus of Pergamus, for his master in rhetoric",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'taughtBy'"
+      },
+      {
+        "ref": "87",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "taughtBy",
+        "new_predicate": true,
+        "object_name": "Sephaerus",
+        "object_id": "",
+        "quotation": "instructed in philology by Sephaerus",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'taughtBy'"
+      },
+      {
+        "ref": "87",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "receivedIntoHousehold",
+        "new_predicate": true,
+        "object_name": "Areus the philosopher",
+        "object_id": "",
+        "quotation": "he received into his family Areus the philosopher",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'receivedIntoHousehold'"
+      },
+      {
+        "ref": "87",
+        "subject_name": "Dionysius",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Areus the philosopher",
+        "object_id": "",
+        "quotation": "and his sons Dionysius and Nicanor",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "87",
+        "subject_name": "Nicanor",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Areus the philosopher",
+        "object_id": "",
+        "quotation": "and his sons Dionysius and Nicanor",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "87",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "patronOf",
+        "new_predicate": false,
+        "object_name": "men of genius of that age",
+        "object_id": "",
+        "quotation": "He patronized the men of genius of that age in every possible way.",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "88": [],
+    "89": [
+      {
+        "ref": "89",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Philippi",
+        "object_id": "chr:entity:battle-of-philippi",
+        "quotation": "At the battle of Philippi",
+        "lenses": [
+          "military"
+        ],
+        "class": "far",
+        "why": "new, an end outside the event's one-hop scope"
+      },
+      {
+        "ref": "89",
+        "subject_name": "Augustus",
+        "subject_id": "augustus",
+        "predicate": "dedicated",
+        "new_predicate": true,
+        "object_name": "temple to Jupiter Tonans",
+        "object_id": "",
+        "quotation": "a temple near the Capitol, which he had dedicated to Jupiter Tonans",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'dedicated'"
+      }
+    ],
+    "90": [
+      {
+        "ref": "90",
+        "subject_name": "Augustus",
+        "subject_id": "augustus",
+        "predicate": "exchangedWith",
+        "new_predicate": true,
+        "object_name": "Republic of Naples",
+        "object_id": "",
+        "quotation": "he made an exchange with the Republic of Naples",
+        "lenses": [
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'exchangedWith'"
+      }
+    ],
+    "91": [
+      {
+        "ref": "91",
+        "subject_name": "Augustus",
+        "subject_id": "augustus",
+        "predicate": "initiatedAt",
+        "new_predicate": true,
+        "object_name": "Athens",
+        "object_id": "chr:entity:athens",
+        "quotation": "having been initiated at Athens",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'initiatedAt'"
+      },
+      {
+        "ref": "91",
+        "subject_name": "Augustus",
+        "subject_id": "augustus",
+        "predicate": "grandparentOf",
+        "new_predicate": true,
+        "object_name": "Caius",
+        "object_id": "",
+        "quotation": "his grandson Caius",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'grandparentOf'"
+      }
+    ],
+    "92": [
+      {
+        "ref": "92",
+        "subject_name": "Augustus",
+        "subject_id": "augustus",
+        "predicate": "divineSonOf",
+        "new_predicate": true,
+        "object_name": "Apollo",
+        "object_id": "",
+        "quotation": "was thought to be the son of Apollo",
+        "lenses": [
+          "religious"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'divineSonOf'"
+      },
+      {
+        "ref": "92",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Octavius",
+        "object_id": "",
+        "quotation": "His father Octavius",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "92",
+        "subject_name": "Atia",
+        "subject_id": "chr:entity:atia",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Octavius",
+        "object_id": "",
+        "quotation": "after the embraces of her husband",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "92",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Atia",
+        "object_id": "chr:entity:atia",
+        "quotation": "a sun-beam issued from his wife's womb",
+        "lenses": [
+          "social"
+        ],
+        "class": "far",
+        "why": "new, an end outside the event's one-hop scope"
+      }
+    ],
+    "93": [
+      {
+        "ref": "93",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "consulship",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "In his first consulship",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      }
+    ],
+    "94": [
+      {
+        "ref": "94",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "participatedIn",
+        "new_predicate": false,
+        "object_name": "Battle of Actium",
+        "object_id": "chr:entity:battle-of-actium",
+        "quotation": "At Actium, while he was going down to his fleet",
+        "lenses": [
+          "military"
+        ],
+        "class": "existing",
+        "why": "the graph holds the fact (9 voice(s))",
+        "voice": "chr:assertion:augustus:participated-in:battle-of-actium:q080416dc4e"
+      }
+    ],
+    "95": [
+      {
+        "ref": "95",
+        "subject_name": "Augustus",
+        "subject_id": "augustus",
+        "predicate": "colleagueOf",
+        "new_predicate": true,
+        "object_name": "Tiberius",
+        "object_id": "",
+        "quotation": "his colleague Tiberius",
+        "lenses": [
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'colleagueOf'"
+      }
+    ],
+    "96": [
+      {
+        "ref": "96",
+        "subject_name": "Augustus",
+        "subject_id": "augustus",
+        "predicate": "named",
+        "new_predicate": true,
+        "object_name": "The City of the Do-littles",
+        "object_id": "",
+        "quotation": "He called an island near Capri",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'named'"
+      }
+    ],
+    "97": [
+      {
+        "ref": "97",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Livia",
+        "object_id": "",
+        "quotation": "Livia! live mindful of our union",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "98": [
+      {
+        "ref": "98",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Octavius",
+        "object_id": "",
+        "quotation": "his father Octavius",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "98",
+        "subject_name": "Sextus Pompey",
+        "subject_id": "chr:entity:sextus-pompey",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "consul",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "the two Sextus's, Pompey and Apuleius, were consuls",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "98",
+        "subject_name": "Apuleius",
+        "subject_id": "",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "consul",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "the two Sextus's, Pompey and Apuleius, were consuls",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "98",
+        "subject_name": "Drusus",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Tiberius",
+        "object_id": "",
+        "quotation": "Drusus, Tiberius's son",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ],
+    "99": [
+      {
+        "ref": "99",
+        "subject_name": "Lucius Plancus",
+        "subject_id": "chr:entity:lucius-munatius-plancus",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "consul",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "in the consulship of Lucius Plancus, and Caius Silius",
+        "lenses": [
+          "political"
+        ],
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
+      },
+      {
+        "ref": "99",
+        "subject_name": "Caius Silius",
+        "subject_id": "",
+        "predicate": "heldPosition",
+        "new_predicate": false,
+        "object_name": "consul",
+        "object_id": "chr:entity:roman-consul",
+        "quotation": "in the consulship of Lucius Plancus, and Caius Silius",
+        "lenses": [
+          "political"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "99",
+        "subject_name": "Tiberius",
+        "subject_id": "",
+        "predicate": "heirOf",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "He appointed as his direct heirs, Tiberius for two-thirds of his estate",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'heirOf'"
+      },
+      {
+        "ref": "99",
+        "subject_name": "Livia",
+        "subject_id": "",
+        "predicate": "heirOf",
+        "new_predicate": true,
+        "object_name": "Augustus",
+        "object_id": "chr:entity:augustus",
+        "quotation": "Livia for the other third",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'heirOf'"
+      },
+      {
+        "ref": "99",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "bequeathedTo",
+        "new_predicate": true,
+        "object_name": "Roman people",
+        "object_id": "",
+        "quotation": "left in legacies to the Roman people forty millions of sesterces",
+        "lenses": [
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'bequeathedTo'"
+      },
+      {
+        "ref": "99",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "bequeathedTo",
+        "new_predicate": true,
+        "object_name": "praetorian troops",
+        "object_id": "",
+        "quotation": "to the praetorian troops a thousand each man",
+        "lenses": [
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'bequeathedTo'"
+      },
+      {
+        "ref": "99",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "patronOf",
+        "new_predicate": false,
+        "object_name": "Polybius",
+        "object_id": "",
+        "quotation": "by his freedmen Polybius and Hilarian",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "99",
+        "subject_name": "Augustus",
+        "subject_id": "chr:entity:augustus",
+        "predicate": "patronOf",
+        "new_predicate": false,
+        "object_name": "Hilarian",
+        "object_id": "",
+        "quotation": "by his freedmen Polybius and Hilarian",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ]
+  }
+}

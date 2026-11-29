@@ -129,7 +129,9 @@ def assigned(inquiry: dict[str, Any], source: dict[str, Any]) -> tuple[list[str]
     return open_source(source, GRAPH_REVISED).refs(source.get("chapters")), "inquiry chapters"
 
 
-def reading(inquiry: dict[str, Any], lenses: list[str]) -> dict[str, Any]:
+def reading(inquiry: dict[str, Any], lenses: list[str], indexed: bool = False) -> dict[str, Any]:
+    """Each source's readings. With `indexed` (D-184): the indexer has read every passage once, and the
+    drafter every passage with new triples within one hop of the event; each row says how many of how many."""
     runs = _runs(inquiry)
     sources = []
     for source in inquiry["sources"]:
@@ -143,7 +145,17 @@ def reading(inquiry: dict[str, Any], lenses: list[str]) -> dict[str, Any]:
                     continue
                 (dry if head.get("submit") is False else stored).update(read)
             row["readers"][reader] = {"read": len(set(refs) & stored), "dryOnly": len((set(refs) & dry) - stored)}
-        row["met"] = all(r["read"] == len(refs) for r in row["readers"].values()) and bool(refs)
+        if indexed:
+            from GraphRevised.discovery.passage_indexer import load_index, near_triples  # the indexer imports much
+            from GraphRevised.proposals.passage_reader import read_refs
+            index = load_index(inquiry["id"], source["workId"])
+            passages = index["passages"] if index else None
+            row["readers"]["indexer"] = {"read": (passages - len(index["usage"].get("unindexed", []))) if index else 0,
+                                         "of": passages, "dryOnly": 0}
+            near = set(near_triples(inquiry["id"], source["workId"]) or {})
+            row["readers"]["drafter"] = {"read": len(near & read_refs(inquiry["id"], source["workId"], None, drafter=True)),
+                                         "of": len(near) if index else None, "dryOnly": 0}
+        row["met"] = all(r["read"] == r.get("of", len(refs)) for r in row["readers"].values()) and bool(refs)
         sources.append(row)
     return {"sources": sources, "met": all(s["met"] for s in sources)}
 
@@ -208,12 +220,10 @@ def corroboration(tx, event: str) -> dict[str, Any]:
 
 def report(tx, inquiry: dict[str, Any]) -> dict[str, Any]:
     event = inquiry["narrativeEventId"]
-    lenses = [lens["id"] for lens in json.loads(LENSES.read_text(encoding="utf-8"))["lenses"]
-              if lens["id"] != "general" and lens.get("status") != "catalogued"]  # catalogued: not read yet
     label = tx.run("MATCH (e:Entity {id: $id}) RETURN e.label AS l", id=event).single()["l"]
     return {"event": {"id": event, "label": label}, "inquiry": inquiry["id"],
             "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "1 who what where when": basics(tx, event), "2 sources read": reading(inquiry, lenses),
+            "1 who what where when": basics(tx, event), "2 sources read": reading(inquiry, [], indexed=True),  # lens readings: the drafter's (D-184)
             "3 lens questions": lens_questions(event), "4 phase spine": phases(tx, event),
             "5 why as voices": why(tx, event),
             "6 consistency": {"met": None, "note": "checks not built yet (41 §3.4)"},
@@ -234,7 +244,7 @@ def text(r: dict[str, Any]) -> str:
     s = r["2 sources read"]
     out.append(f"2. every core source read through: {_mark(s['met'])}")
     for src in s["sources"]:
-        readers = ", ".join(f"{k} {v['read']}/{src['assigned']}" + (f" (+{v['dryOnly']} dry run)" if v["dryOnly"] else "")
+        readers = ", ".join(f"{k} {v['read']}/{v.get('of', src['assigned']) if v.get('of', 0) is not None else '?'}" + (f" (+{v['dryOnly']} dry run)" if v["dryOnly"] else "")
                             for k, v in src["readers"].items())
         out.append(f"   {src['voice'] or src['workId']} ({src['assigned']} passages, {src['by']}): {readers}")
     q = r["3 lens questions"]

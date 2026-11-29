@@ -1,0 +1,1719 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-josephus-jewish-antiquities",
+  "createdAt": "2026-11-25T21:05:50.041559+00:00",
+  "lens": "social",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 207809,
+    "outputTokens": 29203,
+    "calls": 15
+  },
+  "batches": [
+    {
+      "first": "1.122",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "13.270",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.82",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.199",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.288",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.448",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "15.106",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "15.342",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "16.146",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "17.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "17.240",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "18.101",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "18.298",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "19.292",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "20.125",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 19
+    }
+  ],
+  "passages": 1444,
+  "nameCandidates": 299,
+  "selected": [
+    "14.119",
+    "14.123",
+    "14.202",
+    "14.217",
+    "14.219",
+    "14.228",
+    "14.230",
+    "14.233",
+    "14.234",
+    "14.235",
+    "14.236",
+    "14.247",
+    "14.268",
+    "14.271",
+    "14.277",
+    "14.280",
+    "14.288",
+    "14.294",
+    "14.297",
+    "14.301",
+    "14.306",
+    "14.314",
+    "14.319",
+    "14.323",
+    "14.324",
+    "14.327",
+    "14.374",
+    "14.377",
+    "14.381",
+    "14.386",
+    "14.394",
+    "14.406",
+    "14.434",
+    "14.445",
+    "14.448",
+    "14.451",
+    "14.465",
+    "14.468",
+    "14.470",
+    "14.482",
+    "14.487",
+    "15.5",
+    "15.23",
+    "15.25",
+    "15.31",
+    "15.42",
+    "15.62",
+    "15.71",
+    "15.74",
+    "15.80",
+    "15.88",
+    "15.96",
+    "15.104",
+    "15.106",
+    "15.108",
+    "15.121",
+    "15.127",
+    "15.155",
+    "15.161",
+    "15.165",
+    "15.179",
+    "15.183",
+    "15.187",
+    "15.194",
+    "15.202",
+    "15.213",
+    "15.218",
+    "15.253",
+    "15.317",
+    "15.326",
+    "16.31",
+    "17.240",
+    "17.248",
+    "17.250",
+    "17.295",
+    "17.299",
+    "17.304",
+    "17.317",
+    "17.321",
+    "17.324",
+    "17.332",
+    "17.342",
+    "17.354",
+    "18.1",
+    "18.23",
+    "18.26",
+    "18.29",
+    "18.39",
+    "18.55",
+    "18.101",
+    "18.109",
+    "18.120",
+    "18.130",
+    "18.143",
+    "18.147",
+    "18.151",
+    "18.161",
+    "18.168",
+    "18.179",
+    "18.195",
+    "18.224",
+    "18.238",
+    "18.240",
+    "18.245",
+    "18.257",
+    "18.261",
+    "18.269",
+    "18.273",
+    "18.289",
+    "19.167",
+    "20.242",
+    "20.247"
+  ],
+  "verdicts": {
+    "1.122": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ancient nations' origins; no link to Actium"
+    },
+    "5.76": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Land survey under Joshua; unrelated period"
+    },
+    "5.80": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Tribal land allotment; unrelated to Actium"
+    },
+    "5.88": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Division of Canaanite lands; unrelated"
+    },
+    "11.313": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Darius and Alexander campaigns; earlier war"
+    },
+    "12.119": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Jewish civic privileges under Vespasian; different war"
+    },
+    "12.125": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa's ruling on Ionian Jews; unrelated matter, not Actium"
+    },
+    "12.154": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Ptolemaic court and tax farming; no Actium link"
+    },
+    "12.167": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Joseph's tax mission to Egypt; unrelated"
+    },
+    "12.180": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Joseph's tax collection in Syria; unrelated"
+    },
+    "12.203": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Hyrcanus and Arion family quarrel; unrelated"
+    },
+    "12.208": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Hyrcanus at Ptolemaic court; unrelated"
+    },
+    "12.382": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Seleucid siege of Jerusalem; unrelated"
+    },
+    "13.62": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Onias building Egyptian temple; unrelated"
+    },
+    "13.69": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Ptolemaic reply on Egyptian temple; unrelated"
+    },
+    "13.80": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Seleucid royal marriage alliance; unrelated"
+    },
+    "13.120": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Jonathan and Demetrius, soldiers' pay; unrelated"
+    },
+    "13.218": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Seleucid succession and Simon's murder; unrelated"
+    },
+    "13.259": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Roman-Jewish league; Roman senate but unrelated to Actium"
+    },
+    "13.267": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Seleucid dynastic strife; unrelated"
+    },
+    "13.270": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Seleucid and Hasmonean succession wars, decades before Actium, no Roman civil-war tie"
+    },
+    "13.284": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Ptolemaic mother-son feud under an earlier Cleopatra, unrelated to Actium"
+    },
+    "13.324": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Ptolemais siege and Lathyrus campaign, a century before Actium"
+    },
+    "13.330": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Ptolemais civic debate on Ptolemaic and Jewish rule, no link to Actium"
+    },
+    "13.334": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Alexander Janneus and Ptolemy Lathyrus campaigns, unrelated to the event"
+    },
+    "13.348": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Gaza's destruction and Cleopatra's alliance, earlier Hellenistic politics"
+    },
+    "13.352": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's garrison-taking and Ananias's counsel, pre-Actium Ptolemaic affairs"
+    },
+    "13.356": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Coelesyrian campaigns of Alexander Janneus, no tie to Actium"
+    },
+    "13.419": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Tigranes and Lucullus in Syria, Mithridatic wars, not the Final War"
+    },
+    "14.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Hasmonean brothers' rivalry, Judean matter with no Actium link"
+    },
+    "14.29": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Scaurus and Pompey's eastern settlement, earlier than the Final War"
+    },
+    "14.34": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Hasmonean rivals before Pompey in Damascus, no Actium connection"
+    },
+    "14.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's Syrian arrangements and bribery charges, a generation before Actium"
+    },
+    "14.46": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's hearing of Judean claimants, unrelated to the event"
+    },
+    "14.48": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's campaign against Aristobulus, 63 BCE, not the Final War"
+    },
+    "14.54": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Siege of Jerusalem by Pompey, Judean matter with no Actium tie"
+    },
+    "14.58": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Jerusalem factional siege, no link to Actium or its lead-up"
+    },
+    "14.64": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Sabbath siege practice and Roman engines, unrelated to the event"
+    },
+    "14.69": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Fall of the Jerusalem temple, Pompeian era, no Actium tie"
+    },
+    "14.77": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Aftermath of Pompey's Judean settlement, not connected to Actium"
+    },
+    "14.82": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Gabinius's Judean campaign, 57 BCE, unrelated to Actium"
+    },
+    "14.86": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Alexandrium siege and city rebuilding, 57 BCE, no link to Actium"
+    },
+    "14.92": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Aristobulus's return and capture, 50s BCE, predates the Final War"
+    },
+    "14.103": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Gabinius's Nabatean campaign and Parthian deserters, 50s BCE"
+    },
+    "14.105": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Crassus's temple plunder and Parthian expedition, 50s BCE"
+    },
+    "14.110": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Temple wealth and Jewish diaspora, no bearing on Actium"
+    },
+    "14.119": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cassius in Syria, enslaving Jews at Tarichee, Liberators' war era, Final War period"
+    },
+    "14.123": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Post-Caesar factions, Antony and Pompeians, loyalty and Aristobulus's family in 40s BCE"
+    },
+    "14.127": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's Egyptian war of 48-47 BCE, earlier civil war"
+    },
+    "14.133": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Battle near the Jewish Camp in Egypt, 47 BCE, not the Final War"
+    },
+    "14.137": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's favors to Antipater after Egypt, pre-Final War"
+    },
+    "14.140": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Antigonus's complaint to Caesar and Antipater's defense, 47-44 BCE"
+    },
+    "14.143": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's appointments in Judea and Athenian honors, pre-Final War"
+    },
+    "14.156": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Antipater's appointment of Herod and Phasael, 47 BCE"
+    },
+    "14.158": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Herod's rise in Galilee, family rivalry, not tied to Actium"
+    },
+    "14.168": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Herod's trial before the Sanhedrim, not tied to Actium"
+    },
+    "14.177": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Herod's flight and standoff with Hyrcanus, not tied to Actium"
+    },
+    "14.185": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's honors to the Jews, pre-Final War"
+    },
+    "14.190": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's decree on Hyrcanus, 44 BCE era, no Actium link"
+    },
+    "14.196": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's decrees on Hyrcanus and Jewish privileges, no Actium link"
+    },
+    "14.199": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesarian grant to Hyrcanus, decades before Actium"
+    },
+    "14.200": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's Jewish tribute privileges, pre-Actium and unconnected to the war"
+    },
+    "14.202": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Client patronage and soldiers' winter-quarter exactions, though the Caesarian date is early"
+    },
+    "14.213": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesarian-era Delos Jewish privileges, no tie to Actium"
+    },
+    "14.217": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony as consul handles client Hyrcanus's embassy; patronage in Antony's career"
+    },
+    "14.219": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Senatorial witness list for Antony-era decree; status group, uncertain link"
+    },
+    "14.228": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Exemption of Roman-citizen Jews from military service; soldiers and status"
+    },
+    "14.230": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Military service exemption for Jewish Roman citizens; civilian experience of conscription"
+    },
+    "14.233": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Consul's dismissal of Roman-citizen Jews from army service"
+    },
+    "14.234": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Lucius Antonius, brother of Mark Antony, grants privileges to citizen Jews"
+    },
+    "14.235": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Roman-citizen Jews dismissed from service; status and petitioning"
+    },
+    "14.236": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Witnessed exemption of Roman-citizen Jews from military duty; status"
+    },
+    "14.244": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Asian provincial court ruling on Jewish customs, unconnected to the war"
+    },
+    "14.247": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Senatorial patronage of client kingdom and confederates; loyalty, uncertain link"
+    },
+    "14.256": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Halicarnassus decree on Jewish religious rights, no war tie"
+    },
+    "14.262": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Ephesian decree on Sabbath observance, no war tie"
+    },
+    "14.268": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Bassus's treachery and Caesar's generals; loyalty and defection in civil war"
+    },
+    "14.271": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Cassius and Marcus draw defections and exact taxes from client cities during civil war"
+    },
+    "14.277": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Patron-client killings and loyalty amid Cassius's war; link uncertain"
+    },
+    "14.280": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Herod's patronage by Cassius and Marcus; Antony-Octavian war begun, lead-up to Actium"
+    },
+    "14.288": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Herod's kin murder, Cassius's patronage and loyalty networks"
+    },
+    "14.294": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Herod's brother, factional loyalty, Antony-era Judean power struggle"
+    },
+    "14.297": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Patronage bought from Antony, kinship ties via marriage, Tyrian dealings"
+    },
+    "14.301": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Jewish delegations, Antony's patronage of Herod, freeing captives"
+    },
+    "14.306": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony's decree on freemen and bondmen sold by Cassius"
+    },
+    "14.314": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's order to Tyre on restoring possessions and confederates"
+    },
+    "14.319": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's decree freeing sold persons and restoring property"
+    },
+    "14.323": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's similar decrees to other cities, status of captives"
+    },
+    "14.324": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's patronage and tetrarchy grant to Herod, Cleopatra link"
+    },
+    "14.327": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Herod's money to Antony, loyalty and clients slain at Tyre"
+    },
+    "14.374": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Malchus's family flight, Cleopatra's retention, Italian turmoil"
+    },
+    "14.377": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Herod's brother killed, Antony's patronage, Italy-bound client"
+    },
+    "14.381": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Caesar's patronage of Herod, debt to Antipater"
+    },
+    "14.386": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Kingship via Antony's patronage, kin of Herod's wife, senate"
+    },
+    "14.394": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Silo and Dellius acting on Antony's patronage, client army loyalty"
+    },
+    "14.406": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Silo's bribery, soldiers' provisioning and loyalty shifts"
+    },
+    "14.420": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Judean robber-cave assault; Antony link only incidental"
+    },
+    "14.434": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Legions' corruption by money, Macheras's loyalty and Antony's orders"
+    },
+    "14.439": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Ambush on road to Antony; soldiers' experience, weak tie to event"
+    },
+    "14.445": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony honors Herod as king, client status and Sosius assigned"
+    },
+    "14.448": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's Roman regiments; loyalty and defection of Galileans to Antony's clients"
+    },
+    "14.451": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony-sent legions; Herod's patron-client military ties"
+    },
+    "14.465": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Herod's marriage tie to Mariamne; kingship granted via Rome"
+    },
+    "14.468": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony's commander Sosius; Senate decree; client king's status"
+    },
+    "14.470": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Civilian and soldier experience of siege; Antigonus taken for Antony"
+    },
+    "14.482": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Soldiers' plunder and rewards from Antony's commander"
+    },
+    "14.487": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antigonus sent to Antony; Herod's fear of Roman senate; dynastic status"
+    },
+    "15.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pollio and Sameas loyalty; no tie to Antony or the war"
+    },
+    "15.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Wealth given to Antony and his friends; Antigonus executed for Antony"
+    },
+    "15.23": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Alexandra seeks Cleopatra's intercession with Antony for family status"
+    },
+    "15.25": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's friend Dellius; patron's designs on client's family"
+    },
+    "15.31": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Family reconciliation shaped by Cleopatra's and Antony's influence"
+    },
+    "15.42": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Alexandra's flight to Cleopatra in Egypt; family loyalty and defection"
+    },
+    "15.62": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra pressures Antony; Herod summoned for patron's judgement"
+    },
+    "15.71": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Roman legion under Julius; women seek Roman protection"
+    },
+    "15.74": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Herod regains Antony's favour; Cleopatra seeks Judea from Antony"
+    },
+    "15.80": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Family marriage jealousy; tied to Antony's Parthian campaign, uncertain link"
+    },
+    "15.88": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra gains client territories from Antony; patronage and status"
+    },
+    "15.96": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's dealings with Herod; Antony's loyalty and client counsel"
+    },
+    "15.104": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's Armenian captives and treasures given to Cleopatra"
+    },
+    "15.106": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Herod's tribute and client obligations to Cleopatra and Antony, lead-up to Actium"
+    },
+    "15.108": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Herod's loyalty to Antony; Arabian war delayed by Actium, Antony's orders"
+    },
+    "15.121": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium fought in this year; despair and suffering of ordinary Jews after earthquake"
+    },
+    "15.127": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Herod's speech to soldiers recalling his friendship with Antony and Cleopatra's ambitions"
+    },
+    "15.155": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Arab captives and surrender during the campaign of the Final War; soldiers' fate, unsure tie"
+    },
+    "15.161": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Herod's killing of Hyrcanus after Actium, family and royal succession"
+    },
+    "15.165": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Alexandra's pressure on Hyrcanus, defection plot via Dositheus, loyalty and betrayal"
+    },
+    "15.179": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Hyrcanus's family-dynasty career and death at Herod's hands, aftermath of Actium"
+    },
+    "15.183": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Herod heads to Caesar after Actium; family placed at Masada and Alexandrium"
+    },
+    "15.187": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Herod's defence of loyalty to Antony before Caesar at Rhodes, defection"
+    },
+    "15.194": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Herod's favour with Caesar, gifts to army and friends, Alexander's fate, patronage"
+    },
+    "15.202": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Mariamne and Sohemus in the aftermath, family conflict and loyalty breakdown"
+    },
+    "15.213": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Family hatred after Caesar's victory over Antony and Cleopatra; Herod's household"
+    },
+    "15.218": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's favours to Herod; Mariamne's trial and family strife after the war"
+    },
+    "15.253": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Costobarus, Idumean status, defection to Cleopatra over Idumea"
+    },
+    "15.267": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Religious and games dispute with no tie to Actium or its aftermath"
+    },
+    "15.305": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Famine relief with no tie to Actium or the war"
+    },
+    "15.317": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Guards sent as auxiliaries to Caesar after the war; marriage alliance, unsure tie"
+    },
+    "15.326": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Herod's courting of Caesar and Roman magnates, loyalty and patronage, unsure"
+    },
+    "15.331": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Building of Caesarea with no social or war tie"
+    },
+    "15.342": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's sons and Roman patronage, but dated to the 20s BCE, not Actium"
+    },
+    "15.349": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Zenodorus and Gadarene disputes, unconnected to Actium or its war"
+    },
+    "15.354": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's Syrian hearing of Herod, a decade after Actium"
+    },
+    "15.403": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Temple vestments and Roman custody, no tie to Actium"
+    },
+    "16.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's sons' education and family strife in Rome, not the event"
+    },
+    "16.12": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Herod hosting Agrippa in Judea, a later unrelated visit"
+    },
+    "16.16": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Herod's voyage with Agrippa in Asia, not tied to Actium"
+    },
+    "16.27": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Jewish privileges in Ionia, a separate civic matter"
+    },
+    "16.31": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Antipater's aid to Caesar and patronage, though in the earlier Egyptian war; borderline"
+    },
+    "16.58": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa's ruling on Jewish privileges, unrelated to Actium"
+    },
+    "16.73": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Family discord under Herod, no link to the event"
+    },
+    "16.78": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Antipater's rise within Herod's household, unrelated to the war"
+    },
+    "16.87": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's accusation of sons before Caesar, a later family dispute"
+    },
+    "16.100": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sons' defense before their father, family matter not tied to Actium"
+    },
+    "16.104": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alexander's speech on family suspicion, not the event"
+    },
+    "16.121": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's reconciliation of Herod's family, a later matter"
+    },
+    "16.127": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gifts and reconciliation after the Roman trip, unrelated"
+    },
+    "16.130": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's kingdom and family speech, no tie to Actium"
+    },
+    "16.136": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Games at Caesarea Sebaste, a later festival"
+    },
+    "16.142": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "City foundations named for family, unrelated to the war"
+    },
+    "16.146": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Herod's building benefactions; no tie to Actium or the war"
+    },
+    "16.150": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Herod's ambition and courtiers; unrelated to Actium or its aftermath"
+    },
+    "16.160": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Jewish privileges in Cyrene and Asia; not tied to Actium"
+    },
+    "16.162": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Augustan decree on Jewish customs; no link to Actium"
+    },
+    "16.166": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's letter on sacred money; unrelated matter"
+    },
+    "16.167": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa's edict for Jews in Asia; not tied to the war"
+    },
+    "16.169": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa's letter to Cyrene; unrelated to Actium"
+    },
+    "16.171": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Norbanus Flaccus on Jewish assemblies; no Actium tie"
+    },
+    "16.172": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Julius Antonius on Jewish customs; unrelated to the war"
+    },
+    "16.244": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's household plot against Alexander; unrelated to Actium"
+    },
+    "16.261": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Archelaus mediating Herod's family dispute; no Actium link"
+    },
+    "16.271": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Trachonite robbers and Arabian dispute; unrelated to Actium"
+    },
+    "16.286": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sylleus and Herod quarrel at Rome; no Actium tie"
+    },
+    "16.293": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's loss of Caesar's favor; unrelated to the war"
+    },
+    "16.300": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Eurycles' intrigue against Herod's sons; unrelated"
+    },
+    "16.328": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Trial of Alexander and Glaphyra; no Actium tie"
+    },
+    "16.335": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Nicolaus's embassy to Rome; unrelated to Actium"
+    },
+    "16.351": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's judgement on Sylleus; no Actium link"
+    },
+    "16.356": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's trial of sons at Berytus; unrelated matter"
+    },
+    "16.361": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Assembly at Berytus against Herod's sons; unrelated"
+    },
+    "17.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's family murders and patronage gifts; no link to Actium"
+    },
+    "17.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Herod's wives and children; no tie to Actium"
+    },
+    "17.26": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Babylonian Jewish settlers; unrelated to the war"
+    },
+    "17.29": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Zamaris family and Agrippa's guards; no Actium link"
+    },
+    "17.32": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Antipater's court intrigue with Pheroras; unrelated to war"
+    },
+    "17.52": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Antipater's Roman patronage and Sylleus plot; about 4 BCE, not Actium"
+    },
+    "17.83": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Antipater's return and trial before Varus; not tied to Actium"
+    },
+    "17.93": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Trial of Antipater; family and status but no Actium link"
+    },
+    "17.99": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Antipater's defense speech; no connection to the war"
+    },
+    "17.131": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Antipater's execution and forged letters; unrelated to Actium"
+    },
+    "17.142": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Antipater's conspiracy against Herod; no Actium tie"
+    },
+    "17.146": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's illness and will; succession after the war, not tied to it"
+    },
+    "17.182": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's suicide attempt and Antipater's death; no Actium link"
+    },
+    "17.188": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Herod's testament and partition; Roman client matter, but not Actium"
+    },
+    "17.193": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Soldiers swear to Archelaus after Herod's death; no Actium tie"
+    },
+    "17.200": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Archelaus's accession and crowd petitions; unrelated to the war"
+    },
+    "17.206": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Unrest over Matthias and the eagle; no Actium link"
+    },
+    "17.213": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Passover massacre under Archelaus; unrelated to Actium"
+    },
+    "17.224": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Rival sons' claims to Rome; Herodian succession, not Actium"
+    },
+    "17.228": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's hearing on the kingdom; about 4 BCE, not the war"
+    },
+    "17.240": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Kinship, benefactor ties and appeal to Caesar as patron"
+    },
+    "17.248": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's patronage of Archelaus and dividing Herod's kin"
+    },
+    "17.250": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Soldiers and loyalty during the Judean revolt after Caesar's settlement"
+    },
+    "17.295": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Punishing kin who fought kin; soldiers' disorder and greed"
+    },
+    "17.299": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Kinsmen refusing Archelaus; Philip's patronage by Varus"
+    },
+    "17.304": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Status, slaves as tax-gatherers, subjects' grievances"
+    },
+    "17.317": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Division of Herod's inheritance among sons under Caesar"
+    },
+    "17.321": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Bequests to kin, daughters married, Caesar's gifts"
+    },
+    "17.324": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pretender's freedman patron, followers, rowing sentence"
+    },
+    "17.332": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pretender put among rowers; Roman freedman agent"
+    },
+    "17.342": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Brothers and notables accuse Archelaus; freedman steward"
+    },
+    "17.345": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Dream interpretation; no social tie to Actium"
+    },
+    "17.354": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senator sent to assess property; Archelaus's house sold"
+    },
+    "18.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senatorial and equestrian officials placed over Judea"
+    },
+    "18.23": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Loyalty and refusal to acknowledge lords; sect defection"
+    },
+    "18.26": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Explicitly dates taxation to Caesar's victory at Actium; cities honoring Caesar"
+    },
+    "18.29": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Procurator succession; mentions Antony ruling with Caesar"
+    },
+    "18.39": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Hostages, freedman-status stigma, Parthian loyalty and family intrigue"
+    },
+    "18.55": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Soldiers and loyalty to Caesar's images; Jewish resistance"
+    },
+    "18.90": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Vitellius and priestly vestments; no social tie to Actium"
+    },
+    "18.101": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Vitellius-Artabanus hostage exchange and Herod's report to Caesar; patronage and loyalty ties in the lead-up to the war"
+    },
+    "18.109": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Herod's marriage to Aretas's daughter and her flight to her father; family ties and kinship politics, though the event is Actium's era war context only loosely"
+    },
+    "18.120": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Vitellius's army and principal men of Judea; soldiers' movements and client-king patronage"
+    },
+    "18.130": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Genealogy of the Herodian family; kinship and marriage ties among status families"
+    },
+    "18.143": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's patronage at Rome, friendship with Antonia and Drusus, debts and freedmen dealings; patron-client ties"
+    },
+    "18.147": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Agrippa's poverty, wife Cypros aiding him, kinswoman Herodias intervening; family and patronage"
+    },
+    "18.151": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's loans via freedmen, Flaccus patronage, Cypros pawning jewels; client and family loyalty"
+    },
+    "18.161": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Antonia lends money to Agrippa out of family memory; patronage and kinship ties at Rome"
+    },
+    "18.168": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's loyalty to Caius and freedman Eutychus; patron-client and freedman dynamics"
+    },
+    "18.179": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Antonia's role in the Sejanus plot and her favour with Tiberius; female influence and patronage"
+    },
+    "18.195": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Agrippa's bonds and freedmen tending him; ordinary prisoners and client-patron care"
+    },
+    "18.224": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Roman popular reaction to Tiberius's death and freedman loyalty; status and fear among the populace"
+    },
+    "18.238": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's return home and public standing; status change from poverty to affluence"
+    },
+    "18.240": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Herodias's envy and marital ambition; family and gender dynamics among rulers"
+    },
+    "18.245": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Herodias pressing her husband; gender and marital influence on political choices"
+    },
+    "18.257": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Jewish embassy and Alexandrian tensions over loyalty to Caius; provincial loyalty and status"
+    },
+    "18.261": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Petronius's orders and legions in Syria; loyalty and soldiers' experience of the crisis"
+    },
+    "18.269": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Jewish civilians' resistance and abandoning tillage; ordinary participants' lived experience"
+    },
+    "18.273": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Aristobulus and principal men petition Petronius; elite family mediation and loyalty"
+    },
+    "18.289": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's favour with Caius and feast; patronage and client loyalty"
+    },
+    "18.298": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caligula and Petronius over Jerusalem statue, 40 CE, not Actium"
+    },
+    "19.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Conspiracies against Caligula, 41 CE, unrelated to Actium"
+    },
+    "19.28": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cherea and Quintilia torture episode under Caligula, no Actium tie"
+    },
+    "19.44": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Clement and Cherea plotting against Caligula, unrelated period"
+    },
+    "19.48": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sabinus and Minucianus conspiracy against Caligula, unrelated period"
+    },
+    "19.70": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Delays in the Caligula plot, no Actium connection"
+    },
+    "19.84": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Assassination scene at Caligula's palace shows, 41 CE"
+    },
+    "19.99": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Killing of Caligula in the theater, unrelated to Actium"
+    },
+    "19.114": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Aftermath of Caligula's murder, German guards, no Actium tie"
+    },
+    "19.145": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Crier announces Caligula's death, unrelated event"
+    },
+    "19.167": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Speech blames Caesar's civil wars and tyranny as lead-up; uncertain link"
+    },
+    "19.190": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Killing of Caligula's wife and daughter, unrelated to Actium"
+    },
+    "19.226": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Soldiers and rowers backing Claudius in 41 CE, not Actium"
+    },
+    "19.236": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa and Claudius accession, 41 CE, no Actium tie"
+    },
+    "19.245": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa's embassy to Claudius, unrelated period"
+    },
+    "19.248": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Senate and soldiers after Caligula, rowers mentioned but unrelated"
+    },
+    "19.263": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Claudius's accession and punishment of Cherea, unrelated"
+    },
+    "19.274": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Claudius's grants to Agrippa, unrelated to Actium"
+    },
+    "19.278": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Alexandrian Jewish-Greek sedition under Claudius, unrelated"
+    },
+    "19.286": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Claudius's edict on Jewish rights, unrelated to Actium"
+    },
+    "19.292": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa I in Judea, about 41 CE; not Actium"
+    },
+    "19.297": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "High priesthood appointments in Judea; unrelated to Actium"
+    },
+    "19.299": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Doris statue dispute under Petronius; no Actium tie"
+    },
+    "19.312": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Priesthood succession in Judea; no Actium tie"
+    },
+    "19.317": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Silas and Agrippa I, a loyalty theme but unrelated matter and era"
+    },
+    "19.326": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Jerusalem walls under Agrippa I; no Actium tie"
+    },
+    "19.328": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Character of Agrippa I; unrelated to Actium"
+    },
+    "19.332": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Simon's accusation against Agrippa I; unrelated matter"
+    },
+    "19.335": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa's building and games at Berytus; unrelated era"
+    },
+    "19.338": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa I's final years and death; no Actium tie"
+    },
+    "19.343": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa I's death at Caesarea; unrelated to Actium"
+    },
+    "19.353": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Murder of Silas after Agrippa's death; unrelated matter"
+    },
+    "19.354": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Succession after Agrippa I, procurator Fadus; no Actium tie"
+    },
+    "19.360": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Claudian court and Judean succession; unrelated to Actium"
+    },
+    "20.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Philadelphia-Perea dispute under Fadus; unrelated"
+    },
+    "20.10": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Claudius letter on high priestly vestments; unrelated"
+    },
+    "20.15": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Herod of Chalcis gains temple authority; unrelated"
+    },
+    "20.34": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Izates of Adiabene converts; unrelated to Actium"
+    },
+    "20.100": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Procurators and famine in Judea; unrelated"
+    },
+    "20.113": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cumanus and soldier incident in Judea; unrelated"
+    },
+    "20.125": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Judean-Samaritan dispute under Cumanus, a century after Actium"
+    },
+    "20.134": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Claudian court case, unrelated to the Actium war"
+    },
+    "20.137": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Felix and Agrippa family marriages under Claudius, no Actium tie"
+    },
+    "20.141": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Drusilla's marriage to Felix, Claudian-era, no Actium tie"
+    },
+    "20.145": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Bernice and Polemo marriages, Claudian era, no Actium tie"
+    },
+    "20.148": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Nero's accession and Claudian family intrigue, no Actium tie"
+    },
+    "20.151": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Agrippina and Nero succession, no Actium tie"
+    },
+    "20.158": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Nero's client-kingdom grants, far from Actium"
+    },
+    "20.160": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Felix and robbers in Judea, no Actium tie"
+    },
+    "20.179": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "High priest disputes under Agrippa, no Actium tie"
+    },
+    "20.189": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Temple wall dispute under Nero, no Actium tie"
+    },
+    "20.197": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Albinus and James, Nero-era, no Actium tie"
+    },
+    "20.211": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa's building and Nero-era factional violence, no Actium tie"
+    },
+    "20.219": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Temple works under Agrippa, no Actium tie"
+    },
+    "20.235": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Seleucid-era high priesthood history, no Actium tie"
+    },
+    "20.242": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Hasmonean succession; Pompey and Antony's rulers, possible lead-up patronage link"
+    },
+    "20.247": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Herod made king by Romans via Antony; patronage and status of eastern client rulers during civil wars"
+    },
+    "20.252": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Florus-era Judean revolt, a century after Actium"
+    },
+    "20.266": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Josephus's autobiography and Domitian-era dating, no Actium tie"
+    }
+  }
+}

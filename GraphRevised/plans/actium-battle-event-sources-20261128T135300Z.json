@@ -1,0 +1,46 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "event": "chr:entity:battle-of-actium",
+  "inquiryVersion": 11,
+  "createdAt": "2026-11-28T13:53:00.875687+00:00",
+  "promptVersion": null,
+  "channels": [
+    "curator"
+  ],
+  "candidates": [
+    {
+      "author": "Ferrero, Guglielmo",
+      "work": "The Greatness and Decline of Rome, vol. 4: Rome and Egypt",
+      "locator": "vol. 4 (the war with Antony and Cleopatra, Actium, Alexandria)",
+      "composition": "1908",
+      "composition_year": 1908,
+      "form": "history",
+      "relation": "modern",
+      "depends_on": [],
+      "coverage": "Ferrero's narrative of 36-30 BC, reading the war through Antony's Eastern and Egyptian policy against the Augustan account; a historiography voice beside Holmes (doc 44).",
+      "channels": [
+        "curator"
+      ],
+      "certainty": "high",
+      "status": "chosen",
+      "chosenCopy": 0,
+      "copies": [
+        {
+          "system": "archive",
+          "adapter": "archive-ocr",
+          "identifier": "greatnessdecline0004gugl",
+          "title": "The Greatness and Decline of Rome, vol. IV: Rome and Egypt",
+          "edition": "tr. H. J. Chaytor; New York: G. P. Putnam's Sons, 1909",
+          "label": "Internet Archive greatnessdecline0004gugl (1909, OCR)",
+          "language": "en"
+        }
+      ],
+      "reason": "chosen by the curator 2026-11-28 (relayed by graph1-94): a public-domain modern history (English 1908-09) and a historiography voice, read through the Internet Archive reader"
+    }
+  ],
+  "refusedChoices": [],
+  "notes": [
+    "a curator's choice, no model: written by hand from the curator's request"
+  ],
+  "derivedFrom": "plans/actium-battle-event-sources-20261125T161537Z.json"
+}

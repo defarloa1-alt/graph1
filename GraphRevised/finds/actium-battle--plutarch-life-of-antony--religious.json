@@ -1,0 +1,1641 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:plutarch-life-of-antony",
+  "createdAt": "2026-11-25T21:11:21.439069+00:00",
+  "lens": "religious",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 55402,
+    "outputTokens": 23802,
+    "calls": 15
+  },
+  "batches": [
+    {
+      "first": "1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "6.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "12.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "18.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "24.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "31.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "35.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "42.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "49.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "55.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "60.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "66.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "71.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "77.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "83.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 16
+    }
+  ],
+  "passages": 359,
+  "nameCandidates": 296,
+  "selected": [
+    "4.2",
+    "5.1",
+    "12.2",
+    "12.3",
+    "12.4",
+    "14.3",
+    "14.4",
+    "16.2",
+    "16.3",
+    "18.1",
+    "22.2",
+    "23.2",
+    "24.3",
+    "26.1",
+    "26.3",
+    "26.4",
+    "32.5",
+    "33.1",
+    "33.2",
+    "33.3",
+    "33.4",
+    "34.5",
+    "36.3",
+    "37.4",
+    "50.4",
+    "54.3",
+    "54.6",
+    "57.1",
+    "57.2",
+    "58.3",
+    "58.4",
+    "58.5",
+    "60.1",
+    "60.2",
+    "60.3",
+    "65.3",
+    "67.2",
+    "71.3",
+    "73.3",
+    "74.1",
+    "74.2",
+    "75.4",
+    "78.3",
+    "82.1",
+    "84.2",
+    "84.3",
+    "86.3",
+    "86.4",
+    "86.5"
+  ],
+  "verdicts": {
+    "1.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "ancestry, no religious matter"
+    },
+    "1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "household anecdote, no religious matter"
+    },
+    "2.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "mother and Catiline affair, unrelated to event"
+    },
+    "2.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "burial of Lentulus tied to Cicero's executions, not the event"
+    },
+    "2.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "youthful debts and pleasures"
+    },
+    "2.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "political alliance and exile, no religious matter"
+    },
+    "3.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Syrian campaign against Jews, unrelated to event"
+    },
+    "3.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Egyptian bribery and invasion, no religious matter"
+    },
+    "3.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Pelusium campaign and massacre, no religious matter"
+    },
+    "3.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "royal burial of Pompey in Egypt, unrelated to event"
+    },
+    "4.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's claimed Heracles likeness, divine association by participant"
+    },
+    "4.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "monetary gift anecdote, no religious matter"
+    },
+    "5.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony elected augur, priesthood tied to Caesar's cause"
+    },
+    "5.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "tribunician decrees, political not religious"
+    },
+    "5.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "reading Caesar's letters, political"
+    },
+    "5.4": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "senate dispute and flight in disguise, not religious"
+    },
+    "6.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Helen-Troy analogy, rhetorical not religious"
+    },
+    "6.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's character and pretext for war, not religious"
+    },
+    "6.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "ambition compared to Alexander and Cyrus, not divine claims"
+    },
+    "6.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "military and command arrangements, not religious"
+    },
+    "6.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's popularity and reputation; no religious matter"
+    },
+    "6.6": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's power and Antony's blame; no religious matter"
+    },
+    "7.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Crossing to Macedonia; military logistics only"
+    },
+    "7.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Naval movement and blockade; no religious matter"
+    },
+    "7.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Storm and capture of Lissus; military only"
+    },
+    "8.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Battle conduct; no religious matter"
+    },
+    "8.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Command at Pharsalus; no religious matter"
+    },
+    "8.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Master of Horse office; civil office, not ritual"
+    },
+    "9.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Debt law dispute; no religious matter"
+    },
+    "9.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Senatorial arms against Dolabella; domestic conflict, not the Actium war"
+    },
+    "9.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Luxury and conduct of adherents; no religious matter"
+    },
+    "10.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Pardon and consulship choice; no religious matter"
+    },
+    "10.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Purchase of Pompey's house; no religious matter"
+    },
+    "10.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Marriage to Fulvia; no religious matter"
+    },
+    "10.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Disguised visit to Fulvia; no religious matter"
+    },
+    "10.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Personal reunion with Fulvia; no religious matter"
+    },
+    "11.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Honours on Caesar's return; no religious matter"
+    },
+    "11.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Consulship and Dolabella dispute; no religious matter"
+    },
+    "11.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Omen objection is about Dolabella's consulship, unrelated to Actium"
+    },
+    "12.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Lupercalia festival tied to Caesar's death, not Actium"
+    },
+    "12.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Lupercalia race ritual and kingship display; background to civil war"
+    },
+    "12.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Repeated diadem offer during festival ritual; lead-up to war"
+    },
+    "12.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Wreath on statue and festival context; borderline ritual sign"
+    },
+    "13.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Conspirators' recruitment and political sounding; no religious matter"
+    },
+    "13.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Moral debate over killing Antony; not ritual or omen"
+    },
+    "14.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Antony's disguise and hostage arrangement; no religious matter"
+    },
+    "14.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Amnesty and provincial settlement; political only"
+    },
+    "14.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Funeral eulogy and display of body; commemoration ritual"
+    },
+    "14.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cremation of Caesar in forum; funeral ritual and commemoration"
+    },
+    "15.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Treasure transfer; financial matter"
+    },
+    "15.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Handling of decrees and appointments; administrative"
+    },
+    "15.3": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Mockery of Charonitae; not a religious act"
+    },
+    "16.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's inheritance claim; financial and legal"
+    },
+    "16.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Dedication of golden chair for divine adoptive father by decree"
+    },
+    "16.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony's dream of thunderbolt strike; omen"
+    },
+    "16.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Plotting and recruitment; no religious matter"
+    },
+    "17.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Mutina campaign and senate decree; military and political"
+    },
+    "17.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Reflection on hardship and virtue; no religious ritual"
+    },
+    "17.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Retreat hardships over Alps; military"
+    },
+    "18.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Mourning-like dress and unkempt hair, possibly a vow sign"
+    },
+    "18.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "military parley at Lepidus's camp, no religious matter"
+    },
+    "18.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "army defection and camp seizure, no religious matter"
+    },
+    "18.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "troop movements into Italy, no religious matter"
+    },
+    "19.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "triumviral division of empire, no religious matter"
+    },
+    "19.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "proscription bargaining among triumvirs, no religious matter"
+    },
+    "20.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "marriage alliance and proscriptions, no religious matter"
+    },
+    "20.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Cicero's head and hand displayed, no religious rite"
+    },
+    "20.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Lucius Caesar's rescue by his sister, no religious matter"
+    },
+    "21.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "general unpopularity of triumvirate, no religious matter"
+    },
+    "21.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's house used for revelry, not religious"
+    },
+    "21.4": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "sharing of money and army, no religious matter"
+    },
+    "22.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Philippi campaign against Brutus and Cassius, not religious"
+    },
+    "22.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's withdrawal attributed to a friend's dream, an omen claim though Philippi not Actium"
+    },
+    "22.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Cassius's death at Philippi, no religious matter"
+    },
+    "22.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Brutus's death and burial rites at Philippi, unclear religious tie"
+    },
+    "23.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "money-raising journey to Greece, no religious matter"
+    },
+    "23.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony attends games and religious rites in Greece, lead-up"
+    },
+    "24.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "eastern wealth and kings' gifts, no religious matter"
+    },
+    "24.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony hailed as Dionysus at Ephesus, divine association claimed"
+    },
+    "24.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "tribute complaint by Hybreas, no religious matter"
+    },
+    "24.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's character, no religious matter"
+    },
+    "25.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Summons to Cilicia and Parthian preparations, no religious matter"
+    },
+    "25.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Dellius's flattery and persuasion, no religious matter"
+    },
+    "25.3": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's beauty and political hopes, no religious matter"
+    },
+    "26.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Gilded barge voyage staging Cleopatra's divine display, unsure"
+    },
+    "26.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Rumour that Venus revels with Bacchus, divine association claimed"
+    },
+    "26.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Banquet staging tied to the Venus-Bacchus display, unsure"
+    },
+    "27.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Rival feasts, social rather than religious"
+    },
+    "28.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Pleasures at Alexandria and war news, no religious matter"
+    },
+    "28.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Kitchen anecdote about banquet preparation, no religious matter"
+    },
+    "28.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Cook's remark on suppers, no religious matter"
+    },
+    "28.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Physician and sophism at supper, no religious matter"
+    },
+    "28.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Gift of golden beakers, no religious matter"
+    },
+    "29.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's flattery and night pranks, no religious matter"
+    },
+    "29.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Fishing prank, no religious matter"
+    },
+    "29.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Fishing prank and joke, no religious matter"
+    },
+    "30.1": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "News of Fulvia's war and Labienus, no religious matter"
+    },
+    "30.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Return to Italy and Fulvia's letter, no omen or ritual"
+    },
+    "30.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Fulvia's death and reconciliation, no religious matter"
+    },
+    "30.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Division of empire, no religious matter"
+    },
+    "31.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "marriage as political security, no religious matter"
+    },
+    "31.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "marriage hopes and Antony's liaison, no religious matter"
+    },
+    "31.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "marriage law waiver by senate, civic not religious"
+    },
+    "32.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Sextus Pompeius and piracy, no religious matter"
+    },
+    "32.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "treaty meeting terms, no religious matter"
+    },
+    "32.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "ancestral house rivalry, not a sacred matter"
+    },
+    "32.4": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "pirate's offer to cut cables, no religious matter"
+    },
+    "32.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "refusal of perjury, oath-breaking as sacred pledge, borderline"
+    },
+    "33.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony appointed to priesthood of the elder Caesar"
+    },
+    "33.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian astrologer's nativity reading and guardian genius omen"
+    },
+    "33.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "omens from dice, lots and contests foreshadowing rivalry, borderline"
+    },
+    "33.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "victory feast and gymnasiarch games, lead-up festival, borderline"
+    },
+    "34.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Parthian military campaign, no religious matter"
+    },
+    "34.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "siege and peace terms with Antiochus, military"
+    },
+    "34.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "siege outcome and payment, military"
+    },
+    "34.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "triumph ritual and commemoration, borderline lead-up"
+    },
+    "34.6": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "eastern conquests, military"
+    },
+    "35.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Antony's voyage to Italy, political and military"
+    },
+    "35.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Octavia's personal plea, no religious matter"
+    },
+    "35.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Octavia's warning about war, no religious matter"
+    },
+    "35.4": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Treaty and troop exchange, no religious matter"
+    },
+    "35.5": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Political separation and Sicily campaign, no religious matter"
+    },
+    "36.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Passion for Cleopatra, no religious matter"
+    },
+    "36.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Children named Sun and Moon, divine associations claimed for Cleopatra's line"
+    },
+    "37.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Parthian fugitives and cities given, no religious matter"
+    },
+    "37.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Diplomacy over standards, no religious matter"
+    },
+    "37.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Army muster and allied forces, no religious matter"
+    },
+    "37.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Magic rites mentioned as metaphor for Cleopatra's hold; borderline"
+    },
+    "39.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Armenian king withdrawal, no religious matter"
+    },
+    "39.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Foraging and battle positioning, no religious matter"
+    },
+    "39.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Pursuit and casualty count, no religious matter"
+    },
+    "39.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Decimation as military punishment, not religious ritual"
+    },
+    "40.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Famine and winter logistics, no omen or ritual"
+    },
+    "40.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Parthian taunts and negotiation, no religious matter"
+    },
+    "40.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Truce terms and withdrawal, no religious matter"
+    },
+    "40.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Speech delegated to subordinate, no religious matter"
+    },
+    "41.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Route guidance by Mardian guide, no religious matter"
+    },
+    "41.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Truce and march route, no religious matter"
+    },
+    "41.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Guide fettered and ambush setup, no religious matter"
+    },
+    "41.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Parthian river diversion and attack, no religious matter"
+    },
+    "42.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Parthian campaign tactics, not Actium"
+    },
+    "42.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Gallus's skirmish in Parthian campaign, unrelated"
+    },
+    "42.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Parthian rear-guard quarrel, unrelated to Actium"
+    },
+    "42.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Parthian battle leadership, unrelated war"
+    },
+    "43.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Casualties and wounded in Parthian campaign"
+    },
+    "43.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Praise of army in Parthian campaign"
+    },
+    "44.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Parthian battle harangue, different war"
+    },
+    "44.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Prayer to gods, but in Parthian campaign, not Actium"
+    },
+    "45.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Retreat hardships in Parthia, unrelated"
+    },
+    "46.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Parthian retreat diplomacy, unrelated"
+    },
+    "46.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Mithridates' guidance in Parthian campaign"
+    },
+    "46.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Parthian ambush warning, unrelated war"
+    },
+    "47.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Route planning in Parthian campaign"
+    },
+    "47.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "March through Parthian territory, unrelated"
+    },
+    "47.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Parthian pursuit skirmish, unrelated"
+    },
+    "48.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Parthian withdrawal and bribery, unrelated"
+    },
+    "48.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Night plunder during Parthian retreat"
+    },
+    "48.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Oath to freedman in Parthian retreat, unrelated"
+    },
+    "48.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Guide's estimate of river, Parthian campaign"
+    },
+    "48.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Camp order in Parthian campaign"
+    },
+    "49.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "river crossing, no religious matter"
+    },
+    "50.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "troop losses and campaign marches only"
+    },
+    "50.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "military blame of Artavasdes, no religious matter"
+    },
+    "50.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "army anger and prudence, no religious matter"
+    },
+    "50.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Alexandrian triumph and native rites given to Egyptians, commemoration tied to the war"
+    },
+    "51.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "winter march losses, no religious matter"
+    },
+    "51.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "drinking and supplies, no religious matter"
+    },
+    "52.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Median-Parthian quarrel, no religious matter"
+    },
+    "52.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "military planning, no religious matter"
+    },
+    "53.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Octavia's voyage, political motive only"
+    },
+    "53.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "gifts and supplies, no religious matter"
+    },
+    "53.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's personal stratagems, no religious matter"
+    },
+    "53.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "feigned tears and flatterers, no religious matter"
+    },
+    "53.5": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "partisan rhetoric about marriage, no religious matter"
+    },
+    "53.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "return to Alexandria and betrothal, political"
+    },
+    "54.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Octavia's household dispute, no religious matter"
+    },
+    "54.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Octavia's conduct, no religious matter"
+    },
+    "54.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "ceremonial public declaration at gymnasium, ritual-like and tied to the war"
+    },
+    "54.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "territorial grants, political rather than religious"
+    },
+    "54.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra claims Isis robe and New Isis title, divine association"
+    },
+    "55.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Political accusations over provinces and armies"
+    },
+    "55.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Land and army claims, no religious matter"
+    },
+    "56.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Naval muster and logistics"
+    },
+    "56.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's bribery and war strategy"
+    },
+    "56.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Arguments for Cleopatra's presence, not ritual"
+    },
+    "57.1": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Festivities, games and theatres at Athens after Samos"
+    },
+    "57.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Athenian honours voted to Cleopatra; possible divine-honour claim"
+    },
+    "57.3": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Octavia's departure and public sympathy"
+    },
+    "58.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Financial exactions and preparations"
+    },
+    "58.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Military delay and defections"
+    },
+    "58.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Will deposited with Vestal Virgins, priesthood custody"
+    },
+    "58.4": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Burial rites and body borne through forum, commemoration"
+    },
+    "58.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Ephesians salute Cleopatra as mistress, possible divine honour"
+    },
+    "58.6": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Personal conduct at tribunal, not religious"
+    },
+    "59.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Friends' political petitions in Rome"
+    },
+    "59.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Geminius's rivalry and table insults"
+    },
+    "59.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Drinking-party quarrel, no ritual"
+    },
+    "59.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Court intrigue and anecdotes"
+    },
+    "60.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Vote declaring war on Cleopatra, formal declaration"
+    },
+    "60.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Pre-war portents: chasms, sweating statue, lightning, Dionysus statue"
+    },
+    "60.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's divine associations with Heracles and Dionysus, plus omens (statues felled, swallows destroying Cleopatra's ship)"
+    },
+    "61.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Fleet and army numbers; no religious matter"
+    },
+    "61.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Allied forces and troop counts; no religious matter"
+    },
+    "61.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Territorial spheres of authority; no religious matter"
+    },
+    "62.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's crews and navy dependence on Cleopatra; no religious matter"
+    },
+    "62.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's fleet preparation and demands; no religious matter"
+    },
+    "62.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Challenge to single combat and manoeuvring; no religious matter"
+    },
+    "63.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Military deception with ships; no religious matter"
+    },
+    "63.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Water blockade and Domitius's defection; no religious matter"
+    },
+    "63.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Kings' defections and Canidius's advice; no religious matter"
+    },
+    "63.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Strategic advice on land battle; no religious matter"
+    },
+    "63.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Strategic choice of sea battle and walkways; no religious matter"
+    },
+    "63.6": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Ambush attempt on Antony; no religious matter"
+    },
+    "64.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Ship burning and manning for battle; no religious matter"
+    },
+    "64.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Centurion's speech on land fighting; no omen, vow or ritual"
+    },
+    "65.1": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Battle line and weather delay; no religious matter"
+    },
+    "65.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Commander deployment; no religious matter"
+    },
+    "65.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Omen of ass-driver named Victor, and Caesar's commemorative bronze dedication at the site"
+    },
+    "65.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Tactical observation of enemy line; no religious matter"
+    },
+    "65.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tactical manoeuvre orders; no religious matter"
+    },
+    "66.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "naval tactics and ramming, no religious matter"
+    },
+    "66.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "fighting methods at close range, no religious matter"
+    },
+    "66.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "fleet movements and battle order, no religious matter"
+    },
+    "66.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's conduct as commander, no religious matter"
+    },
+    "67.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony and Cleopatra reunion, no religious matter"
+    },
+    "67.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Eurycles invokes Caesar's fortune, a possible divine claim by a participant"
+    },
+    "67.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "capture of ships and a beheading, no religious matter"
+    },
+    "67.4": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Antony's withdrawal at the prow, no omen or ritual"
+    },
+    "67.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "gathering of transports and messengers, no religious matter"
+    },
+    "67.7": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "concealment of men via a steward, no religious matter"
+    },
+    "68.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "fleet surrender to sea and captured ships, no omen or ritual"
+    },
+    "68.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's flight and the army left behind, no religious matter"
+    },
+    "68.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "soldiers' loyalty and desertion, no religious matter"
+    },
+    "68.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's grain distribution in Greece, no religious matter"
+    },
+    "68.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "grain carrying in Anticyra, no religious matter"
+    },
+    "69.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's companions and Lucilius story, no religious matter"
+    },
+    "69.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Libyan defection and Alexandria, no religious matter"
+    },
+    "69.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "ship-hauling plan, no religious matter"
+    },
+    "69.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's seclusion and Timon comparison, no religious matter"
+    },
+    "70.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Timon's epitaph, unrelated to Actium"
+    },
+    "71.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Reports military losses and defections, no religious matter"
+    },
+    "71.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Revelry and gifts, no omen, ritual or divine claim"
+    },
+    "71.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Toga virilis rite and a banquet society in the lead-up; borderline, kept for reader judgement"
+    },
+    "71.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Poison testing, not religious"
+    },
+    "72.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Diplomatic embassy, no religious matter"
+    },
+    "72.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Alexas's treachery, political matter"
+    },
+    "72.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Alexas's execution, political matter"
+    },
+    "73.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's terms, political"
+    },
+    "73.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Thyrsus flogging, no religious content"
+    },
+    "73.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Lavish birthday celebration for Antony in the lead-up; festival-like, borderline"
+    },
+    "74.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Tomb built near the temple of Isis, linked to the war's end"
+    },
+    "74.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cleopatra's tomb by the temple of Isis holding treasure; sacred setting"
+    },
+    "74.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Cavalry skirmish and desertion, no religious matter"
+    },
+    "75.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Challenge and battle plan, no religious content"
+    },
+    "75.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Omen of the god Antony identified with deserting him"
+    },
+    "76.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Naval battle and defection, military"
+    },
+    "76.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Cavalry defection and retreat, military"
+    },
+    "76.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's lament, no religious matter"
+    },
+    "76.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Slave's suicide, personal not religious"
+    },
+    "76.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Antony's wound and death, no religious matter"
+    },
+    "77.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Tomb rescue of Antony, no religious matter"
+    },
+    "77.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Physical rescue scene, no ritual or omen"
+    },
+    "77.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Lament and titles, not divine claims or rites"
+    },
+    "77.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Antony's advice on fortune, not religious"
+    },
+    "78.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Sword delivered as proof of death, no religious matter"
+    },
+    "78.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's grief and letters, not religious"
+    },
+    "78.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Treasures in funeral pyre, possible funerary ritual context"
+    },
+    "78.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Parley at tomb door, no religious matter"
+    },
+    "79.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Entry through window, no religious matter"
+    },
+    "79.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Attempted suicide and parley, not religious"
+    },
+    "79.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Search for poison and orders, not religious"
+    },
+    "80.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Entry into city; founder mention is not a divine claim"
+    },
+    "80.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pardons of philosophers, not religious"
+    },
+    "80.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Philosopher's verse, no religious rite"
+    },
+    "81.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Execution of Antyllus, not ritual"
+    },
+    "81.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Caesarion's flight and fate, not religious"
+    },
+    "82.1": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Burial of Antony in royal rites, commemoration"
+    },
+    "82.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Physician and death by fever, not religious"
+    },
+    "83.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar visits Cleopatra, no religious matter"
+    },
+    "83.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's appearance and pleading, not religious"
+    },
+    "83.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Speech about gifts and pleading; no religious matter"
+    },
+    "83.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's reply on her treatment; no ritual or omen"
+    },
+    "84.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Dolabella's warning about departure; not religious"
+    },
+    "84.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra pours libations for Antony at his tomb, a post-Actium ritual"
+    },
+    "84.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Final libations and honours for Antony; ritual commemoration"
+    },
+    "85.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Smuggling figs and tablet; no religious content"
+    },
+    "85.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Discovery of Cleopatra's death; not religious"
+    },
+    "86.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Asp concealment as means of death; no omen or ritual"
+    },
+    "86.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Competing accounts of the asp and poison; no divine claim"
+    },
+    "86.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Effigy of Cleopatra with asp carried in Caesar's triumph; commemoration"
+    },
+    "86.4": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Regal burial of Cleopatra beside Antony; funerary honours"
+    },
+    "86.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's statues torn down, Cleopatra's spared; commemoration in aftermath"
+    },
+    "87.1": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Antony's children and their upbringing; no religious matter"
+    },
+    "87.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Marriage alliances of Octavia's family; not religious"
+    },
+    "87.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Dynastic marriages; no ritual or divine claim"
+    },
+    "87.4": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Genealogy and later emperors; not tied to religious matter"
+    }
+  }
+}

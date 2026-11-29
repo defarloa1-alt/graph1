@@ -330,6 +330,9 @@ class Inquiry:
     # The curator's own note on the passage (capture/note_reader.py): a prompt for Questions and
     # lenses, never a source, evidence, or quotation. None: no note.
     curator_note: str | None = None
+    # The drafter (D-184, doc 52): the relations the indexer found in the target passage that are new and
+    # within one hop of the event, one line each; the reader drafts each as a full claim. None: not drafting.
+    indexed: str | None = None
 
 
 EVENT_ROLES_PATH = GRAPH_REVISED / "curation" / "event-roles.json"
@@ -681,6 +684,14 @@ def reader_request(
     if historiography:
         # Per passage, not cached: the Questions and Positions grow as the reading goes (44).
         already += historiography_text(**inquiry.historiography) + "\n\n"
+    if inquiry.indexed:
+        # Per passage, not cached: the indexer's triples for this passage only (D-184).
+        already += (
+            "The indexer found these relations in the target passage, new to the graph and within the "
+            "inquiry's scope. Draft each one the passage supports as a full claim: the predicate's own "
+            "qualifiers (role, time, context) where the passage gives them, a verbatim quotation, and your "
+            "rationale. Drop one the passage does not support, and say why in a note. Draft nothing else "
+            "except a depicted event the passage narrates:\n" + inquiry.indexed + "\n\n")
     if inquiry.curator_note:
         already += (
             "The curator's own note on the target passage. It is not a source: never quote it, never "
@@ -1094,6 +1105,9 @@ def main(argv: list[str] | None = None) -> int:
                              "default all, or claims,notes,events with --lens")
     parser.add_argument("--unread", action="store_true",
                         help="skip passages a stored run of this source and lens already read (resume after a stop)")
+    parser.add_argument("--indexed", action="store_true",
+                        help="the drafter (D-184): read only the passages with new, near triples in the source's "
+                             "index (discovery/passage_indexer.py), and draft those triples as full claims")
     parser.add_argument("--lens", help="read through one lens (curation/lenses.json), as its specialist (39)")
     parser.add_argument("--lens-scope", default="roman-republic",
                         help="the lens's grounding: curation/lens-grounding/<scope>.json (default roman-republic)")
@@ -1125,7 +1139,7 @@ def main(argv: list[str] | None = None) -> int:
         database = localdb.database()
     driver = GraphDatabase.driver(uri, auth=(user, password), notifications_min_severity="OFF")
     RUNS_DIRECTORY.mkdir(exist_ok=True)
-    run_name = f"lens-reader-{lens.id}-{lens.scope}" if lens else "passage-reader"
+    run_name = f"lens-reader-{lens.id}-{lens.scope}" if lens else "drafter-reader" if args.indexed else "passage-reader"
     run_path = RUNS_DIRECTORY / f"{run_name}-{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}.jsonl"
     authorities = json.loads((GRAPH_REVISED / "curation" / "authorities.json").read_text(encoding="utf-8"))
     periodo = None  # loaded when a new period is first surveyed
@@ -1162,7 +1176,8 @@ def main(argv: list[str] | None = None) -> int:
     return 0
 
 
-def read_refs(inquiry_id: str, work_id: str, lens_id: str | None, directory: Path = RUNS_DIRECTORY) -> set[str]:
+def read_refs(inquiry_id: str, work_id: str, lens_id: str | None, directory: Path = RUNS_DIRECTORY,
+              drafter: bool = False) -> set[str]:
     """The passages a stored reading (not a dry run) of this inquiry's source, by this reader or lens,
     has already read without an error, as its run logs record them. A crash after a passage's commit
     but before its log line leaves that passage unrecorded, so it is read again: a repeat, not a gap."""
@@ -1174,7 +1189,8 @@ def read_refs(inquiry_id: str, work_id: str, lens_id: str | None, directory: Pat
         head = lines[0]
         lens = head.get("lens")
         lens = lens.get("id") if isinstance(lens, dict) else lens  # older logs give the lens as its id
-        if (head.get("inquiry"), head.get("workId"), lens, head.get("submit")) != (inquiry_id, work_id, lens_id, True):
+        if (head.get("inquiry"), head.get("workId"), lens, head.get("submit"), bool(head.get("drafter"))) \
+                != (inquiry_id, work_id, lens_id, True, drafter):
             continue
         done |= {line["ref"] for line in lines[1:] if "ref" in line and "error" not in line}
     return done
@@ -1187,17 +1203,26 @@ def _read_source(args, inquiry: Inquiry, session, dry, operations, registry, cli
     finds = None
     if args.sections:
         refs = args.sections.split(",")
+    elif getattr(args, "indexed", False):
+        from GraphRevised.discovery.passage_indexer import near_triples  # discovery builds on the reader
+        near = near_triples(inquiry.id, inquiry.work_id)
+        if near is None:
+            raise ValueError(f"no index for {inquiry.work_id}; run discovery.passage_indexer first")
+        refs = [ref for ref in edition.refs(None) if ref in near]
     elif getattr(args, "found", False):
-        from GraphRevised.discovery.passage_finder import load_finds  # discovery builds on the reader, not the reverse
+        # discovery builds on the reader, not the reverse
+        from GraphRevised.discovery.passage_finder import lens_refs, load_finds
         finds = load_finds(inquiry.id, inquiry.work_id)
         if finds is None:
             raise ValueError(f"no passage finds for {inquiry.work_id}; run discovery.passage_finder first")
-        refs = finds["selected"]
+        # a lens reading reads the event's finds and its lens's own (D-182)
+        refs = lens_refs(inquiry.id, inquiry.work_id, inquiry.lens.id if inquiry.lens else None, edition.refs(None))
     else:
         refs = edition.refs(args.chapters or inquiry.source.get("chapters"))
     skipped = 0
     if getattr(args, "unread", False):
-        done = read_refs(inquiry.id, inquiry.work_id, inquiry.lens.id if inquiry.lens else None)
+        done = read_refs(inquiry.id, inquiry.work_id, inquiry.lens.id if inquiry.lens else None,
+                         drafter=bool(getattr(args, "indexed", False)))
         skipped = sum(ref in done for ref in refs)
         refs = [ref for ref in refs if ref not in done]
         print(f"--unread: {skipped} passages already read by a stored run are skipped; {len(refs)} left")
@@ -1221,6 +1246,7 @@ def _read_source(args, inquiry: Inquiry, session, dry, operations, registry, cli
         "finds": {k: finds[k] for k in ("createdAt", "promptVersion", "model", "passages")} | {"selected": len(refs)}
                  if finds else None,
         "skippedAlreadyRead": skipped,
+        "drafter": bool(getattr(args, "indexed", False)),
     }) + "\n")
 
     for ref in refs:
@@ -1232,6 +1258,11 @@ def _read_source(args, inquiry: Inquiry, session, dry, operations, registry, cli
             + all_refs[index + 1:index + 1 + inquiry.context_after]
         ]
         active_inquiry = inquiry
+        if getattr(args, "indexed", False):
+            active_inquiry = replace(inquiry, indexed="\n".join(
+                f"- {t['subject_name']} ({t['subject_id']}) {t['predicate']} "
+                + (f"{t['object_name']} ({t['object_id']})" if t["object_id"] else "(no object)")
+                + f": “{t['quotation']}”" for t in near[ref]))
         passage_scope_ids = set(scope_ids)
         lookup_report = None
         if getattr(args, "graph_lookup", False):

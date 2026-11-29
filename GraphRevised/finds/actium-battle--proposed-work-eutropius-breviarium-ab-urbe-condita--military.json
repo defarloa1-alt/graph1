@@ -1,0 +1,111 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+  "createdAt": "2026-11-25T20:07:12.365636+00:00",
+  "lens": "military",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 5240,
+    "outputTokens": 1868,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "7.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 15
+    }
+  ],
+  "passages": 22,
+  "nameCandidates": 15,
+  "selected": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.9"
+  ],
+  "verdicts": {
+    "7.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Armies raised and fought against Antony; lead-up to later command contest"
+    },
+    "7.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony loses his army; Caesar marches armed force on Rome"
+    },
+    "7.3": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Philippi battles and division of armies and provinces among commanders"
+    },
+    "7.4": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Sicilian war against Sextus Pompey, lead-up naval conflict"
+    },
+    "7.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Ventidius's eastern victories for Antony's forces; Agrippa's Aquitanian success is unrelated but uncertain"
+    },
+    "7.6": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Sea-fight defeat of Sextus Pompey; Antony's Parthian campaign losses and famine"
+    },
+    "7.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Direct account of the sea battle of Actium and its aftermath"
+    },
+    "7.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "General summary of Augustus's reign, no forces or operations detailed"
+    },
+    "7.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Post-Actium campaigns, legions and prisoners resettled, standards recovered from Parthians"
+    },
+    "7.10": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Diplomacy, embassies and city foundations, no military matter"
+    },
+    "7.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caligula's reign, unrelated to the event or its war"
+    },
+    "7.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Claudius's British campaign, unrelated to the event"
+    },
+    "7.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Nero's downfall and suicide, not about armed force"
+    },
+    "7.20": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Vespasian and Titus, unrelated to the event"
+    },
+    "7.23": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Domitian's campaigns, unrelated to the event or its war"
+    }
+  }
+}

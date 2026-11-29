@@ -1,0 +1,191 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+  "createdAt": "2026-11-25T20:23:01.139844+00:00",
+  "lens": "political",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 6467,
+    "outputTokens": 3199,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "1.1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "5.14G.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 754,
+  "nameCandidates": 28,
+  "selected": [
+    "1.1.1",
+    "1.1G.14",
+    "1.5.1",
+    "1.6.1",
+    "2.8.1",
+    "2.10.1",
+    "3.14.1",
+    "3.16.1",
+    "5.5L.3",
+    "5.5L.4",
+    "5.5L.5",
+    "5.14G.1",
+    "5.25.1",
+    "5.5L.9",
+    "5.27.1",
+    "6.6L.16",
+    "6.34.1"
+  ],
+  "verdicts": {
+    "1.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Preface declaring sovereignty placed under the Roman people; propaganda framing of his acts"
+    },
+    "1.1G.14": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Senate grants imperium, consulship and triumvirate for settling the constitution, lead-up to war"
+    },
+    "1.5.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Refuses dictatorship and consulship for life; offices and legitimacy of power"
+    },
+    "1.6.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Overseer of laws and morals and tribunician power granted by senate and people"
+    },
+    "2.8.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Constitutional change: senate roll revised, patricians increased, censuses"
+    },
+    "2.10.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Sacred inviolability, lifetime tribunician power, pontificate acquired by law"
+    },
+    "2.11.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Honour altar for Syria return; unconnected to Actium or the war itself"
+    },
+    "2.12.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Senate honour for Spain and Gaul campaigns; not tied to Actium"
+    },
+    "3.14.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Grandsons made consuls designate and given role in state counsels; succession"
+    },
+    "3.16.1": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Veteran settlement after civil wars, tied to consulships; borderline political"
+    },
+    "3.17.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Financial treasury contributions only"
+    },
+    "3.18.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Grain and money tickets for tax arrears; purely fiscal"
+    },
+    "4.19.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Building works list; no political content"
+    },
+    "4.20.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Building and restoration works; no political content"
+    },
+    "4.21.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Temples and spoils dedications; monumental, not political decisions"
+    },
+    "4.4L.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Secular Games fragment; religious event, not political"
+    },
+    "4.22.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Gladiatorial and beast shows; no political content"
+    },
+    "5.5L.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Italy's voluntary oath, demanding him as leader of the war ending at Actium"
+    },
+    "5.5L.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Italy's oath explicitly tied to the war won at Actium and leadership"
+    },
+    "5.5L.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Provinces swear the same oath of allegiance, alliance and declaration of support"
+    },
+    "5.14G.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Fragment with a number (about 170); possibly the priests or senators count, unclear"
+    },
+    "5.25.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Oath of allegiance to Augustus and Italy's demand for him as war leader at Actium"
+    },
+    "5.5L.9": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Latin fragment on provinces; too short to judge, kept for the reader"
+    },
+    "5.27.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Annexation of Egypt after Actium and handling of client kingdoms by right and decision"
+    },
+    "6.6L.16": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senate decree conferring the title Augustus and public honours"
+    },
+    "6.34.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Transfer of the republic to senate and people; absolute control and honours by decree"
+    },
+    "6.S2.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "List of temples and buildings; no office, power, or political decision"
+    },
+    "6.S3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Restoration of temples, aqueducts, and roads; not a political matter"
+    }
+  }
+}

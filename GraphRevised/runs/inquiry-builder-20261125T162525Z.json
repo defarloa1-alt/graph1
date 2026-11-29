@@ -1,0 +1,31 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "fromVersion": 9,
+  "added": [
+    {
+      "work": "Eutropius, Breviarium ab urbe condita",
+      "workId": "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+      "copy": "Wikisource, Abridgement of Roman History, Book VII (J. S. Watson, 1886)",
+      "reason": "chosen by the curator's direction D-182 (2026-11-25): in English on Wikisource (Watson, 1886, public domain)",
+      "passages": 22,
+      "config": {
+        "type": "wikisource-text",
+        "pages": [
+          "phase-9-source/wikisource-en-abridgement-of-roman-history-book-vii-r12865926.json"
+        ],
+        "books": [
+          "7"
+        ],
+        "author": "Eutropius",
+        "title": "Abridgement of Roman History",
+        "translator": "John Selby Watson",
+        "edition": "London: George Bell and Sons, 1886"
+      }
+    }
+  ],
+  "skipped": [],
+  "toVersion": 10,
+  "plan": "GraphRevised/plans/actium-battle-event-sources-20261125T161537Z.json",
+  "apply": true,
+  "createdAt": "2026-11-25T16:25:25.948012+00:00"
+}

@@ -344,7 +344,7 @@ class OrientationDossier(_Contract):
 
 PlanAction = Literal[
     "FIRST_CONTACT", "HARVEST", "EXPAND", "WIKIPEDIA_CONTACT", "ENRICH", "SOURCE_PLAN", "BUILD_INQUIRY",
-    "BRIEF", "FIND", "READ", "LENS", "PHASES", "RECONCILE", "CRITIQUE", "ACCOUNT", "SUB_INQUIRY",
+    "BRIEF", "FIND", "INDEX", "READ", "LENS", "PHASES", "RECONCILE", "CRITIQUE", "ACCOUNT", "SUB_INQUIRY",
     "REGISTER",  # check a candidate source's rights at the source and register it: by hand, free
     "STORYBOARD",  # propose which presentation for each stretch of the event's timeline (26a §5a, D-179); writes no fact
     "GENERATE",  # draw an approved storyboard segment: the kind is in the worker's arguments (26a §5, D-179); writes no fact
@@ -424,6 +424,16 @@ class InquiryPlan(_Contract):
         """A new version with one item's decision; the plan itself is unchanged."""
         self.item(item_id)
         items = [i.model_copy(update={"decision": decision}) if i.item_id == item_id else i for i in self.items]
+        return self.model_validate(self.model_dump() | {
+            "items": [i.model_dump() for i in items], "version": self.version + 1, "previous_version": self.version})
+
+    def decide_many(self, item_ids: list[str], decision: PlanDecision) -> "InquiryPlan":
+        """One new version with the same decision on several items (D-182): a batch is one version,
+        not one per item."""
+        chosen = set(item_ids)
+        for item_id in chosen:
+            self.item(item_id)
+        items = [i.model_copy(update={"decision": decision}) if i.item_id in chosen else i for i in self.items]
         return self.model_validate(self.model_dump() | {
             "items": [i.model_dump() for i in items], "version": self.version + 1, "previous_version": self.version})
 

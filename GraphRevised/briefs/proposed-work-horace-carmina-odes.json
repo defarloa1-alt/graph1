@@ -1,0 +1,195 @@
+{
+  "workId": "chr:entity:proposed-work-horace-carmina-odes",
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 8,
+  "createdAt": "2026-11-25T16:17:21.206893+00:00",
+  "promptVersion": "source-brief-v3-f710a1ff",
+  "readingRulesVersion": 2,
+  "model": "claude-opus-5-5",
+  "stopReason": "end_turn",
+  "inputTokens": 123518,
+  "outputTokens": 2953,
+  "requestId": "req_011ChPwryn9z16ZmKmvEEhmY",
+  "sample": {
+    "refs": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.6",
+      "1.12",
+      "1.15",
+      "1.18",
+      "1.21",
+      "1.27",
+      "1.34",
+      "1.35",
+      "1.37",
+      "2.1",
+      "2.3",
+      "2.7",
+      "2.9",
+      "2.12",
+      "2.14",
+      "2.15",
+      "2.16",
+      "2.17",
+      "2.19",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6",
+      "3.7",
+      "3.11",
+      "3.14",
+      "3.18",
+      "3.19",
+      "3.22",
+      "3.24",
+      "3.25",
+      "3.29",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.9",
+      "4.14",
+      "4.15"
+    ],
+    "characters": 59954,
+    "budget": 60000
+  },
+  "conventions": [
+    {
+      "kind": "naming",
+      "rule": "Caesar is used in more than one way: it usually means the reigning Augustus (Octavian), but it can also mean Julius Caesar, either directly or in the title of avenger of the dead dictator. Decide from context in each poem, and treat the explicit Julius as Julius Caesar.",
+      "why": "Both Augustus and Julius Caesar are in scope, and a reader who maps every Caesar to one of them will misattribute claims.",
+      "evidence": [
+        {
+          "ref": "1.2",
+          "quotation": "Caesar's avenger—such the style"
+        },
+        {
+          "ref": "1.37",
+          "quotation": "Great Caesar taught her dizzy brain"
+        },
+        {
+          "ref": "1.12",
+          "quotation": "great Julius' light Shines"
+        }
+      ]
+    },
+    {
+      "kind": "naming",
+      "rule": "The poet never names Cleopatra; he refers to her only by periphrasis, such as the woman of Egypt or a hostile pronoun. Map these to Cleopatra only where the context clearly concerns her.",
+      "why": "An unnamed reference is easy to miss or to leave unlinked.",
+      "evidence": [
+        {
+          "ref": "1.37",
+          "quotation": "while Egypt's dame Threaten'd our power"
+        }
+      ]
+    },
+    {
+      "kind": "naming",
+      "rule": "Antonius, when addressed in the poems, is Iulus Antonius, the poet's contemporary, and not Mark Antony. Likewise, the Pompey addressed as an old comrade is a friend of the poet and not Sextus Pompey. Do not link these to the in-scope people who share the names.",
+      "why": "The aliases Marcus Antonius and Sextus Pompeius invite false matches.",
+      "evidence": [
+        {
+          "ref": "4.2",
+          "quotation": "Antonius! yes, the winds blow free"
+        },
+        {
+          "ref": "4.2",
+          "quotation": "On waxen wings, Iulus, he"
+        },
+        {
+          "ref": "2.7",
+          "quotation": "Pompey, the earliest friend I knew"
+        }
+      ]
+    },
+    {
+      "kind": "naming",
+      "rule": "Hadria and the adjective Hadrian mean the Adriatic Sea.",
+      "why": "These translator spellings would not otherwise be matched to the in-scope sea.",
+      "evidence": [
+        {
+          "ref": "1.3",
+          "quotation": "Mightiest power that Hadria knows"
+        },
+        {
+          "ref": "2.14",
+          "quotation": "storm-tost spray of Hadrian main"
+        }
+      ]
+    },
+    {
+      "kind": "speech",
+      "rule": "Words given to gods, heroes, or enemies are the poet's own composition. These include prophecies, divine speeches, and the laments of defeated generals. Do not draft them as statements of events.",
+      "why": "They are rhetorical set pieces, not reports.",
+      "evidence": [
+        {
+          "ref": "3.3",
+          "quotation": "When Juno spoke with Heaven's assent"
+        },
+        {
+          "ref": "4.4",
+          "quotation": "Then the false Libyan own'd his doom"
+        },
+        {
+          "ref": "3.5",
+          "quotation": "Rome's eagle in a Punic fane"
+        }
+      ]
+    },
+    {
+      "kind": "stance",
+      "rule": "This is lyric panegyric by a contemporary court poet celebrating the victor. Its similes and compressed sequences are figurative. Draft only what the verse plainly asserts, attribute it to the poet, and record celebratory readings as interpretation, not as narrative steps or ordering.",
+      "why": "Poetic images of pursuit and flight, and of ships escaping fire, are not tactical reports.",
+      "evidence": [
+        {
+          "ref": "record",
+          "quotation": "poem by Horace (c. 23 BCE)"
+        },
+        {
+          "ref": "1.37",
+          "quotation": "As after doves fierce falcons speed"
+        },
+        {
+          "ref": "1.37",
+          "quotation": "To see one ship from burning 'scape"
+        }
+      ]
+    },
+    {
+      "kind": "dating",
+      "rule": "The poems give time by consular years and by counts of five-year periods measured from other events, not by calendar years. Keep these expressions in the poet's wording and do not convert them to a year.",
+      "why": "These relative and consular references would be miscomputed if converted.",
+      "evidence": [
+        {
+          "ref": "4.14",
+          "quotation": "That selfsame day, three lustres gone"
+        },
+        {
+          "ref": "3.14",
+          "quotation": "life's warm May, In Plancus' year"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "rule": "Most odes are addressed to friends or gods on moral or convivial themes. Being addressed, even by a name in scope such as Dellius, says nothing about anyone's part in the war. Draft nothing from such addresses.",
+      "why": "Naming a person in the address could tempt the reader into drafting participation claims.",
+      "evidence": [
+        {
+          "ref": "2.3",
+          "quotation": "O Dellius, Dellius! sure te die"
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "notes": "Very few sampled passages bear on the event at all; the ode about Egypt's queen is the main one. Expect many passages to yield no claims."
+}

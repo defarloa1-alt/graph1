@@ -1,0 +1,293 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:hale-famous-sea-fights",
+  "createdAt": "2026-11-25T20:34:05.498046+00:00",
+  "lens": "economic",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 14894,
+    "outputTokens": 4246,
+    "calls": 3
+  },
+  "batches": [
+    {
+      "first": "1.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.20",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.32",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 7
+    }
+  ],
+  "passages": 847,
+  "nameCandidates": 47,
+  "selected": [
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.7",
+    "2.9",
+    "2.10",
+    "2.11",
+    "2.12",
+    "2.14",
+    "2.15",
+    "2.16",
+    "2.25",
+    "2.28",
+    "2.29",
+    "2.31",
+    "2.35",
+    "2.36"
+  ],
+  "verdicts": {
+    "1.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "general piracy history unrelated to Actium"
+    },
+    "1.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "trireme oar mechanics, no economic tie"
+    },
+    "1.54": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Mycale and Salamis, unrelated war"
+    },
+    "2.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "significance of battle, no economic matter"
+    },
+    "2.2": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "proscriptions, provincial partition, lead-up finances"
+    },
+    "2.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "army supplied with grain from Alexandria"
+    },
+    "2.4": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "fleet mustering and ship sizes, naval materiel"
+    },
+    "2.5": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "capture of Egyptian supply transports, trade disruption"
+    },
+    "2.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "crews levied from landsmen, merchantmen requisitioned for war"
+    },
+    "2.9": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "ferrying army by sea and blockade of supply route"
+    },
+    "2.10": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "logistics of embarking and landing army"
+    },
+    "2.11": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "camp linked to fleet base by supply road, borderline"
+    },
+    "2.12": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "fleet wealth display and Cleopatra's treasure-laden galley, borderline"
+    },
+    "2.13": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "geography and temple of Actium"
+    },
+    "2.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "tributary kings' levies and defection bargaining, borderline"
+    },
+    "2.15": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "grain from Egypt cut off, provisions running short"
+    },
+    "2.16": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "treasure embarked, supply-based strategy debate"
+    },
+    "2.17": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "centurion's speech on land versus sea battle"
+    },
+    "2.18": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "sailing out in wind and sea, no economic matter"
+    },
+    "2.19": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "armies watching battle, no economic matter"
+    },
+    "2.20": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Fleet positioning and tactics, no economic matter"
+    },
+    "2.21": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Hesitation and tactical intent, no economic matter"
+    },
+    "2.22": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Missile combat, no economic matter"
+    },
+    "2.23": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Ramming and oar-disabling tactics, no economic matter"
+    },
+    "2.24": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Sail signal and battle tactics, no economic matter"
+    },
+    "2.25": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's escort conveys embarked wealth and treasure to Egypt"
+    },
+    "2.26": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's personal conduct, no economic matter"
+    },
+    "2.27": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Pursuit and rearguard action, no economic matter"
+    },
+    "2.28": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Yacht glittering with gold, silver and luxury goods tied to the flight"
+    },
+    "2.29": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Captured and abandoned warships, fleet assets lost as spoils"
+    },
+    "2.30": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fire attack tactics, no economic matter"
+    },
+    "2.31": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's treasures spirited away; hoped-for prize, booty"
+    },
+    "2.32": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Army defection and surrender, no economic matter"
+    },
+    "2.33": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Cleopatra's return and suicide, no economic matter"
+    },
+    "2.34": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Dating and titles, no economic matter"
+    },
+    "2.35": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Victory monument built from spoils of conquered warship beaks"
+    },
+    "2.36": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Post-war naval stations protecting Mediterranean commerce and trade"
+    },
+    "3.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "General naval warfare survey, no economic matter"
+    },
+    "3.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Medieval Norse voyages, unrelated to Actium"
+    },
+    "4.31": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Medieval Anglo-French naval defeat, unrelated to Actium"
+    },
+    "4.32": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Lepanto artillery and galley tactics; Actium only named as a tactical comparison"
+    },
+    "5.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Ottoman power generally; no economic link to Actium"
+    },
+    "5.67": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fleet route past Ionian islands; Actium mentioned only as a historical reminiscence"
+    },
+    "5.78": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto opening gunfire; no economic matter tied to Actium"
+    },
+    "5.79": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Lepanto tactics compared to Salamis and Actium; no economic content"
+    },
+    "5.80": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto boarding action and deaths; no finance, supply, or trade"
+    },
+    "8.24": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Battle of the Saintes naval action; unrelated to Actium"
+    }
+  }
+}

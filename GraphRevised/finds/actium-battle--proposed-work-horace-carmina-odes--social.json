@@ -1,0 +1,152 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-horace-carmina-odes",
+  "createdAt": "2026-11-25T21:03:18.153018+00:00",
+  "lens": "social",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 13759,
+    "outputTokens": 3472,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "1.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.15",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 1
+    }
+  ],
+  "passages": 99,
+  "nameCandidates": 21,
+  "selected": [
+    "1.2",
+    "1.6",
+    "1.7",
+    "1.35",
+    "1.37",
+    "2.7",
+    "3.4",
+    "3.5",
+    "4.2",
+    "4.4",
+    "4.5",
+    "4.14",
+    "4.15"
+  ],
+  "verdicts": {
+    "1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Civil-war guilt, slain youths and parents, Caesar's avenger"
+    },
+    "1.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's trophies and patronage of poets, though only loosely tied"
+    },
+    "1.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Plancus, a commander, urged to wine and camp life; possible loyalty context"
+    },
+    "1.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Mythic catalogue with no tie to Actium's people"
+    },
+    "1.21": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Apollo hymn; no social tie to the event"
+    },
+    "1.35": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Civil wars, brother's blood, Caesar's departure, fratricide guilt"
+    },
+    "1.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cleopatra's defeat, her courtiers, suicide and captivity after Actium"
+    },
+    "2.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Stoic moralising to Dellius; no event tie in the text"
+    },
+    "2.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Philippi defeat, soldiers' shield-loss, pardoned former comrade Varus"
+    },
+    "2.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Personal grief for Mystes; no tie to the war"
+    },
+    "2.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Personal love poem to Maecenas; unrelated matter"
+    },
+    "3.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mythic Juno speech on Troy; no tie to Actium's people"
+    },
+    "3.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Veterans settled at home after Caesar's wars; ordinary participants"
+    },
+    "3.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers' loyalty, defection and captivity, Regulus; family and status"
+    },
+    "3.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Celebration of Caesar's return from Spain; not tied to Actium"
+    },
+    "3.25": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Bacchic invocation; no social tie to the event"
+    },
+    "4.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Antonius Iullus, son of Antony, and Caesar's triumph; family tie, uncertain"
+    },
+    "4.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Augustus' stepsons, dynastic kinship and family succession; loosely tied"
+    },
+    "4.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Augustus' long absence in the East, Rome's loyal longing for him"
+    },
+    "4.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Egypt's submission to Caesar, provincial and status aftermath"
+    },
+    "4.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Post-war Augustan panegyric on ending civil strife, family life with wives and children, and restored standards; ties weakly to Actium's aftermath"
+    }
+  }
+}

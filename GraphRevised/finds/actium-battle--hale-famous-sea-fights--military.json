@@ -1,0 +1,309 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:hale-famous-sea-fights",
+  "createdAt": "2026-11-25T19:53:25.956714+00:00",
+  "lens": "military",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 14891,
+    "outputTokens": 4686,
+    "calls": 3
+  },
+  "batches": [
+    {
+      "first": "1.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.20",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.32",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 7
+    }
+  ],
+  "passages": 847,
+  "nameCandidates": 47,
+  "selected": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.7",
+    "2.9",
+    "2.10",
+    "2.11",
+    "2.12",
+    "2.13",
+    "2.14",
+    "2.15",
+    "2.16",
+    "2.17",
+    "2.18",
+    "2.19",
+    "2.20",
+    "2.21",
+    "2.22",
+    "2.23",
+    "2.24",
+    "2.25",
+    "2.26",
+    "2.27",
+    "2.28",
+    "2.29",
+    "2.30",
+    "2.31",
+    "2.32",
+    "2.33",
+    "2.34",
+    "2.36",
+    "5.79"
+  ],
+  "verdicts": {
+    "1.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "general piracy history, Pompey's campaign unconnected to Actium"
+    },
+    "1.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "trireme rowing theory and Napoleon III experiment, no link to Actium"
+    },
+    "1.54": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Salamis and Mycale Greek fleet, unrelated war"
+    },
+    "2.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium's decisive military consequences for Octavian's rule"
+    },
+    "2.2": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "lead-up: Philippi, division of forces, Antony's eastern command"
+    },
+    "2.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony's army assembly, winter supply by sea, fleet at Ambracian Gulf"
+    },
+    "2.4": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's army, fleet crews, Agrippa as admiral"
+    },
+    "2.5": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's naval raids on supply transports; Antony's passive command"
+    },
+    "2.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's fleet manning, training, sickness, ship defensive devices"
+    },
+    "2.9": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "blockade of Ambracian Gulf and ferrying of Octavian's army"
+    },
+    "2.10": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "army landing at Toryne and march to Actium"
+    },
+    "2.11": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's camp and fleet anchorage dispositions"
+    },
+    "2.12": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's fleet disposition and Cleopatra's galley in the gulf"
+    },
+    "2.13": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "defensive earthworks garrisoned by veterans at the narrows"
+    },
+    "2.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "composition, dissension and desertion in Antony's army"
+    },
+    "2.15": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "failed assault, blockade, supply shortages before battle"
+    },
+    "2.16": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Canidius's land-strategy proposal and decision to break out by sea"
+    },
+    "2.17": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "command debate: centurion urges land battle over fleet"
+    },
+    "2.18": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Antony's fleet sails out; Octavian embarks with reinforcements"
+    },
+    "2.19": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "two armies of 100,000 men positioned to watch engagement"
+    },
+    "2.20": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Fleet dispositions and Agrippa's naval command at Actium"
+    },
+    "2.21": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Tactical hesitation and deployment plans of both fleets"
+    },
+    "2.22": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Engagement of fleets, ship types, missile and engine use"
+    },
+    "2.23": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Ramming, oar-disabling tactics and boarding in the battle"
+    },
+    "2.24": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Egyptian squadron's role, sails signal, veterans watching the battle"
+    },
+    "2.25": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian squadron withdrawal; legions in Egypt and army at Ambracian Gulf"
+    },
+    "2.26": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony abandons his flagship, command failure mid-battle"
+    },
+    "2.27": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Pursuit of Antony's galley and rearguard naval captures"
+    },
+    "2.28": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Antony's leadership failure and abandonment of his fighting ships"
+    },
+    "2.29": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Fleet losses, ships beached, boarding attempts, remaining resistance"
+    },
+    "2.30": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Fire attacks and destruction of the Antonian fleet, losses"
+    },
+    "2.31": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Morale of the victorious men and command aftermath of the battle"
+    },
+    "2.32": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Surrender of remaining fleet and Canidius's army defecting"
+    },
+    "2.33": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Desertions and failure to rally military support after defeat"
+    },
+    "2.34": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Octavian's army and imperator rank following the victory"
+    },
+    "2.35": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Monuments and games commemorating victory, not military forces"
+    },
+    "2.36": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Post-battle naval stations and squadrons kept in commission"
+    },
+    "3.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "General naval warfare survey, not tied to Actium's forces"
+    },
+    "3.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Norse voyages, unrelated to the event or its war"
+    },
+    "4.31": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Medieval French-English war episode, unrelated to Actium"
+    },
+    "4.32": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Lepanto survey; Actium mentioned only as a tactical precedent"
+    },
+    "5.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "General Ottoman power history, no Actium link"
+    },
+    "5.67": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lepanto fleet voyage; Actium only recalled as memory"
+    },
+    "5.78": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto opening action, unrelated to Actium"
+    },
+    "5.79": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Explicitly compares galley tactics to Actium's oared fighting"
+    },
+    "5.80": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto close combat, no Actium tie"
+    },
+    "8.24": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Battle of the Saintes, unrelated naval action"
+    }
+  }
+}

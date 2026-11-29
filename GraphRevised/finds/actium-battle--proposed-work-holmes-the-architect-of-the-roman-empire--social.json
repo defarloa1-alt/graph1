@@ -1,0 +1,1714 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+  "createdAt": "2026-11-25T21:09:25.967112+00:00",
+  "lens": "social",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 299082,
+    "outputTokens": 14201,
+    "calls": 14
+  },
+  "batches": [
+    {
+      "first": "2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "23",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "45",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "65",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "85",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "105",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "126",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "146",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "166",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "186",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 21
+    },
+    {
+      "first": "206",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "226",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "246",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "266",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 18
+    }
+  ],
+  "passages": 282,
+  "nameCandidates": 278,
+  "selected": [
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "43",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "123",
+    "124",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "135",
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "148",
+    "149",
+    "150",
+    "151",
+    "152",
+    "153",
+    "154",
+    "155",
+    "156",
+    "157",
+    "158",
+    "159",
+    "160",
+    "161",
+    "162",
+    "163",
+    "164",
+    "165",
+    "166",
+    "167",
+    "168",
+    "169",
+    "170",
+    "171",
+    "172",
+    "173",
+    "174",
+    "176",
+    "177",
+    "178",
+    "179",
+    "180",
+    "181",
+    "183",
+    "184",
+    "185",
+    "192",
+    "193",
+    "200",
+    "201",
+    "202",
+    "203",
+    "204",
+    "210",
+    "212",
+    "213",
+    "214",
+    "215",
+    "217",
+    "220",
+    "221",
+    "226",
+    "228",
+    "229",
+    "230",
+    "231",
+    "246",
+    "247",
+    "248",
+    "249",
+    "250",
+    "252",
+    "253",
+    "254",
+    "255",
+    "256",
+    "257",
+    "258",
+    "260",
+    "269",
+    "270",
+    "271",
+    "273",
+    "274",
+    "275",
+    "277",
+    "278",
+    "279",
+    "280",
+    "281",
+    "282",
+    "283"
+  ],
+  "verdicts": {
+    "2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Broad background on Republic decline, veterans, patronage, Senate and status groups before Actium's lead-up"
+    },
+    "3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's heirs, Antony's patronage and senatorial factions after the assassination, lead-up to the war"
+    },
+    "5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's loyalty and defection anxieties, Antony's conciliation of senators and factions"
+    },
+    "6": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's followers, veterans' settlement and patronage networks in the lead-up"
+    },
+    "7": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Veterans, rioters, slaves crucified, Dolabella and Cicero's clientage and loyalty"
+    },
+    "8": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Antony's followers and alliances, Octavian's inheritance, loyalty of commanders"
+    },
+    "9": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Veteran recruitment, Cicero's personal fears and choice between neutrality and flight"
+    },
+    "10": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's family background, adoption and kinship ties to Caesar"
+    },
+    "11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Octavian's mother, step-father, and familial and military ties in his rise"
+    },
+    "12": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's relations with Cicero, Balbus, and his step-father; patronage dynamics"
+    },
+    "13": {
+      "byName": "names 22 in-scope actors",
+      "relevant": true,
+      "why": "Veterans welcoming Octavian, his adoption announced, popular following"
+    },
+    "14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antony refusing Octavian's inheritance claim; patronage and rivalry between heirs"
+    },
+    "15": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Senators intimidated by armed followers, Brutus and Cassius' status and provincial assignments"
+    },
+    "16": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Veteran land allotments and proletariat support, Antony's use of clients"
+    },
+    "17": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Brutus' mother Servilia and wife Porcia, Cassius' defiance; family and loyalty ties"
+    },
+    "18": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian courting veterans and populace; competition for popular and clientele support"
+    },
+    "19": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Veterans indignant at Antony, reconciliation of rivals via officers and bodyguard"
+    },
+    "20": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's flight and personal anxieties, friendship with Antony and Atticus"
+    },
+    "21": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Ventidius, a former slave turned contractor, recruiting for Antony; Cicero's fear"
+    },
+    "22": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's return decision, Brutus and Cassius' manifesto, senators' loyalty"
+    },
+    "23": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's return to Rome, senatorial politics and Antony's hostility; lead-up to the war, status and loyalty themes"
+    },
+    "24": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's reply and Cicero's Philippic against Antony; political rivalry and patronage-style conflict in lead-up"
+    },
+    "25": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Private letter publicised, Cicero's loyalty and dealings with Antony and Octavian in lead-up"
+    },
+    "26": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antony-Octavian enmity and reconciliation, personal attacks on Antony's background and family honour"
+    },
+    "27": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's bodyguard, veterans, step-father and mother urging departure; kinship and loyalty of soldiers"
+    },
+    "28": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Veterans enlisted by patronage and promised bounties; Fulvia accompanies Antony; soldier loyalty"
+    },
+    "29": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Legions' defiance and loyalty to Caesar's assassins, bounties to soldiers, lived experience of troops"
+    },
+    "30": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's uncertain loyalty to Octavian, Octavian's approaches to Cicero, status and alliance politics"
+    },
+    "31": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Veterans defecting or dissatisfied with Octavian, bounties and loyalty of soldiers in the war lead-up"
+    },
+    "32": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's assessment of Octavian's loyalty and the defection of troops; political alignment"
+    },
+    "33": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Legions defecting from Antony to Octavian; provinces assigned to Antony's supporters as patronage"
+    },
+    "34": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Antony's supporters and allies, loyalty of Lepidus, Plancus, Pollio; patronage networks"
+    },
+    "35": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Decimus Brutus besieged at Mutina, Cicero's correspondence with partisans and loyalty"
+    },
+    "36": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's veterans and legions honoured; defection and reward of soldiers"
+    },
+    "37": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Rewards for soldiers who backed Octavian and legions who deserted Antony; loyalty and status"
+    },
+    "38": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Fulvia and children sheltered by Pansa; family ties in political crisis"
+    },
+    "39": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Honours for Octavian, status and age rules; Antony's mother, wife and son petitioning senators"
+    },
+    "40": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony's family pleading as suppliants; veterans' land and rewards; loyalty and defection"
+    },
+    "41": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Envoys to Antony, Cicero's address to the populace, loyalty and mobilisation of Italians"
+    },
+    "43": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's demands for soldiers' rewards and recruits; envoys' return; soldier loyalty"
+    },
+    "45": {
+      "byName": "names 25 in-scope actors",
+      "relevant": true,
+      "why": "Senate, veterans, loyalty and defection of Antony and Brutus tied to Macedonia and the war"
+    },
+    "46": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Trebonius murder, Dolabella's defection, status of provincial governors in the war lead-up"
+    },
+    "47": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's patronage-like support for Cassius and factional senate politics before the war"
+    },
+    "48": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Loyalty and defection of Lepidus and Plancus, veterans, senatorial embassy"
+    },
+    "49": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Plancus's protested fidelity, army bribery, loyalty of consulars to the Senate"
+    },
+    "50": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Civilian panic, Octavian's relations with Hirtius and the army, Antonius hostage loyalty"
+    },
+    "51": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's relation to Senate and deserting legions; soldiers' allegiance during Mutina campaign"
+    },
+    "52": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Battle of Forum Gallorum; ordinary soldiers' experience, recruits, veterans, Galba and Carfulenus"
+    },
+    "53": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers' experience of combat, recruits and veterans in the Mutina campaign"
+    },
+    "54": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Rewards to soldiers and their surviving relatives, Octavian's honours, Senate patronage"
+    },
+    "55": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Honours and status for Decimus, Octavian and Pansa's family after Mutina"
+    },
+    "56": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Antony's loyalty ties with Lepidus, troops enlisting slaves, Octavian's grievances"
+    },
+    "57": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Decimus's pursuit, Octavian's refusal to associate with a murderer of Caesar, loyalty questions"
+    },
+    "58": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's resentment at Senate neglect, soldiers' loyalty to their commander"
+    },
+    "59": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers refusing to serve under Caesar's murderer; loyalty of legions to Octavian"
+    },
+    "60": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Plancus and Lepidus loyalty and defection, Laterensis, Allobroges, provincial status"
+    },
+    "61": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus's troops fraternizing and mutiny; defection of lieutenants, soldiers' desire for peace"
+    },
+    "62": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus's defection to Antony, Laterensis's suicide, soldiers' fraternization"
+    },
+    "63": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Family ties of Brutus and Servilia, Lepidus's wife and children, loyalty and punishment"
+    },
+    "64": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Veteran colony for Plancus, Octavian's loyalty doubts, family pleas for Lepidus's children"
+    },
+    "65": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's family-based consulship bid, senatorial status and Cicero's dealings tie to the Actium lead-up"
+    },
+    "66": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's troops demanding bounties and loyalty shifts; Octavia and Atia family; senatorial panic"
+    },
+    "67": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's defeat and flight, senators' loyalty, Octavian's soldiers' pay and deserters"
+    },
+    "68": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's adoption, reconciliation with Antony, Pollio and Plancus defection, senatorial submission"
+    },
+    "69": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Defection of Pollio and Plancus, loyalty of legions, Decimus Brutus's abandonment by troops"
+    },
+    "70": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Triumviral pact, troop rewards with Italian towns, loyalty of soldiers as motive"
+    },
+    "71": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Proscription of senators and knights, kinship and betrayal reflections"
+    },
+    "72": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's marriage to Claudia tying alliance; soldiers' expectations; triumvirate legalization"
+    },
+    "73": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Family loyalty, wives betraying husbands, slaves rescuing masters during proscription"
+    },
+    "74": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Wealthy women's levy, Hortensia's appeal, Fulvia and Octavia intercession, Cicero's fate"
+    },
+    "75": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's death by soldiers, slaves ready to fight, status and patronage of Caesar's memory"
+    },
+    "76": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Republican leaders' soldiers and defections; Caesarian troops joining Cassius; loyalty shifts"
+    },
+    "77": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Troops of Dolabella swearing fidelity to conqueror; soldiers earning pay and loot"
+    },
+    "78": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Provincial communities plundered and status of Rhodians; loyalty and punishment of cities"
+    },
+    "79": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Provincial communities' suffering, Xanthian families killing wives and children, client king executed"
+    },
+    "80": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Republican leaders' stakes and Labienus envoy; soldiers and officers' discipline and conduct"
+    },
+    "81": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Sextus Pompeius and proscribed fugitives, towns promised to soldiers, seamen recruitment"
+    },
+    "82": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Troop reinforcements crossing, Domitius Ahenobarbus family ties, soldiers' morale"
+    },
+    "83": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Soldiers' bounties paid, Caesarian veterans' loyalty to old comrades, desertion risk"
+    },
+    "84": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian joining Antony, soldiers' eagerness and campaign lead-up to Philippi, borderline on lens"
+    },
+    "85": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers' experience and loyalty of Brutus's troops, desertion fears during the Philippi campaign"
+    },
+    "86": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cassius's suicide and troop morale; soldiers' loyalty and fear of despondency after defeat"
+    },
+    "87": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers impatient and fearing desertion of Caesar's veterans; loyalty and ordinary soldiers' experience"
+    },
+    "88": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Brutus's death and surrender of legions taking service with victors; loyalty and defection"
+    },
+    "89": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Defectors and proscribed men, veterans' disbanding and allotments, status of defeated leaders"
+    },
+    "90": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Veterans' rewards, provincial extortion, Antony's ties to Cleopatra and patronage of clients"
+    },
+    "91": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Patronage rewards to adherents, provincial burden, Cleopatra's relationship with Antony"
+    },
+    "92": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's marriage ties to Fulvia's family and veterans' allotments in Rome"
+    },
+    "93": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Veterans' allotments and landholders' displacement; Fulvia and Lucius Antonius; family politics"
+    },
+    "94": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers' mutinous behaviour, status insult to equestrians, ordinary Romans suffering famine"
+    },
+    "95": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Veterans' loyalty to Antony and Octavian, defection of Antonian troops, Perusian war lead-up"
+    },
+    "96": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Perusian war opening; Antonian lieutenants' loyalty and defection; Fulvia's influence"
+    },
+    "97": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Siege of Perusia; famine among ordinary civilians and aftermath of the war"
+    },
+    "98": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Famine and slaves' suffering in Perusia; surrender of senators and knights; veterans' loyalty"
+    },
+    "99": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Execution of councillors and senators; Fulvia's influence; Antony's inaction tied to Cleopatra"
+    },
+    "100": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's personal ties to Cleopatra and veterans' allotments; Cornificius and provincial status"
+    },
+    "101": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "Provincial governors' loyalty and defection; Fulvia's sway; Sextus Pompeius and the coalition"
+    },
+    "102": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Defection of commanders to Antony; Nero's and Libo's family ties; Sextus alliance"
+    },
+    "103": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Marriage alliance with Sextus's father-in-law; troop-blockade of Brundisium; loyalty of soldiers"
+    },
+    "104": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers forcing reconciliation; marriage of Antony and Octavia as family tie; patronage of Cocceius"
+    },
+    "105": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Triumvirate settlement, Antony's marriage to Octavia, soldiers' bounties and loyalty tensions"
+    },
+    "106": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Salvidienus execution, legions transferred, populace famine and unrest, Sextus's deal"
+    },
+    "107": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Mucia and Scribonia intercession, Misenum terms on slaves and freedmen"
+    },
+    "108": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Marriage betrothals, Scribonia divorce, Menas defection, family ties among the leaders"
+    },
+    "109": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Menas as freedman deserter, Antony with Octavia at Athens, Octavian marriage to Livia"
+    },
+    "110": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Livia marriage and Tiberius Nero, rowers and enslaved oarsmen, civilian hunger and riots"
+    },
+    "111": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Senators fighting as gladiators, ships' rowers trained from slaves, Maecenas and Agrippa"
+    },
+    "112": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Octavia mediating between brother and husband, alliance and troop exchange"
+    },
+    "113": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Octavia sent back, marriage alliance, Sextus's augurship forfeited, Antony's Cleopatra ties"
+    },
+    "114": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Naval campaign logistics, soldiers and sailors experience of storms and reverses"
+    },
+    "115": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Menas desertion, Plinius surrender, loyalty and defection of commanders"
+    },
+    "116": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus defection and expulsion, Pompeian troops' loyalty and disgust with civil war"
+    },
+    "117": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Pompeian senators and knights punished, Sicilian towns surrender, status consequences"
+    },
+    "118": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Mutinous veterans, bounties, disbandment, settlement of soldiers in Campania"
+    },
+    "119": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Civilians welcoming Octavian, senators and citizens, grain and tax relief for Rome"
+    },
+    "120": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Escaped slaves who joined Sextus returned to owners, status consequences of the pact"
+    },
+    "121": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Parthian campaign and Labienus; no direct social ties to Actium lead-up"
+    },
+    "122": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Ventidius and Samosata campaign; military without social-lens bearing on Actium"
+    },
+    "123": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's territorial gifts and Antony's clients; patronage and dynastic ties"
+    },
+    "124": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Monaeses defection and loyalty to Antony; defection theme, Parthian campaign"
+    },
+    "126": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's retreat from Phraaspa, soldiers' hardship, loyalty and a guide's advice bear on ordinary participants and the war"
+    },
+    "127": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Retreat ordeal, soldiers dying, Antony's devotion and bond with troops, Artavasdes' loyalty"
+    },
+    "128": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers' losses and sufferings, Cleopatra's provisioning, Antony's dynastic/family acknowledgement of twin sons"
+    },
+    "129": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Sextus Pompeius's defection and hedging, patron-client alliances, Median king's alliance"
+    },
+    "130": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Octavia's marriage and loyalty to Antony, Cleopatra's hold, family ties between triumvirs"
+    },
+    "131": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Illyrian campaign against tribes, unrelated to the Actium lens"
+    },
+    "132": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Metulum siege, military operations without clear social ties to Actium"
+    },
+    "133": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Siscia siege and Pannonian campaign, military narrative only"
+    },
+    "134": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Promona and Dalmatian campaign, military narrative only"
+    },
+    "135": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Veteran settlement and rewards to soldiers, status grants to communities"
+    },
+    "136": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's public services, Antony's treatment of Armenian king, loyalty and clients"
+    },
+    "137": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Titles for Cleopatra and her children, royal kinship, Antony's Oriental monarchy and marriage"
+    },
+    "138": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Marriage to Cleopatra, Octavian-Antony personal insults over sexual and marital ties, grievances over troops"
+    },
+    "139": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's and Antony's grievances over troops, ships and clients; Caesarion's status"
+    },
+    "140": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Antonian consuls' loyalty and defection from Rome, senators leaving Rome"
+    },
+    "141": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Senators' allegiance split, consuls joining Antony, senatorial loyalty"
+    },
+    "142": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Antony's divorce of Octavia, family ties, Cleopatra's role, Octavia's loyalty"
+    },
+    "143": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "Antony's will and family legacies, Roman opinion of Cleopatra, gender and defection"
+    },
+    "144": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Oath of allegiance by Italians and provincials, loyalty and defection, status groups"
+    },
+    "145": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Oath of allegiance, Bononia's Antonian dependants, taxes on freedmen and freeborn citizens, riots"
+    },
+    "146": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's Caesarian and Antonian factions in Rome; Antony's veterans joining Octavian; loyalty and defection in lead-up"
+    },
+    "147": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Antony's legions mostly Orientals, dynasts' auxiliaries, loyalty; Octavian's oath of allegiance and fleet crews"
+    },
+    "148": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Soldiers' and oarsmen's conditions: malaria, supply, approach to the gulf before battle"
+    },
+    "149": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Desertion of Domitius, Dellius (Cleopatra's lover), loyalty and defection of followers"
+    },
+    "150": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Ordinary participants' hardship: oarsmen sickness, porters impressed, desertions, Sosius"
+    },
+    "151": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Senatorial friends of Antony versus Cleopatra; faction and loyalty among elite"
+    },
+    "152": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Oarsmen depleted by desertion and disease; Cleopatra's role in council and decisions"
+    },
+    "153": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Crews of mixed nations versus trained homogeneous oarsmen; soldiers' composition and experience"
+    },
+    "154": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Harangues to combatant crews; status and composition of fighting men"
+    },
+    "155": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Crews' experience of battle, shouting comrades, Cleopatra's flight and personal motives"
+    },
+    "156": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony's personal motive of love for Cleopatra, followers' flight, captains' defection"
+    },
+    "157": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Crews' flight and capture after battle; Antony's relations with Cleopatra"
+    },
+    "158": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Surrender of legions, disbanded veterans' discontent, Crassus abandoning men"
+    },
+    "159": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Treatment of Romans who sided with Antony by status; veterans' settlement and dangerous mood"
+    },
+    "160": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Veterans' allotments, displaced landowners, settlement of soldiers' lives after war"
+    },
+    "161": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Defection of legions and Herod; Antony's household and allies abandoning him"
+    },
+    "162": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Embassies, family succession (Caesarion, Antullus), Cleopatra's and Antony's personal diplomacy and loyalty"
+    },
+    "163": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Defection of Antony's fleet and cavalry, Herod's support, Cleopatra's secret allegiance"
+    },
+    "164": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Antony's death with Cleopatra, Eros, servants fleeing; personal loyalty and gender roles"
+    },
+    "165": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Treatment of Cleopatra by Octavian's agents, gender, status and triumph fate of captive queen"
+    },
+    "166": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's dealings with Octavian and her relations with Antony's family; personal relations after Actium"
+    },
+    "167": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's appeal via Livia and Octavia, Dolabella's personal role, gendered humiliation, and her death scene"
+    },
+    "168": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Death of Cleopatra and her attendants; treatment of Antony's children and partisans"
+    },
+    "169": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Killing of Antullus, Caesarion, and partisans; Octavia raising Antony's children; kinship and loyalty consequences"
+    },
+    "170": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Treatment of soldiers, senators and knights rewarded; Alexandrians; Herod and Tiridates loyalty; aftermath of Actium"
+    },
+    "171": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Soldiers paid and rewarded, senators and knights rewarded, loyalty of client Herod after the war"
+    },
+    "172": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Aftermath honours; Senate's decrees; Antony's statues demolished; patronage and status honours after the war"
+    },
+    "173": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Largesses to citizens and discharged soldiers; Agrippa honoured; aftermath of the war for ordinary participants"
+    },
+    "174": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Gifts from tribes and provinces, patronage and largesse after the war; status honours"
+    },
+    "175": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Mostly temples, festivals and tax documents; limited social-relational content"
+    },
+    "176": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Settlement implications for soldiers, professional army loyalty to its general, and senatorial status"
+    },
+    "177": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's patronage relations with senators, freedmen-era elite and the loyalty of ministers and friends"
+    },
+    "178": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Purging of Senate by status, freedmen and soldiers admitted; senatorial rank and patricians"
+    },
+    "179": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Census of citizens with status and families; senate membership and status degradation"
+    },
+    "180": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Distribution of provinces to senators and status of officials; patronage of governors"
+    },
+    "181": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Governors' salaries and status; administrative patronage after the war"
+    },
+    "182": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Mainly titles, coinage and historiography of the settlement; little social-relational content"
+    },
+    "183": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Senatorial and popular roles in the settlement; status of the senate and people"
+    },
+    "184": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Loyalty of magistrates and senators to the leader; patronage and client relations of the new order"
+    },
+    "185": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Egypt's viceroy status, senators and knights barred, provincial and client relations after the war"
+    },
+    "186": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Constitutional powers of Augustus, not Actium-era social ties"
+    },
+    "187": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Ratification of Caesar's acts; political-legal, no social lens"
+    },
+    "188": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Abolition of dictatorship; constitutional, no social lens"
+    },
+    "189": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Provincial assignment procedure; no kinship or status focus"
+    },
+    "190": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's departure date; chronology only"
+    },
+    "191": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Games chronology; not social relations"
+    },
+    "192": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's provincial patronage and tenure via law; borderline lens"
+    },
+    "193": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Dolabella's provinces and tenure; patron-client and power ties"
+    },
+    "194": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Provincial exchange law details; mainly legal"
+    },
+    "195": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Date of plebiscite and senatorial meeting; procedural"
+    },
+    "196": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Dating of plebiscite; chronology"
+    },
+    "197": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Provinces of Brutus and Cassius; administrative assignment"
+    },
+    "198": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Dating of senate meeting; chronology"
+    },
+    "199": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Publication of Second Philippic; literary"
+    },
+    "200": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's speech and Antony's legions; loyalty and defection"
+    },
+    "201": {
+      "byName": "names 21 in-scope actors",
+      "relevant": true,
+      "why": "Antony's legions deserting to Octavian; soldiers' loyalty and defection"
+    },
+    "202": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Legion composition and recruits raised in Cisalpine Gaul; soldiers' lives"
+    },
+    "203": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Decimus Brutus's troops' spirit and loyalty; soldiers' experience"
+    },
+    "204": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's troops and Senate, fear and patronage, loyalty of soldiers"
+    },
+    "205": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Order of speeches in Senate; procedural"
+    },
+    "206": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Dating of Philippics and senate sessions; no social relations of ordinary participants"
+    },
+    "207": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Chronology of embassies and Pansa's departure; not social lens"
+    },
+    "208": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Geography of river Scultenna near Mutina"
+    },
+    "209": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Dating of Forum Gallorum battle; chronology only"
+    },
+    "210": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Battle of Forum Gallorum narrative touches Carfulenus, legions, recruits sheltering in camp, Brutus's sortie"
+    },
+    "211": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Dating of Antony's arrival at Forum Iulii"
+    },
+    "212": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Decemviral commission for loyal soldiers and Antony's laws; loyalty and veterans"
+    },
+    "213": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus's defection to Antony and Cicero's view of it; loyalty and defection"
+    },
+    "214": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's soldier donatives and embassies; soldiers' pay and loyalty"
+    },
+    "215": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Motives of Octavian and Pollio for joining Antony; defection and patronage"
+    },
+    "216": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Location of triumvirate meeting; geography"
+    },
+    "217": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Death of Cicero; clients and slaves defending him, status and patronage"
+    },
+    "218": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Legion numbers for Philippi campaign; military counts"
+    },
+    "219": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Redistribution of provinces; administrative"
+    },
+    "220": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Governors and Sextius's relations with Octavian and Antony; loyalty of officials"
+    },
+    "221": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's marriage to Scribonia and Mucia's mission to Sextus; kinship ties"
+    },
+    "222": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tribunician power grants; constitutional"
+    },
+    "223": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Legion numbers in Parthian campaign; military"
+    },
+    "224": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Route of Parthian campaign; geography"
+    },
+    "225": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Antony's procrastination; strategic timing"
+    },
+    "226": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Antony's army and soldiers' ordeal on the Parthian campaign tied to the war's lead-up"
+    },
+    "227": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Metulum site identification concerns Illyrian geography, not social lens"
+    },
+    "228": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Antony's marriage to Octavia and Cleopatra: family ties and status"
+    },
+    "229": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Marriage legitimacy, bigamy, and Cleopatra's status bear on family and gender"
+    },
+    "230": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra as wife versus mistress; Octavia's marital status"
+    },
+    "231": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Octavia's endurance and divorce; family ties between Antony and Octavian"
+    },
+    "232": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Constitutional duration of the Triumvirate, legal not social"
+    },
+    "233": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Plebiscite and constitutional dating, no social relations"
+    },
+    "234": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Triumviral term dating and legal argument"
+    },
+    "235": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Consular dispute over dispatches, political-legal procedure"
+    },
+    "236": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Consular negotiations and dating of Senate session"
+    },
+    "237": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Legal status of Octavian's triumviral power"
+    },
+    "238": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Legal status and inscriptions for Triumvirate dating"
+    },
+    "239": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Constitutional authority and fasces, legal argument"
+    },
+    "240": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Legal legitimacy of the Principate"
+    },
+    "241": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Source reliability on Triumvirate dating"
+    },
+    "242": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Triumviral term dating, constitutional"
+    },
+    "243": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Triumviral term dating, constitutional"
+    },
+    "244": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Interpretation of Livy epitome on Triumvirate end"
+    },
+    "245": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Augustus's titles and chronology of Triumvirate"
+    },
+    "246": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Antony's will, Vestals, Octavian's propaganda, family and children bequests tie to Actium lead-up"
+    },
+    "247": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Continues will dispute; Plutarch on scandal; Vestal custody; political loyalty"
+    },
+    "248": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Oath of allegiance to Octavian by Italy and provinces; loyalty and clientela"
+    },
+    "249": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Oath dating, Italian sentiment and coercion of citizens; loyalty of communities"
+    },
+    "250": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Italian loyalty and taxation riots tied to pre-Actium crisis; Antony's officers"
+    },
+    "251": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Naval geography and harbour blockade; no social lens content"
+    },
+    "252": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Dellius desertion from Antony; defection and loyalty of intimates"
+    },
+    "253": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleopatra and Antony flight, officers' loyalty, Octavia divorce and family ties"
+    },
+    "254": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleopatra's influence, Octavia divorce, Roman party and Antony's Roman friends"
+    },
+    "255": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony's Roman spirit, retreat to Egypt, Cleopatra's motives and marital quarrels"
+    },
+    "256": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Sosius defection and treachery of commanders; desertion and loyalty"
+    },
+    "257": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Sosius treachery and Cleopatra's flight; defection of commanders"
+    },
+    "258": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Fleet crews and oarsmen lack; ordinary participants' experience of battle"
+    },
+    "259": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Storm and wind dating, fleet disorder; no social content"
+    },
+    "260": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Fleet surrender of Antony's soldiers and sailors; ordinary participants"
+    },
+    "261": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Parthian prince hostage and Tiridates; no Actium social tie"
+    },
+    "262": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Census and censorial power of 29-28 BCE; institutional, not social lens"
+    },
+    "263": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Imperium and constitutional command debate; institutional focus"
+    },
+    "264": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Principate title debate; constitutional, not social lens"
+    },
+    "265": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Maius imperium over provinces; constitutional, not social lens"
+    },
+    "266": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Constitutional debate on Augustus's imperium, not social lens or Actium"
+    },
+    "267": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Dio's speech and provinces; constitutional, not social ties to Actium"
+    },
+    "268": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Textual addenda on Cleopatra's chronology and Brutus letters; no social ties to Actium"
+    },
+    "269": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index lists Actium battle and Cleopatra/Antony loyalty and patronage entries"
+    },
+    "270": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index entries on Antony's followers, marriage to Octavia, and defections before Actium"
+    },
+    "271": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index entries on Antony's Armenian and Parthian campaigns and Cleopatra's family ties"
+    },
+    "272": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Index entries on Brutus and Cassius, pre-Actium civil war only tangentially social"
+    },
+    "273": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "Index entries on Cicero's letters and Octavian's rise, weakly tied to loyalty"
+    },
+    "274": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index entries on Cleopatra, Octavia divorce, and Antony's desertions before Actium"
+    },
+    "275": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Index entries on Cleopatra's children and Egyptian lead-up to Actium"
+    },
+    "276": {
+      "byName": "names 20 in-scope actors",
+      "relevant": false,
+      "why": "Index of Hortensius, Hydruntum, Iapodes; no clear social tie to Actium"
+    },
+    "277": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Index entries on Lepidus and Livia, marriage and loyalty ties"
+    },
+    "278": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index entries on Octavian's marriages, veterans, and Actium campaign"
+    },
+    "279": {
+      "byName": "names 21 in-scope actors",
+      "relevant": true,
+      "why": "Index entries on Octavian's Actium campaign, Domitius and Sosius defections"
+    },
+    "280": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Index entries on Plutarch's Actium account and Antony's desertions and allies"
+    },
+    "281": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index entries on veterans and Actium-era fleets and provinces"
+    },
+    "282": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Index entries on Sosius and Antony's Syrian and Parthian commands"
+    },
+    "283": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Index entries on veterans and Actium-era settlement and loyalty"
+    }
+  }
+}

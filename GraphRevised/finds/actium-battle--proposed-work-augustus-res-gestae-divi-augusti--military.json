@@ -1,0 +1,184 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+  "createdAt": "2026-11-25T20:02:08.828510+00:00",
+  "lens": "military",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 6463,
+    "outputTokens": 2950,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "1.1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "5.14G.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 754,
+  "nameCandidates": 28,
+  "selected": [
+    "1.1G.14",
+    "3.16.1",
+    "3.17.1",
+    "5.5L.3",
+    "5.5L.4",
+    "5.5L.5",
+    "5.14G.1",
+    "5.25.1",
+    "5.5L.9",
+    "5.27.1"
+  ],
+  "verdicts": {
+    "1.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "General preface to the Res Gestae, no forces or command"
+    },
+    "1.1G.14": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Raising a private army at own expense in the civil war lead-up"
+    },
+    "1.5.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Grain supply for the populace, not armed force"
+    },
+    "1.6.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Tribunician power and laws, no military matter"
+    },
+    "2.8.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Senate roll and census counts, not tied to war or forces"
+    },
+    "2.10.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Priesthood and religious honours"
+    },
+    "2.11.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Religious honour for return from Syria"
+    },
+    "2.12.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Return from Spain and Gaul campaigns, not tied to Actium"
+    },
+    "3.14.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Honours for sons, no military content"
+    },
+    "3.16.1": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Land and cash settlement of discharged veterans"
+    },
+    "3.17.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Military treasury funding soldiers' gratuities after service"
+    },
+    "3.18.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Tax-arrears grain tickets for civilians"
+    },
+    "4.19.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Temple and building list"
+    },
+    "4.20.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Building works and roads, no military content"
+    },
+    "4.21.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Monuments from spoils of war, mainly architectural"
+    },
+    "4.4L.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Secular Games dating, no military content"
+    },
+    "4.22.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Gladiatorial and beast shows"
+    },
+    "5.5L.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Oath of allegiance, surrender of men, Actium-era war leadership"
+    },
+    "5.5L.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Italy swears and demands him as war leader who won at Actium"
+    },
+    "5.5L.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Provinces including Gaul, Spain, Sicily, Sardinia swear to his command"
+    },
+    "5.14G.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Garbled Greek fragment with a numeral; bearing unclear, kept for reader"
+    },
+    "5.25.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Covers Actium war levies, oaths, senators serving under standards, slaves and piracy"
+    },
+    "5.5L.9": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Latin fragment on provinces and neighbouring peoples; military bearing unclear"
+    },
+    "5.27.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Post-Actium campaigns, son Gaius subduing revolt, Egypt and Sicily recovered from servile war"
+    },
+    "6.6L.16": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Senatorial honours and laurels; no forces or command"
+    },
+    "6.34.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Political settlement and precedence; no military substance"
+    },
+    "6.S2.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "List of building works; not about forces"
+    },
+    "6.S3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Restoration of temples and public works; not military"
+    }
+  }
+}

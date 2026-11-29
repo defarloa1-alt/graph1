@@ -1,0 +1,183 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+  "createdAt": "2026-11-25T20:42:50.712159+00:00",
+  "lens": "economic",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 6465,
+    "outputTokens": 3276,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "1.1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "5.14G.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 754,
+  "nameCandidates": 28,
+  "selected": [
+    "1.1.1",
+    "1.1G.14",
+    "3.16.1",
+    "3.17.1",
+    "4.21.1",
+    "5.14G.1",
+    "5.25.1",
+    "5.5L.9",
+    "5.27.1"
+  ],
+  "verdicts": {
+    "1.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Preface lists state and popular expenditure; general, Actium not named, so uncertain"
+    },
+    "1.1G.14": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Early raising of army at own expense, lead-up to final war; uncertain"
+    },
+    "1.5.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Grain-supply charge belongs to a later scarcity, unrelated to Actium"
+    },
+    "1.6.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Refusal of offices and powers; not economic"
+    },
+    "2.8.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Census and senate roll; not tied to Actium or resources"
+    },
+    "2.10.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Priesthood and sacred honours; not economic"
+    },
+    "2.11.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Altar for return from Syria; religious honour"
+    },
+    "2.12.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Honours for return from Spain and Gaul; not economic"
+    },
+    "3.14.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Sons' consulships and honours; not economic"
+    },
+    "3.16.1": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Land purchases to settle veterans after the civil wars; aftermath, uncertain"
+    },
+    "3.17.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Money to treasury and veterans' gratuities; war aftermath financing, uncertain"
+    },
+    "3.18.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Tax-arrears relief tied to a later period, not Actium"
+    },
+    "4.19.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Building list of temples and public works; not economic to Actium"
+    },
+    "4.20.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Temple and aqueduct works; not tied to Actium resources"
+    },
+    "4.21.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Forum and offerings built from spoils of war, booty from the wars"
+    },
+    "4.4L.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Secular Games notice; not economic"
+    },
+    "4.22.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Gladiator and beast shows; not economic to Actium"
+    },
+    "5.5L.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Oath of allegiance and handing over of slaves; political, not economic"
+    },
+    "5.5L.4": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Oath of Italy mentioning Actium; political, not economic"
+    },
+    "5.5L.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Provincial oath of allegiance; political, not economic"
+    },
+    "5.14G.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Unclear fragment of a number, possibly from the Actium-era senate and priest count; cannot rule out financial relevance"
+    },
+    "5.25.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Freeing the sea from pirates restores trade; returning slaves to masters concerns property, tied to the war"
+    },
+    "5.5L.9": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Unclear fragment about provinces; uncertain whether it bears on resources or territory"
+    },
+    "5.27.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Annexation of Egypt after Actium and recovery of Sicily and Sardinia from the servile war concern territory and resources"
+    },
+    "6.6L.16": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fragment on honours and laurels; no economic content"
+    },
+    "6.34.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Political settlement and honours; no financial, land, or trade matter"
+    },
+    "6.S2.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Building list not tied to the event or its war"
+    },
+    "6.S3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Restoration of buildings and roads not tied to the event or its war"
+    }
+  }
+}

@@ -1,0 +1,1489 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-strabo-geography",
+  "createdAt": "2026-11-25T19:59:11.987903+00:00",
+  "lens": "military",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 163789,
+    "outputTokens": 26579,
+    "calls": 14
+  },
+  "batches": [
+    {
+      "first": "1.2.10",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.5.31",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.3.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "6.2.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "8.5.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 18
+    },
+    {
+      "first": "10.2.8",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "11.11.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "12.1.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "12.3.31",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "12.8.14",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.1.37",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.5.8",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "16.1.24",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "17.1.29",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 9
+    }
+  ],
+  "passages": 1516,
+  "nameCandidates": 269,
+  "selected": [
+    "3.2.2",
+    "3.3.8",
+    "4.6.7",
+    "5.4.4",
+    "6.1.6",
+    "6.2.3",
+    "6.2.4",
+    "6.4.2",
+    "7.7.6",
+    "8.4.3",
+    "8.7.5",
+    "10.2.3",
+    "10.2.6",
+    "11.3.5",
+    "11.13.2",
+    "11.13.3",
+    "11.13.4",
+    "11.14.6",
+    "11.14.9",
+    "11.14.15",
+    "12.2.11",
+    "12.3.6",
+    "12.3.14",
+    "12.3.18",
+    "12.8.9",
+    "14.1.41",
+    "14.1.42",
+    "14.5.3",
+    "16.1.28",
+    "16.2.8",
+    "16.2.9",
+    "17.1.9",
+    "17.1.10",
+    "17.1.11",
+    "17.1.12",
+    "17.1.53",
+    "17.1.54",
+    "17.3.25"
+  ],
+  "verdicts": {
+    "1.2.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Homeric and Argonautic geography, no forces or commanders"
+    },
+    "1.3.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sea level and river sediment theory, no military matter"
+    },
+    "1.4.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Eratosthenes on earth's shape, no military matter"
+    },
+    "2.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geographic chart and latitude lines, no military matter"
+    },
+    "2.1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Latitude of India and Caucasus distances, no military matter"
+    },
+    "2.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Distances across Asia Minor, no military matter"
+    },
+    "2.1.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Taprobane and fertility of eastern lands, no military matter"
+    },
+    "2.1.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Climate and river navigation, no military matter"
+    },
+    "2.1.22": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Climate division of India and Ariana, no military matter"
+    },
+    "2.1.28": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geometry of Hipparchus's map argument, no military matter"
+    },
+    "2.1.29": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Triangulation of distances, no military matter"
+    },
+    "2.1.31": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Regional boundaries of Ariana and India, no military matter"
+    },
+    "2.1.33": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Map lengths and Nile mouths, no military matter"
+    },
+    "2.1.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Methodology of map drawing, no military matter"
+    },
+    "2.1.40": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Hipparchus on European headlands and distances, no military matter"
+    },
+    "2.3.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Eudoxus's voyages around Africa, exploration not military"
+    },
+    "2.5.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gallus's Arabian expedition is a Roman army but unconnected to Actium"
+    },
+    "2.5.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Shape of the habitable earth, no military matter"
+    },
+    "2.5.19": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Western sea dimensions and islands, no military matter"
+    },
+    "2.5.28": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Keltica and Alps geography, no military matter"
+    },
+    "2.5.31": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "geographic description of Asia, no military content"
+    },
+    "2.5.32": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "geographic description of peoples, no military link to Actium"
+    },
+    "3.2.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "geography of Turdetania, no military content"
+    },
+    "3.2.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Sextus Pompey's defeat, revolt in Sicily, and execution by Antony's generals"
+    },
+    "3.2.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "ethnography and Romanization, no military content"
+    },
+    "3.3.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Augustan pacification and three-legion garrison, possible aftermath of civil wars"
+    },
+    "3.4.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "geographic description of Iberian coast"
+    },
+    "3.4.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "description of Tarraco, no military link to Actium"
+    },
+    "3.4.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's march to Munda belongs to an earlier civil war"
+    },
+    "3.4.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Sertorius and Caesar's Ilerda battles belong to earlier wars"
+    },
+    "3.4.13": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Keltiberian wars and Numantia, unrelated earlier conflicts"
+    },
+    "3.5.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "tin trade and Crassus's voyage, unrelated"
+    },
+    "4.1.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "ethnography of Keltica, no military link to Actium"
+    },
+    "4.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "geographic boundaries of Keltica"
+    },
+    "4.1.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Massilia's navy and arsenal, but tied to Pompey-Caesar war, not Actium"
+    },
+    "4.1.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "coastal city boundaries, no link to Actium"
+    },
+    "4.1.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "river geography and earlier Gallic battles"
+    },
+    "4.2.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Arverni wars against Rome, earlier conflicts"
+    },
+    "4.3.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Lugdunum and Gallic tribes, no link to Actium"
+    },
+    "4.3.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Rhine geography and Caesar's Gallic war, unrelated"
+    },
+    "4.3.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gaul and Rhine peoples; German war, not Actium"
+    },
+    "4.4.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Veneti naval battle with Caesar, unrelated war"
+    },
+    "4.5.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Britain passage and geography, Caesar's crossing"
+    },
+    "4.5.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's British campaigns, not tied to Actium"
+    },
+    "4.6.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Alpine peoples and Augustan roads, no Actium link"
+    },
+    "4.6.7": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Decimus Brutus and Messala troops in civil-war campaigning, supplies and winter quarters"
+    },
+    "4.6.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Illyrian subjugation, geography, no Actium link"
+    },
+    "4.6.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alpine road network, not military to this event"
+    },
+    "5.1.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cisalpine Gallic peoples and colonies, unrelated"
+    },
+    "5.1.11": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Cisalpine cities and roads, Hannibal's march"
+    },
+    "5.2.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Etruscan origins and Roman kings, unrelated"
+    },
+    "5.3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sabine geography and history, unrelated"
+    },
+    "5.3.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Latium legendary origins, unrelated"
+    },
+    "5.3.7": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Rome's walls and urban fortification, unrelated"
+    },
+    "5.3.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Roman city amenities and monuments, unrelated"
+    },
+    "5.4.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Sextus Pompeius' naval pirates and revolt in Final War era"
+    },
+    "5.4.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Avernus and Agrippa's works, no military link stated"
+    },
+    "5.4.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lucrine gulf and harbour repairs, no military link stated"
+    },
+    "5.4.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pithecussae and volcanic history, unrelated"
+    },
+    "6.1.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Sextus Pompeius' Sicilian revolt; expedition members settled as residents"
+    },
+    "6.2.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Sextus Pompeius assembled fleet at Messana against Augustus; Roman arsenal"
+    },
+    "6.2.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Pompeius' war devastated Syracuse; Augustan restoration, borderline civil-war aftermath"
+    },
+    "6.2.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Volcanic island omen reported by Sicilian commander; not force or war"
+    },
+    "6.4.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Survey of Roman conquests incl. Cleopatra's deposition and Augustan wars"
+    },
+    "7.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Germanic geography; unrelated to Actium"
+    },
+    "7.1.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Varus disaster and Germanic wars; not the Final War"
+    },
+    "7.2.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cimbri tides and myth; no military link"
+    },
+    "7.3.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Zamolxis priest-king of Getae; unrelated"
+    },
+    "7.3.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Homeric geography criticism; unrelated"
+    },
+    "7.3.11": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Boerebistas of Getae; unrelated campaign"
+    },
+    "7.5.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Iapodes coastal description; Illyrian subjugation not Actium"
+    },
+    "7.5.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Dalmatian coast and settlements; unrelated war"
+    },
+    "7.6.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Pontic coast geography; unrelated"
+    },
+    "7.7.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Epirote geography; no link to event"
+    },
+    "7.7.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium temple; Augustus dedicated tenth of captured ships from the battle; Antony and Cleopatra defeated"
+    },
+    "7.7.7": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Founding legends of Amphilochian Argos; unrelated"
+    },
+    "8.4.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Older Pylos and Spartan prisoners; unrelated"
+    },
+    "8.4.3": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Agrippa seized Methone by sea attack in Actian war, killing Antony's ally"
+    },
+    "8.4.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Messenian gulf geography; unrelated"
+    },
+    "8.5.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Laconian geography; unrelated"
+    },
+    "8.5.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Laconian constitution and Roman provincial relations; no tie to Actium forces"
+    },
+    "8.6.23": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Mummius's sack of Corinth belongs to a different war"
+    },
+    "8.7.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Achaean city listing and Homeric geography"
+    },
+    "8.7.5": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Romans stationed a large part of their army at Patrae after Actium; colony of veterans"
+    },
+    "8.8.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Arcadian horse breeding and devastation"
+    },
+    "9.1.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Attican coastal distances and navigation"
+    },
+    "9.1.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Attica's shape and geography"
+    },
+    "9.1.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Scironian rocks and Nisaea harbour, no Actium link"
+    },
+    "9.2.42": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Orchomenus settlement history"
+    },
+    "9.3.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Phocis geography; Actium mentioned only as coastal marker"
+    },
+    "9.3.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Delphi and Elateia description, no event tie"
+    },
+    "9.3.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pythian music and games, unrelated to forces"
+    },
+    "9.5.20": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cynoscephalae battle belongs to Macedonian war, not Actium"
+    },
+    "10.1.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Euboean springs and Sulla, unrelated to Actium"
+    },
+    "10.1.16": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Transitional note on peoples and islands"
+    },
+    "10.2.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Acarnanian and Aetolian borders; Actium only as landmark"
+    },
+    "10.2.2": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "City listing; Nicopolis mentioned without military tie"
+    },
+    "10.2.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "kept: no verdict returned"
+    },
+    "10.2.6": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "kept: no verdict returned"
+    },
+    "10.2.7": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Coastal description of Actium site, no forces"
+    },
+    "10.2.8": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Old Corinthian colonization of Leucas, unrelated to the war"
+    },
+    "10.2.13": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Caius Antonius's exile in Cephallenia; no forces or command"
+    },
+    "10.2.20": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Mythic Taphian and Teleboae islands, unrelated"
+    },
+    "10.2.21": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Coastal geography mentioning Actium distance only"
+    },
+    "10.2.22": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Aetolian towns and lakes, no military link"
+    },
+    "10.5.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Delos religious description"
+    },
+    "10.5.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Post-Actium Caesar visit, but about tribute, not forces"
+    },
+    "10.5.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Delos commerce and Mithridatic devastation, unrelated war"
+    },
+    "11.1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of the Taurus range"
+    },
+    "11.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Taurus dimensions, geography only"
+    },
+    "11.1.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Taurus division by peoples and climate"
+    },
+    "11.1.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's eastern wars and Posidonius, earlier unrelated conflict"
+    },
+    "11.1.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geographic partition of Asia"
+    },
+    "11.2.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caucasus geography"
+    },
+    "11.3.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Canidius, Antony's commander at Actium, marching into Iberia with forces"
+    },
+    "11.4.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Iberian army sizes against Pompey, unrelated to the war"
+    },
+    "11.5.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Amazons and Gargarenses ethnography"
+    },
+    "11.8.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Taurus range description"
+    },
+    "11.8.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sacae and Persian Zela episode, unrelated"
+    },
+    "11.9.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Parthian rise, no link to Actium or Final War"
+    },
+    "11.11.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alexander-era expeditions and geography; no tie to Actium"
+    },
+    "11.11.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geographic measurements; no military tie to Actium"
+    },
+    "11.12.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Physical description of Taurus region"
+    },
+    "11.12.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mountain geography; no forces or war tie"
+    },
+    "11.12.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "River geography; no military tie"
+    },
+    "11.12.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mountain geography; no military tie"
+    },
+    "11.12.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Climatic division debate; no military content"
+    },
+    "11.13.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Atropatene troop strength, ties to Antony and Caesar, Parthian wars"
+    },
+    "11.13.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony's Parthian expedition, siege of Vera, commander Dellius"
+    },
+    "11.13.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's army march, guide betrayal, Artavasdes, losses"
+    },
+    "11.14.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Armenian geography; no forces tie"
+    },
+    "11.14.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "River and mountain geography"
+    },
+    "11.14.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Antiochus-era kingdoms; unrelated to Actium"
+    },
+    "11.14.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's generals besieged and retook fortress; possible aftermath"
+    },
+    "11.14.9": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Artavasdes' cavalry with Antony's invasion of Media"
+    },
+    "11.14.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey-era payment to soldiers; unrelated to Actium"
+    },
+    "11.14.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ethnographic tribes; no military tie"
+    },
+    "11.14.15": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Artavasdes betrayed Antony, executed at Actiac war outbreak"
+    },
+    "11.14.16": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Religious customs; no military tie"
+    },
+    "12.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cappadocian peoples and borders; no military tie"
+    },
+    "12.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Asia Minor peoples, no forces or event tie"
+    },
+    "12.1.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cappadocian provinces and kingdoms, no military matter tied to Actium"
+    },
+    "12.2.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mountain geography of Cataonia"
+    },
+    "12.2.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Temple of Comana and priest, no armed force"
+    },
+    "12.2.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "River Pyramus physical description"
+    },
+    "12.2.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Strongholds and temples, no tie to war of Actium"
+    },
+    "12.2.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cities and natural features of Cappadocia"
+    },
+    "12.2.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agricultural and mineral description"
+    },
+    "12.2.11": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Roman dealings with Cappadocian kingship; Antony appointing Archelaus, possible command link"
+    },
+    "12.3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pontic kingdom boundaries and Pompey's settlement, no Actium tie"
+    },
+    "12.3.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Ethnic origins of Caucones"
+    },
+    "12.3.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Adiatorix attacked Romans at Heracleia on Antony's order just before Actium; aftermath of Actium"
+    },
+    "12.3.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "River geography between Chalcedon and Heracleia"
+    },
+    "12.3.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Paphlagonian boundaries and peoples"
+    },
+    "12.3.13": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gadilonitis land description and Deiotarus grant"
+    },
+    "12.3.14": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony surrendered Amisus; Strato oppression and liberty restored after Actium"
+    },
+    "12.3.15": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Themiscyra plain description"
+    },
+    "12.3.18": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Heptacometae ambush of Pompey's cohorts; past war, unclear tie to Actium"
+    },
+    "12.3.28": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lesser Armenia and Mithridates' strongholds, Pompey's war, not Actium"
+    },
+    "12.3.30": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Phanaroea valley and Mithridatic palace description"
+    },
+    "12.3.31": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pontic fortresses and Pompey-era settlement, unrelated to Actium"
+    },
+    "12.3.33": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lucullan and Pompeian Pontic war, not the Final War"
+    },
+    "12.3.34": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Comana priesthood and Gabinius in Egypt, unrelated matter"
+    },
+    "12.3.35": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Augustan triumph executions, not military forces tied to Actium"
+    },
+    "12.3.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Zela and Pythodoris administration, no link to Actium"
+    },
+    "12.3.38": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompeian settlement of Phazemonitis, unrelated"
+    },
+    "12.3.42": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Paphlagonia geography, no military link"
+    },
+    "12.4.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Regional geography, no military content"
+    },
+    "12.5.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Galatian fortresses under Pompey, unrelated"
+    },
+    "12.5.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lake Tatta description, no military link"
+    },
+    "12.6.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lycaonian geography and Amyntas's flocks, no military link"
+    },
+    "12.6.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Servilius Isauricus campaigns of earlier era, not Actium"
+    },
+    "12.6.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Amyntas campaigns against Pisidians, unrelated to Final War"
+    },
+    "12.6.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Amyntas death and Quirinius famine campaign, not tied to Actium"
+    },
+    "12.7.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pisidian tribal geography, no link"
+    },
+    "12.7.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pisidian city list, no military link"
+    },
+    "12.7.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Selge description, no link to Actium"
+    },
+    "12.8.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Olympus geography, no direct military link"
+    },
+    "12.8.9": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleon's service to Antony and defection to Caesar's generals in Actian war"
+    },
+    "12.8.10": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Olympus tribal geography, no link"
+    },
+    "12.8.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography and cult; no forces or command"
+    },
+    "12.8.16": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "City prosperity and rhetoricians; no military matter"
+    },
+    "13.1.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Homeric Troad catalogue; not tied to Actium"
+    },
+    "13.1.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alexander's Granicus battle; unrelated war"
+    },
+    "13.1.19": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa moves a statue; no forces"
+    },
+    "13.1.27": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Fimbrias' siege belongs to Mithridatic war, not Final War"
+    },
+    "13.1.28": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sulla-Mithridates treaty; Mithridatic war"
+    },
+    "13.1.30": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's plunder of statues; not forces or command"
+    },
+    "13.2.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Lesbian tyrants and poets; no military link"
+    },
+    "13.3.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cyme's customs and writers; no forces"
+    },
+    "13.4.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pergamene kings' earlier wars; not tied to Actium"
+    },
+    "13.4.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Mithridates of Pergamum's career; no forces"
+    },
+    "13.4.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Regional jurisdictions; no military content"
+    },
+    "13.4.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Towns and fig trade; no forces"
+    },
+    "13.4.17": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cibyra's troop levy and Murena; not tied to Actium"
+    },
+    "14.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Introductory geography; no military content"
+    },
+    "14.1.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Miletus' famous men; earlier sieges unrelated"
+    },
+    "14.1.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Samos temples and Antony's plundered statues"
+    },
+    "14.1.23": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Ephesian temple asylum; no forces"
+    },
+    "14.1.24": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ephesian harbour and arsenal; no event tie"
+    },
+    "14.1.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Dolabella's siege of Trebonius in 43 BCE belongs to a separate Liberators' conflict"
+    },
+    "14.1.38": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Aristonicus revolt is a second-century BCE Asian war, unrelated"
+    },
+    "14.1.41": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony grants Anaxenor tribute authority and a soldier guard; borderline on Antony's power"
+    },
+    "14.1.42": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Domitius Aenobarbus executes Menodorus over a suspected fleet revolt; civil-war naval loyalty"
+    },
+    "14.1.48": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Philosophers and grammarians; no military content"
+    },
+    "14.2.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Caria; no forces or war"
+    },
+    "14.2.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cnidus description; generic naval station, no war link"
+    },
+    "14.2.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cos description; no military link"
+    },
+    "14.2.25": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Stratoniceia religious and cultural content"
+    },
+    "14.2.29": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Road distances; no military link"
+    },
+    "14.3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Coastal geography of Lycia and Pamphylia"
+    },
+    "14.3.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lycian League and Pompey's anti-piracy campaign; unrelated to Actium"
+    },
+    "14.3.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of the Taurus and islands"
+    },
+    "14.4.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mythic origins of Pamphylians"
+    },
+    "14.5.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Cilicia"
+    },
+    "14.5.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cilician piracy and Syrian dynastic wars; not tied to Actium"
+    },
+    "14.5.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony assigns Cilician cedar timber to Cleopatra for her fleet"
+    },
+    "14.5.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Philosophers and a political conspiracy against Augustus; no military content"
+    },
+    "14.5.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Roman client-kingdom policy and robbery; no tie to Actium forces"
+    },
+    "14.5.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pirate stronghold taken by Isauricus; unrelated"
+    },
+    "14.5.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's pirate resettlement; unrelated to Actium or its war"
+    },
+    "14.5.10": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Antony and Cleopatra grant a civil government to Aba; no armed force or command"
+    },
+    "14.5.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Coastal geography and isthmus measurements"
+    },
+    "14.5.13": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Tarsus schools of philosophy; no military content"
+    },
+    "14.5.14": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Antony's favour to Boethus and civic affairs; no forces or operations"
+    },
+    "14.5.15": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Philosophers and poets of Tarsus"
+    },
+    "14.5.18": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Client king Tarcondimotus; no link to the Actium war"
+    },
+    "14.5.21": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Homeric Cilician origins; no link to the event"
+    },
+    "14.5.22": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Homeric catalogue geography; no link to the event"
+    },
+    "14.6.6": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Cyprus annexation; Antony's grant to Cleopatra is territorial, not forces"
+    },
+    "15.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Introduction to India; unrelated"
+    },
+    "15.1.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Indian embassy to Augustus; no forces tied to Actium"
+    },
+    "15.1.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geographic dimensions of India"
+    },
+    "15.1.60": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Indian sages and customs; unrelated"
+    },
+    "15.1.73": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Indian embassy gifts and suicide; no military link"
+    },
+    "15.2.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ariana geography; Persian satrapies, unrelated"
+    },
+    "16.1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Assyrian and Syrian history; unrelated"
+    },
+    "16.1.13": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Euphrates flooding and hydrology"
+    },
+    "16.1.21": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mesopotamian geography; Alexander's crossing is unrelated"
+    },
+    "16.1.23": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Crassus's defeat and death at Carrhae; a different war"
+    },
+    "16.1.24": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gordyaean sieges and Tigranes concern an earlier Pompeian settlement, not Actium"
+    },
+    "16.1.28": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's Parthian defeat and returned standards form Actium's lead-up"
+    },
+    "16.2.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Syrian geography and Selene's imprisonment, not military"
+    },
+    "16.2.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Ventidius defeats Pacorus and Phranicates in Antony's Parthian-era war, lead-up"
+    },
+    "16.2.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cassius besieges Dolabella at Laodiceia; civil-war siege, possibly lead-up"
+    },
+    "16.2.18": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's anti-brigand operations, unconnected to Actium"
+    },
+    "16.2.19": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa's legions at Berytus lack tie to Actium"
+    },
+    "16.2.33": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's death at Pelusium, earlier civil war"
+    },
+    "16.2.40": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pompey's capture of Jerusalem, unrelated to Actium"
+    },
+    "16.2.46": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Herod's rise and sons, not military to Actium"
+    },
+    "16.4.22": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gallus's Arabian expedition, separate Augustan campaign"
+    },
+    "16.4.23": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gallus's Arabian expedition losses, separate campaign"
+    },
+    "16.4.24": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gallus's Arabian march and disease, separate campaign"
+    },
+    "17.1.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alexandria harbour description, not military forces"
+    },
+    "17.1.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alexandria city layout and Alexander's tomb"
+    },
+    "17.1.9": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony's Timonium after Actium defeat, partisans deserting him"
+    },
+    "17.1.10": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Augustus defeats Antony at Nicopolis, Antony's death"
+    },
+    "17.1.11": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony and Cleopatra at Actium, their flight and Augustus's pursuit"
+    },
+    "17.1.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Post-Actium Egyptian garrison of legions, cohorts, and cavalry"
+    },
+    "17.1.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Egyptian administration and revenue, not military"
+    },
+    "17.1.29": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Priests and astronomy at Heliopolis; no military content."
+    },
+    "17.1.46": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Theban monuments and ancient Egyptian army figures, unconnected to the event."
+    },
+    "17.1.53": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Roman garrisons and forces in Augustan Egypt, a post-Actium aftermath of armed force and command."
+    },
+    "17.1.54": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Petronius's campaign with Roman troops in Egypt under Augustus, likely aftermath of the war's settlement."
+    },
+    "17.3.7": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Mauretanian tribal fighting customs, not tied to Actium or its aftermath."
+    },
+    "17.3.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar versus Scipio African wars and Jugurtha, a different conflict from Actium."
+    },
+    "17.3.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Carthaginian wars and the Scipio Aemilianus siege, unrelated to Actium."
+    },
+    "17.3.20": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Syrtis navigation and Cato's march, no tie to the event."
+    },
+    "17.3.25": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Augustus's post-war allocation of provinces, legions and commanders of armies, a consequence of the settlement."
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "workId": "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "createdAt": "2026-11-25T16:34:29.888711+00:00",
+  "promptVersion": "source-brief-v3-f710a1ff",
+  "readingRulesVersion": 2,
+  "model": "claude-opus-5-5",
+  "stopReason": "end_turn",
+  "inputTokens": 124238,
+  "outputTokens": 3744,
+  "requestId": "req_011ChPyAQaFvXL3PPZ5Xrsc8",
+  "sample": {
+    "refs": [
+      "2",
+      "3",
+      "4",
+      "139",
+      "143",
+      "146",
+      "151",
+      "153",
+      "154",
+      "155",
+      "156",
+      "159",
+      "160",
+      "162",
+      "169",
+      "170",
+      "228",
+      "253",
+      "255",
+      "258",
+      "259",
+      "260",
+      "278",
+      "283"
+    ],
+    "characters": 59517,
+    "budget": 60000
+  },
+  "conventions": [
+    {
+      "kind": "apparatus",
+      "rule": "The OCR text runs the author's numbered footnotes, running heads, page numbers and marginal summary notes straight into the narrative, often mid-sentence. Separate them before drafting: a claim must come from the running narrative, and the citation strings, marginal summaries, publisher front matter and index entries are not narrative.",
+      "why": "Footnotes and margin summaries break into sentences without any marking, so a reader can easily draft a claim from apparatus or splice it into the narrative.",
+      "evidence": [
+        {
+          "ref": "155",
+          "quotation": "1 Strabo, vii, 7, 6; Plut., Ant., 65, 3; Dio, 1, 31, 4."
+        },
+        {
+          "ref": "151",
+          "quotation": "31 B.o. He re- solves to fight his way out of the gulf and es- cape to Egypt."
+        },
+        {
+          "ref": "4",
+          "quotation": "OXFORD UNIVERSITY PRESS London"
+        },
+        {
+          "ref": "278",
+          "quotation": "in campaign of Actium, 147-55, 157, 258-60"
+        }
+      ]
+    },
+    {
+      "kind": "dating",
+      "rule": "Years appear mainly as marginal year heads, often garbled by OCR into forms like B.O., B.o. or Bo. Treat these as page-level context, not as a stated date for a particular step. Take times from the running text itself, such as a day of the month or a time of day.",
+      "why": "The marginal year belongs to the page as a whole, not to any one sentence, and its OCR form is unreliable.",
+      "evidence": [
+        {
+          "ref": "3",
+          "quotation": "44 Bo. March 20."
+        },
+        {
+          "ref": "154",
+          "quotation": "It was the 2nd of September."
+        },
+        {
+          "ref": "155",
+          "quotation": "Hours passed in complete inaction. Towards noon Sosius"
+        }
+      ]
+    },
+    {
+      "kind": "stance",
+      "rule": "The author often reports what an ancient writer or a modern scholar says and then rejects or corrects it. Do not draft a reported version as Holmes's own account. Attribute it to the writer named, or leave it out, and follow the author's own conclusion for the narrative.",
+      "why": "Dio's, Plutarch's, Kromayer's and Ferrero's versions are set out only to be argued against, so they are not the author's narrative.",
+      "evidence": [
+        {
+          "ref": "155",
+          "quotation": "the imaginary movement which he attributes to Octavian"
+        },
+        {
+          "ref": "260",
+          "quotation": "Not less fictitious is Ferrero’s later assertion"
+        },
+        {
+          "ref": "253",
+          "quotation": "the flight of Cleopatra and Antony during the battle of Actium had been prearranged"
+        }
+      ]
+    },
+    {
+      "kind": "naming",
+      "rule": "Used alone, Caesar in the author's own prose means Julius Caesar, while Octavian is called Octavian. In quoted or bracketed material, and in the adjective Caesarian applied to ships or men, the name points to Octavian's side. Decide from context each time.",
+      "why": "Augustus carries the alias Gaius Julius Caesar, so a careless reading could assign Octavian's acts to Julius Caesar or the reverse.",
+      "evidence": [
+        {
+          "ref": "3",
+          "quotation": "Caesar was murdered before he could decide the question"
+        },
+        {
+          "ref": "156",
+          "quotation": "The Caesarian ships had now ample sea-room"
+        },
+        {
+          "ref": "169",
+          "quotation": "the capital punishment which Caesar [Octavian] inflicted upon him"
+        }
+      ]
+    },
+    {
+      "kind": "naming",
+      "rule": "A Marcus Octavius is named as a commander in Antony's line. He is not Octavian, although Octavius is an alias of Augustus. Do not resolve him to Augustus.",
+      "why": "The shared name invites a false match to an in-scope alias.",
+      "evidence": [
+        {
+          "ref": "154",
+          "quotation": "Antony himself commanding the starboard squadron, Marcus Octavius"
+        }
+      ]
+    },
+    {
+      "kind": "naming",
+      "rule": "The author refers to some in-scope people by short or variant names. Crassus alone means Canidius Crassus, Publicola means Gellius Poplicola, and the Queen means Cleopatra. The followers of each side are called Antonians and Caesarians.",
+      "why": "Several of these short or variant forms do not appear among the in-scope aliases.",
+      "evidence": [
+        {
+          "ref": "153",
+          "quotation": "the rest of the army was entrusted to Crassus"
+        },
+        {
+          "ref": "160",
+          "quotation": "Canidius Crassus personally announced the defection"
+        },
+        {
+          "ref": "154",
+          "quotation": "Antony’s fleet was directed by Publicola"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "kind": "stance",
+      "rule": "This is a 1928 modern historian who reconstructs motives and plans by inference, marking them with words of necessity or probability. Draft such statements as the author's inference about intent, not as attested fact.",
+      "why": "Holmes builds his account of what Antony intended from reasoning rather than from a source report.",
+      "evidence": [
+        {
+          "ref": "151",
+          "quotation": "must have convinced him that Octavian was determined not to fight a decisive battle upon land"
+        },
+        {
+          "ref": "151",
+          "quotation": "though he may have cherished a trust in luck, must have answered, No."
+        },
+        {
+          "ref": "153",
+          "quotation": "we may be sure that in organization and equipment it was superior"
+        }
+      ],
+      "reason": "evidence not found verbatim: ['153']"
+    },
+    {
+      "kind": "speech",
+      "rule": "The author treats the speeches and some of the arguments that Dio puts in commanders' mouths as Dio's own composition. Do not draft their content as things the commanders actually said. Treat words he reports as spoken for a purpose, such as deceiving subordinates, as the author's reading of the speaker's intent.",
+      "why": "Holmes explicitly discounts the rhetoric that Dio composed for his characters.",
+      "evidence": [
+        {
+          "ref": "154",
+          "quotation": "Needless to say that the tedious speeches which Dio (1, 16-22, 26-30) attributes to Antony and Octavian were composed by himself."
+        },
+        {
+          "ref": "258",
+          "quotation": "Antony said this in order to deceive his pilots"
+        }
+      ],
+      "reason": "evidence not found verbatim: ['258']"
+    }
+  ],
+  "notes": "The source is an OCR scan of a 1928 history. It mixes chapter narrative, footnotes, appendices that argue with other scholars, and an index. The account of the battle itself is short; much of the material relevant to the battle sits in polemical appendices and footnotes, where the author weighs his sources rather than narrating."
+}

@@ -1,13 +1,14 @@
 {
   "inquiry": "chr:inquiry:actium-battle",
-  "inquiryVersion": 6,
+  "inquiryVersion": 11,
   "workId": "chr:entity:proposed-work-strabo-geography",
-  "createdAt": "2026-10-15T20:46:45.748695+00:00",
-  "promptVersion": "passage-finder-v1-77bac7c6",
+  "createdAt": "2026-11-25T19:44:47.010099+00:00",
+  "lens": null,
+  "promptVersion": "passage-finder-v1-45815417",
   "model": "claude-haiku-5-5",
   "usage": {
-    "inputTokens": 75672,
-    "outputTokens": 12766,
+    "inputTokens": 76837,
+    "outputTokens": 11179,
     "calls": 6
   },
   "batches": [
@@ -45,75 +46,25 @@
       "first": "15.1.73",
       "attempt": 1,
       "stopReason": "end_turn",
-      "verdicts": 16
+      "verdicts": 17
     }
   ],
   "passages": 1516,
-  "nameCandidates": 116,
+  "nameCandidates": 117,
   "selected": [
-    "5.3.8",
-    "5.4.9",
-    "6.1.6",
-    "6.2.3",
-    "6.2.4",
-    "6.4.2",
-    "7.1.4",
-    "7.3.11",
-    "7.6.1",
-    "7.7.5",
     "7.7.6",
-    "7.7.7",
-    "8.4.2",
     "8.4.3",
-    "8.4.4",
-    "8.5.5",
-    "8.6.23",
-    "8.7.4",
     "8.7.5",
-    "8.8.1",
+    "10.2.1",
     "10.2.2",
     "10.2.7",
     "10.5.3",
-    "11.3.5",
-    "11.13.3",
-    "11.13.4",
-    "11.14.9",
-    "11.14.14",
     "11.14.15",
-    "11.14.16",
-    "12.1.4",
-    "12.2.11",
-    "12.3.5",
     "12.3.6",
-    "12.3.7",
-    "12.3.13",
     "12.3.14",
-    "12.3.15",
-    "12.3.34",
     "12.3.35",
-    "12.6.2",
-    "12.8.8",
     "12.8.9",
-    "12.8.10",
-    "12.8.16",
-    "13.1.27",
-    "13.1.30",
-    "13.2.3",
-    "13.4.3",
-    "14.1.14",
-    "14.1.23",
-    "14.1.41",
-    "14.1.42",
-    "14.2.19",
     "14.5.3",
-    "14.5.4",
-    "14.5.6",
-    "14.5.10",
-    "14.5.13",
-    "14.5.14",
-    "14.5.15",
-    "14.6.6",
-    "15.1.4",
     "17.1.9",
     "17.1.10",
     "17.1.11"
@@ -122,502 +73,502 @@
     "2.3.4": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Eudoxus voyages; no Actium link"
+      "why": "Eudoxus voyages around Africa; no Actium link"
     },
     "2.5.28": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Geography of Keltica"
+      "why": "Geography of Keltica and Britain; no Actium link"
     },
     "3.2.2": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "Spanish towns; Antony's generals appear only in Sextus Pompey's unrelated death"
+      "why": "Sextus Pompey's death; unrelated to Actium"
     },
     "3.3.8": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Augustus's Cantabrian campaigns, unrelated"
+      "why": "Augustus's Cantabrian campaigns; unrelated"
     },
     "3.4.9": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Caesar's Munda campaign, unrelated"
+      "why": "Caesar's road and Munda; unrelated"
     },
     "3.4.10": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Iberian battles of Sertorius and Caesar, unrelated"
+      "why": "Pompey and Caesar in Spain; unrelated"
     },
     "3.4.13": {
       "byName": "names 5 in-scope actors",
       "relevant": false,
-      "why": "Keltiberian wars and cities, unrelated"
+      "why": "Keltiberian wars; unrelated"
     },
     "4.1.1": {
       "byName": "names 3 in-scope actors",
       "relevant": false,
-      "why": "Gallic ethnography and divisions"
+      "why": "Ethnography of Keltica; no Actium link"
     },
     "4.1.5": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Massilia's constitution and history, unrelated"
+      "why": "Massilia's constitution and Caesar's clemency; not Actium"
     },
     "4.1.9": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Coastal cities near Var, unrelated"
+      "why": "Coastal cities and Var boundary; unrelated"
     },
     "4.2.3": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Arverni wars against Rome, unrelated"
+      "why": "Arverni wars against Rome; unrelated"
     },
     "4.3.2": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Lugdunum and Gallic nations, unrelated"
+      "why": "Lugdunum and altar to Augustus; not Actium"
     },
     "4.5.3": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Caesar's British expeditions, unrelated"
+      "why": "Britain expeditions and tribute; unrelated"
     },
     "4.6.6": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Alpine peoples and passes, unrelated"
+      "why": "Alpine peoples and roads; unrelated"
     },
     "4.6.7": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Salassi gold mines and wars, unrelated"
+      "why": "Salassi wars; unrelated"
     },
     "4.6.10": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Iapodes and Illyrian routes, unrelated"
+      "why": "Iapodes and Alpine geography; unrelated"
     },
     "5.1.6": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Cisalpine Celtic peoples and colonies"
+      "why": "Cisalpine Gaul settlement history; unrelated"
     },
     "5.1.11": {
       "byName": "names 5 in-scope actors",
       "relevant": false,
-      "why": "Cisalpine cities and roads"
+      "why": "Roads and cities of Cispadana; unrelated"
     },
     "5.2.2": {
       "byName": "names 4 in-scope actors",
       "relevant": false,
-      "why": "Etruscan origins and Tarquins, unrelated"
+      "why": "Etruscan origins and Porsena; unrelated"
     },
     "5.3.7": {
       "byName": "names 3 in-scope actors",
       "relevant": false,
-      "why": "Rome's walls and city growth, unrelated"
+      "why": "Rome's fortifications and growth; unrelated"
     },
     "5.3.8": {
       "byName": "names 7 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Rome's urban amenities; no Actium mention"
     },
     "5.4.9": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Campanian islands and myths; unrelated"
     },
     "6.1.6": {
       "byName": "names 3 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Rhegium history; Sextus Pompeius, not Actium"
     },
     "6.2.3": {
       "byName": "names 3 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Messana; Pompeius's fleet against Augustus, not Actium"
     },
     "6.2.4": {
       "byName": "names 3 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Syracuse history; Augustan colony, not Actium"
     },
     "6.4.2": {
       "byName": "names 5 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "General survey of Roman conquests; no Actium mention"
     },
     "7.1.4": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Germanic peoples and triumph; unrelated"
     },
     "7.3.11": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Getae under Boerebistas; unrelated"
     },
     "7.6.1": {
       "byName": "names 4 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Pontic coast geography; unrelated"
     },
     "7.7.5": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Epirote nations and coast; no Actium mention"
     },
     "7.7.6": {
       "byName": "names the event",
       "relevant": true,
-      "why": "kept: no verdict returned"
+      "why": "Apollo Actius temple; Augustus's victory over Antony and Cleopatra at the gulf"
     },
     "7.7.7": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Amphilochian Argos founding; unrelated"
     },
     "8.4.2": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Pylus and Sphacteria; unrelated"
     },
     "8.4.3": {
       "byName": "names the event",
       "relevant": true,
-      "why": "kept: no verdict returned"
+      "why": "Agrippa's action in the Actian war against Bogus"
     },
     "8.4.4": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Messenian gulf geography; unrelated"
     },
     "8.5.5": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Laconian government history; unrelated"
     },
     "8.6.23": {
       "byName": "names 5 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Sack of Corinth and artworks; unrelated"
     },
     "8.7.4": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Achaean cities order; unrelated"
     },
     "8.7.5": {
       "byName": "names the event",
       "relevant": true,
-      "why": "kept: no verdict returned"
+      "why": "Romans stationed troops at Rhium after Actium, aftermath"
     },
     "8.8.1": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Arcadia geography; unrelated"
     },
     "9.1.2": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Attic coast geography, Piraeus distances"
+      "why": "Attican coast distances, no Actium link"
     },
     "9.1.3": {
       "byName": "names the event",
       "relevant": false,
-      "why": "Attica's shape and name, no event"
+      "why": "Attica geography and etymology"
     },
     "9.1.4": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Scironides rocks and Nisaea, unrelated"
+      "why": "Scironides and Nisaea, unrelated"
     },
     "9.2.42": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Orchomenus and Achaean origins"
+      "why": "Orchomenus, unrelated"
     },
     "9.3.1": {
       "byName": "names the event",
       "relevant": false,
-      "why": "Phocis and Locris geography; Actium only as coastline landmark"
+      "why": "Phocis geography; Actium only as coast endpoint"
     },
     "9.3.2": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Delphi and Elateia description"
+      "why": "Delphi and Elateia, unrelated"
     },
     "10.1.16": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "General Greek regional transition"
+      "why": "General Greece overview"
     },
     "10.2.1": {
       "byName": "names the event",
-      "relevant": false,
-      "why": "Aetolian and Acarnanian borders; Actius temple mentioned only as landmark"
+      "relevant": true,
+      "why": "Locates temple of Apollo Actius at the battle site"
     },
     "10.2.2": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Acarnanian cities near Actium, including Augustan Nicopolis built after the battle"
+      "why": "Anactorium near Actium; Nicopolis founded after the battle"
     },
     "10.2.3": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Aetolian territorial divisions"
+      "why": "Aetolian divisions, unrelated"
     },
     "10.2.6": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Olenus and Pylene history"
+      "why": "Aetolian cities history, unrelated"
     },
     "10.2.7": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Describes the Actium promontory, temple and harbour, the battle site"
+      "why": "Describes Actium promontory, temple and harbour"
     },
     "10.2.8": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Leucas and Corinthian colonization"
+      "why": "Leucas and Corinthian colonists, unrelated"
     },
     "10.2.13": {
       "byName": "names 5 in-scope actors",
       "relevant": false,
-      "why": "Cephallenia; Antonius family exile unrelated to battle"
+      "why": "Cephallenia and Antonius exile, unrelated to battle"
     },
     "10.2.20": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Taphian islands and Teleboae"
+      "why": "Taphian islands legend, unrelated"
     },
     "10.2.21": {
       "byName": "names the event",
       "relevant": false,
-      "why": "Coastal distances; Actium only as reference point"
+      "why": "Coastal distances; Actium only as measuring point"
     },
     "10.2.22": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Acarnanian tribes and Olenus"
+      "why": "Aetolian lakes and tribes, unrelated"
     },
     "10.5.2": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Delos and Latona myth"
+      "why": "Delos and Apollo cult, unrelated"
     },
     "10.5.3": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Caesar's triumph after the victory at Actium, aftermath"
+      "why": "Caesar's triumph after the victory at Actium"
     },
     "10.5.4": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Delos commerce and Mithridatic ravages"
+      "why": "Delos commerce and Mithridates, unrelated"
     },
     "11.3.5": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Mountain passes and Pompey's and Canidius's marches, no bearing on Actium"
     },
     "11.13.3": {
       "byName": "names 7 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Antony's Parthian expedition and siege of Vera, a different campaign"
     },
     "11.13.4": {
       "byName": "names 6 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Artavasdes's betrayal during the Parthian expedition, not tied to Actium"
     },
     "11.14.9": {
       "byName": "names 6 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Horse breeding and Armenian cavalry, no link to Actium"
     },
     "11.14.14": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Ethnic tribes of Aenianes and Saraparae, unrelated"
     },
     "11.14.15": {
       "byName": "names the event",
       "relevant": true,
-      "why": "kept: no verdict returned"
+      "why": "Artavasdes put to death on the breaking out of the Actiac war, participant's fate"
     },
     "11.14.16": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Anaitis cult practices, unrelated"
     },
     "12.1.4": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Cappadocian kingdoms and provinces, unrelated"
     },
     "12.2.11": {
       "byName": "names 6 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Cappadocian kingship history, appointment by Antony unconnected to Actium"
     },
     "12.3.5": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Caucones ethnography, unrelated"
     },
     "12.3.6": {
       "byName": "names the event",
       "relevant": true,
-      "why": "kept: no verdict returned"
+      "why": "Adiatorix attacked Romans before Actium and was executed after the victory"
     },
     "12.3.7": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Rivers and distances of Bithynia, unrelated"
     },
     "12.3.13": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Gadilonitis geography and Pompey's grants, unrelated"
     },
     "12.3.14": {
       "byName": "names the event",
       "relevant": true,
-      "why": "kept: no verdict returned"
+      "why": "Amisus freed under Augustus after Actium, aftermath tied to the battle"
     },
     "12.3.15": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Themiscyra plain and rivers, unrelated"
     },
     "12.3.34": {
       "byName": "names 3 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Comana priesthood under Archelaus and Gabinius, unrelated to Actium"
     },
     "12.3.35": {
       "byName": "names 2 in-scope actors",
       "relevant": true,
-      "why": "kept: no verdict returned"
+      "why": "Dyteutus, son of Adiatorix, spared by Caesar after triumph following Actium"
     },
     "12.6.2": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Isauria and pirate strongholds, unrelated"
     },
     "12.8.8": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Mysian Olympus geography, unrelated"
     },
     "12.8.9": {
       "byName": "names the event",
       "relevant": true,
-      "why": "kept: no verdict returned"
+      "why": "Cleon left Antony for Caesar's generals during the Actian war"
     },
     "12.8.10": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Geography of Olympus and Bithynia; no Actium link"
     },
     "12.8.16": {
       "byName": "names 8 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Laodiceia; Antony and Augustus honour Polemo in an unrelated matter"
     },
     "13.1.27": {
       "byName": "names 3 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Ilium history; Fimbrias and Caesar, not Actium"
     },
     "13.1.30": {
       "byName": "names 8 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Antony removes Ajax statue to Egypt; Augustus restores it, unrelated to the battle"
     },
     "13.2.3": {
       "byName": "names 3 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Mytilene notables and Pompey; unrelated"
     },
     "13.4.3": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Pergamene notables under Caesar; unrelated"
     },
     "14.1.14": {
       "byName": "names 8 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Samos temple art; Antony removes statues, unrelated"
     },
     "14.1.23": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Ephesian temple asylum; Antony's extension, unrelated to the battle"
     },
     "14.1.41": {
       "byName": "names 6 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Magnesian notables; Antony's favour to Anaxenor, unrelated"
     },
     "14.1.42": {
       "byName": "names 3 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Road to Tralles and Pompey's friends; unrelated"
     },
     "14.2.19": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Cos and Venus painting moved to Rome; unrelated"
     },
     "14.5.3": {
       "byName": "names 8 in-scope actors",
       "relevant": true,
-      "why": "kept: no verdict returned"
+      "why": "Antony assigns Cilician timber to Cleopatra for her fleet; possible naval lead-up, not explicit"
     },
     "14.5.4": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Cilician coastal geography; no link"
     },
     "14.5.6": {
       "byName": "names 3 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Archelaus and Cilician kingdoms; unrelated"
     },
     "14.5.10": {
       "byName": "names 9 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Cilician towns and Antony's grant to Aba; unrelated"
     },
     "14.5.13": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Tarsus learning; no link"
     },
     "14.5.14": {
       "byName": "names the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Tarsian philosophers and Antony's patronage of Boethus; unrelated"
     },
     "14.5.15": {
       "byName": "next to a passage naming the event",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Tarsian philosophers and poets; no link"
     },
     "14.6.6": {
       "byName": "names 12 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Cyprus annexation history; Antony's grant to Cleopatra is unrelated to the battle"
     },
     "15.1.4": {
       "byName": "names 2 in-scope actors",
-      "relevant": true,
-      "why": "kept: no verdict returned"
+      "relevant": false,
+      "why": "Indian embassy to Augustus; unrelated"
     },
     "15.1.73": {
       "byName": "names 2 in-scope actors",
@@ -627,12 +578,12 @@
     "16.1.28": {
       "byName": "names 9 in-scope actors",
       "relevant": false,
-      "why": "Parthian relations; Antony's campaign is not Actium"
+      "why": "Parthian relations and Antony's Parthian campaign, not Actium"
     },
     "16.2.3": {
       "byName": "names 3 in-scope actors",
       "relevant": false,
-      "why": "Description of Syria and Commagene"
+      "why": "Description of Syria, no Actium content"
     },
     "16.2.40": {
       "byName": "names 2 in-scope actors",
@@ -642,62 +593,67 @@
     "16.2.46": {
       "byName": "names 9 in-scope actors",
       "relevant": false,
-      "why": "Herod's rise and sons, no link to Actium"
+      "why": "Herod's kingship and family, unrelated"
     },
     "16.4.22": {
-      "byName": "names 2 in-scope actors",
+      "byName": "names 3 in-scope actors",
       "relevant": false,
-      "why": "Aelius Gallus expedition to Arabia"
+      "why": "Aelius Gallus's Arabian expedition, unrelated"
     },
     "17.1.8": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Alexandria's layout and Alexander's tomb"
+      "why": "Alexandria's layout and Alexander's tomb, no Actium link"
     },
     "17.1.9": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Antony's Timonium built after his defeat at Actium"
+      "why": "Antony's Timonium built after his defeat at Actium, aftermath"
     },
     "17.1.10": {
       "byName": "names 10 in-scope actors",
       "relevant": true,
-      "why": "Nicopolis founded at Augustus's victory over Antony; Antony and Cleopatra's end"
+      "why": "Nicopolis founded where Augustus defeated Antony, Antony and Cleopatra's end"
     },
     "17.1.11": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Cleopatra and Antony present at Actium and flight pursued by Augustus"
+      "why": "Cleopatra and Antony present at Actium and their flight"
     },
     "17.1.12": {
       "byName": "next to a passage naming the event",
       "relevant": false,
-      "why": "Roman administration of Egypt, no link to the battle"
+      "why": "Egypt's administration under Rome, no Actium mention"
     },
     "17.1.13": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Egyptian revenues and trade"
+      "why": "Egypt's revenues and trade, unrelated"
     },
     "17.1.53": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Egypt's peace and frontier defence, unrelated"
+    },
+    "17.1.54": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Egyptian frontier and Ethiopian peoples"
+      "why": "Ethiopian war under Petronius, unrelated"
     },
     "17.3.7": {
       "byName": "names 10 in-scope actors",
       "relevant": false,
-      "why": "Mauretanian customs and Juba's line, unrelated matter"
+      "why": "Mauretanian peoples and kings, Antony's descendant mentioned only in passing"
     },
     "17.3.20": {
       "byName": "names 4 in-scope actors",
       "relevant": false,
-      "why": "Syrtes coast geography"
+      "why": "Syrtis coastal geography, unrelated"
     },
     "17.3.25": {
       "byName": "names 3 in-scope actors",
       "relevant": false,
-      "why": "Augustan division of provinces, no mention of Actium"
+      "why": "Augustan provincial division, no Actium mention"
     }
   }
 }

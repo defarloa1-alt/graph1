@@ -1,6 +1,6 @@
 {
   "id": "chr:inquiry:actium-battle",
-  "version": 7,
+  "version": 13,
   "label": "The Battle of Actium, as its sources tell it",
   "subjectId": "chr:subject:history-of-battle-of-actium",
   "narrativeEventId": "chr:entity:battle-of-actium",
@@ -113,6 +113,133 @@
       ],
       "workId": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
       "voice": "Augustus",
+      "contextWindow": {
+        "before": 2,
+        "after": 1
+      }
+    },
+    {
+      "type": "perseus-tei",
+      "edition": "phase-9-source/perseus-phi0893.phi001.perseus-eng2-73723c273e0a3da6189d0fe09c0e6d724d87376b.xml",
+      "workId": "chr:entity:proposed-work-horace-carmina-odes",
+      "voice": "Horace",
+      "contextWindow": {
+        "before": 2,
+        "after": 1
+      }
+    },
+    {
+      "type": "perseus-tei",
+      "edition": "phase-9-source/perseus-tlg0526.tlg001.perseus-eng2-6d7829caf172d43a109e89f918dfb18fbf48e3d1.xml",
+      "workId": "chr:entity:proposed-work-josephus-jewish-antiquities",
+      "voice": "Josephus",
+      "contextWindow": {
+        "before": 2,
+        "after": 1
+      }
+    },
+    {
+      "type": "perseus-tei",
+      "edition": "phase-9-source/perseus-phi1348.abo012.perseus-eng2-73723c273e0a3da6189d0fe09c0e6d724d87376b.xml",
+      "workId": "chr:entity:proposed-work-suetonius-divus-augustus",
+      "voice": "Suetonius",
+      "contextWindow": {
+        "before": 2,
+        "after": 1
+      }
+    },
+    {
+      "type": "lacuscurtius-html",
+      "author": "Florus",
+      "pages": [
+        "phase-9-source/lacuscurtius-florus-epitome-1a-html-7bfe004f.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1b-html-7e072d3f.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1c-html-fe373334.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1d-html-6916f67c.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1e-html-5de423c3.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1f-html-62dee841.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1g-html-8cea278e.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1h-html-aea76352.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1i-html-5169482f.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1j-html-9635e28a.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1k-html-c26d8ecc.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1l-html-591dd6a9.html",
+        "phase-9-source/lacuscurtius-florus-epitome-1m-html-39c2a68d.html",
+        "phase-9-source/lacuscurtius-florus-epitome-2a-html-c02f97e0.html",
+        "phase-9-source/lacuscurtius-florus-epitome-2b-html-10d8c8e9.html",
+        "phase-9-source/lacuscurtius-florus-epitome-2c-html-6b3460d1.html",
+        "phase-9-source/lacuscurtius-florus-epitome-2d-html-0b75b1b7.html",
+        "phase-9-source/lacuscurtius-florus-epitome-2e-html-d7642a65.html",
+        "phase-9-source/lacuscurtius-florus-epitome-2f-html-9bbe80f0.html",
+        "phase-9-source/lacuscurtius-florus-epitome-2g-html-6f155364.html",
+        "phase-9-source/lacuscurtius-florus-epitome-2h-html-84340084.html",
+        "phase-9-source/lacuscurtius-florus-epitome-2i-html-7a804f04.html"
+      ],
+      "workId": "chr:entity:proposed-work-florus-epitome-of-roman-history",
+      "voice": "Florus",
+      "contextWindow": {
+        "before": 2,
+        "after": 1
+      },
+      "numbering": "headings"
+    },
+    {
+      "type": "wikisource-text",
+      "pages": [
+        "phase-9-source/wikisource-en-abridgement-of-roman-history-book-vii-r12865926.json"
+      ],
+      "books": [
+        "7"
+      ],
+      "author": "Eutropius",
+      "title": "Abridgement of Roman History",
+      "translator": "John Selby Watson",
+      "edition": "London: George Bell and Sons, 1886",
+      "workId": "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+      "voice": "Eutropius",
+      "contextWindow": {
+        "before": 2,
+        "after": 1
+      }
+    },
+    {
+      "type": "archive-ocr",
+      "text": "phase-9-source/archive-architectofroman0000tric.searchtext.txt.gz",
+      "author": "Holmes",
+      "title": "The Architect of the Roman Empire (44-27 B.C.)",
+      "edition": "Oxford: Clarendon Press, 1928",
+      "workId": "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+      "voice": "Holmes",
+      "contextWindow": {
+        "before": 2,
+        "after": 1
+      }
+    },
+    {
+      "type": "archive-ocr",
+      "text": "phase-9-source/archive-greatnessdecline0004gugl.searchtext.txt.gz",
+      "author": "Ferrero",
+      "title": "The Greatness and Decline of Rome, vol. IV: Rome and Egypt",
+      "edition": "tr. H. J. Chaytor; New York: G. P. Putnam's Sons, 1909",
+      "workId": "chr:entity:proposed-work-ferrero-the-greatness-and-decline-of-rome-vol-4-rome-and-egypt",
+      "voice": "Ferrero",
+      "contextWindow": {
+        "before": 2,
+        "after": 1
+      }
+    },
+    {
+      "type": "wikisource-text",
+      "pages": [
+        "phase-9-source/wikisource-la-historiae-adversum-paganos-vi-r135525.json"
+      ],
+      "books": [
+        "6"
+      ],
+      "author": "Orosius",
+      "title": "Historiae adversum paganos",
+      "workId": "chr:entity:proposed-work-orosius-histories-against-the-pagans",
+      "voice": "Orosius",
       "contextWindow": {
         "before": 2,
         "after": 1

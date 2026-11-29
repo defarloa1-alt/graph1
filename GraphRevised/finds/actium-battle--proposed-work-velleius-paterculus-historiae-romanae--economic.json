@@ -1,0 +1,1983 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-velleius-paterculus-historiae-romanae",
+  "createdAt": "2026-11-25T20:42:28.764724+00:00",
+  "lens": "economic",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 67413,
+    "outputTokens": 32436,
+    "calls": 18
+  },
+  "batches": [
+    {
+      "first": "1.7.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.2.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.11.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.20.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.30.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.37.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.43.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.48.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.54.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.61.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.66.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.72.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.79.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.85.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.91.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.101.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.111.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.120.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    }
+  ],
+  "passages": 635,
+  "nameCandidates": 360,
+  "selected": [
+    "2.39.1",
+    "2.39.2",
+    "2.43.4",
+    "2.44.4",
+    "2.45.2",
+    "2.45.4",
+    "2.46.2",
+    "2.46.4",
+    "2.48.1",
+    "2.48.4",
+    "2.51.1",
+    "2.51.2",
+    "2.51.3",
+    "2.54.3",
+    "2.56.1",
+    "2.59.1",
+    "2.60.4",
+    "2.60.5",
+    "2.62.2",
+    "2.62.3",
+    "2.64.2",
+    "2.64.4",
+    "2.66.1",
+    "2.66.2",
+    "2.66.3",
+    "2.67.3",
+    "2.68.1",
+    "2.68.2",
+    "2.69.2",
+    "2.69.6",
+    "2.72.4",
+    "2.73.2",
+    "2.74.2",
+    "2.74.4",
+    "2.75.1",
+    "2.76.2",
+    "2.77.1",
+    "2.77.2",
+    "2.79.1",
+    "2.79.2",
+    "2.80.4",
+    "2.81.3",
+    "2.82.2",
+    "2.82.3",
+    "2.83.1",
+    "2.83.2",
+    "2.84.1",
+    "2.84.2",
+    "2.89.4",
+    "2.92.1",
+    "2.92.2",
+    "2.97.1",
+    "2.126.3"
+  ],
+  "verdicts": {
+    "1.7.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Founding of Capua and Nola; unrelated to Actium"
+    },
+    "1.8.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Olympic games origin; no economic tie to Actium"
+    },
+    "1.9.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Consulship of Aemilius Paulus; Macedonian war, not Actium"
+    },
+    "1.9.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Triumphs of Octavius and Anicius; different matter from Actium"
+    },
+    "1.10.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Antiochus besieging Alexandria; unrelated to Actium"
+    },
+    "1.10.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Paulus's sons by adoption; family matter, not Actium"
+    },
+    "1.10.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Censorship of Fulvius and Postumius; unrelated"
+    },
+    "1.11.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Metellus Macedonicus victory; second-century war, not Actium"
+    },
+    "1.11.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Metellus's portico and statues; unrelated to Actium"
+    },
+    "1.12.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Scipio Aemilianus's election and career; unrelated"
+    },
+    "1.12.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Destruction of Carthage; earlier war, not tied to Actium"
+    },
+    "1.12.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Punic Wars chronology; unrelated to Actium"
+    },
+    "1.13.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Destruction of Corinth and Cato's death; unrelated"
+    },
+    "1.14.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Colonies and citizenship grants; unrelated to Actium"
+    },
+    "1.15.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Colonies at Puteoli and others; unrelated to Actium"
+    },
+    "1.15.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Colonies founded in Cassius's consulship; unrelated"
+    },
+    "1.17.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Literary survey of oratory; no economic tie"
+    },
+    "2.1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Building of porticoes in Rome; unrelated to Actium"
+    },
+    "2.1.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Numantine war treaties; unrelated to Actium"
+    },
+    "2.1.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mancinus surrendered at Numantia; unrelated to Actium"
+    },
+    "2.2.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Tiberius Gracchus era politics, not Actium or the Final War"
+    },
+    "2.2.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gracchan agrarian land commission, over a century before Actium"
+    },
+    "2.3.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Scipio Nasica and Gracchan riot, unrelated to the 31 BCE war"
+    },
+    "2.4.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Asia bequest and Aristonicus revolt, 130s BCE, no link to Actium"
+    },
+    "2.4.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Numantine siege in Spain, unrelated matter"
+    },
+    "2.4.5": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Death of Scipio Aemilianus, unrelated to the event"
+    },
+    "2.5.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Spanish campaign discipline, no tie to Actium"
+    },
+    "2.6.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gaius Gracchus, unrelated era and matter"
+    },
+    "2.6.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gracchan citizenship and ambitions, unrelated"
+    },
+    "2.6.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Killing of Gracchus and Flaccus, unrelated"
+    },
+    "2.6.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Deaths of Gracchan supporters, unrelated"
+    },
+    "2.7.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Moral reflection on Gracchi, unrelated"
+    },
+    "2.7.5": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Opimian wine vintage, no economic link to Actium"
+    },
+    "2.8.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Extortion trial in Macedonia, unrelated to the war"
+    },
+    "2.8.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Metellan triumphs and consulships, unrelated"
+    },
+    "2.9.1": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "List of orators, no economic or war link"
+    },
+    "2.9.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "List of orators and jurists, unrelated"
+    },
+    "2.9.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Military training of Jugurtha and Marius, unrelated"
+    },
+    "2.10.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Censors' rental sanction, unrelated to Actium"
+    },
+    "2.10.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gallic victories and Domitian family, unrelated"
+    },
+    "2.11.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Jugurthine war, far earlier than Actium"
+    },
+    "2.12.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Marius and Jugurtha triumph, unrelated to Actium"
+    },
+    "2.12.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Consulships and priestly election law, no Actium link"
+    },
+    "2.12.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Raudian Plain battle against Cimbri, unrelated"
+    },
+    "2.13.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Drusus tribunate, no economic tie to Actium"
+    },
+    "2.13.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Court and senate politics, not tied to Actium"
+    },
+    "2.14.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Anecdote about Drusus's house, unrelated"
+    },
+    "2.15.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Social War, decades before Actium"
+    },
+    "2.15.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Social War casualties and commanders, not Actium"
+    },
+    "2.15.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Metellus exile and return, unrelated"
+    },
+    "2.16.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Italian commanders list, no Actium link"
+    },
+    "2.16.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Minatius Magius services in Social War"
+    },
+    "2.16.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Citizenship grant to Magius family, unrelated"
+    },
+    "2.17.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Citizenship grants after Social War, not Actium"
+    },
+    "2.17.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sulla's family background, no economic tie"
+    },
+    "2.18.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Rhodians and Mithridates, a different war"
+    },
+    "2.18.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sulla's Asia command and Sulpicius, Mithridatic era"
+    },
+    "2.18.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Sulpicius bill on Mithridatic command, not Actium"
+    },
+    "2.19.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sulla's proscription of opponents, earlier era"
+    },
+    "2.20.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Mutiny killing Quintus Pompeius, no Actium link"
+    },
+    "2.20.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Cinna's consulship dispute, 80s BCE, unrelated to Actium"
+    },
+    "2.20.5": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Recall of Marius from exile, earlier civil war"
+    },
+    "2.21.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompeius Strabo in Marsian war, not Actium"
+    },
+    "2.21.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pestilence and death of Pompeius Strabo, earlier war"
+    },
+    "2.21.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Early Pompeii consulship genealogy, no economic matter"
+    },
+    "2.22.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Marius's return and massacres, Sullan-era war"
+    },
+    "2.22.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Murder of orator Marcus Antonius, unrelated to Actium"
+    },
+    "2.24.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Fimbria's death, Mithridatic and Sullan period"
+    },
+    "2.24.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Laenas and Lucilius tribunician quarrel, earlier"
+    },
+    "2.25.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Sulla's cruelty and Tifata vow, earlier war"
+    },
+    "2.26.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Carbo and Marius the younger, Sullan civil war"
+    },
+    "2.26.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Damasippus murders in Rome, Sullan civil war"
+    },
+    "2.28.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Engagements of Sullan-era leaders, not Actium"
+    },
+    "2.29.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Pompey's raising of private army, 83 BCE"
+    },
+    "2.29.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Character assessment of Pompey, no economic matter"
+    },
+    "2.29.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's military training under father, earlier"
+    },
+    "2.30.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Sertorius assassination; proscription mention is incidental"
+    },
+    "2.30.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's triumph and consulship, Spain era"
+    },
+    "2.30.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Dispute over Caesar's candidacy, 70s BCE"
+    },
+    "2.30.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Restoration of tribunician power, political not economic"
+    },
+    "2.30.6": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Crassus ending the Spartacus war; no link to Actium"
+    },
+    "2.31.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's prestige; unrelated to Actium's economy"
+    },
+    "2.31.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pirate raids on trade and Pompey's 67 BCE command; decades before Actium"
+    },
+    "2.31.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Antonius's 74 BCE praetorian power; unrelated matter"
+    },
+    "2.31.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Political reflection on extraordinary powers; not economic"
+    },
+    "2.32.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Catulus's opposition to Pompey's command; political only"
+    },
+    "2.32.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Jury service and theatre seating; not economic"
+    },
+    "2.32.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pompey's anti-piracy campaign; decades before Actium"
+    },
+    "2.33.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Lucullus's greed for money in Mithridatic war; unrelated to Actium"
+    },
+    "2.33.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Recriminations between Pompey and Lucullus; unrelated"
+    },
+    "2.33.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's character and ambition; not economic"
+    },
+    "2.33.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lucullus's building and extravagance; unrelated to Actium"
+    },
+    "2.34.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Conquest of Crete; unrelated to Actium"
+    },
+    "2.34.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Triumphs of Lucullus and Metellus; not economic"
+    },
+    "2.34.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Catiline conspiracy; political, unrelated"
+    },
+    "2.35.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Cato's character; not economic"
+    },
+    "2.35.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Cato's virtue; not economic"
+    },
+    "2.36.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Birth of Augustus in 106 BCE; not economic"
+    },
+    "2.36.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Literary figures of the period; not economic"
+    },
+    "2.37.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's Mithridatic campaign; unrelated to Actium"
+    },
+    "2.37.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's Armenian campaign; no financial or Actium link"
+    },
+    "2.37.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Submission of king to Pompey; no economic matter tied to Actium"
+    },
+    "2.37.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tribute from Armenian king to Pompey's treasury; earlier war, not tied to Actium"
+    },
+    "2.38.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Provincial conversions of Sicily and Africa; no link to Actium"
+    },
+    "2.38.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Temple of Janus and peace; not economic"
+    },
+    "2.38.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Spanish conquest history; no link to Actium"
+    },
+    "2.38.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Provincial conquests by generals; no link to Actium"
+    },
+    "2.38.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cyprus and Crete annexations; no link to Actium"
+    },
+    "2.39.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Gallic tribute to treasury under Caesar, lineage of the Final War; uncertain"
+    },
+    "2.39.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Augustus makes Egypt tributary, boosting treasury revenue; aftermath of Actium"
+    },
+    "2.39.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Tiberius's conquests and submissions; not tied to Actium"
+    },
+    "2.40.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pompey's eastern campaigns; no link to Actium"
+    },
+    "2.40.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's return to Italy; not economic or Actium-related"
+    },
+    "2.40.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Honours for Pompey; no financial matter tied to Actium"
+    },
+    "2.40.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Disputes over Pompey's rewards to cities; not tied to Actium"
+    },
+    "2.41.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's consulship and ancestry; no economic matter"
+    },
+    "2.41.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's family and youth; no economic matter"
+    },
+    "2.42.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Execution of captives and threatened slave sale; unrelated to Actium"
+    },
+    "2.43.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's priesthood and pirates; no economic link to Actium"
+    },
+    "2.43.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Prosecutions and political contests of Caesar; not economic"
+    },
+    "2.43.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "restores proscribed persons' rights and property-related status; lead-up to civil wars"
+    },
+    "2.44.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "political alliance formation, no economic matter"
+    },
+    "2.44.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "political motives of the alliance, no economic matter"
+    },
+    "2.44.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "marriage tie, not economic"
+    },
+    "2.44.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "distribution of Campanian public land to plebs; lead-up land settlement"
+    },
+    "2.45.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Clodius's law against Cicero, political"
+    },
+    "2.45.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's refusal to serve on Campanian land distribution commission"
+    },
+    "2.45.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cicero's return and house restoration, unrelated to the war's economy"
+    },
+    "2.45.4": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Cato sent to annex Cyprus, royal wealth and revenue, possibly unsure"
+    },
+    "2.46.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's Gallic campaigns, no economic focus"
+    },
+    "2.46.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "provincial assignments and Crassus's greed for money, Syria command"
+    },
+    "2.46.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "omens and curses against Crassus, not economic"
+    },
+    "2.46.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Crassus's Parthian disaster and retention of Syria by Cassius, provincial supply and trade"
+    },
+    "2.47.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "enemy casualties and campaign record, no economic matter"
+    },
+    "2.47.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "death of Julia and son, political"
+    },
+    "2.47.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pompey's consulship and election violence, political"
+    },
+    "2.47.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Clodius's killing and trial, political"
+    },
+    "2.48.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Spanish provinces governed by lieutenants with armies, possibly unsure"
+    },
+    "2.48.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's illness and theatre building, not economic"
+    },
+    "2.48.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Curio's tribunate and incitement, political"
+    },
+    "2.48.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Ten million sesterces bribe to win Curio for Caesar, lead-up financing"
+    },
+    "2.48.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Truce breakdown and Cicero's efforts, no economic matter"
+    },
+    "2.48.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Praise of dead senators, no economic matter"
+    },
+    "2.49.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Dating of outbreak of war, no economic matter"
+    },
+    "2.49.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Contrast of authority and soldiers' devotion, not resources"
+    },
+    "2.49.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Political blame for failed peace efforts"
+    },
+    "2.49.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Senate decree and crossing Rubicon, political not economic"
+    },
+    "2.50.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Release of captured commander, no economic matter"
+    },
+    "2.50.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Surrender of Afranius and Petreius, military only"
+    },
+    "2.51.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Pompey's levies from provinces and kings, sea blockade supply and trade"
+    },
+    "2.51.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Lack of provisions at Dyrrachium, supply shortage in siege"
+    },
+    "2.51.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Balbus bargaining over his price with consul, possible bribery during siege"
+    },
+    "2.52.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Troop movement into Thessaly, no economic matter"
+    },
+    "2.52.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Battle of Pharsalia description, military"
+    },
+    "2.52.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Orders to grant quarter, military"
+    },
+    "2.53.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's flight and advice on refuge, no economic matter"
+    },
+    "2.53.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Pompey's murder in Egypt, political and personal"
+    },
+    "2.53.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Chronology of Pompey's age, no economic matter"
+    },
+    "2.54.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Egyptian court loyalty and plots, no economic matter"
+    },
+    "2.54.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "African war and Juba's support, mostly military and political"
+    },
+    "2.54.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "lack of supplies on the march to Scipio's forces"
+    },
+    "2.55.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "military campaign in Africa, no economic matter"
+    },
+    "2.55.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Spanish war and Pharnaces, no economic matter"
+    },
+    "2.55.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "battle narrative in Spain, no economic matter"
+    },
+    "2.55.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "battle outcome and deaths, no economic matter"
+    },
+    "2.56.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "public banquet and spectacles as largesse, possible public spending"
+    },
+    "2.56.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "assassination narrative, no economic matter"
+    },
+    "2.56.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's crown incident, no economic matter"
+    },
+    "2.57.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "advice to hold power by arms, no economic matter"
+    },
+    "2.58.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "praetorship and consulship of conspirators, no economic matter"
+    },
+    "2.58.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "seizure of Capitol, gladiators, no economic matter"
+    },
+    "2.58.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Dolabella's seizure of consular insignia, no economic matter"
+    },
+    "2.59.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's will and adoption, inheritance of estate"
+    },
+    "2.59.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's upbringing and status, no economic matter"
+    },
+    "2.59.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Octavian's journey and offers of service, no economic matter"
+    },
+    "2.60.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "family opposition to adoption name, no economic matter"
+    },
+    "2.60.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Octavian's resolve to take the name, no economic matter"
+    },
+    "2.60.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Antony's hostile dealings with Octavian, no economic matter"
+    },
+    "2.60.4": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony seizes Caesar's deposited money and sells public acts for money"
+    },
+    "2.60.5": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "assignment of provinces Gaul and beyond sea, land and command"
+    },
+    "2.61.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "general tyranny and resentment, no economic matter"
+    },
+    "2.61.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "recruiting veterans into an army, not financing or supply"
+    },
+    "2.61.3": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "honours and commission, no economic matter"
+    },
+    "2.61.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "battle at Mutina, military only"
+    },
+    "2.62.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "senatorial resolutions and political mood"
+    },
+    "2.62.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "confirmation of provinces, which are resource bases, for Brutus and Cassius"
+    },
+    "2.62.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Brutus and Cassius took provincial moneys meant for Rome"
+    },
+    "2.62.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "envoys and soldiers' loyalty, no economic matter"
+    },
+    "2.62.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cicero's political remark on Caesar"
+    },
+    "2.63.1": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Lepidus's command and Antony's takeover of troops, military focus"
+    },
+    "2.63.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "suicide of Laterensis, no economic matter"
+    },
+    "2.63.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "defection of Plancus and Pollio with armies"
+    },
+    "2.64.1": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "killing of Decimus Brutus, no economic matter"
+    },
+    "2.64.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "retaining wealth and benefits received from Caesar, property question"
+    },
+    "2.64.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "deaths of Cicero and Cannutius, rhetoric"
+    },
+    "2.64.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "proscription, which carried property confiscation"
+    },
+    "2.65.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "diplomatic letters and military threats"
+    },
+    "2.65.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "political partnership and marriage alliance"
+    },
+    "2.66.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "renewed proscriptions implying confiscations"
+    },
+    "2.66.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "proscription of Cicero, part of the confiscation process"
+    },
+    "2.66.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Reward money and death-fee for Cicero's murder, a financial inducement tied to the proscriptions"
+    },
+    "2.66.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Cicero's death and fame; no economic matter"
+    },
+    "2.67.3": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Proscription lists enabling confiscation of property of the triumvirs' enemies"
+    },
+    "2.67.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Soldiers' jest about a triumph; no economic matter"
+    },
+    "2.68.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Caelius's debts and bankruptcy, a financial matter in the civil war context"
+    },
+    "2.68.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Debt-cancellation law and armed raising of funds and forces in the civil war"
+    },
+    "2.68.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Milo's death at Compsa; no economic matter"
+    },
+    "2.68.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tribunes' defiance of Caesar; political, not economic"
+    },
+    "2.69.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Dolabella's killing of Trebonius; provincial command without economic focus"
+    },
+    "2.69.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Control of Asian provinces, Laodicea and ten legions; resource and provincial control"
+    },
+    "2.69.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Transfer of legions by allegiance; military rather than economic"
+    },
+    "2.69.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Pedian law banishing assassins; legal, not economic"
+    },
+    "2.69.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Capture of Rhodes and Lycian conquest, bearing on trade and provincial resources"
+    },
+    "2.70.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Battle of Philippi; military narrative"
+    },
+    "2.70.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Death of Cassius; military narrative"
+    },
+    "2.70.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cassius's death; military narrative"
+    },
+    "2.71.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Battle casualties and loyalty; no economic matter"
+    },
+    "2.71.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Deaths of nobles after battle; no economic matter"
+    },
+    "2.72.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Brutus's death; no economic matter"
+    },
+    "2.72.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Character assessment of Brutus and Cassius; no economic matter"
+    },
+    "2.72.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Ship seizure and flight, a military matter rather than resources"
+    },
+    "2.72.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Sicily seized by Sextus Pompey, a control point for the war's supply and trade"
+    },
+    "2.73.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Character sketch of Sextus Pompey"
+    },
+    "2.73.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Restoration of Sextus to his father's property and coastal command tied to the war"
+    },
+    "2.74.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's movements and Caesar's return to Italy, no economic matter"
+    },
+    "2.74.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Land division, lost farms and colonist assignments drive the unrest"
+    },
+    "2.74.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Fulvia's armed base and military positions"
+    },
+    "2.74.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Burning and plunder of Perusia, destruction of property in the war"
+    },
+    "2.75.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Campanian revolt championing those who lost lands"
+    },
+    "2.75.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Livia's flight, personal and not economic"
+    },
+    "2.76.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Velleius's suicide and his career, no economic matter"
+    },
+    "2.76.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Pollio's control of Venetia and Domitius's fleet, borderline territorial and naval resources"
+    },
+    "2.76.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Pollio's service and the Brundisium peace, political"
+    },
+    "2.76.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Salvidienus's political plot"
+    },
+    "2.77.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Grain shortage from piracy drives the peace with Pompey"
+    },
+    "2.77.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Sicily and Achaea assigned as provinces; Murcus's fleet absorbed and lost"
+    },
+    "2.78.1": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Antony's marriage and the Parthian campaign, political and military"
+    },
+    "2.78.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's training expeditions, military discipline"
+    },
+    "2.78.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Disciplinary execution in Spain"
+    },
+    "2.79.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa building ships and collecting rowers, naval production and supply"
+    },
+    "2.79.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "fleet construction and training for the war against Pompey, possible production and materials"
+    },
+    "2.79.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "naval defeats and storm, purely military"
+    },
+    "2.79.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Pompey's death and flight, no financial or material matter"
+    },
+    "2.79.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Titius's hatred and games, no economic matter"
+    },
+    "2.80.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Lepidus's legions transferred, military command only"
+    },
+    "2.80.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lepidus's army swelled, military rivalry"
+    },
+    "2.80.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's entry into Lepidus's camp, military"
+    },
+    "2.80.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus granted control of his own property after defeat, confiscation-related aftermath"
+    },
+    "2.81.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "property purchased for public use and temple built after the war's victory"
+    },
+    "2.82.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Antony's Parthian route, mainly military"
+    },
+    "2.82.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "loss of baggage, engines and camp-followers, supply losses in the campaign"
+    },
+    "2.82.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "baggage and slaves lost; king Artavasdes bound in gold chains as captive treasure"
+    },
+    "2.82.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra, vices and Bacchic display, no economic matter"
+    },
+    "2.83.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Plancus's defection, unclear economic motive, low confidence"
+    },
+    "2.83.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Plancus venal rapacity, bribery for money, defection to Caesar"
+    },
+    "2.83.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "senate exchange over Antony's charges, no economic matter"
+    },
+    "2.84.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "rowers weakened by privations, supply shortage before Actium"
+    },
+    "2.84.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa seizes Patrae, Corinth, Leucas, trade ports and supply bases"
+    },
+    "2.85.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "battle itself, no economic matter"
+    },
+    "2.85.2": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "command assignments only"
+    },
+    "2.85.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Desertion and Antony's flight; no economic matter"
+    },
+    "2.85.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Soldiers' fighting and Caesar's appeals; no economic matter"
+    },
+    "2.85.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Surrender of arms and pardon; no economic matter"
+    },
+    "2.85.6": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Speculation on Antony's motives; no economic matter"
+    },
+    "2.86.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Clemency and banishment after victory; no property or financial terms"
+    },
+    "2.86.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Pollio's personal conduct; no economic matter"
+    },
+    "2.87.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Deaths of Antony and Cleopatra at Alexandria; no economic matter"
+    },
+    "2.87.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Executions of opponents; no confiscation or indemnity stated"
+    },
+    "2.87.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Deaths of Brutus, Cassius, Canidius; no economic matter"
+    },
+    "2.88.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Lepidus's assassination plot; no economic matter"
+    },
+    "2.88.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Maecenas guarding the city; no economic matter"
+    },
+    "2.88.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Suppression of Lepidus's plot; no economic matter"
+    },
+    "2.89.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Triumphs and spectacles on return; not financing or supply"
+    },
+    "2.89.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "General praise of Augustus; no economic matter"
+    },
+    "2.89.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Property rights assured after the civil wars; land and property aftermath"
+    },
+    "2.90.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Provincial pacification in Dalmatia, Alps, Spain; not tied to Actium economics"
+    },
+    "2.90.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Early Spanish wars history; no economic link to Actium"
+    },
+    "2.90.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Spanish wars history; no economic link to Actium"
+    },
+    "2.90.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Peace in the provinces; no economic link to Actium"
+    },
+    "2.91.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Return of Roman standards by Parthia; diplomatic, not economic"
+    },
+    "2.91.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "assassination plot, no economic matter"
+    },
+    "2.91.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Egnatius's personal ruin and plot, not tied to Actium resources"
+    },
+    "2.92.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "consul enforcing tax collection and getting public money into treasury; loose link to aftermath"
+    },
+    "2.92.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "tax-collector fraud and treasury revenue; loose link to Augustan settlement"
+    },
+    "2.93.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Marcellus's death and succession, no economic matter"
+    },
+    "2.93.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa's marriage, no economic matter"
+    },
+    "2.94.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Nero's quaestorship start, no economic matter"
+    },
+    "2.94.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "eastern campaign and hostages, not financing or trade"
+    },
+    "2.95.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Raetian war, no economic matter"
+    },
+    "2.95.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "censorship conduct, no economic matter"
+    },
+    "2.96.1": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa's death and marriages, no economic matter"
+    },
+    "2.96.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Pannonian war, no economic matter"
+    },
+    "2.97.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Lollius's greed for money; loss in Germany; weak link to war finance"
+    },
+    "2.98.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Thracian rebellion, no economic matter"
+    },
+    "2.98.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Piso's campaigns, security of Asia; no direct economic matter"
+    },
+    "2.99.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Nero's honours and career, no economic matter"
+    },
+    "2.99.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Nero's retirement, no economic matter"
+    },
+    "2.100.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Julia's scandal and public games, no economic matter"
+    },
+    "2.100.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Iulus Antonius's crime, no economic matter"
+    },
+    "2.100.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "adultery and banishment, no economic matter"
+    },
+    "2.101.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Gaius Caesar's Syrian mission, decades after Actium"
+    },
+    "2.101.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Personal recollection of Parthian meeting, unrelated to Actium"
+    },
+    "2.102.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Lollius treachery and death, later Augustan era"
+    },
+    "2.102.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Armenian campaign and Gaius's wounding, not Actium"
+    },
+    "2.102.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Gaius's death in Lycia, post-Actium but unrelated matter"
+    },
+    "2.103.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Tiberius's return from Rhodes, no economic tie to Actium"
+    },
+    "2.103.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Adoption of Tiberius, 4 CE, unrelated"
+    },
+    "2.104.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Adoption formula of Agrippa and Tiberius, no economic matter"
+    },
+    "2.104.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Germanic war under Vinicius, not Actium"
+    },
+    "2.104.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Author's service in Germany, unrelated to Actium"
+    },
+    "2.105.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Germanic subjugation campaigns, not Actium"
+    },
+    "2.105.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Germanic campaign winter quarters, not Actium"
+    },
+    "2.106.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Summer Germanic campaign, unrelated to Actium"
+    },
+    "2.106.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fleet supplies on the Elbe, Germanic campaign, not Actium"
+    },
+    "2.107.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Germanic chieftain's meeting with Caesar, no economic tie"
+    },
+    "2.107.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Return from Germany, no economic tie to Actium"
+    },
+    "2.109.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Planned attack on Maroboduus, unrelated to Actium"
+    },
+    "2.110.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Danube campaign plans, not Actium"
+    },
+    "2.110.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pannonian revolt, later than Actium"
+    },
+    "2.110.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pannonian revolt devastation, traders killed, but unrelated to Actium"
+    },
+    "2.111.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "levies for the Pannonian revolt, not Actium"
+    },
+    "2.111.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "senatorial service for the Illyrian war, not Actium"
+    },
+    "2.111.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "cavalry service and army command in Tiberius's Pannonian campaign"
+    },
+    "2.112.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pannonian war battle positioning, no economic matter tied to Actium"
+    },
+    "2.112.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Agrippa Postumus's disgrace, not economic or Actium-linked"
+    },
+    "2.113.1": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "army size in the Pannonian campaign, not Actium supply or finance"
+    },
+    "2.114.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "care for sick soldiers in the German-Pannonian war"
+    },
+    "2.114.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "discipline and conduct in the German-Pannonian campaign"
+    },
+    "2.114.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "winter quarters command in the German-Pannonian war"
+    },
+    "2.115.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Dalmatian war decorations, unrelated to Actium"
+    },
+    "2.115.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Lepidus's booty in Dalmatia, a different war from Actium"
+    },
+    "2.115.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "pacification of Dalmatian tribes, not Actium"
+    },
+    "2.116.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "military honours and triumphs, not economic matters"
+    },
+    "2.116.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Silianus's career and death, not economic"
+    },
+    "2.117.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "news of the Varus disaster in Germany, a later war"
+    },
+    "2.119.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Varus disaster narrative, unrelated to Actium"
+    },
+    "2.119.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "officers' conduct at the Varus defeat, not Actium"
+    },
+    "2.119.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "treatment of Varus's body, no economic link"
+    },
+    "2.120.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Germanic response after Varus, unrelated to Actium"
+    },
+    "2.120.3": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Asprenas and claimed estates of Varus's dead, a later disaster"
+    },
+    "2.120.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Aliso siege in Germany, unrelated to Actium or its economy"
+    },
+    "2.121.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pannonian and Dalmatian triumph, later Tiberian war, not Actium"
+    },
+    "2.122.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tiberius' triumphs and Armenian settlement, unrelated to Actium"
+    },
+    "2.123.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Augustus' journey to Campania, no economic matter tied to Actium"
+    },
+    "2.123.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Augustus' death and succession, not economic"
+    },
+    "2.124.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Succession struggle over the principate, not economic"
+    },
+    "2.124.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Regulation of comitia after Augustus' death, not economic"
+    },
+    "2.124.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Praetorship nominations, not economic"
+    },
+    "2.125.5": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Provincial command and triumph in Africa and Spain, not tied to Actium economy"
+    },
+    "2.126.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "General praise of Augustan accomplishments, no economic matter"
+    },
+    "2.126.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Grain price and peace under Augustus, loosely aftermath of civil wars; uncertain"
+    },
+    "2.127.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "General reflection on employing great men, not economic"
+    },
+    "2.127.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sejanus as Tiberius' associate, not economic"
+    },
+    "2.128.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Historical examples of new men honours, no economic tie"
+    },
+    "2.128.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Historical examples of honours for merit, no economic tie"
+    },
+    "2.128.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sejanus's elevation, political not economic"
+    },
+    "2.129.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Rhascupolis episode under Tiberius, unrelated to Actium"
+    },
+    "2.129.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Tiberian largesses and senatorial property ratings, unrelated to Actium"
+    },
+    "2.130.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Public buildings under Tiberius, not tied to Actium"
+    },
+    "2.130.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Personal grief of Vinicius over family scandal, not economic"
+    }
+  }
+}

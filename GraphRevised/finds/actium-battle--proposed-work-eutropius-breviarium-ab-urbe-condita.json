@@ -1,0 +1,86 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-eutropius-breviarium-ab-urbe-condita",
+  "createdAt": "2026-11-25T19:48:23.799365+00:00",
+  "lens": null,
+  "promptVersion": "passage-finder-v1-45815417",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 3767,
+    "outputTokens": 1070,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "7.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 11
+    }
+  ],
+  "passages": 22,
+  "nameCandidates": 11,
+  "selected": [
+    "7.6",
+    "7.7",
+    "7.8"
+  ],
+  "verdicts": {
+    "7.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Earlier war against Antony after Caesar's murder; no link to Actium"
+    },
+    "7.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Triumvirate and proscriptions; background only, not tied to Actium"
+    },
+    "7.3": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Philippi and Perusia; earlier civil wars"
+    },
+    "7.4": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Sextus Pompey war in Sicily; separate conflict"
+    },
+    "7.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa and Ventidius campaigns; unrelated to Actium"
+    },
+    "7.6": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Antony's divorce of Octavia and marriage to Cleopatra lead into Actium"
+    },
+    "7.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Narrates the battle of Actium and its aftermath"
+    },
+    "7.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Augustus ends wars after Actium; reign that followed"
+    },
+    "7.10": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Augustus's foreign relations and deification; not tied to Actium"
+    },
+    "7.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Claudius's British campaign; unrelated"
+    },
+    "7.23": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Domitian's reign; unrelated"
+    }
+  }
+}

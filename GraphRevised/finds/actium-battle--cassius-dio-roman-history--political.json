@@ -1,0 +1,1339 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:cassius-dio-roman-history",
+  "createdAt": "2026-11-25T20:12:31.843147+00:00",
+  "lens": "political",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 32471,
+    "outputTokens": 21389,
+    "calls": 11
+  },
+  "batches": [
+    {
+      "first": "50.1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "50.4.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "50.11.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "50.15.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "50.31.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.2.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.6.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.10.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.14.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.19.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "51.23.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 17
+    }
+  ],
+  "passages": 371,
+  "nameCandidates": 217,
+  "selected": [
+    "50.1.1",
+    "50.1.2",
+    "50.1.3",
+    "50.1.4",
+    "50.1.5",
+    "50.2.1",
+    "50.2.2",
+    "50.2.3",
+    "50.2.4",
+    "50.2.5",
+    "50.2.6",
+    "50.2.7",
+    "50.3.1",
+    "50.3.2",
+    "50.3.3",
+    "50.3.4",
+    "50.3.5",
+    "50.4.1",
+    "50.4.2",
+    "50.4.4",
+    "50.4.5",
+    "50.5.2",
+    "50.6.1",
+    "50.6.3",
+    "50.6.5",
+    "50.7.1",
+    "50.7.3",
+    "50.8.6",
+    "50.9.1",
+    "50.9.2",
+    "50.9.4",
+    "50.9.5",
+    "50.9.6",
+    "50.10.1",
+    "50.10.2",
+    "50.10.6",
+    "50.12.3",
+    "50.13.5",
+    "50.13.6",
+    "50.13.7",
+    "50.13.8",
+    "50.15.1",
+    "50.15.2",
+    "50.15.3",
+    "50.15.4",
+    "50.19.1",
+    "50.19.2",
+    "50.19.3",
+    "50.20.2",
+    "50.20.3",
+    "50.20.5",
+    "50.23.1",
+    "50.23.3",
+    "50.25.2",
+    "50.26.3",
+    "50.26.5",
+    "50.27.1",
+    "50.28.1",
+    "50.28.2",
+    "50.28.4",
+    "50.31.1",
+    "50.31.3",
+    "50.33.1",
+    "50.33.3",
+    "51.1.1",
+    "51.1.2",
+    "51.1.3",
+    "51.1.4",
+    "51.1.5",
+    "51.2.1",
+    "51.2.2",
+    "51.2.3",
+    "51.2.4",
+    "51.2.5",
+    "51.3.1",
+    "51.3.4",
+    "51.3.5",
+    "51.3.7",
+    "51.4.1",
+    "51.4.2",
+    "51.4.3",
+    "51.4.5",
+    "51.4.6",
+    "51.5.3",
+    "51.5.4",
+    "51.5.6",
+    "51.6.1",
+    "51.6.2",
+    "51.6.4",
+    "51.6.5",
+    "51.6.6",
+    "51.7.1",
+    "51.7.2",
+    "51.7.3",
+    "51.7.5",
+    "51.7.6",
+    "51.8.1",
+    "51.8.2",
+    "51.8.3",
+    "51.8.4",
+    "51.8.6",
+    "51.8.7",
+    "51.9.1",
+    "51.9.2",
+    "51.9.3",
+    "51.9.5",
+    "51.10.2",
+    "51.10.3",
+    "51.10.4",
+    "51.10.5",
+    "51.10.6",
+    "51.11.1",
+    "51.11.3",
+    "51.11.4",
+    "51.11.5",
+    "51.11.6",
+    "51.12.2",
+    "51.12.3",
+    "51.12.5",
+    "51.12.6",
+    "51.13.1",
+    "51.13.2",
+    "51.13.4",
+    "51.14.6",
+    "51.15.1",
+    "51.15.4",
+    "51.15.5",
+    "51.15.6",
+    "51.15.7",
+    "51.16.1",
+    "51.17.1",
+    "51.17.6",
+    "51.17.7",
+    "51.18.1",
+    "51.18.2",
+    "51.18.3",
+    "51.19.1",
+    "51.19.2",
+    "51.19.3",
+    "51.19.4",
+    "51.19.5",
+    "51.19.6",
+    "51.20.1",
+    "51.20.4",
+    "51.20.5",
+    "51.20.6",
+    "51.20.9",
+    "51.21.1",
+    "51.21.2",
+    "51.21.3",
+    "51.21.5",
+    "51.21.6",
+    "51.21.7",
+    "51.21.8",
+    "51.21.9",
+    "51.22.1",
+    "51.22.2",
+    "51.22.3",
+    "51.22.8",
+    "51.23.1",
+    "51.23.4",
+    "51.24.4",
+    "51.24.7",
+    "51.25.2",
+    "51.25.3",
+    "51.26.1"
+  ],
+  "verdicts": {
+    "50.1.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "division of offices and powers between Antony and Caesar"
+    },
+    "50.1.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "causes of the war between the triumvirs"
+    },
+    "50.1.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "claims over Lepidus's office, territory and troops"
+    },
+    "50.1.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Egypt held without lot; claims of right against Antony"
+    },
+    "50.1.5": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "dispute over Caesarion's legitimacy and inheritance claims"
+    },
+    "50.2.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "charges and envoys as justification and propaganda"
+    },
+    "50.2.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "consular election of Antony's partisans; open hostility"
+    },
+    "50.2.3": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "consul Sosius's move against Caesar in the senate"
+    },
+    "50.2.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar avoids senate to control the political response"
+    },
+    "50.2.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar convenes senate under armed guard; accusations"
+    },
+    "50.2.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "consuls flee the city to join Antony; senate defections"
+    },
+    "50.2.7": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's framing of consuls' departure; permission to senators"
+    },
+    "50.3.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "defection of Titius and Plancus from Antony to Caesar"
+    },
+    "50.3.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Antony's war declaration and divorce from Octavia via his senate"
+    },
+    "50.3.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "defectors reveal Antony's will and sealed documents"
+    },
+    "50.3.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar reads the will to senate and assembly"
+    },
+    "50.3.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "will's recognition of Caesarion and grants to Cleopatra's children"
+    },
+    "50.4.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "fear of transfer of power to Egypt; Roman reaction"
+    },
+    "50.4.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Roman censure of Antony and senatorial response"
+    },
+    "50.4.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "senate offers pardon for defection and declares war on Cleopatra"
+    },
+    "50.4.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Fetial declaration of war against Cleopatra, a formal decision and declaration"
+    },
+    "50.5.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's conduct and headquarters as propaganda against him, linked to the Egyptian alliance"
+    },
+    "50.6.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Senate vote for war on Cleopatra and framing of Antony as her ally against Rome"
+    },
+    "50.6.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Allegiances of Italian colonies and regions, Caesar's charters and factions"
+    },
+    "50.6.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Alliances of Antony's side: eastern regions, client kings, Egyptians"
+    },
+    "50.7.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Antony's oath to restore senate and people's authority, a declaration of intent"
+    },
+    "50.7.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Gold distributed to win factions and Italian allegiance, diplomacy and factional politics"
+    },
+    "50.8.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Omen of party strife between Antonians and Caesarians, political factions in Rome"
+    },
+    "50.9.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar settling Italian affairs and discovering Antony's money, political consolidation"
+    },
+    "50.9.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony's intended invasion of Italy, unclear whether military or political; included as uncertain"
+    },
+    "50.9.4": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Senators defecting between sides, factional realignment"
+    },
+    "50.9.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's letter setting diplomatic terms for battle and landing"
+    },
+    "50.9.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Diplomatic exchange over arbitration of the compact"
+    },
+    "50.10.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Consular appointments and Antony's deposition, constitutional office change"
+    },
+    "50.10.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Madman crowning himself with Caesar's crown, claim to Caesar's legitimacy; mainly omen, uncertain"
+    },
+    "50.10.6": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Fire attributed to a freedmen plot, uncertain political link within portent"
+    },
+    "50.11.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Winter naval maneuvers and storm, purely military"
+    },
+    "50.11.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Crew quality and desertions, military readiness only"
+    },
+    "50.11.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa's naval raids and capture of Methone, military operations"
+    },
+    "50.11.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Choice of theatre of war and army training, strategic military only"
+    },
+    "50.11.6": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Logistics of troop transport and supplies, no political matter"
+    },
+    "50.12.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Naval strategic aim toward Actium, not political power"
+    },
+    "50.12.2": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Seizure of Corcyra and naval base, military logistics"
+    },
+    "50.12.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Caesar's offer of terms refused, diplomacy and opposition"
+    },
+    "50.12.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Fortification and blockade works, military only"
+    },
+    "50.12.5": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Siege and blockade tactics, military only"
+    },
+    "50.12.6": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Doubt about a ship-hauling feat, no political content"
+    },
+    "50.12.7": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Geography of Actium and strait, no political content"
+    },
+    "50.12.8": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Positioning of forces and camp disease, military only"
+    },
+    "50.13.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Antony's movement to Actium, military only"
+    },
+    "50.13.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Battle tactics before Antony's forces assembled"
+    },
+    "50.13.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Skirmishing and gathering legions, military tactics"
+    },
+    "50.13.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Encirclement and diversion into Greece, military"
+    },
+    "50.13.5": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Defections and conquests of allied cities and king Philadelphus"
+    },
+    "50.13.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Domitius transfers allegiance from Antony to Caesar"
+    },
+    "50.13.7": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony's suspicion, executions of king and senator"
+    },
+    "50.13.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Fear that Dellius and Amyntas would join Caesar, alliance shifts"
+    },
+    "50.14.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Naval skirmish between Sosius and Tarius, military"
+    },
+    "50.14.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Naval battle tactics and Agrippa's arrival, military"
+    },
+    "50.14.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Antony's camp arrangement after reverse, military"
+    },
+    "50.15.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Leaders' council decision on garrisons and departure to Egypt"
+    },
+    "50.15.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Omens and statues of the leaders shape the decision to withdraw; legitimacy imagery"
+    },
+    "50.15.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Concealing withdrawal to avoid alarming allies; alliance management"
+    },
+    "50.15.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Leaders' decision on the fleet and secret removal of possessions before flight"
+    },
+    "50.19.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Antony's address to troops disputing Agrippa's naval success; propaganda"
+    },
+    "50.19.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Antony's rhetorical declaration on relative chances against Caesar"
+    },
+    "50.19.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Propaganda on Caesar's armament and Sicily's place in the empire"
+    },
+    "50.20.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's executions of Sextus's and Lepidus's followers; factional repression"
+    },
+    "50.20.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Removal of Lepidus from command and forced contributions; powers and offices"
+    },
+    "50.20.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Antony's claim to a colleague's offices and powers, since stripped by Caesar"
+    },
+    "50.23.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony controls associates and deserters to prevent faction mutiny"
+    },
+    "50.23.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Mainly ship design and tactics, no political content"
+    },
+    "50.23.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Caesar addresses his army on Antony's intentions; propaganda"
+    },
+    "50.25.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Caesar invokes Antony's consulship and shared public office by right"
+    },
+    "50.26.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's stated policy toward Antony versus Cleopatra; diplomacy and declaration"
+    },
+    "50.26.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Caesar declares Antony a traitor to country and justifies war"
+    },
+    "50.27.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Propaganda denying Antony's Roman citizenship, consulship and imperium"
+    },
+    "50.28.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Propaganda appeal to past Roman conquests in Asia; possibly unsure"
+    },
+    "50.28.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Rhetoric on Antony's allies and wealth to rally troops; borderline"
+    },
+    "50.28.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar recalls past wars including Sextus and Mutina to rally troops"
+    },
+    "50.31.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's decision aims to win over the rest of the alliance without fighting"
+    },
+    "50.31.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Mainly weather and tactical reasoning"
+    },
+    "50.31.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Command arrangement placing friends as advisers and reporters to Caesar"
+    },
+    "50.31.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Battle formation and manoeuvre"
+    },
+    "50.31.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Naval tactics"
+    },
+    "50.31.6": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Tactical response in battle"
+    },
+    "50.32.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ship tactics in combat"
+    },
+    "50.33.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's decisive intervention within the alliance"
+    },
+    "50.33.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony follows Cleopatra's flight, a command decision"
+    },
+    "50.33.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Close combat description"
+    },
+    "50.33.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Close combat description"
+    },
+    "50.34.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tactical use of fire, aimed at seizing money"
+    },
+    "50.35.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fire and combat at sea"
+    },
+    "51.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar holds all power alone; start of his reign"
+    },
+    "51.1.2": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Victory commemoration, Actia festival, propaganda of Apollo"
+    },
+    "51.1.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Founding Nicopolis and dispossessing peoples; political settlement"
+    },
+    "51.1.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Pursuit decision and defection of the army to Caesar"
+    },
+    "51.1.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Allies and peoples submit or go home; Romans flee to Antony"
+    },
+    "51.2.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Stripping cities' assemblies of authority; dispossessing client princes"
+    },
+    "51.2.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Deposing allied kings; punishing an accuser as opposition"
+    },
+    "51.2.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Rewards to communities and a king who defected from Antony; alliances and decisions"
+    },
+    "51.2.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Punishment and pardon of senators and knights who aided Antony"
+    },
+    "51.2.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Condemnation and release of Antony's partisans; political punishment"
+    },
+    "51.3.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Settlement of Antony's soldiers and citizens; decisions on military status"
+    },
+    "51.3.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Veterans' mutiny over lack of reward; factional unrest against Caesar"
+    },
+    "51.3.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Maecenas and Agrippa given authority over Rome and Italy and letters to the senate"
+    },
+    "51.3.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Secret correspondence with ministers and imperial seal; unsure but tied to power"
+    },
+    "51.4.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar settling affairs in Greece and Asia after the war"
+    },
+    "51.4.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Veterans' demonstration and fear of a rebel leader; order and loyalty"
+    },
+    "51.4.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's fourth consulship with Crassus, who had sided with Antony"
+    },
+    "51.4.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Veterans gathering at Brundisium; suppression of rebellion and rewards"
+    },
+    "51.4.6": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Confiscation of Antony-allied communities' land to settle veterans"
+    },
+    "51.5.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Only travel timing across the isthmus; no political decision"
+    },
+    "51.5.3": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony and Cleopatra dismissing suspected associates; fear of subjects revolting"
+    },
+    "51.5.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Cleopatra's staged triumph and killing of nobles; propaganda and legitimacy"
+    },
+    "51.5.6": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Scarpus refuses Antony and kills his envoys; allegiance in Egypt's defence"
+    },
+    "51.6.1": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Enrolling Caesarion and Antyllus as leaders to claim royal and paternal legitimacy"
+    },
+    "51.6.2": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's decision to execute the boys as claimants to leadership"
+    },
+    "51.6.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Peace proposals and bribes sent to Caesar; diplomacy and treachery"
+    },
+    "51.6.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra offers Antony a crown and kingdom; claims to royal power"
+    },
+    "51.6.6": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's secret offer to Cleopatra of pardon for killing Antony; diplomacy and alliance-breaking"
+    },
+    "51.7.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Peoples and princes refuse aid to Antony; alliances collapsing"
+    },
+    "51.7.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Former allies abandon Antony and Cleopatra; shifting alliances"
+    },
+    "51.7.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Gladiators set out to aid their rulers; loyalty and alliance in the war"
+    },
+    "51.7.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Gladiators refuse Didius's surrender terms; diplomacy and summons to Antony"
+    },
+    "51.7.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Gladiators make terms; Didius grants residence pending Caesar's decision"
+    },
+    "51.8.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Envoys exchanged between Antony, Cleopatra and Caesar; diplomacy"
+    },
+    "51.8.2": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Antony surrenders senator Turullius and offers his own life; diplomacy"
+    },
+    "51.8.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar executes Turullius and withholds any answer; diplomacy"
+    },
+    "51.8.4": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Third embassy with Antyllus; Caesar refuses reply, sends threats to Cleopatra"
+    },
+    "51.8.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's treasure as bargaining threat; Caesar sends Thyrsus to negotiate"
+    },
+    "51.8.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's scheme to have Cleopatra turn against Antony; political manipulation"
+    },
+    "51.9.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Gallus seizes Scarpus' army and Paraetonium; command defection"
+    },
+    "51.9.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Antony seeks to win over Gallus's troops by persuasion or force"
+    },
+    "51.9.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Gallus blocks Antony's parley with trumpets; contested communication with troops"
+    },
+    "51.9.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Harbour chain trap is purely military tactics, no political content"
+    },
+    "51.9.5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Pelusium betrayed by Cleopatra; defection and Caesar's advance"
+    },
+    "51.10.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Cavalry battle outside Alexandria is purely military action"
+    },
+    "51.10.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Antony's leaflets promising money to win Caesar's troops; propaganda"
+    },
+    "51.10.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar reads leaflets to troops, denouncing Antony; propaganda and loyalty"
+    },
+    "51.10.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's fleet desertion breaks the Antony alliance before Actium's aftermath"
+    },
+    "51.10.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Feigned surrender and mausoleum ruse tied to Antony's alliance and the war's end"
+    },
+    "51.10.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Message to Antony about her death is part of the alliance's collapse"
+    },
+    "51.10.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's self-wounding is personal death, not power or office"
+    },
+    "51.10.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Outcry and tomb doors are narrative detail without political content"
+    },
+    "51.10.9": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's death scene is personal rather than political"
+    },
+    "51.11.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cleopatra's diplomatic submission to Caesar seeking pardon and kingdom"
+    },
+    "51.11.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's decision to take her alive for triumph and treat her as captive"
+    },
+    "51.11.4": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Caesar sends envoys with proposals; diplomacy before seizure"
+    },
+    "51.11.5": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's custody arrangements and retinue decisions after seizure"
+    },
+    "51.11.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Audience with Caesar granted, diplomatic engagement with the victor"
+    },
+    "51.12.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cleopatra invokes Caesar's father's grant of her queenship, a legitimacy claim"
+    },
+    "51.12.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Letters from Julius Caesar offered as proof of royal legitimacy"
+    },
+    "51.12.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Emotional appeals to Caesar with little political content"
+    },
+    "51.12.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's assurance of safety and refusal to discuss kingdom"
+    },
+    "51.12.6": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's silence on the kingdom; she pleads for burial with Antony"
+    },
+    "51.12.7": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Plea to die with Antony is personal grief"
+    },
+    "51.13.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's decision to keep attendants for his triumph"
+    },
+    "51.13.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Her awareness of the triumph fate shapes her decision against Caesar"
+    },
+    "51.13.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Petition to Caesar for burial beside Antony, delivered through his agent"
+    },
+    "51.14.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Details of Cleopatra's and attendants' deaths; personal, not political"
+    },
+    "51.14.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's grief over lost glory of victory touches propaganda and prestige"
+    },
+    "51.15.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Summary of the war's end for the two leaders; aftermath"
+    },
+    "51.15.2": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Character assessment of Antony, not power or legitimacy"
+    },
+    "51.15.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's claimed title of Queen of the Romans; legitimacy of rule"
+    },
+    "51.15.5": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Killing of Antony's and Cleopatra's heirs; rival claimants removed"
+    },
+    "51.15.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Caesar assigns kingdoms to client rulers; settlement of power"
+    },
+    "51.15.7": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Legal disposition of Antony's estate and heirs; unsure but bears on legal right"
+    },
+    "51.16.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Punishment and pardon of Antony's supporters; hostages and royal children"
+    },
+    "51.17.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Egypt made tributary and placed under a prefect; senators barred from entry"
+    },
+    "51.17.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Fines from those accused of misdemeanour; unsure but tied to power over offenders"
+    },
+    "51.17.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Demanded two-thirds of property and paid troops; exercise of Caesar's power"
+    },
+    "51.18.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Founding city at battle site and settling subject nations after war"
+    },
+    "51.18.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's diplomatic stance toward Parthian factions after Actium"
+    },
+    "51.18.3": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Negotiations with Phraates and hostage-taking; diplomacy"
+    },
+    "51.19.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Senate's honours and triumph for the naval victory; decision by body"
+    },
+    "51.19.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Senate decrees honours and festivals for Octavius; propaganda"
+    },
+    "51.19.3": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Honours and damnatio of Antony's memory; declarations against his name"
+    },
+    "51.19.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "News of Antony's death in consular year; political reception"
+    },
+    "51.19.5": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Senate votes second triumph over Egypt; omission of Antony in declarations"
+    },
+    "51.19.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Tribunician power for life and new reckoning from Alexandria's capture; offices and decrees"
+    },
+    "51.20.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senate ratifies Caesar's acts by oath; consulship and divine honours"
+    },
+    "51.20.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senatorial honours, closing of Janus gates declaring peace, propaganda"
+    },
+    "51.20.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Ongoing revolts and Roman view of war; unsure whether it ties to the event"
+    },
+    "51.20.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Provincial cult dedications to Rome and Caesar; honours and propaganda"
+    },
+    "51.20.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pergamenians authorised to hold games honouring Caesar's temple"
+    },
+    "51.21.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's entry into Rome; consul Potitus and the consular office"
+    },
+    "51.21.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Consul sacrifices on behalf of senate and people for Caesar's arrival"
+    },
+    "51.21.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Honours to Agrippa for naval victory; gifts to soldiers and people"
+    },
+    "51.21.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Triumph over Pannonians and Dalmatians; post-war distributions and honours"
+    },
+    "51.21.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Triumph credit assigned to Caesar's supreme command; senatorial status of Carrinas"
+    },
+    "51.21.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Triumph days commemorating Actium and Egypt victories"
+    },
+    "51.21.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's effigy and captive children displayed as triumphal propaganda"
+    },
+    "51.21.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Magistrates following Caesar contrary to precedent; office and precedence"
+    },
+    "51.22.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Curia Iulia dedicated; Victory statue signifies empire received from her"
+    },
+    "51.22.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Victory statue placed in senate-chamber; senate and propaganda"
+    },
+    "51.22.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Spoils dedicated, defiled temple objects removed by decree; Cleopatra glorified"
+    },
+    "51.22.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Games and equestrian contests at shrine consecration; no power or legitimacy claim"
+    },
+    "51.22.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Dacian envoys to Caesar, defection to Antony; diplomacy and alliances"
+    },
+    "51.22.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Spectacle duration and Caesar's illness; senatorial banquets without stated political purpose"
+    },
+    "51.23.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's consulship and people's grant of praetor-choosing privilege to Statilius Taurus concern political favour and office"
+    },
+    "51.23.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Crassus's Balkan campaign against Dacians and Bastarnae; military narrative, no political tie to Actium"
+    },
+    "51.23.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Treaty relationship of Dentheleti with Romans and Crassus's defence of allied king; alliance and diplomacy"
+    },
+    "51.24.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Bastarnae flight and envoys; military movements in Thrace, no political lens"
+    },
+    "51.24.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Crassus plying envoys with wine to learn plans; tactical ruse, not political decision"
+    },
+    "51.24.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Forest ambush of Bastarnae; purely tactical battle narrative"
+    },
+    "51.24.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Spolia opima denied because Crassus lacked supreme command; right to command and honours"
+    },
+    "51.24.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Siege and destruction of surviving Bastarnae; military action only"
+    },
+    "51.24.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Roles treated by Caesar as friend and ally; alliance and diplomatic reward"
+    },
+    "51.25.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Subjugation of Moesians by persuasion and force; military campaign"
+    },
+    "51.25.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Triumph and sacrifices voted; only Caesar assumed imperator title; honours and imperium"
+    },
+    "51.25.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Crassus imposed peace terms as he pleased; settlement and diplomacy, borderline"
+    },
+    "51.26.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Roles appeals to Crassus as ally against rival king Dapyx; alliance, borderline"
+    },
+    "51.26.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Betrayal and siege of Dapyx's fort; military action without political institutions"
+    },
+    "51.26.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Capture of Ciris cave by Crassus; military narrative"
+    },
+    "51.26.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Walling up cave entrances to starve natives; military action"
+    },
+    "51.26.5": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Assault on Genucla and recovery of standards; military action, no political lens"
+    }
+  }
+}

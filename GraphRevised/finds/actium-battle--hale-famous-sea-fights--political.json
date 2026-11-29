@@ -1,0 +1,300 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:hale-famous-sea-fights",
+  "createdAt": "2026-11-25T20:13:00.503942+00:00",
+  "lens": "political",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 14897,
+    "outputTokens": 4888,
+    "calls": 3
+  },
+  "batches": [
+    {
+      "first": "1.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.20",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.32",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 7
+    }
+  ],
+  "passages": 847,
+  "nameCandidates": 47,
+  "selected": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.9",
+    "2.11",
+    "2.14",
+    "2.15",
+    "2.16",
+    "2.17",
+    "2.18",
+    "2.20",
+    "2.24",
+    "2.25",
+    "2.26",
+    "2.27",
+    "2.28",
+    "2.29",
+    "2.31",
+    "2.32",
+    "2.33",
+    "2.34",
+    "2.35",
+    "2.36"
+  ],
+  "verdicts": {
+    "1.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ancient piracy and shipbuilding history, unrelated to Actium"
+    },
+    "1.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Trireme oar arrangement and Napoleon III experiment, no political content"
+    },
+    "1.54": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Salamis and Mycale naval campaign, unrelated war"
+    },
+    "2.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium's outcome: Octavian's dictatorship and rise to Augustus"
+    },
+    "2.2": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Triumvirate, proscriptions, division of empire, Antony's Egyptian alliance and propaganda"
+    },
+    "2.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Eastern versus Western political contest and Antony's allied army"
+    },
+    "2.4": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's strategic decision to invade Greece, allied and fleet commanders"
+    },
+    "2.5": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's seizure of bases and Antony's failure to decide command of the sea"
+    },
+    "2.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Crew quality and ship fittings, technical rather than political"
+    },
+    "2.9": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Commanders' strategic decisions on blockade and army transport, borderline"
+    },
+    "2.10": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Troop landing movement, purely tactical"
+    },
+    "2.11": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Foundation of Nicopolis as memorial of Octavian's victory, propaganda"
+    },
+    "2.12": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Scenic description of fleets and Cleopatra's galley"
+    },
+    "2.13": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Geography and temple description of the site"
+    },
+    "2.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Allied dissension, Eastern kings weighing defection to Octavian, deserters"
+    },
+    "2.15": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Councils of war and supply strain shaping Antony's decisions"
+    },
+    "2.16": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Canidius's advice rejected, Cleopatra's influence on Antony's decision"
+    },
+    "2.17": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Officers pressing Antony on the choice of battlefield, command decision"
+    },
+    "2.18": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Opening of the battle and Octavian's embarkation on Agrippa's fleet"
+    },
+    "2.19": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Armies watching, no political content"
+    },
+    "2.20": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa given executive naval command by his record; command authority in the battle"
+    },
+    "2.21": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Tactical hesitation before engagement; no office, faction, or decision of power"
+    },
+    "2.22": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Battle tactics and missile exchange; military rather than political"
+    },
+    "2.23": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Ramming and oar-disabling tactics; purely naval technique"
+    },
+    "2.24": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleopatra's signal to withdraw her Egyptian squadron; alliance breakdown and decision"
+    },
+    "2.25": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's flight with fleet; plan to hold Egypt and garrisons to prolong the war"
+    },
+    "2.26": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony abandons his command and fleet to follow Cleopatra; leadership failure"
+    },
+    "2.27": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Agrippa's decision not to pursue; Antony's escape and join with Cleopatra"
+    },
+    "2.28": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Antony's disgrace aboard Cleopatra's ship; alliance and loss of standing"
+    },
+    "2.29": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Ships defect and surrender after Antony's flight; collapse of the Antonian alliance"
+    },
+    "2.30": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fire-weapon tactics used to destroy the fleet; military means only"
+    },
+    "2.31": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Battle settles East-West power and gives Octavian mastery of the Roman world"
+    },
+    "2.32": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Canidius's army declares for Octavian and joins his standards; defection"
+    },
+    "2.33": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleopatra's triumphal pretence as propaganda; failed rallying of support; aftermath"
+    },
+    "2.34": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Octavian takes Augustus title and Imperator rank; end of Republic, constitutional change"
+    },
+    "2.35": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Nicopolis and Actian games as victory commemoration and propaganda"
+    },
+    "2.36": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Augustus keeps fleet in peace; naval power tied to his rule, aftermath"
+    },
+    "3.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "General survey of ancient naval warfare; no event-specific political matter"
+    },
+    "3.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Viking-era naval voyages; unrelated to Actium or its war"
+    },
+    "4.31": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Medieval Anglo-French naval defeat and cannon; unrelated to Actium"
+    },
+    "4.32": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Artillery and naval tactics history; Actium mentioned only as tactical precedent"
+    },
+    "5.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "General Ottoman power history, unrelated to Actium"
+    },
+    "5.67": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lepanto fleet route; Actium only referenced in passing"
+    },
+    "5.78": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto battle tactics and gunnery, not Actium"
+    },
+    "5.79": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Lepanto tactics; Actium cited only as tactical comparison"
+    },
+    "5.80": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto boarding action, unrelated to Actium politics"
+    },
+    "8.24": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Battle of the Saintes, unrelated to Actium"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-virgil-aeneid",
+  "createdAt": "2026-11-25T20:37:30.342833+00:00",
+  "lens": "economic",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 6302,
+    "outputTokens": 1310,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "1.272",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 327,
+  "nameCandidates": 8,
+  "selected": [
+    "8.671"
+  ],
+  "verdicts": {
+    "1.272": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Prophecy of Rome's destiny; no financing, trade, or booty tied to Actium"
+    },
+    "3.258": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Harpy omen and voyage; no economic matter"
+    },
+    "3.278": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Dedication of a mythic Trojan shield spoil at Actium; no economic matter of the war"
+    },
+    "3.294": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Helenus and Andromache episode; unrelated to the war's economics"
+    },
+    "6.756": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Future Roman glory and Augustan sway; no economic matter tied to Actium"
+    },
+    "8.608": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Arms gift and shield scenes of Roman history; no economic matter"
+    },
+    "8.671": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium battle on shield; Antony's eastern levies and supply, Caesar's triumph with spoils and gifts from vanquished nations"
+    },
+    "8.729": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Closing of shield description; no economic matter"
+    }
+  }
+}

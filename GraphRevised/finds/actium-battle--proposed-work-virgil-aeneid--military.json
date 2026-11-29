@@ -1,0 +1,70 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-virgil-aeneid",
+  "createdAt": "2026-11-25T19:57:02.803815+00:00",
+  "lens": "military",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 6301,
+    "outputTokens": 1432,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "1.272",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 327,
+  "nameCandidates": 8,
+  "selected": [
+    "3.278",
+    "8.671"
+  ],
+  "verdicts": {
+    "1.272": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Jupiter's prophecy of Roman empire; no forces or command at Actium"
+    },
+    "3.258": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Harpies episode and voyage; no military forces tied to the war"
+    },
+    "3.278": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Fleet at Actium shore; mythic prelude to the battle site"
+    },
+    "3.294": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Helenus and Andromache; unrelated personal matter"
+    },
+    "6.756": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Future heroes and Augustus's general conquests; not Actium forces"
+    },
+    "8.608": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Arms gift and Roman history shield; not tied to Actium"
+    },
+    "8.671": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Shield depicts Actium fleets, commanders, allied forces, Cleopatra's flight, aftermath triumph"
+    },
+    "8.729": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Closing of shield scene; no concrete military content"
+    }
+  }
+}

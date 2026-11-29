@@ -250,3 +250,27 @@ class ExtendTests(unittest.TestCase):
                 "expected_outputs": ["proposals"], "budget_usd": 2.0, "call": {"worker": "fake.paid", "arguments": []}}
         with self.assertRaises(ValueError):
             extend(state, calls, self.run_path, [item], "curator")
+
+
+class BatchDecisionTests(unittest.TestCase):
+    """decide-many (D-182): one plan version for a batch, others decided together."""
+
+    setUp = OrchestratorTests.setUp
+
+    def test_a_batch_is_one_version(self):
+        from GraphRevised.orchestration.orchestrator import decide_many, select
+        state, _ = load(self.run_path)
+        ids = select(state.plan, action="READ")
+        self.assertEqual(ids, ["P01", "P02", "P03"])
+        state = decide_many(state, self.run_path, ["P01", "P02"], "approve", "curator", note="batch", others="defer")
+        self.assertEqual(state.plan.version, 2)
+        self.assertEqual(state.plan.previous_version, 1)
+        self.assertEqual([i.decision.status for i in state.plan.items], ["approved", "approved", "deferred"])
+
+    def test_names_are_required_and_checked(self):
+        from GraphRevised.orchestration.orchestrator import select
+        state, _ = load(self.run_path)
+        with self.assertRaises(ValueError):
+            select(state.plan)
+        with self.assertRaises(ValueError):
+            select(state.plan, items=["P99"])

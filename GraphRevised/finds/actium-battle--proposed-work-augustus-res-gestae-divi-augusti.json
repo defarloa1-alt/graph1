@@ -1,13 +1,14 @@
 {
   "inquiry": "chr:inquiry:actium-battle",
-  "inquiryVersion": 6,
+  "inquiryVersion": 11,
   "workId": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
-  "createdAt": "2026-10-15T20:45:43.181678+00:00",
-  "promptVersion": "passage-finder-v1-77bac7c6",
+  "createdAt": "2026-11-25T19:46:27.116409+00:00",
+  "lens": null,
+  "promptVersion": "passage-finder-v1-45815417",
   "model": "claude-haiku-5-5",
   "usage": {
     "inputTokens": 5528,
-    "outputTokens": 2533,
+    "outputTokens": 2466,
     "calls": 2
   },
   "batches": [
@@ -37,114 +38,114 @@
   ],
   "verdicts": {
     "1.1G.14": {
-      "byName": "names 2 in-scope actors",
+      "byName": "names 3 in-scope actors",
       "relevant": false,
-      "why": "early career and consulship, not the Actium campaign"
+      "why": "early career and consulship, no Actium link"
     },
     "1.5.1": {
       "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "dictatorship and grain supply, unrelated to Actium"
+      "why": "dictatorship and grain supply, unrelated"
     },
     "1.6.1": {
       "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "tribunician power and laws, unrelated to Actium"
+      "why": "laws and morals offices, unrelated"
     },
     "2.8.1": {
-      "byName": "names 8 in-scope actors",
+      "byName": "names 9 in-scope actors",
       "relevant": false,
-      "why": "census and senate roll, unrelated to Actium"
+      "why": "census and senate roll, unrelated"
     },
     "2.10.1": {
-      "byName": "names 3 in-scope actors",
+      "byName": "names 4 in-scope actors",
       "relevant": false,
-      "why": "priesthoods and honours, unrelated to Actium"
+      "why": "priesthood and honours, unrelated"
     },
     "2.11.1": {
       "byName": "names 4 in-scope actors",
       "relevant": false,
-      "why": "return from Syria and altar, unrelated to Actium"
+      "why": "altar for return from Syria, unrelated"
     },
     "2.12.1": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "return from Spain and Gaul, unrelated to Actium"
+      "why": "return from Spain and Gaul, unrelated"
     },
     "3.14.1": {
-      "byName": "names 7 in-scope actors",
+      "byName": "names 8 in-scope actors",
       "relevant": false,
-      "why": "honours for sons, unrelated to Actium"
+      "why": "honours for grandsons, unrelated"
     },
     "3.16.1": {
-      "byName": "names 13 in-scope actors",
+      "byName": "names 14 in-scope actors",
       "relevant": false,
-      "why": "land payments to veterans, no link to Actium"
+      "why": "land payments to veterans, unrelated"
     },
     "3.17.1": {
       "byName": "names 9 in-scope actors",
       "relevant": false,
-      "why": "treasury contributions, unrelated to Actium"
+      "why": "treasury contributions, unrelated"
     },
     "3.18.1": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "grain and money tickets, unrelated to Actium"
+      "why": "grain tickets for taxpayers, unrelated"
     },
     "4.19.1": {
       "byName": "names 4 in-scope actors",
       "relevant": false,
-      "why": "temple building list, no Actium link"
+      "why": "building works, unrelated"
     },
     "4.21.1": {
       "byName": "names 6 in-scope actors",
       "relevant": false,
-      "why": "temples from war spoils, not tied to Actium"
+      "why": "Mars Ultor and war spoils, no Actium tie"
     },
     "4.22.1": {
-      "byName": "names 6 in-scope actors",
+      "byName": "names 7 in-scope actors",
       "relevant": false,
-      "why": "games and shows, unrelated to Actium"
+      "why": "games and shows, unrelated"
     },
     "5.5L.3": {
       "byName": "next to a passage naming the event",
       "relevant": true,
-      "why": "oath passage leading to the Actium war leadership demand"
+      "why": "fragment of oath of allegiance during the war, likely Actium context"
     },
     "5.5L.4": {
       "byName": "names the event",
       "relevant": true,
-      "why": "Italy demands Augustus as leader in war won at Actium"
+      "why": "Italy's oath and demand for leader in war won at Actium"
     },
     "5.5L.5": {
       "byName": "next to a passage naming the event",
       "relevant": true,
-      "why": "provinces' oath of allegiance in the same passage as Actium"
+      "why": "provinces' oath of allegiance in the same war"
     },
     "5.14G.1": {
       "byName": "next to a passage naming the event",
       "relevant": true,
-      "why": "unclear Greek fragment, possibly war or fleet figures"
+      "why": "Greek fragment on about 170, matching senators who served at Actium"
     },
     "5.25.1": {
       "byName": "names the event",
       "relevant": true,
-      "why": "explicit mention of victory at Actium and Italy's oath"
+      "why": "narrates Actium victory, oath and senators serving there"
     },
     "5.5L.9": {
       "byName": "next to a passage naming the event",
       "relevant": true,
-      "why": "unclear fragment on provinces, possibly the oath passage"
+      "why": "fragment on provinces, unclear; possibly oath or war context"
     },
     "5.27.1": {
-      "byName": "names 2 in-scope actors",
+      "byName": "names 3 in-scope actors",
       "relevant": true,
-      "why": "Annexing Egypt is an aftermath of Actium's defeat of Antony and Cleopatra, though Actium is not named"
+      "why": "Egypt's annexation follows Actium's defeat of Cleopatra; the Armenia material is unrelated"
     },
     "6.S2.1": {
       "byName": "names 2 in-scope actors",
       "relevant": false,
-      "why": "Building list of Roman temples and works; no tie to Actium stated"
+      "why": "Building list of temples and works, with no link to Actium"
     }
   }
 }

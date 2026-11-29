@@ -1,0 +1,281 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:hale-famous-sea-fights",
+  "createdAt": "2026-11-25T21:13:10.343902+00:00",
+  "lens": "religious",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 14957,
+    "outputTokens": 3542,
+    "calls": 3
+  },
+  "batches": [
+    {
+      "first": "1.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.20",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.32",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 7
+    }
+  ],
+  "passages": 847,
+  "nameCandidates": 47,
+  "selected": [
+    "2.2",
+    "2.11",
+    "2.13",
+    "2.33",
+    "2.35",
+    "5.67"
+  ],
+  "verdicts": {
+    "1.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "piracy and early naval history, unrelated to Actium"
+    },
+    "1.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "trireme rowing theory, no religious matter"
+    },
+    "1.54": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Salamis and Mycale campaign, not tied to Actium"
+    },
+    "2.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "political outcome of the battle, no religious matter"
+    },
+    "2.2": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Antony and Cleopatra adopt Osiris and Isis divine insignia"
+    },
+    "2.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "deployments and fleet bases, no religious matter"
+    },
+    "2.4": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "fleet strength and crews; Duilius triumph reference is incidental"
+    },
+    "2.5": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa's naval operations, no religious matter"
+    },
+    "2.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "crew training and ship fittings"
+    },
+    "2.9": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "blockade and army transport"
+    },
+    "2.10": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "army landing and march"
+    },
+    "2.11": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Nicopolis founded as commemorative memorial of the victory"
+    },
+    "2.12": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "description of fleets and Cleopatra's galley, not religious"
+    },
+    "2.13": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Temple of Apollo at Actium, pilgrimage site, source of battle name"
+    },
+    "2.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "army composition and desertions"
+    },
+    "2.15": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "siege stalemate and supply problems"
+    },
+    "2.16": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Canidius's plan and decision to break out"
+    },
+    "2.17": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "centurion's appeal for land battle, no religious matter"
+    },
+    "2.18": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "wind and sailing out, weather only"
+    },
+    "2.19": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "armies watching, no religious matter"
+    },
+    "2.20": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "naval dispositions, no religious matter"
+    },
+    "2.21": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "tactical hesitation, no religious matter"
+    },
+    "2.22": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "missile combat, no religious matter"
+    },
+    "2.23": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "ramming and boarding tactics only"
+    },
+    "2.24": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Cleopatra's sail signal is a military signal, not ritual"
+    },
+    "2.25": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Artemisia comparison is a secular flight, no divine claim"
+    },
+    "2.26": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's flight, no religious matter"
+    },
+    "2.27": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "pursuit and rearguard fight, no religious matter"
+    },
+    "2.28": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Antony aboard Cleopatra's yacht, no religious matter"
+    },
+    "2.29": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "fleet desertions and boarding, no religious matter"
+    },
+    "2.30": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "incendiary attack, no religious matter"
+    },
+    "2.31": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "spoils and disappointment, no religious matter"
+    },
+    "2.32": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "surrender of fleet and army, no religious matter"
+    },
+    "2.33": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "staged victory display with laurels and triumph, borderline commemoration of the victory"
+    },
+    "2.34": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "date and Augustus title, no religious ritual or claim by participants"
+    },
+    "2.35": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Nicopolis, rebuilt Apollo temple at Actium, Actian games commemorating victory"
+    },
+    "2.36": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "naval stations and piracy, no religious matter"
+    },
+    "3.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "general naval warfare reflection, not tied to religion"
+    },
+    "3.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Norse naval history, unrelated to Actium"
+    },
+    "4.31": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Philip and English naval defeat, unrelated to Actium"
+    },
+    "4.32": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Actium mentioned only as a naval tactics comparison, not religious matter"
+    },
+    "5.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Ottoman power generalities, no link to Actium"
+    },
+    "5.67": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Admirals recall Actium and Augustus's victory; thin commemorative reminder, unsure"
+    },
+    "5.78": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto gunnery and battle opening; Actium only a tactics comparison"
+    },
+    "5.79": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Battle tactics likened to Salamis and Actium; no religious content"
+    },
+    "5.80": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Lepanto boarding action; no Actium or religious tie"
+    },
+    "8.24": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Battle of the Saintes; unrelated to Actium"
+    }
+  }
+}

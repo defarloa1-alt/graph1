@@ -1,0 +1,155 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-horace-carmina-odes",
+  "createdAt": "2026-11-25T20:23:23.989896+00:00",
+  "lens": "political",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 13715,
+    "outputTokens": 3137,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "1.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.15",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 1
+    }
+  ],
+  "passages": 99,
+  "nameCandidates": 21,
+  "selected": [
+    "1.2",
+    "1.12",
+    "1.35",
+    "1.37",
+    "2.7",
+    "2.9",
+    "2.12",
+    "3.3",
+    "3.5",
+    "3.14",
+    "3.25",
+    "4.2",
+    "4.4",
+    "4.5",
+    "4.14",
+    "4.15"
+  ],
+  "verdicts": {
+    "1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Civil-war guilt and appeal to Caesar as avenger and sole leader"
+    },
+    "1.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Literary praise of Agrippa and Caesar, no political decision or office"
+    },
+    "1.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lists cities and poetic themes, no political matter"
+    },
+    "1.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's place beside Jove and Parthian threat; propaganda of rule"
+    },
+    "1.21": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Hymn to Diana and Apollo; only passing mention of Caesar"
+    },
+    "1.35": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Civil-war bloodshed and Caesar's campaign to Britain and East"
+    },
+    "1.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Propaganda on defeat of Cleopatra and Egypt's threat to Rome"
+    },
+    "2.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "General moral advice to Dellius, no political matter"
+    },
+    "2.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Pompey's Republican-side service and Philippi, civil-war factions"
+    },
+    "2.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Calls for praise of Caesar's newly won trophies and eastern conquests"
+    },
+    "2.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Commission to celebrate Caesar's feats and captive kings, propaganda"
+    },
+    "3.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Augustus's divine status and Rome's imperial destiny, propaganda"
+    },
+    "3.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mythic Titan allegory and poet's safety, no concrete political matter"
+    },
+    "3.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Roman refusal of shameful peace and recovery of Parthian-held standards"
+    },
+    "3.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's homecoming and public rejoicing over his return"
+    },
+    "3.25": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Declared intent to praise Caesar and enthrone him among gods"
+    },
+    "4.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Public triumph, votive feasts and honours for Caesar"
+    },
+    "4.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Dynastic succession of Nero's sons and Augustan favour"
+    },
+    "4.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senate and Rome awaiting Augustus's return from the East"
+    },
+    "4.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senate's honours to Caesar and his conquests including Egypt"
+    },
+    "4.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Augustan propaganda claiming peace, ended civil strife, and obedience to Caesar's edicts after the civil wars"
+    }
+  }
+}

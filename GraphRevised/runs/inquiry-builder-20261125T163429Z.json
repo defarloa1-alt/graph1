@@ -1,0 +1,25 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "fromVersion": 10,
+  "added": [
+    {
+      "work": "Holmes, The Architect of the Roman Empire",
+      "workId": "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+      "copy": "Internet Archive architectofroman0000tric (1928, OCR)",
+      "reason": "chosen under D-182 (2026-11-25): a public-domain modern history (1928) read through the new Internet Archive reader",
+      "passages": 282,
+      "config": {
+        "type": "archive-ocr",
+        "text": "phase-9-source/archive-architectofroman0000tric.searchtext.txt.gz",
+        "author": "Holmes",
+        "title": "The Architect of the Roman Empire (44-27 B.C.)",
+        "edition": "Oxford: Clarendon Press, 1928"
+      }
+    }
+  ],
+  "skipped": [],
+  "toVersion": 11,
+  "plan": "GraphRevised/plans/actium-battle-event-sources-20261125T161537Z.json",
+  "apply": true,
+  "createdAt": "2026-11-25T16:34:29.889950+00:00"
+}

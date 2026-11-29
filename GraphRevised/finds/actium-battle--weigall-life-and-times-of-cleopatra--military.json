@@ -1,0 +1,2263 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:weigall-life-and-times-of-cleopatra",
+  "createdAt": "2026-11-25T19:56:32.119271+00:00",
+  "lens": "military",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 208385,
+    "outputTokens": 38292,
+    "calls": 20
+  },
+  "batches": [
+    {
+      "first": "1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 19
+    },
+    {
+      "first": "2.19",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "3.24",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.18",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "6.14",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "8.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "9.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "10.10",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "11.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "11.26",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "12.18",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "13.18",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.19",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "15.9",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "16.7",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "17.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "17.22",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "18.17",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "19.17",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "20.24",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 9
+    }
+  ],
+  "passages": 465,
+  "nameCandidates": 389,
+  "selected": [
+    "1.17",
+    "1.18",
+    "1.19",
+    "2.20",
+    "2.24",
+    "3.9",
+    "3.13",
+    "3.15",
+    "3.16",
+    "3.19",
+    "3.24",
+    "3.26",
+    "3.27",
+    "3.28",
+    "3.29",
+    "3.31",
+    "3.32",
+    "3.33",
+    "3.34",
+    "4.1",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "4.12",
+    "4.15",
+    "4.17",
+    "4.18",
+    "4.19",
+    "6.5",
+    "6.9",
+    "6.10",
+    "6.12",
+    "8.1",
+    "8.2",
+    "8.7",
+    "8.14",
+    "8.16",
+    "9.5",
+    "9.16",
+    "9.18",
+    "9.23",
+    "10.1",
+    "10.3",
+    "10.4",
+    "10.8",
+    "10.23",
+    "10.25",
+    "10.26",
+    "10.27",
+    "10.28",
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.10",
+    "11.13",
+    "11.17",
+    "11.19",
+    "11.20",
+    "11.21",
+    "11.22",
+    "11.23",
+    "11.27",
+    "12.1",
+    "12.8",
+    "12.16",
+    "12.18",
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.5",
+    "13.16",
+    "13.17",
+    "13.18",
+    "13.19",
+    "13.20",
+    "14.2",
+    "14.3",
+    "14.4",
+    "14.5",
+    "14.6",
+    "14.7",
+    "14.8",
+    "14.9",
+    "14.10",
+    "14.17",
+    "14.20",
+    "14.22",
+    "14.23",
+    "14.25",
+    "14.26",
+    "14.28",
+    "14.29",
+    "14.30",
+    "14.31",
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8",
+    "15.10",
+    "15.22",
+    "15.23",
+    "15.24",
+    "16.1",
+    "16.4",
+    "16.6",
+    "16.8",
+    "16.10",
+    "16.13",
+    "16.21",
+    "16.22",
+    "16.23",
+    "16.24",
+    "16.25",
+    "17.1",
+    "17.2",
+    "17.3",
+    "17.4",
+    "17.5",
+    "17.6",
+    "17.7",
+    "17.8",
+    "17.9",
+    "17.10",
+    "17.12",
+    "17.13",
+    "17.14",
+    "17.15",
+    "17.16",
+    "17.17",
+    "17.18",
+    "17.20",
+    "17.21",
+    "17.22",
+    "17.23",
+    "17.24",
+    "17.25",
+    "17.27",
+    "17.28",
+    "18.4",
+    "18.7",
+    "18.8",
+    "18.9",
+    "18.10",
+    "18.11",
+    "18.14",
+    "18.16",
+    "18.21",
+    "19.1",
+    "19.2",
+    "19.4",
+    "19.5",
+    "19.6",
+    "19.11",
+    "19.12",
+    "19.13",
+    "19.14",
+    "19.15",
+    "19.16",
+    "20.1",
+    "20.2",
+    "20.3",
+    "20.4",
+    "20.5",
+    "20.7",
+    "20.21",
+    "20.23",
+    "20.28",
+    "20.29"
+  ],
+  "verdicts": {
+    "1.1": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "General assessment of Cleopatra's character and reputation; no forces or command"
+    },
+    "1.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Personal intimacy with Caesar; no military matter"
+    },
+    "1.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Methodology of biography and portraiture; no military content"
+    },
+    "1.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Physical appearance and coins; no military content"
+    },
+    "1.5": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Facial features and charm; no military content"
+    },
+    "1.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Build and figure; no military content"
+    },
+    "1.9": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Voice and charm; no military content"
+    },
+    "1.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Manner and temperament; no military content"
+    },
+    "1.11": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Languages and statecraft; no armed force"
+    },
+    "1.12": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Sexual morality and marriages; no military content"
+    },
+    "1.13": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Domestic life and society; no military content"
+    },
+    "1.14": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Patronage of arts and sciences; no military content"
+    },
+    "1.15": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Humour and leisure; no military content"
+    },
+    "1.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Queen's soldiers used in political killings; marginal use-of-force mention"
+    },
+    "1.18": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Mentions Actium and temple plunder to fund war against Rome; logistics"
+    },
+    "1.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "kept: no verdict returned"
+    },
+    "2.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Alexandria's geographic position; no military matter"
+    },
+    "2.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Flora and cultural character of Alexandria; no military content"
+    },
+    "2.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Coastal geography and lighthouse navigation; no tie to the war"
+    },
+    "2.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "City topography, temples and docks; no tie to the war"
+    },
+    "2.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "ethnic makeup of city, no forces"
+    },
+    "2.20": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian mercenary army, Gabinian troops, household guard recruitment"
+    },
+    "2.22": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "theatre, mockery and social life, no military matter"
+    },
+    "2.24": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "soldiers' corn shortage and supply, loosely tied, unsure"
+    },
+    "3.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "dynastic founding, no military content"
+    },
+    "3.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Greek culture of the court, no forces"
+    },
+    "3.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "dynasty and modern comparison, no forces"
+    },
+    "3.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "royal titles and temple imagery"
+    },
+    "3.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "dynastic murders, not military"
+    },
+    "3.7": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "family character and court life"
+    },
+    "3.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Auletes and political background, no forces"
+    },
+    "3.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "succession and Roman intervention threat, unsure of military bearing"
+    },
+    "3.13": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "armies and generals sent to Egypt, Roman fear of their power"
+    },
+    "3.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Roman fleets sent to Alexandria and Egyptian coast"
+    },
+    "3.16": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "military supplies sent to Pompey, annexation plans"
+    },
+    "3.17": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "bribery and loans, no forces"
+    },
+    "3.18": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Roman finances and bribery, war only as backdrop"
+    },
+    "3.19": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cato's landing and annexation of Cyprus by force"
+    },
+    "3.21": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "royal children and birth dates"
+    },
+    "3.22": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "bribery and patronage, Caesar absent, no forces"
+    },
+    "3.24": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Senate debates armed force and command to restore Auletes, Egypt lead-up"
+    },
+    "3.26": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Gabinius's army and Antony commanding cavalry at Pelusium"
+    },
+    "3.27": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Roman occupation army left in Alexandria; Antony with cavalry"
+    },
+    "3.28": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Roman army occupies Alexandria; finance tied to military presence"
+    },
+    "3.29": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Crassus's Parthian defeat and losses diverted Roman military attention"
+    },
+    "3.31": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Achillas commands palace troops; Egyptian military command"
+    },
+    "3.32": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Gabinian army mutiny, discipline, veterans, command orders"
+    },
+    "3.33": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Ships and troops raised for civil war; troops join Bibulus"
+    },
+    "3.34": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Ptolemy's army on frontier; Cleopatra raises mercenary force"
+    },
+    "4.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Opposing armies arrayed at Pelusium fortress"
+    },
+    "4.5": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Battle of Pharsalus: cavalry, legions, allies defeated"
+    },
+    "4.6": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Achillas commands King's troops in council deciding Pompey's fate"
+    },
+    "4.7": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Achillas hires former Pompeian officer and centurion for killing"
+    },
+    "4.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Egyptian warships and troops deployed on shore around Pompey"
+    },
+    "4.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Murder by Roman ex-soldier Septimius, a former comrade"
+    },
+    "4.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cornelia's escape and body disposal; no armed-force content"
+    },
+    "4.12": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Pompeian general with two thousand soldiers killed on landing"
+    },
+    "4.13": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Theodotos, head and ring, burial; little military content"
+    },
+    "4.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's pursuit, use of force versus display of force"
+    },
+    "4.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's four thousand troops landed; Alexandrian garrison troops"
+    },
+    "4.18": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's troops, reinforcements from Asia, and moored fleet at Alexandria; borderline, as the war is 48 BCE"
+    },
+    "4.19": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian army size, composition, and Achillas's command; borderline, as the war is 48 BCE"
+    },
+    "4.20": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's entry into the Palace; no military forces or operations"
+    },
+    "4.21": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's meeting with Caesar; personal, not military"
+    },
+    "5.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's character and private vices; not military"
+    },
+    "5.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's ambition and Clodius affair; not military"
+    },
+    "5.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's marriages; not military"
+    },
+    "5.9": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's marriage to Calpurnia; not military"
+    },
+    "5.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gallic massacres and cruelty; unrelated campaigns, not the event"
+    },
+    "5.13": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caesar's status after Pharsalia and courtship of Cleopatra; not military"
+    },
+    "6.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's political calculation about Egypt; not military"
+    },
+    "6.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Dispute settlement between Ptolemy and Cleopatra; diplomatic"
+    },
+    "6.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Cyprus gift and Alexandrian politics; not military"
+    },
+    "6.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Debt claims and Potheinos's intrigues; supply touched but not military lens"
+    },
+    "6.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Burning of Egyptian fleet and Pharos seizure; naval operations, borderline"
+    },
+    "6.7": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Romantic attachment of Caesar and Cleopatra; not military"
+    },
+    "6.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's holiday mood and Dictatorship news; not military"
+    },
+    "6.9": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Achillas's command, defections, and assassination; army command, borderline"
+    },
+    "6.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Water supply and attack on Royal Area; siege operations, borderline"
+    },
+    "6.12": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Naval attack, Heptastadium battle, and losses of legionaries; borderline"
+    },
+    "6.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Relief army for 47 BCE Alexandrian War, not Actium"
+    },
+    "6.15": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Ptolemy's handover during Alexandrian War, unrelated to Actium"
+    },
+    "6.16": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Battle near Nile in 47 BCE, a different conflict"
+    },
+    "6.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's entry into Alexandria, no link to Actium forces"
+    },
+    "7.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Army of occupation in Egypt after 47 BCE, not tied to Actium"
+    },
+    "7.2": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's Egyptian interests and politics, no military link to Actium"
+    },
+    "7.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Personal and romantic matter, no military content"
+    },
+    "7.5": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Religious propaganda of Cleopatra, not military"
+    },
+    "7.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Divine status discussion, not military"
+    },
+    "7.7": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Monarchical ambitions, no forces or command"
+    },
+    "7.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Dynastic ambitions, no military matter"
+    },
+    "7.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's ambitions, no military content"
+    },
+    "7.11": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's character and royalty, not military"
+    },
+    "7.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's dynastic schemes, not military"
+    },
+    "7.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Marriage and succession, not military"
+    },
+    "7.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Paternal motives for staying in Egypt, not military"
+    },
+    "7.16": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Nile expedition of 47 BCE, unrelated to Actium"
+    },
+    "7.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Nile travel and monuments, no Actium link"
+    },
+    "7.18": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Return from Nile and trade routes, not military to Actium"
+    },
+    "7.20": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's plans; mentions Antony and Octavian only in passing, not forces"
+    },
+    "8.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Caesar's rapid deployment of legions and cavalry against Pharnakes, pre-Final War operations"
+    },
+    "8.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Thapsus campaign, army defeat and Pompeian leaders' deaths, war losses"
+    },
+    "8.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Queen's travel to Rome and Triumph politics, no military forces"
+    },
+    "8.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Arrival in Rome, domestic household and court detail"
+    },
+    "8.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Personal relationship between Caesar and Cleopatra"
+    },
+    "8.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Roman social reaction to Cleopatra's presence"
+    },
+    "8.7": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Triumph displays captured Roman arms from Pompeian war, military losses"
+    },
+    "8.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's epilepsy and personal health, only brief battle mention"
+    },
+    "8.9": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Temple statue of Cleopatra, religious propaganda"
+    },
+    "8.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Speculation on Caesar's self-deception, no military content"
+    },
+    "8.11": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Festivities and gladiatorial shows, public politics"
+    },
+    "8.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Urban political unrest and popular culture"
+    },
+    "8.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Calendar reform, not military"
+    },
+    "8.14": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Planned Parthian campaign and eastern military routes, unsure lead-up"
+    },
+    "8.16": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Battle of Munda, about thirty thousand losses, Pompeian forces destroyed"
+    },
+    "8.17": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Pardons and office for Pompeian leaders, political not military"
+    },
+    "9.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Senate powers and honours, governance without military content"
+    },
+    "9.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Administrative burden and personal temperament"
+    },
+    "9.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Capital's site and monarchy rumours, no military content"
+    },
+    "9.4": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Cleopatra's political influence, not military"
+    },
+    "9.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Planned Parthian campaign preparations, a military operation of the era"
+    },
+    "9.6": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Imperator title and monarchy politics, no forces"
+    },
+    "9.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Ptolemy XV's death, no military matter"
+    },
+    "9.9": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Honours and statues; bodyguard is senatorial, not military"
+    },
+    "9.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Divine honours and priesthoods, not armed force"
+    },
+    "9.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Arrogance toward tribunes, no military content"
+    },
+    "9.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cicero's letter on Cleopatra, no military content"
+    },
+    "9.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Egyptian officials in calendar and mint, not forces"
+    },
+    "9.16": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Postponement of Parthian war and his long absence at wars"
+    },
+    "9.17": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Will and marital succession, no armed force"
+    },
+    "9.18": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Mentions the Parthian campaign and triumphant legionaries"
+    },
+    "9.21": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Lupercalia religious parallels, no military content"
+    },
+    "9.22": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Lupercalia diadem incident, no forces"
+    },
+    "9.23": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Caesar sets out for Parthia; campaign preparations"
+    },
+    "10.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's earlier command under Gabinius and Caesar's service"
+    },
+    "10.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Dolabella's consulship and Antony's grievances, not military"
+    },
+    "10.3": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Cassius fought at Pharsalia; lead-up to the civil war"
+    },
+    "10.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Brutus's Pharsalia flight and surrender; wartime lead-up"
+    },
+    "10.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Conspiracy rhetoric, no armed force"
+    },
+    "10.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Caesar raising money for the eastern war campaign"
+    },
+    "10.10": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Assassination eve omens; no forces or command"
+    },
+    "10.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Conspirators gathering at Pompey's portico; no military matter"
+    },
+    "10.13": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's plans for kingship and Egypt; no forces"
+    },
+    "10.15": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Conspirators' anxiety before the murder; no military matter"
+    },
+    "10.16": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Approach to the Senate; no military matter"
+    },
+    "10.17": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Murder in the Curia; no armed forces"
+    },
+    "10.18": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Conspirators in the Capitol and Forum; civic not military"
+    },
+    "10.19": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony and Calpurnia with documents; no forces"
+    },
+    "10.20": {
+      "byName": "names 18 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's will; no armed forces"
+    },
+    "10.21": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Funeral riot; crowd not organized force"
+    },
+    "10.22": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's political anxieties; no forces named"
+    },
+    "10.23": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's service under Caesar in Spain; lead-up command"
+    },
+    "10.24": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Political claim over Caesarion; no forces"
+    },
+    "10.25": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Provinces assigned to Brutus and Cassius; troops gathered; Antony and Dolabella against them"
+    },
+    "10.26": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's approach and factions heading toward civil war"
+    },
+    "10.27": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony urging Cleopatra to raise troops and ships"
+    },
+    "10.28": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Legions left at Alexandria; Egyptian forces for coming warfare"
+    },
+    "11.1": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antony hunted as enemy; civil war outbreak and rivalry"
+    },
+    "11.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Triumvirate divides provinces and command; proscription manpower losses"
+    },
+    "11.3": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Brutus and Cassius raising army in Macedonia; Cassius eyeing Egyptian ships"
+    },
+    "11.4": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian legions and ships, Dolabella and Cassius, forces in the lead-up"
+    },
+    "11.5": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Philippi, Antony's army marching east, command of the Triumvirate forces"
+    },
+    "11.6": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "diplomatic invitation to Tarsus, no forces or operations"
+    },
+    "11.7": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "character sketch of Antony, no military content"
+    },
+    "11.10": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "soldiers' devotion to Antony and his bond with the troops, command"
+    },
+    "11.11": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Fulvia pranks, domestic anecdote"
+    },
+    "11.12": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Alexandrian pranks, no military content"
+    },
+    "11.13": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "campaign privation, food and wine shortage, soldiers' hardship; weak link"
+    },
+    "11.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "personal habits and character, no military content"
+    },
+    "11.15": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "theatrical display and personal style, not forces or operations"
+    },
+    "11.16": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "actors and entourage, social matters"
+    },
+    "11.17": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "tax levied in Asia to maintain army, logistics and finance"
+    },
+    "11.18": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "generosity and debts, no military content"
+    },
+    "11.19": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Domitius Ahenobarbus defection just before Actium, commander desertion; also army-related conduct"
+    },
+    "11.20": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Actium lost by Antony's impulsive decision, command; Media expedition left engines behind"
+    },
+    "11.21": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Antony's generalship and battles, command record in the civil wars"
+    },
+    "11.22": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "generalship, command of left wing at Pharsalus, troop devotion"
+    },
+    "11.23": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus's army won over by oratory, troop loyalty; weak link"
+    },
+    "11.24": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "love affairs and marriages, no military content"
+    },
+    "11.25": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Cicero's murder and proscription, political not military"
+    },
+    "11.26": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Character and temperament of Antony; no forces or command"
+    },
+    "11.27": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Mentions Parthian campaign preparations and omens; mostly religious, borderline"
+    },
+    "11.28": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Antony's power in the East and Cleopatra's meeting; no forces described"
+    },
+    "12.1": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's fleet sailing to meet Antony; borderline on forces and movement"
+    },
+    "12.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Court ceremony at Tarsus; no military matter"
+    },
+    "12.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Social invitations at Tarsus; no military matter"
+    },
+    "12.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Description of royal galley as spectacle, not military use"
+    },
+    "12.5": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Banquet and social scene; no military matter"
+    },
+    "12.6": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Divine identification of Cleopatra and Antony; no military matter"
+    },
+    "12.7": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Banquet gifts; no military matter"
+    },
+    "12.8": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's refusal to aid the Triumvirate and alliance with Antony, bearing on the war"
+    },
+    "12.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Banquet display of roses; no military matter"
+    },
+    "12.10": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Wealth display aimed at political alliance; no forces described"
+    },
+    "12.11": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Wager over banquet cost; no military matter"
+    },
+    "12.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Banquet expenses; no military matter"
+    },
+    "12.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Wager remark; no military matter"
+    },
+    "12.14": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Pearl wager; no military matter"
+    },
+    "12.15": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Interpretation of Cleopatra's extravagance; no forces"
+    },
+    "12.16": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Antony to lead an army for Cleopatra and Cæsarion; Cæsarion too young to fight"
+    },
+    "12.17": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Arsinoe's sanctuary and dynastic feud; no military matter"
+    },
+    "12.18": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Serapion hands his fleet to Cassius in the civil war"
+    },
+    "12.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "pretender's execution, no military matter"
+    },
+    "12.20": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "historians' views on executions, not forces"
+    },
+    "12.21": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Tarsus visit and prestige, no military content"
+    },
+    "13.1": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Philippi operations and Antony's assessment of Octavian's military role"
+    },
+    "13.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "troops dissatisfied with rewards after Philippi; veterans and manpower"
+    },
+    "13.3": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "command in Syria, Parthian army organisation, Egyptian forces for campaign"
+    },
+    "13.5": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "raising forces and money in Egypt against Octavian and for Parthia"
+    },
+    "13.6": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "arrival at Alexandria and courtship; no forces discussed"
+    },
+    "13.7": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "frivolous entertainments"
+    },
+    "13.8": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "manners and dress"
+    },
+    "13.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "personal courtship"
+    },
+    "13.10": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "marriage and sanction"
+    },
+    "13.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "reflection on the union"
+    },
+    "13.12": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "night pranks"
+    },
+    "13.13": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "leisure amusements"
+    },
+    "13.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "social club and feasts"
+    },
+    "13.15": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "banquet menus and dining customs"
+    },
+    "13.16": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "promise of Egypt's support in undertakings; possible joint war against Octavian"
+    },
+    "13.17": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian wealth and arms available for war; Antony's strategic position"
+    },
+    "13.18": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Lead-up: Egyptian support depends on Antony's alliance and forces"
+    },
+    "13.19": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Parthian invasion of Syria; few Roman forces; legions stationed elsewhere"
+    },
+    "13.20": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Lead-up: Antony requested no military help from Cleopatra"
+    },
+    "14.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Birth of twins; no military content"
+    },
+    "14.2": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Syria lost to Parthians; troops, fleet movements, Perugia siege"
+    },
+    "14.3": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Fulvia's cavalry escort; Sextus alliance; coastal raids; Brundisium treaty dividing forces"
+    },
+    "14.4": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra withholds money and war materials from Antony"
+    },
+    "14.5": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Sextus Pompeius's naval power and Menas's offer about cutting cables"
+    },
+    "14.6": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Ventidius defeats Parthians; client kingdoms as eastern administration"
+    },
+    "14.7": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Assessment of Octavian as a poor general; Italian rule"
+    },
+    "14.8": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian defeated by Sextus; Pacorus killed; triumph for Ventidius"
+    },
+    "14.9": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "130 ships exchanged for 21,000 legionaries; Egyptian navy as replacement"
+    },
+    "14.10": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Antony's Parthian campaign preparations and move toward Corfu"
+    },
+    "14.11": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Motives of passion versus politics; no military content"
+    },
+    "14.12": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's personal and political reflections"
+    },
+    "14.13": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Voyage and meeting at Antioch; personal diplomacy"
+    },
+    "14.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Agreement terms as personal bargaining"
+    },
+    "14.16": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Marriage legality; no military content"
+    },
+    "14.17": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Autocrator title versus Imperator held by army commanders"
+    },
+    "14.18": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Succession and kingdoms; no military content"
+    },
+    "14.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "territorial grants, no forces or command"
+    },
+    "14.20": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian military resources pledged to Antony"
+    },
+    "14.21": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "marriage and coinage, not armed force"
+    },
+    "14.22": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "winter preparations for Parthian campaign at Antioch"
+    },
+    "14.23": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "departure of army for Parthian war"
+    },
+    "14.24": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's journey and Herod's land deal, no military matter"
+    },
+    "14.25": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Antony's enormous army mustered, expectations of campaign"
+    },
+    "14.26": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "news of disastrous retreat with remnant army"
+    },
+    "14.28": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "army composition, siege train, defeat and retreat losses"
+    },
+    "14.29": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "soldiers' hardship, endurance and command conduct on retreat"
+    },
+    "14.30": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "casualty count and retreat losses"
+    },
+    "14.31": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "ragged survivors, fleet bringing supplies and money"
+    },
+    "15.1": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "strategic choice between Parthia and war with Octavian"
+    },
+    "15.2": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "execution of Sextus Pompeius, naval rival, lead-up to war"
+    },
+    "15.3": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "proposed Median campaign and military alliances"
+    },
+    "15.4": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Octavia's legionaries and ships destroyed in Sextus war"
+    },
+    "15.5": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Armenian alliance and planned Parthian operations"
+    },
+    "15.6": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "abandonment of Parthian campaign, preparation of forces for Octavian"
+    },
+    "15.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "invasion and plunder of Armenia, army operations"
+    },
+    "15.8": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Median alliance and approaching civil war with Octavian"
+    },
+    "15.9": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Alexandria as capital and geopolitics, no forces"
+    },
+    "15.10": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Legionaries and eastern contingents in procession, Cæsarian shield cause"
+    },
+    "15.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Triumph route description, no military matter"
+    },
+    "15.12": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Heading only about Antonia"
+    },
+    "15.13": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Political honours and kingdom grants, not forces"
+    },
+    "15.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Coinage and political report to Senate"
+    },
+    "15.15": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Antony's drinking, personal conduct"
+    },
+    "15.16": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's attitudes and Florus quotation"
+    },
+    "15.17": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Palace decoration"
+    },
+    "15.18": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Festivals and revelry"
+    },
+    "15.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony's personal behaviour at court"
+    },
+    "15.20": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Family life and children"
+    },
+    "15.21": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Anecdote about Philotas and plate"
+    },
+    "15.22": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Recovered eagles, Median archers, legionary detachment, Parthian danger"
+    },
+    "15.23": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Dispute over ships, spoils, and veterans' lands before war"
+    },
+    "15.24": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Gathering forces, fleet, and munitions for the war"
+    },
+    "16.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Fleet, troops, supplies, and allied kings at Ephesus"
+    },
+    "16.4": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Vassal kings' forces joining Antony's muster"
+    },
+    "16.5": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Justification and Cæsarion succession, not forces"
+    },
+    "16.6": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Nineteen legions and multinational contingents"
+    },
+    "16.7": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "political senatorial arrivals; no forces or command"
+    },
+    "16.8": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Canidius on Egyptian fleet willingness and Egyptian money for troops"
+    },
+    "16.9": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "political factions and Cleopatra's influence; no military matter"
+    },
+    "16.10": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Antony leaves part of army at Ephesus and crosses to Greece with vassal contingents"
+    },
+    "16.11": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "court life and personal dilemma at Athens"
+    },
+    "16.12": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "personal matter about Antyllus"
+    },
+    "16.13": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "order to troops at Ephesus to cross to Greece; address to legions"
+    },
+    "16.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "ideological shift in war justification"
+    },
+    "16.15": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "divine honours and court display"
+    },
+    "16.16": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Dionysiac festivities at Athens"
+    },
+    "16.17": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "banquet behaviour"
+    },
+    "16.18": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "deserters' political information and will; no forces"
+    },
+    "16.19": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "propaganda stories about Cleopatra"
+    },
+    "16.20": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "political warning to Antony, no military content"
+    },
+    "16.21": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "army dispositions, legions stationed, troop and fleet numbers, supply from Egypt"
+    },
+    "16.22": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "winter quarters, fleet at Ambracia, outposts at Corcyra, troop challenges"
+    },
+    "16.23": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "war declaration rite and army standoff across Ionian Sea; marginal"
+    },
+    "16.24": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "supply shortages, disease losses among rowers, impressment of crews"
+    },
+    "16.25": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Agrippa squadron, army crossing to Epirus, maneuvers leading to Actium"
+    },
+    "17.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "introduces the battle of Actium; uncertain, reader decides"
+    },
+    "17.2": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "blockade, fleet deadlock, supply lines and land control"
+    },
+    "17.3": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "cavalry raid, captured ships, skirmish outcomes"
+    },
+    "17.4": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "plan to break blockade and fleet strength, though mostly omens"
+    },
+    "17.5": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "debate over army composition, command, and naval battle"
+    },
+    "17.6": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Canidius and command arrangements with the army"
+    },
+    "17.7": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "doubts about victory and strategy, largely psychological; unsure"
+    },
+    "17.8": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "recruiting cavalry in Thrace, breaking blockade, Domitius desertion"
+    },
+    "17.9": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "desertion of a senior commander affecting army leadership"
+    },
+    "17.10": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "further desertions, executions of deserters, ambush on Antony"
+    },
+    "17.11": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "mainly personal quarrel and poisoned-wine anecdote"
+    },
+    "17.12": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "planned breakout, forcing fleet out, assault on Octavian"
+    },
+    "17.13": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "strategic rationale for naval engagement and retreat options"
+    },
+    "17.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "ship preparation, burning unfit vessels, manning and sails"
+    },
+    "17.15": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "infantry officer objects to naval fighting in favour of land tactics"
+    },
+    "17.16": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "legionaries embarked, storm delay, cavalry defection"
+    },
+    "17.17": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Octavian embarks legions and praetorian cohorts for battle"
+    },
+    "17.18": {
+      "byName": "names 21 in-scope actors",
+      "relevant": true,
+      "why": "battle formations and divisional command"
+    },
+    "17.19": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "emotional parting between Antony and Cleopatra, not force-related"
+    },
+    "17.20": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "tactics of ship engagement, ramming, missile use"
+    },
+    "17.21": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "battle progress, ships sunk or captured, Egyptian fleet losses"
+    },
+    "17.22": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's decision to withdraw her fleet mid-battle"
+    },
+    "17.23": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Fleet breaks through combatants; Antony abandons his fighting ships"
+    },
+    "17.24": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony leaves his battling forces to follow the Queen"
+    },
+    "17.25": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Naval pursuit and capture of a vessel after Actium"
+    },
+    "17.26": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Mainly Antony's personal despair, little on forces"
+    },
+    "17.27": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Fleet losses, five thousand dead, army orders to Canidius"
+    },
+    "17.28": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Surrender of fleet and legions, desertion of Canidius, veterans"
+    },
+    "18.1": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's political recovery, no military matter"
+    },
+    "18.2": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Suicide doctrine and personal reasoning, not forces"
+    },
+    "18.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Eastern dynastic ambitions without concrete forces"
+    },
+    "18.4": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Alexandrian legions' loyalty and suppression of unrest after defeat"
+    },
+    "18.6": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Diplomatic dealings with Media and Artavasdes, no forces"
+    },
+    "18.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Transporting battleships over isthmus and building new fleet"
+    },
+    "18.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Planned naval operations linking Egyptian fleet with Median armies"
+    },
+    "18.9": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony's refusal of further campaign, garrison loyalty discussed"
+    },
+    "18.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Nabataean raid burns galleys and troops at Suez"
+    },
+    "18.11": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Canidius reports all Antonian troops surrendered to Octavian"
+    },
+    "18.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's planned invasion of Egypt, army advance via Syria"
+    },
+    "18.15": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Herod's diplomacy and political intrigue, not forces"
+    },
+    "18.16": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Octavian returns to quell unpaid disbanded veterans"
+    },
+    "18.17": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "birthday celebration and coming of age, no forces"
+    },
+    "18.18": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Antony's retreat and dynastic declarations, no military matter"
+    },
+    "18.19": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "festivities and drinking society, no military content"
+    },
+    "18.20": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "poison and asp experiments, no military content"
+    },
+    "18.21": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Gallus commands surrendered legions; Parætonium taken; Octavian's advance"
+    },
+    "19.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra organising the defence of the city"
+    },
+    "19.2": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's plans include loot to pay his troops"
+    },
+    "19.3": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Thyrsus diplomacy and personal insult, no forces"
+    },
+    "19.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Parætonium garrison sortie, ship losses, Pelusium surrender under Seleucus"
+    },
+    "19.5": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "alleged betrayal of fortress by its commander Seleucus"
+    },
+    "19.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Alexandrian garrison, legions, fleet, and unpaid enemy legionaries"
+    },
+    "19.7": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "diplomatic terms over Antony's life, not forces"
+    },
+    "19.8": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "description of the mausoleum, no military content"
+    },
+    "19.10": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "treasures laid in the tomb, no military content"
+    },
+    "19.11": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's arrival, cavalry sortie, and officer defection"
+    },
+    "19.12": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "challenge refused; plan for land and sea battle on 1 August"
+    },
+    "19.13": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "omen of the god leaving Antony's army for Octavian"
+    },
+    "19.14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "battle day: fleet and cavalry desert, infantry left, flight"
+    },
+    "19.15": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "desertion of Egyptian sailors and Antonian legionaries; payment offers"
+    },
+    "19.16": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "aftermath of defeat; Antony's collapse and staff reports"
+    },
+    "19.17": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Antony's suicide wound and personal drama; ladders are incidental"
+    },
+    "19.18": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Antony's death and Cleopatra's grief; no forces or command"
+    },
+    "20.1": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's soldiers entering the palace; threatened window assault and tactics"
+    },
+    "20.2": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Proculeius's ladder climb and officers seizing Cleopatra; capture tactics"
+    },
+    "20.3": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's entry into Alexandria; orders forbidding outrage and looting by troops"
+    },
+    "20.4": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Aftermath executions and armed guard over Cleopatra's children"
+    },
+    "20.5": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Roman officers and army allies seeking funeral rites; aftermath of the war"
+    },
+    "20.6": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's illness and delirium; no military content"
+    },
+    "20.7": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Roman officer Dolabella assigned to guard her; custody by the army"
+    },
+    "20.8": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's courtesy visit; personal interaction only"
+    },
+    "20.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Character reflection on Cleopatra; no forces or operations"
+    },
+    "20.10": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Political discussion with Octavian about throne and children"
+    },
+    "20.11": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Letters of Julius Caesar and Cleopatra's grief; no military matter"
+    },
+    "20.12": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Treasure list and steward dispute; no forces"
+    },
+    "20.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Plans to ship her to Rome and kill Caesarion; political, not military"
+    },
+    "20.15": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's despair over the Triumph; no forces"
+    },
+    "20.16": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Visit to Antony's tomb and lament; guard mentioned only in passing"
+    },
+    "20.20": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's preparations for death; no military content"
+    },
+    "20.21": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's officers and sentries breaking in to find the bodies"
+    },
+    "20.23": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Sentries and soldiers questioned over the figs; guard failure inquiry"
+    },
+    "20.24": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Cleopatra's death and asp story, no military matter"
+    },
+    "20.25": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Cæsarion's execution and children's removal, not forces"
+    },
+    "20.26": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Egyptian kingship and succession, not armed force"
+    },
+    "20.27": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Dynastic and administrative status of Egypt"
+    },
+    "20.28": {
+      "byName": "names 5 in-scope actors",
+      "relevant": true,
+      "why": "Treasure melted down to pay Roman soldiers after the war"
+    },
+    "20.29": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Triumphs for Actium and fleet of Actium, possibly veterans and victory"
+    },
+    "20.30": {
+      "byName": "names 18 in-scope actors",
+      "relevant": false,
+      "why": "Care of royal children by Octavia, not military"
+    },
+    "20.31": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Cultural influence of Alexandria on Rome"
+    },
+    "20.32": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Retrospective on Cleopatra's character and reputation"
+    }
+  }
+}

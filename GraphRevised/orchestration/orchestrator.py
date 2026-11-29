@@ -4,6 +4,8 @@ time, from the front door's run file, checkpointing every step there.
     python -m GraphRevised.orchestration.orchestrator show <run file>
     python -m GraphRevised.orchestration.orchestrator decide <run file> P03 approve|reject|defer|modify --by NAME [--note ...]
     python -m GraphRevised.orchestration.orchestrator approve-all <run file> --by NAME
+    python -m GraphRevised.orchestration.orchestrator decide-many <run file> approve|reject|defer --by NAME
+        [--items P03,P07] [--action FIND] [--lens economic] [--others defer] [--note ...]   # one plan version
     python -m GraphRevised.orchestration.orchestrator answer <run file> <interrupt id> --answer ... --by NAME
     python -m GraphRevised.orchestration.orchestrator retry <run file> P03 --by NAME   # after a failure
     python -m GraphRevised.orchestration.orchestrator budget <run file> 12.5 --by NAME [--note ...]
@@ -113,6 +115,40 @@ def decide(state: InquiryRunState, run_path: Path, item_id: str, action: str, by
         raise ValueError(f"{item_id} has already run: a decision now would rewrite history")
     decision = PlanDecision(status=DECISIONS[action], by=by, at=_now(), note=note)
     return new_plan(state, state.plan.decide(item_id, decision), run_path)
+
+
+def select(plan: InquiryPlan, items: list[str] | None = None, action: str | None = None,
+           lens: str | None = None) -> list[str]:
+    """The items a batch decision names: by id, by action, by lens; the filters combine."""
+    if not (items or action or lens):
+        raise ValueError("name the items: --items, --action, or --lens")
+    unknown = [i for i in items or [] if i not in {p.item_id for p in plan.items}]
+    if unknown:
+        raise ValueError(f"no items {unknown} in the plan")
+    return [i.item_id for i in plan.items if (not items or i.item_id in items) and (not action or i.action == action)
+            and (not lens or i.lens == lens)]
+
+
+def decide_many(state: InquiryRunState, run_path: Path, item_ids: list[str], action: str, by: str,
+                note: str | None = None, others: str | None = None) -> InquiryRunState:
+    """One decision on several items, and optionally another on every other item still awaiting one, as
+    one new plan version (D-182). Items that have run are left alone, as a single decision would refuse."""
+    if state.plan is None:
+        raise ValueError("the run has no plan to decide")
+    ran = {a.item_id for a in state.assignments}
+    chosen = [i for i in item_ids if i not in ran]
+    if not chosen:
+        raise ValueError("every named item has already run, or none was named")
+    at = _now()
+    plan = state.plan.decide_many(chosen, PlanDecision(status=DECISIONS[action], by=by, at=at, note=note))
+    if others:
+        rest = [i.item_id for i in plan.items if i.item_id not in chosen and i.item_id not in ran
+                and i.decision.status == "awaiting"]
+        if rest:
+            plan = plan.decide_many(rest, PlanDecision(status=DECISIONS[others], by=by, at=at, note=note))
+            plan = InquiryPlan.model_validate(plan.model_dump() | {"version": state.plan.version + 1,
+                                                                   "previous_version": state.plan.version})
+    return new_plan(state, plan, run_path)
 
 
 def approve_all(state: InquiryRunState, run_path: Path, by: str) -> InquiryRunState:
@@ -452,12 +488,19 @@ def _graph_proposals() -> tuple[Callable[[str], list[str]], Callable[[], None]]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="action", required=True)
-    for name in ("show", "decide", "approve-all", "answer", "retry", "budget", "extend", "run"):
+    for name in ("show", "decide", "decide-many", "approve-all", "answer", "retry", "budget", "extend", "run"):
         p = sub.add_parser(name)
         p.add_argument("run_file", type=Path)
         if name == "decide":
             p.add_argument("item")
             p.add_argument("decision", choices=list(DECISIONS))
+            p.add_argument("--note")
+        if name == "decide-many":
+            p.add_argument("decision", choices=list(DECISIONS))
+            p.add_argument("--items", help="item ids, comma-separated")
+            p.add_argument("--action", dest="action_filter", help="every item of this action (FIND, READ, ...)")
+            p.add_argument("--lens", help="every item of this lens")
+            p.add_argument("--others", choices=list(DECISIONS), help="the decision for every other awaiting item")
             p.add_argument("--note")
         if name == "answer":
             p.add_argument("interrupt")
@@ -470,7 +513,7 @@ def main(argv: list[str] | None = None) -> int:
         if name == "extend":
             p.add_argument("items_file", type=Path, help="a JSON list of items to add (see extend())")
             p.add_argument("--after", action="append", default=[], help="a plan item every new item depends on")
-        if name in ("decide", "approve-all", "answer", "retry", "budget", "extend"):
+        if name in ("decide", "decide-many", "approve-all", "answer", "retry", "budget", "extend"):
             p.add_argument("--by", required=True)
         if name == "run":
             p.add_argument("--execute", action="store_true", help="run the items (default: show what would run)")
@@ -492,6 +535,9 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if args.action == "decide":
             state = decide(state, run_path, args.item, args.decision, args.by, args.note)
+        elif args.action == "decide-many":
+            ids = select(state.plan, args.items.split(",") if args.items else None, args.action_filter, args.lens)
+            state = decide_many(state, run_path, ids, args.decision, args.by, args.note, args.others)
         elif args.action == "approve-all":
             state = approve_all(state, run_path, args.by)
         elif args.action == "answer":

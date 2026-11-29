@@ -38,6 +38,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
 
+from GraphRevised.adapters.sources import open_source
+from GraphRevised.discovery.passage_indexer import index_path, near_triples
 from GraphRevised.orchestration.contracts import (
     AuthorityMatch, Choice, CoverageMap, Federation, Gap, IdentityCandidate, Inquiry, InquiryPlan, InquiryRunState, Interrupt,
     OrientationBrief, OrientationDossier, OrientationStatement, PlanItem, RelationshipNeed, ResolvedFocus, RunMode,
@@ -300,7 +302,8 @@ def _gaps(report: dict[str, Any]) -> list[Gap]:
     reading = report.get("2 sources read")
     if reading and not reading["met"]:
         for source in reading["sources"]:
-            short = [k for k, v in source["readers"].items() if v["read"] < source["assigned"]]
+            short = [k for k, v in source["readers"].items()
+                     if v.get("of", source["assigned"]) is None or v["read"] < v.get("of", source["assigned"])]
             if short:
                 gaps.append(Gap(kind="source", description=f"{source['voice'] or source['workId']}: not read by "
                                 + ", ".join(short), why="item 2 of the done checklist (41 §4)"))
@@ -457,14 +460,35 @@ def conditions(focus: IdentityCandidate, inquiry: dict[str, Any] | None, report:
     read = {r["workId"]: r for r in report.get("2 sources read", {}).get("sources", [])}
     lens = report.get("3 lens questions")
     phases = report.get("4 phase spine")
-    order = [lens["id"] for lens in load_json(LENSES)["lenses"]]  # lenses in the catalogue's order, not as met
+    catalogue = load_json(LENSES)["lenses"]
+    order = [lens["id"] for lens in catalogue]  # lenses in the catalogue's order, not as met
+    # every active lens (one with a specialist: not merely catalogued) reads every source once (D-182)
+    active = [lens["id"] for lens in catalogue if lens["id"] != "general" and not lens.get("status")]
     by_lens: dict[str, list[dict[str, Any]]] = {}
     for source in sources:
         row = read.get(source["workId"])
-        for name, counts in (row or {}).get("readers", {}).items():
-            if name != "general" and counts["read"] < row["assigned"]:
+        readers = (row or {}).get("readers", {})
+        for name in active:
+            done = readers.get(name, {}).get("read", 0)
+            if not row or done < row["assigned"]:  # a source not yet assigned passages is read once found
+                by_lens.setdefault(name, []).append(source | {"passages": (row["assigned"] - done) if row else 0})
+        for name, counts in readers.items():  # a lens met in the graph that the catalogue no longer marks active
+            if name != "general" and name not in active and counts["read"] < row["assigned"]:
                 by_lens.setdefault(name, []).append(source | {"passages": row["assigned"] - counts["read"]})
     by_lens = dict(sorted(by_lens.items(), key=lambda kv: order.index(kv[0]) if kv[0] in order else len(order)))
+    # D-184: the indexer reads every passage of a source once; the drafter reads the passages whose
+    # triples are new and within one hop of the event, until it has read them all
+    not_indexed, near = [], []
+    if inquiry and inquiry.get("id"):
+        from GraphRevised.proposals.passage_reader import read_refs  # the reader imports much; only here
+        for source in sources:
+            if not index_path(inquiry["id"], source["workId"]).exists():
+                not_indexed.append(source | {"passages": _passages(source)})
+                continue
+            todo = set(near_triples(inquiry["id"], source["workId"]) or {})
+            todo -= read_refs(inquiry["id"], source["workId"], None, drafter=True)
+            if todo:
+                near.append(source | {"passages": len(todo)})
     return {
         "always": True,
         "noLocalEntity": focus.local_entity_id is None,
@@ -476,6 +500,8 @@ def conditions(focus: IdentityCandidate, inquiry: dict[str, Any] | None, report:
                          for s in sources if s["workId"] in read
                          and read[s["workId"]]["readers"]["general"]["read"] < read[s["workId"]]["assigned"]],
         "sourceUnreadByLens": by_lens,
+        "sourceNotIndexed": not_indexed,
+        "sourceWithNearTriples": near,
         "lensQuestionsOpen": bool(lens) and not lens["met"],
         "noPhases": bool(phases) and phases.get("open", 0) + phases.get("accepted", 0) + phases.get("rejected", 0) == 0,
         # the event has no storyboard yet; planned with its phases when they are planned too (the step waits on
@@ -483,6 +509,14 @@ def conditions(focus: IdentityCandidate, inquiry: dict[str, Any] | None, report:
         "noStoryboard": bool(phases) and bool(focus.local_entity_id)
                         and not (STORYBOARDS / f"{focus.local_entity_id.split(':', 2)[-1]}.storyboard.json").exists(),
     }
+
+
+def _passages(source: dict[str, Any]) -> int:
+    """How many passages a source holds, by its reader; 0 when its copy cannot be opened here."""
+    try:
+        return len(open_source(source, GRAPH_REVISED).refs(None))
+    except (OSError, ValueError, KeyError):
+        return 0
 
 
 def _fill(arguments: list[str], values: dict[str, str]) -> list[str]:
@@ -496,7 +530,7 @@ def plan_items(recipe: dict[str, Any], held: dict[str, Any], estimates: dict[str
     items: list[PlanItem] = []
     questions: list[str] = []
     calls: dict[str, dict[str, Any]] = {}
-    planned: list[tuple[str, str, str | None]] = []  # (item id, action, workId)
+    planned: list[tuple[str, str, str | None, str | None]] = []  # (item id, action, workId, lens)
     spent = 0.0
     left_out: list[str] = []
     for step in recipe["steps"]:
@@ -515,8 +549,9 @@ def plan_items(recipe: dict[str, Any], held: dict[str, Any], estimates: dict[str
         for lens, source in units:
             work = source.get("workId") if source else None
             system = source.get("systemId") if source and step.get("perCandidate") else None
-            cost = (source["passages"] * estimates["perPassageReadUSD"] + estimates.get("perReadingStartUSD", 0)
-                    if step.get("costPerPassage") else step["budgetUSD"])
+            per_passage = step.get("perPassageUSD", estimates["perPassageReadUSD"])  # the indexer's is its own
+            start = 0 if "perPassageUSD" in step else estimates.get("perReadingStartUSD", 0)
+            cost = (source["passages"] * per_passage + start if step.get("costPerPassage") else step["budgetUSD"])
             cost = round(cost, 2)
             name = " ".join(x for x in (step["action"], lens, source and (source.get("voice") or work or system)) if x)
             if left_out or spent + cost > budget + 1e-9:  # the plan is a prefix of the recipe's order
@@ -524,8 +559,8 @@ def plan_items(recipe: dict[str, Any], held: dict[str, Any], estimates: dict[str
                 continue
             item_id = f"P{len(items) + 1:02d}"
             after = set(step.get("after", []))
-            depends = [i for i, action, w in planned if action in after
-                       and (action != "FIND" or w == work)]
+            depends = [i for i, action, w, l in planned if action in after
+                       and (action not in ("FIND", "INDEX") or (w == work and l in (None, lens)))]
             target = system or work or values.get("focus") or values["label"]
             rationale = step["rationale"] + (f" ({source['passages']} passages)" if source and source["passages"] else "")
             if system:
@@ -538,7 +573,7 @@ def plan_items(recipe: dict[str, Any], held: dict[str, Any], estimates: dict[str
                 calls[item_id] = {"worker": "manual", "instructions": _fill([step["instructions"]], fill)[0]}
             else:
                 calls[item_id] = {"worker": step["worker"], "arguments": _fill(step["arguments"], fill)}
-            planned.append((item_id, step["action"], work))
+            planned.append((item_id, step["action"], work, lens))
             spent += cost
     if left_out:
         questions.append(f"Left out for the budget (${budget:.2f}): " + "; ".join(left_out))

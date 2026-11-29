@@ -29,7 +29,7 @@ from typing import Any
 import requests
 from neo4j import GraphDatabase
 
-from GraphRevised.adapters import gutenberg_passages, lacuscurtius_passages, perseus_passages
+from GraphRevised.adapters import archive_texts, gutenberg_passages, lacuscurtius_passages, perseus_passages, wikisource_texts
 from GraphRevised.adapters.sources import open_source
 from GraphRevised.adapters.wikidata_identity import USER_AGENT
 from GraphRevised.discovery import source_brief
@@ -92,6 +92,15 @@ def preserve(copy: dict[str, Any], directory: Path, author: str) -> dict[str, An
             raise ValueError(f"Gutenberg {copy['identifier']}: catalogue copyright status {status!r}")
         path = gutenberg_passages.preserve_book(int(copy["identifier"]), directory)
         return {"type": "gutenberg-html", "book": path.relative_to(base).as_posix()}
+    if copy["system"] == "wikisource":  # text pages, one per book (adapters/wikisource_texts.py, D-182)
+        pages = [wikisource_texts.preserve_text(title, directory).relative_to(base).as_posix()
+                 for title in copy["pages"]]
+        return {"type": "wikisource-text", "pages": pages, "books": copy["books"], "author": author,
+                "title": copy["title"], "translator": copy.get("translator"), "edition": copy.get("edition")}
+    if copy["system"] == "archive":  # a scanned book's OCR (adapters/archive_texts.py, D-182)
+        path = archive_texts.preserve_item(copy["identifier"], directory)
+        return {"type": "archive-ocr", "text": path.relative_to(base).as_posix(), "author": author,
+                "title": copy["title"], "edition": copy.get("edition")}
     raise ValueError(f"no adapter preserves copies from {copy['system']}")
 
 

@@ -1,0 +1,396 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-florus-epitome-of-roman-history",
+  "createdAt": "2026-11-25T19:48:18.738203+00:00",
+  "lens": null,
+  "promptVersion": "passage-finder-v1-45815417",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 11352,
+    "outputTokens": 6188,
+    "calls": 4
+  },
+  "batches": [
+    {
+      "first": "1.1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.8.10",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.15.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.21.9",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 923,
+  "nameCandidates": 68,
+  "selected": [
+    "2.14.2",
+    "2.14.4",
+    "2.14.5",
+    "2.15.1",
+    "2.19.1",
+    "2.21.1",
+    "2.21.3",
+    "2.21.4",
+    "2.21.5",
+    "2.21.9"
+  ],
+  "verdicts": {
+    "1.1.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "general survey of early Roman kings; Augustus only as a time marker"
+    },
+    "1.1.7": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "early Roman history and Augustan peace; no Actium content"
+    },
+    "1.1.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Augustan-era decline and Romulus legends; no Actium content"
+    },
+    "1.1.18": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "deification of Romulus; unrelated"
+    },
+    "1.13.9": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Asculum battle in Pyrrhic-era wars; unrelated"
+    },
+    "1.15.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Sallentine campaign under Atilius; unrelated"
+    },
+    "1.18.15": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "First Punic War in Sardinia and Corsica; unrelated"
+    },
+    "1.18.17": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Regulus's African invasion in First Punic War; unrelated"
+    },
+    "1.18.30": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Naval battle off Aegimurus in First Punic War; unrelated"
+    },
+    "1.22.36": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Scipios' deaths in Spain during Second Punic War; unrelated"
+    },
+    "1.33.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Spanish wars framing; no Actium content"
+    },
+    "1.33.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Scipios in Spain during Second Punic War; unrelated"
+    },
+    "1.42.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Marcus Antonius attacking an island in an earlier, unrelated campaign"
+    },
+    "1.47.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "general framing of later civil calamities; no specific Actium content"
+    },
+    "2.2.5": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gracchan tribunate dispute; unrelated"
+    },
+    "2.3.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gaius Gracchus; unrelated"
+    },
+    "2.4.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Saturninus and Marius in the 100s BCE; unrelated"
+    },
+    "2.4.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Saturninus and Glaucia election murders; unrelated"
+    },
+    "2.6.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Catiline conspiracy plan; unrelated"
+    },
+    "2.6.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Catiline-era defeat of Caesar's army; unrelated"
+    },
+    "2.8.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Mutina-era war of 43 BCE, unrelated to Actium"
+    },
+    "2.9.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cinna and Octavius consulship, 87 BCE, unrelated"
+    },
+    "2.9.14": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Marian proscriptions, unrelated"
+    },
+    "2.11.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Lepidus revolt of 78 BCE, unrelated"
+    },
+    "2.13.8": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "General account of Pompey's rise, not tied to Actium"
+    },
+    "2.13.10": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "First triumvirate background, not tied to Actium"
+    },
+    "2.13.11": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Triumvirate compact, not tied to Actium"
+    },
+    "2.13.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Provincial allocations of triumvirs, unrelated"
+    },
+    "2.13.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Crassus and Julia deaths, rivalry of Caesar and Pompey, unrelated"
+    },
+    "2.13.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Start of Caesar's civil war, unrelated"
+    },
+    "2.13.26": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Spanish campaign at Ilerda, unrelated"
+    },
+    "2.13.37": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's crossing at Oricum, unrelated"
+    },
+    "2.13.56": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Caesar and Cleopatra in Alexandria, unrelated matter"
+    },
+    "2.13.58": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Alexandrian palace fighting, unrelated matter"
+    },
+    "2.13.87": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Sextus Pompeius hiding, unrelated"
+    },
+    "2.14.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Author ties Antony's survival to later civil strife leading to Actium"
+    },
+    "2.14.4": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Antony's conduct with Cleopatra and rivalry with Octavian, lead-up to final war"
+    },
+    "2.14.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's rise to chief power, the eventual victor at Actium"
+    },
+    "2.14.7": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Consulship of 44 BCE, unrelated"
+    },
+    "2.15.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Antony-Octavian rivalry over Caesar's will, lead-up to Actium"
+    },
+    "2.15.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "early Antony-Octavius quarrel over inheritance, not tied to Actium"
+    },
+    "2.15.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's early move against the consul, unrelated to Actium"
+    },
+    "2.16.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "triumvirate and land distribution, earlier episode"
+    },
+    "2.16.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "motives for the earlier triumviral war, not Actium"
+    },
+    "2.16.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Perusia and triumvirate formation, earlier episode"
+    },
+    "2.16.4": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "proscriptions, earlier episode"
+    },
+    "2.16.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "proscriptions, earlier episode"
+    },
+    "2.17.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Caesar's murder and Brutus and Cassius, unrelated to Actium"
+    },
+    "2.17.5": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "preparations against Brutus and Cassius, Philippi campaign"
+    },
+    "2.17.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Philippi battlefield, not Actium"
+    },
+    "2.17.11": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "battle of Philippi narrative"
+    },
+    "2.17.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cassius at Philippi"
+    },
+    "2.18.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "war with Sextus Pompeius, separate conflict"
+    },
+    "2.19.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Antony as remaining obstacle, framing the final rivalry leading to Actium"
+    },
+    "2.19.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Parthian affair with Labienus and Pacorus, unrelated"
+    },
+    "2.20.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Parthian treaty, unrelated"
+    },
+    "2.21.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Antony's decline with Cleopatra ending the civil wars, lead-up to Actium"
+    },
+    "2.21.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "author's reading of Antony's sovereignty aims before the war"
+    },
+    "2.21.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Caesar's fleet and camp surrounding Actium, narrates the event"
+    },
+    "2.21.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "describes the fleets at Actium"
+    },
+    "2.21.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Flight of Antony and Cleopatra to Egypt after the naval defeat, Caesar's pursuit and Antony's suicide"
+    },
+    "2.26.15": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Crassus and Moesian omen concerns a different campaign"
+    },
+    "2.30.22": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Germanic frontier and Rhine policy, unrelated"
+    },
+    "2.32.42": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Armenian affairs and Caesar's grandsons, unrelated"
+    },
+    "2.32.43": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Armenian settlement under Roman rulers, unrelated"
+    },
+    "2.33.51": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Spanish operations while Caesar wintered at Tarraco, unrelated"
+    },
+    "2.33.59": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "End of Spanish rebellion, unrelated to Actium"
+    },
+    "2.34.64": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "General peace and closing of Janus temple, not tied to Actium"
+    }
+  }
+}

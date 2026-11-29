@@ -241,7 +241,7 @@
       "id": "wikisource",
       "label": "Wikisource",
       "homepage": "https://wikisource.org/",
-      "status": "registered",
+      "status": "read",
       "kind": "text library",
       "coverage": {
         "languages": [
@@ -284,7 +284,11 @@
         "Quality varies; the proofreading state of each page is shown on the wiki and should be kept.",
         "No adapter yet: the Wikipedia adapter's parser is the starting point."
       ],
-      "adapter": null,
+      "adapter": {
+        "module": "adapters/wikisource_texts.py, adapters/wikisource_pages.py",
+        "type": "wikisource-text",
+        "note": "text pages (one per book, D-182); scan pages (Page: namespace) for reference entries"
+      },
       "gives": [
         "passages"
       ],
@@ -294,7 +298,7 @@
       "id": "internet-archive",
       "label": "Internet Archive",
       "homepage": "https://archive.org/",
-      "status": "registered",
+      "status": "read",
       "kind": "scanned library",
       "coverage": {
         "languages": [
@@ -336,7 +340,11 @@
         "Automated access (https://archive.org/developers/bots.html): a descriptive User-Agent with the tool, its version, and for AI agents the model (the adapter, when built, adds the model to the project's User-Agent); delays between requests; honour 429 and Retry-After.",
         "The current Terms of Use are still to be read and quoted before the first preserved item."
       ],
-      "adapter": null,
+      "adapter": {
+        "module": "adapters/archive_texts.py",
+        "type": "archive-ocr",
+        "note": "page-indexed OCR; a book is read only if not access-restricted and published more than 95 years ago (D-182)"
+      },
       "gives": [
         "passages"
       ],
@@ -680,6 +688,7 @@
       },
       "rights": {
         "class": null,
+        "unverified": "https://romanrepublic.ac.uk/ served a bot challenge (Anubis) on 2026-11-25; no terms read; to read by hand in a browser",
         "stated": "non-commercial (the curator's switch, D-166: on for now)",
         "statedBy": "docs/Agent resources.md (unverified)"
       },
@@ -712,11 +721,17 @@
         "description": "Numismatic concepts: rulers, mints, denominations, coin types."
       },
       "rights": {
-        "class": null,
-        "stated": "CC BY for concepts; specimen records and images vary",
-        "statedBy": "docs/Agent resources.md (unverified)"
+        "class": "A",
+        "statement": "Data for Nomisma.org concepts are made open with a Creative Commons Attribution License (CC-BY). These data can be reused for any purpose, both commercial and non-commercial.",
+        "statementUri": "https://nomisma.org/get-data",
+        "checkedAt": "2026-11-25",
+        "obligations": [
+          "attribution (CC BY)"
+        ],
+        "note": "Concepts only: partner datasets listed at https://nomisma.org/datasets keep their own licences (some NC, some ND)."
       },
-      "nonCommercial": false
+      "nonCommercial": false,
+      "access": "SPARQL https://nomisma.org/sparql; nightly dumps /nomisma.org.rdf|.jsonld|.ttl; per concept nomisma.org/id/{id}"
     },
     {
       "id": "ocre",
@@ -743,6 +758,7 @@
       },
       "rights": {
         "class": null,
+        "unverified": "https://numismatics.org/ocre/ refused the request (HTTP 403) on 2026-11-25; Nomisma's dataset list names an OCRE RDF dump, its licence unread; to read by hand in a browser",
         "stated": "Open Database License for the database; images item by item",
         "statedBy": "docs/Agent resources.md (unverified)"
       },
@@ -777,11 +793,18 @@
         "description": "Historical places with temporal bounds and geometries."
       },
       "rights": {
-        "class": null,
-        "stated": "software BSD-3-Clause; contributed datasets keep their own rights",
-        "statedBy": "docs/Agent resources.md (unverified)"
+        "class": "B",
+        "statement": "The aggregated World Historical Gazetteer database is itself published under the Creative Commons Attribution 4.0 International (CC-BY-4.0) licence ... in addition to — never instead of — each source's own terms.",
+        "statementUri": "https://whgazetteer.org/licenses/",
+        "checkedAt": "2026-11-25",
+        "obligations": [
+          "attribution",
+          "each dataset's own licence (some academic-only or NC)"
+        ],
+        "note": "Dataset by dataset: read each dataset's licence before use."
       },
-      "nonCommercial": false
+      "nonCommercial": false,
+      "access": "API https://whgazetteer.org/api/schema/swagger-ui/; downloads need an account"
     },
     {
       "id": "orbis",
@@ -849,6 +872,7 @@
       },
       "rights": {
         "class": null,
+        "unverified": "https://darmc.harvard.edu/ refused the request (HTTP 403) on 2026-11-25; to read by hand in a browser",
         "stated": "commonly CC BY-NC-SA 4.0, layer by layer",
         "statedBy": "docs/Agent resources.md (unverified)"
       },
@@ -882,6 +906,7 @@
       },
       "rights": {
         "class": null,
+        "unverified": "https://papyri.info/ served a bot challenge (Anubis) on 2026-11-25; no terms read; to read by hand in a browser",
         "stated": "DDbDP editions commonly CC BY 3.0; images by institution",
         "statedBy": "docs/Agent resources.md (unverified)"
       },
@@ -918,6 +943,7 @@
       },
       "rights": {
         "class": null,
+        "unverified": "https://db.edcs.eu/ refused the connection on 2026-11-25; manfredclauss.de is no longer the database's site; to read by hand in a browser",
         "stated": "to check",
         "statedBy": "docs/Agent resources.md (unverified)"
       },
@@ -949,6 +975,7 @@
       },
       "rights": {
         "class": null,
+        "unverified": "https://edh.ub.uni-heidelberg.de/ served a bot challenge (Anubis) on 2026-11-25; no terms read; to read by hand in a browser",
         "stated": "to check",
         "statedBy": "docs/Agent resources.md (unverified)"
       },
@@ -981,6 +1008,7 @@
       },
       "rights": {
         "class": null,
+        "unverified": "https://inscriptions.packhum.org/ refused the request (HTTP 403) on 2026-11-25; to read by hand in a browser",
         "stated": "consultative: personal study and fair use, no corpus copying (class C as stated)",
         "statedBy": "docs/Agent resources.md (unverified)"
       },
@@ -1010,8 +1038,8 @@
       },
       "rights": {
         "class": null,
-        "stated": "commonly CC BY-NC-SA; pin each release",
-        "statedBy": "docs/Agent resources.md (unverified)"
+        "checkedAt": "2026-11-25",
+        "unverified": "seshatdatabank.info/data names no licence for the data (© University of Oxford 2026 only); no reuse terms found"
       },
       "nonCommercial": true
     },
@@ -1036,11 +1064,18 @@
         "description": "Greek and Latin editions and translations."
       },
       "rights": {
-        "class": null,
-        "stated": "by repository and edition",
-        "statedBy": "docs/Agent resources.md (unverified)"
+        "class": "A",
+        "statement": "All materials can be downloaded, modified, and redistributed in accordance with all applicable licenses. (First1KGreek: Attribution-ShareAlike 4.0 International)",
+        "statementUri": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/license.md",
+        "checkedAt": "2026-11-25",
+        "obligations": [
+          "attribution",
+          "share-alike: adapted material under CC BY-SA 4.0 or compatible"
+        ],
+        "note": "Read for First1KGreek only; the other OGL and Perseus repositories set their own licences and are not yet read."
       },
-      "nonCommercial": false
+      "nonCommercial": false,
+      "access": "GitHub repositories (TEI XML, CTS URNs)"
     },
     {
       "id": "musisque-deoque",
@@ -1066,11 +1101,16 @@
         "description": "Latin poetry with critical and metrical information."
       },
       "rights": {
-        "class": null,
-        "stated": "CC BY-SA 4.0 for the CLARIN-IT deposit",
-        "statedBy": "docs/Agent resources.md (unverified)"
+        "class": "C",
+        "statement": "Non ne è consentito alcun uso a scopi commerciali se non previo accordo. ... È vietato ogni genere di mirroring (duplicazione) su altri siti, o di cattura automatica dei testi, a meno di specifici accordi con la redazione.",
+        "statementUri": "https://www.mqdq.it/",
+        "checkedAt": "2026-11-25",
+        "obligations": [
+          "citation of date, authorship and source"
+        ],
+        "note": "Consultative only: no commercial use and no automatic capture without the editors' agreement (mqdq-galaxy@unive.it). No reader."
       },
-      "nonCommercial": false
+      "nonCommercial": true
     },
     {
       "id": "livius",
@@ -1094,11 +1134,16 @@
         "description": "Curated articles on commanders, legions, provinces and sources: a reference voice, never evidence."
       },
       "rights": {
-        "class": null,
-        "stated": "to check",
-        "statedBy": "docs/Agent resources.md (unverified)"
+        "class": "C",
+        "statement": "All content copyright © 1995–2026 Livius.org. All rights reserved. ... you can use every photo and text, provided that you do not make profit either.",
+        "statementUri": "https://www.livius.org/about/",
+        "checkedAt": "2026-11-25",
+        "obligations": [
+          "mention author, title, URL, date published and date seen (FAQ)"
+        ],
+        "note": "Non-commercial; a reference voice to consult, never evidence; no bulk access."
       },
-      "nonCommercial": false
+      "nonCommercial": true
     }
   ],
   "gives": {

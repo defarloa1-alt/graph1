@@ -1,0 +1,75 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-virgil-aeneid",
+  "createdAt": "2026-11-25T21:16:35.057021+00:00",
+  "lens": "religious",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 6323,
+    "outputTokens": 1619,
+    "calls": 1
+  },
+  "batches": [
+    {
+      "first": "1.272",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 327,
+  "nameCandidates": 8,
+  "selected": [
+    "1.272",
+    "3.258",
+    "3.278",
+    "6.756",
+    "8.608",
+    "8.671",
+    "8.729"
+  ],
+  "verdicts": {
+    "1.272": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Prophecy of Augustus's divine kinship and cult; Actium not named, so weak tie"
+    },
+    "3.258": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Omen of Harpies and ritual prayer at Leucate, Apollo's temple near Actium"
+    },
+    "3.278": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Thanksgiving sacrifice, games and shield dedication at Actium's temple"
+    },
+    "3.294": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Andromache's offerings to Hector's tomb; no tie to Actium"
+    },
+    "6.756": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Prophecy of Augustus's divine kinship with Jove; Actium not named"
+    },
+    "8.608": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Shield of Vulcan commemorating Roman rituals and Augustan imagery tied to Actium"
+    },
+    "8.671": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Shield depicts Actium battle, Apollo's support, and thanksgiving temples after victory"
+    },
+    "8.729": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Closing of the Actium-bearing shield, commemorating the destined deeds of Aeneas's sons"
+    }
+  }
+}

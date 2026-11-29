@@ -1,0 +1,1619 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+  "createdAt": "2026-11-25T21:27:33.526941+00:00",
+  "lens": "religious",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 299054,
+    "outputTokens": 12679,
+    "calls": 14
+  },
+  "batches": [
+    {
+      "first": "2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "23",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "45",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "65",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "85",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "105",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "126",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "146",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "166",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "186",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "206",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "226",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "246",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "266",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 18
+    }
+  ],
+  "passages": 282,
+  "nameCandidates": 278,
+  "selected": [
+    "3",
+    "6",
+    "7",
+    "9",
+    "10",
+    "11",
+    "13",
+    "14",
+    "18",
+    "19",
+    "20",
+    "21",
+    "23",
+    "24",
+    "25",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "43",
+    "45",
+    "46",
+    "48",
+    "54",
+    "55",
+    "58",
+    "60",
+    "62",
+    "64",
+    "67",
+    "72",
+    "74",
+    "75",
+    "78",
+    "79",
+    "80",
+    "82",
+    "86",
+    "88",
+    "90",
+    "91",
+    "92",
+    "98",
+    "99",
+    "106",
+    "107",
+    "108",
+    "109",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "119",
+    "120",
+    "126",
+    "128",
+    "135",
+    "136",
+    "137",
+    "138",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "148",
+    "151",
+    "152",
+    "154",
+    "159",
+    "162",
+    "165",
+    "166",
+    "167",
+    "168",
+    "169",
+    "170",
+    "171",
+    "172",
+    "173",
+    "174",
+    "175",
+    "178",
+    "179",
+    "180",
+    "181",
+    "182",
+    "185",
+    "191",
+    "197",
+    "206",
+    "209",
+    "222",
+    "226",
+    "228",
+    "229",
+    "230",
+    "231",
+    "246",
+    "247",
+    "249",
+    "253",
+    "259",
+    "263",
+    "264",
+    "269",
+    "270",
+    "272",
+    "273",
+    "274",
+    "275",
+    "276",
+    "277",
+    "278",
+    "279",
+    "281",
+    "282"
+  ],
+  "verdicts": {
+    "2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "general background on Republic decline, no religious matter tied to Actium"
+    },
+    "3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Antony as augur invalidates election; funeral and oaths tied to Caesar's aftermath, arguably religious"
+    },
+    "5": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "political maneuvering after Caesar's death, no omens, rituals or divine claims"
+    },
+    "6": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "forged tablets, temple of Ops plunder, Caesar's papers; religious treasure and sacred place"
+    },
+    "7": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "crowd asks magistrates to dedicate pillar to Caesar and sacrifice to his soul"
+    },
+    "8": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Antony's prospects and military resources, no religious content"
+    },
+    "9": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "comet seen as Caesar's soul among gods, omen-like portent"
+    },
+    "10": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's horoscope and astrologer's prediction of world rule, divine destiny claim"
+    },
+    "11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "astrologer Theogenes confirms forecast; halo omen and divine destiny framing"
+    },
+    "12": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Cicero's letters on Octavian's return, no religious matter"
+    },
+    "13": {
+      "byName": "names 22 in-scope actors",
+      "relevant": true,
+      "why": "prismatic halo around sun read as royal omen; games and festival"
+    },
+    "14": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "games for Caesar's victory, gilded chair and diadem in Circus, commemoration"
+    },
+    "15": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Cicero's fears and provincial assignments, no religious content"
+    },
+    "16": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "laws and agrarian measures, no religious content"
+    },
+    "17": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "provincial assignments to Brutus and Cassius, no religious content"
+    },
+    "18": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Apollo festival and games in honour of Caesar's victory, commemoration"
+    },
+    "19": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "comet as Caesar's soul joined to gods, statue with star in Temple of Venus Genetrix"
+    },
+    "20": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "festival of Apollo avoided by Brutus; games and festivals tied to the war's lead-up"
+    },
+    "21": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Apollo festival renamed July in Caesar's honour; calendar commemoration"
+    },
+    "22": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Cicero's travel and manifestos, no religious matter"
+    },
+    "23": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Cicero's appeal to conscience against thanksgiving abuse; religious ceremonial tied to Caesar's murder aftermath"
+    },
+    "24": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Mentions Antony's proposal to add thanksgiving-day ceremonial; religious matter in the lead-up"
+    },
+    "25": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony's inscription PARENTI OPTIME MERITO on Caesar's statue; commemoration of Caesar in the war's lead-up"
+    },
+    "26": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Mostly political invective and Octavian-Antony rivalry; no religious matter bearing on the event"
+    },
+    "27": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Tribunate election and assassination plot; political, no religious lens matter"
+    },
+    "28": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Military recruitment and movements; no religious matter"
+    },
+    "29": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Legion mutiny and pay; no religious matter"
+    },
+    "30": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Correspondence over Octavian's course; no religious matter"
+    },
+    "31": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's Rome visit and troop movements; no religious matter"
+    },
+    "32": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Cicero's letter on Octavian and tribunes; no religious matter"
+    },
+    "33": {
+      "byName": "names 19 in-scope actors",
+      "relevant": false,
+      "why": "Senate sessions and provincial lots; no religious matter"
+    },
+    "34": {
+      "byName": "names 18 in-scope actors",
+      "relevant": false,
+      "why": "Antony's march to Cisalpine Gaul; no religious matter"
+    },
+    "35": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Decimus Brutus defence at Mutina; no religious matter"
+    },
+    "36": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Third Philippic honours Octavian with thanksgiving and divine-like praise; religious honour tied to war"
+    },
+    "37": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Thanksgiving and honours for Octavian and Decimus; religious commemoration tied to war"
+    },
+    "38": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Fourth/Fifth Philippic; proposed statue and honours; commemoration and ritual-adjacent"
+    },
+    "39": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Gilded statue and honours for Octavian; commemoration tied to the war"
+    },
+    "40": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Gilded statue and decreed honours for Octavian; commemoration tied to the war"
+    },
+    "41": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Repeal of agrarian law and religious sanctions discussed; ritual and commemoration tied to war"
+    },
+    "43": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Lupercal college revenues and Antony's priesthood; priesthood held tied to the conflict"
+    },
+    "45": {
+      "byName": "names 25 in-scope actors",
+      "relevant": true,
+      "why": "Senate vote on Brutus and Cicero's appeal to tyrannicide honours; ritual-political, war lead-up"
+    },
+    "46": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Trebonius killing, Dolabella's proclamation; war lead-up, not religious matter"
+    },
+    "47": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Political debate and embassy; no omen, vow, priesthood or ritual"
+    },
+    "48": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Restoration of Minerva statue decreed by Senate; temple and commemoration"
+    },
+    "49": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Plancus's letters and war news; no religious matter"
+    },
+    "50": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Military operations at Mutina; no religious matter"
+    },
+    "51": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Military manoeuvres before Mutina; no religious matter"
+    },
+    "52": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Battle of Forum Gallorum; military narrative only"
+    },
+    "53": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Battle narrative; no religious matter"
+    },
+    "54": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Thanksgiving service, Imperator salutation, monument for the fallen; commemoration and rituals"
+    },
+    "55": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Proposed funeral, ovation and inscription in Fasti honours; commemoration and rituals"
+    },
+    "56": {
+      "byName": "names 19 in-scope actors",
+      "relevant": false,
+      "why": "Antony's march and Octavian's resentment; no religious matter"
+    },
+    "57": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Decimus's pursuit and Octavian's dealings; no religious matter"
+    },
+    "58": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Senate honours and thanksgivings withheld; includes thanksgivings at temples"
+    },
+    "59": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Military and political dealings; no religious matter"
+    },
+    "60": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Senate decree honouring Plancus, colony founding; commemoration-adjacent, weak"
+    },
+    "61": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Military movements of Plancus and Lepidus; no religious matter"
+    },
+    "62": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Laterensis's suicide with public funeral honour; commemoration"
+    },
+    "63": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Political exhortations and military summons; no religious matter"
+    },
+    "64": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Colony founding at Lugudunum and statue removal decree; commemoration and ritual honours, uncertain"
+    },
+    "65": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Finance and tribute; no religious matter tied to Actium"
+    },
+    "66": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's march on Rome and consulship; political, not religious lens"
+    },
+    "67": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Mentions Octavian's vultures omen, a portent tied to his rise to power"
+    },
+    "68": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Laws, adoption and trial of assassins; political"
+    },
+    "69": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Military movements and Decimus's death; not religious"
+    },
+    "70": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Triumvirate settlement and allotments; political"
+    },
+    "71": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Proscription remarks; no religious ritual or omen"
+    },
+    "72": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Oath to Caesar's acts and deification of Caesar; divine claim and commemoration"
+    },
+    "73": {
+      "byName": "names 18 in-scope actors",
+      "relevant": false,
+      "why": "Proscription survivors; no religious matter"
+    },
+    "74": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Caesar's divine honours, Divi filius title, Cicero's fate; divine association and commemoration"
+    },
+    "75": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Divi filius title claimed by Octavian; divine association"
+    },
+    "76": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Republican leaders' preparations; no religious matter"
+    },
+    "77": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Dolabella and Cassius campaigns; not religious"
+    },
+    "78": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Seizure of temple treasures and the sun chariot at Rhodes; sacred property"
+    },
+    "79": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Xanthians killing families, temples saved from fire; ritual-adjacent sacred matter"
+    },
+    "80": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Lustration of the army before campaign; pre-war ritual"
+    },
+    "81": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Naval actions and reinforcements; not religious"
+    },
+    "82": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Lustration ceremony before march; ritual for the war"
+    },
+    "83": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Military routes and water; not religious"
+    },
+    "84": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Camp positions near Philippi; no religious matter"
+    },
+    "85": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "military maneuvers at Philippi, no religious matter"
+    },
+    "86": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Brutus has Cassius's corpse buried at Thasos; funeral rites and commemoration, though tied to Philippi not Actium"
+    },
+    "87": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "battle tactics and supply, no religious content"
+    },
+    "88": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Brutus' suicide and Hercules couplet; Octavian's head sent to Caesar's statue, a commemorative/divine association"
+    },
+    "89": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "settlement of legions and provinces, no religious matter"
+    },
+    "90": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Antony hailed as Dionysus incarnate at Ephesus; divine claim by participant"
+    },
+    "91": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's Cydnus arrival staged as Venus; divine association claimed, though not tied to the battle directly"
+    },
+    "92": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Senate thanksgiving service and Octavian's religious rites after victory"
+    },
+    "93": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "veteran land allotments, no religious matter"
+    },
+    "94": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "theatre incident and urban unrest, no religious matter"
+    },
+    "95": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Perusian War prelude, no religious matter"
+    },
+    "96": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "military operations near Perusia, no religious matter"
+    },
+    "97": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "siege works and famine, no religious matter"
+    },
+    "98": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Octavian performs sacrifice and ritual before Perusia surrender; wreathed as Imperator"
+    },
+    "99": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "executions at an altar dedicated to Caesar's memory on the anniversary of his murder; commemoration and ritual"
+    },
+    "100": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Africa affairs and Antony's inaction, no religious matter"
+    },
+    "101": {
+      "byName": "names 20 in-scope actors",
+      "relevant": false,
+      "why": "provincial and military affairs, no religious matter"
+    },
+    "102": {
+      "byName": "names 18 in-scope actors",
+      "relevant": false,
+      "why": "alliances and legions, no religious matter"
+    },
+    "103": {
+      "byName": "names 19 in-scope actors",
+      "relevant": false,
+      "why": "naval and political manoeuvres at Brundisium, no religious matter"
+    },
+    "104": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "reconciliation and marriage arrangement, no religious matter"
+    },
+    "105": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Triumviral partition and Parthian war plans; no religious matter tied to Actium"
+    },
+    "106": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Stone-throwing at a festival over Neptune statue; games and festival tied to Sextus war"
+    },
+    "107": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Pact of Misenum sworn with Vestal custody; priesthood (augurate) promised to Sextus"
+    },
+    "108": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Augurship and consulship promised to Sextus; oath-breaking tied to war lead-up"
+    },
+    "109": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Antony as Dionysus incarnation, Athena as consort; divine claims by participants"
+    },
+    "110": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Naval operations and military logistics; no religious matter"
+    },
+    "111": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Purification rite before fleet sails; ritual tied to the Sicilian campaign"
+    },
+    "112": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Augurship forfeiture in pact; Octavia mediation; oath and dedications of pact context"
+    },
+    "113": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Campaign start dated by omens; augurship forfeited; religious calendar choice"
+    },
+    "114": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Omen-based date choice and purification rite before naval campaign"
+    },
+    "115": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Neptune figure on Sextus coin and divine sea-power association"
+    },
+    "116": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Naval victory; Octavian's divine-minded commemoration and augury-related omens"
+    },
+    "117": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Lepidus keeps pontifical dignity; priesthood retained after victory"
+    },
+    "118": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Mutiny and veteran settlement; no religious matter"
+    },
+    "119": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Thanksgiving, temples, religious ceremonies, wreath and Apollo temple commemoration"
+    },
+    "120": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Tutelary deity enrolment and sacrosanctity; divine association of Octavian"
+    },
+    "121": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Parthian campaigns of Labienus and Ventidius; no religious matter"
+    },
+    "122": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Triumphs and Parthian war preparations; no religious matter tied to Actium"
+    },
+    "123": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Herod and Parthian dynastic affairs; no religious matter"
+    },
+    "124": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Parthian invasion planning; no religious matter"
+    },
+    "126": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Antony's Parthian retreat; sieges, omens-free but tied to the Actium lead-up"
+    },
+    "127": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Military retreat narrative; no religious matter"
+    },
+    "128": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Antony's dynastic acts and paternity acknowledgement; religious-royal claims"
+    },
+    "129": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Sextus Pompeius and Media; no religious matter"
+    },
+    "130": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Octavia and Illyrian campaign; no religious matter"
+    },
+    "131": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Illyrian campaign; no religious matter"
+    },
+    "132": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Illyrian siege; women's self-immolation is not a ritual tied to Actium"
+    },
+    "133": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Siscia siege; sacrosanctity grant only marginal"
+    },
+    "134": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Dalmatian campaign; no religious matter"
+    },
+    "135": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Octavian's commemorative Portico and standards display for victory"
+    },
+    "136": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's quasi-Roman triumph and divine-king claims tied to the war"
+    },
+    "137": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Titles for Cleopatra and Caesarion; divine kingship claims and coinage commemoration"
+    },
+    "138": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Marriage claims and Antony's paternity-linked accusations; divine associations"
+    },
+    "139": {
+      "byName": "names 19 in-scope actors",
+      "relevant": false,
+      "why": "Ship and troop disputes; no religious matter"
+    },
+    "140": {
+      "byName": "names 19 in-scope actors",
+      "relevant": false,
+      "why": "Consular politics; no religious matter"
+    },
+    "141": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Senate politics; no religious matter"
+    },
+    "142": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Divorce and Cleopatra's role; oath-related and Vestal custody of will"
+    },
+    "143": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "Vestals and will; Osiris-Isis divine association of Antony and Cleopatra"
+    },
+    "144": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Oath of allegiance to Octavian; commemoration in Monument of Ancyra"
+    },
+    "145": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Oath of allegiance framing for war; ritual-like oath commemoration"
+    },
+    "146": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Declaration of war at temple of Bellona with religious rites; war declared against Cleopatra"
+    },
+    "147": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Consular inauguration and oath of allegiance; Antony's triumviral claims on coins; pre-battle preparations"
+    },
+    "148": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Omen-like anxiety and fleet positioning around Actium; no clear religious matter but lead-up to battle"
+    },
+    "149": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Military manoeuvres and desertions; no religious matter"
+    },
+    "150": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Agrippa's naval campaign and blockade; logistics, not religious"
+    },
+    "151": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Antony's and Cleopatra's divine-status and religious-political stakes; Dellius and senatorial factions; borderline"
+    },
+    "152": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian soothsayer's warning that Antony's Genius was abased by Octavian's Genius; omen"
+    },
+    "153": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Ship design and battle order; no religious matter"
+    },
+    "154": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Pre-battle harangues and rituals before the battle of Actium; battle onset"
+    },
+    "155": {
+      "byName": "names 18 in-scope actors",
+      "relevant": false,
+      "why": "Battle tactics and movements; no religious matter"
+    },
+    "156": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Naval combat and Cleopatra's escape; no religious matter"
+    },
+    "157": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Antony's flight and aftermath of the battle; no religious matter"
+    },
+    "158": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Surrender of legions and settlement of veterans; no religious matter"
+    },
+    "159": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Octavian initiated in Eleusinian mysteries after the war; religious observance and commemoration"
+    },
+    "160": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Veteran settlement and Antony's reverses; no religious matter"
+    },
+    "161": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Defections and Herod; no religious matter"
+    },
+    "162": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's ritual display of victory prow and triumphal music on return; claimed victory ceremony"
+    },
+    "163": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Military advance on Alexandria; no religious matter"
+    },
+    "164": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Death of Antony and Cleopatra; no religious ritual in focus"
+    },
+    "165": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Funeral rites for Antony; temple of Venus Genetrix statue; triumph-related commemoration"
+    },
+    "166": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Effigy of Cleopatra in triumph and her ritual-like tomb visit, mourning offerings tied to Actium aftermath"
+    },
+    "167": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's visit to Antony's tomb with flowers and her death lead-up; ritual commemoration of the dead husband"
+    },
+    "168": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's death, burial beside Antony, Psylli serpent-charmers, funerary honours"
+    },
+    "169": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Caesar's shrine, Antullus clinging to statue, Arius remark; religious sanctuary and commemoration tied to aftermath"
+    },
+    "170": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Alexander's sarcophagus crowned, Serapis worship, Alexandrian games and commemorative city foundation after Actium"
+    },
+    "171": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Honours from Senate: festivals, sacrifices, omen-declared birthday, priestly prayers for Octavian"
+    },
+    "172": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Thanksgiving days, Janus temple closure, priestly prayers, divine association of Octavian with gods"
+    },
+    "173": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Temples to deified Caesar and Octavian in Asia, sacrifices at Naples-area and triumphs for Actium, temple dedications"
+    },
+    "174": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Games commemorating Actium, Caesar's shrine dedication, temple repairs, Apollo temple dedication"
+    },
+    "175": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Apollo temple dedicated for Actium victory, temple repairs, Octavian linked to Apollo"
+    },
+    "176": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Constitutional settlement discussion, no religious matter"
+    },
+    "177": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's personal character and governance, no religious matter tied to event"
+    },
+    "178": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Census with expiatory sacrifice and Mars lustration after Actium aftermath"
+    },
+    "179": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Lustration sacrifice, prescribed prayers, Octavian's title and rituals after war"
+    },
+    "180": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Laurel and civic wreath honours, golden shield, title Augustus, month renamed in his honour"
+    },
+    "181": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Commemorative honours tied to victory: laurel, oak wreath, Augustus title, month renaming"
+    },
+    "182": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Augustan propaganda on restoration, wreath explained as religious honour; marginal"
+    },
+    "183": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Constitutional analysis, no religious matter tied to Actium"
+    },
+    "184": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Constitutional analysis of powers, no religious matter"
+    },
+    "185": {
+      "byName": "names 3 in-scope actors",
+      "relevant": true,
+      "why": "Egypt worshipped Augustus as Zeus Eleutherios divine ruler, Pharaoh divine honours after conquest"
+    },
+    "186": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Constitutional settlement of Augustan powers, no religious matter tied to Actium"
+    },
+    "187": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Ratification of Caesar's acts, a legal matter"
+    },
+    "188": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Abolition of dictatorship, political not religious"
+    },
+    "189": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Assignment of provinces, political and administrative"
+    },
+    "190": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Dates of Antony's departure, not religious"
+    },
+    "191": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Ludi Cereales and games with Octavian's gilded chair of Caesar, commemoration of Caesar"
+    },
+    "192": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Lex on provinces, legal matter"
+    },
+    "193": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Provincial exchange and prolongation, legal"
+    },
+    "194": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Provincial tenure, legal"
+    },
+    "195": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Law dating, political"
+    },
+    "196": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Plebiscite dating, political"
+    },
+    "197": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Mentions festival of Apollo and ludi held by Brutus as praetor, a religious festival tied to the lead-up"
+    },
+    "198": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Senate meeting dating, political"
+    },
+    "199": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Publication of Second Philippic, not religious"
+    },
+    "200": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Antony's movements and legions, military and political"
+    },
+    "201": {
+      "byName": "names 21 in-scope actors",
+      "relevant": false,
+      "why": "Province assignments and legions"
+    },
+    "202": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Legion counts, military"
+    },
+    "203": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Decimus Brutus military options"
+    },
+    "204": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's propraetor claim, political"
+    },
+    "205": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Senate speech order, political"
+    },
+    "206": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Senate sessions and Cicero's Philippic dating; ritual/senatorial timing tied to war, borderline"
+    },
+    "207": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Dating of embassies and Senate meetings, not religious matter"
+    },
+    "208": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "River geography near Mutina, not religious"
+    },
+    "209": {
+      "byName": "names 12 in-scope actors",
+      "relevant": true,
+      "why": "Dating of Octavian's victory and Feriale Cumanum festival commemoration of victory"
+    },
+    "210": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Battle narrative of Forum Gallorum, no religious matter"
+    },
+    "211": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Dating of Antony's arrival and letters, not religious"
+    },
+    "212": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Appian on commissions and acta of Caesar, not religious"
+    },
+    "213": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Dating of Cicero's letter, political"
+    },
+    "214": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's embassies and donatives, not religious"
+    },
+    "215": {
+      "byName": "names 11 in-scope actors",
+      "relevant": false,
+      "why": "Motives and Pollio's letters, not religious"
+    },
+    "216": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Location of triumvirate meeting, geographic"
+    },
+    "217": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Death of Cicero, proscription; no religious ritual or omen"
+    },
+    "218": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Legion numbers at Philippi, military"
+    },
+    "219": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Provincial redistribution, political"
+    },
+    "220": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "African affairs, administrative"
+    },
+    "221": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Marriage of Octavian and Scribonia, political"
+    },
+    "222": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Tribunician sacrosanctity and grants, Augustan sacral status; borderline"
+    },
+    "223": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antonian legions in Parthian campaign, military"
+    },
+    "224": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Parthian route, military geography"
+    },
+    "225": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Parthian campaign procrastination, military"
+    },
+    "226": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Discusses Antony's march and siege timing at Phraaspa and Zeugma; campaign timing tied to war, not clearly religious"
+    },
+    "227": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Concerns Metulum site identification in Illyrian campaign, unrelated to religious lens"
+    },
+    "228": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Antony's marriage to Cleopatra and Egyptian rites; divine/royal claims tied to the lead-up to Actium"
+    },
+    "229": {
+      "byName": "names 11 in-scope actors",
+      "relevant": true,
+      "why": "Egyptian era adopted on Cleopatra's marriage and divine-royal status; ties to lead-up"
+    },
+    "230": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Cleopatra's status as wife versus mistress, Egyptian marriage rites bearing on lead-up"
+    },
+    "231": {
+      "byName": "names 16 in-scope actors",
+      "relevant": true,
+      "why": "Antony's marriage claim and Egyptian law; lead-up to the war, borderline religious"
+    },
+    "232": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Constitutional duration of the Triumvirate, legal not religious"
+    },
+    "233": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Triumvirate legal dating and Appian's statements, not religious"
+    },
+    "234": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Triumvirate termination dating and consular Fasti, constitutional matter"
+    },
+    "235": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Senate session and consular negotiations, political-legal rather than religious"
+    },
+    "236": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Consular dispatch dispute of 32 BCE, political not religious"
+    },
+    "237": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Triumviral authority and Senate summons, legal matter"
+    },
+    "238": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Inscription dating and Triumvirate legality, not religious"
+    },
+    "239": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Octavian's fasces and constituent authority, constitutional"
+    },
+    "240": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Legitimacy of the Principate, constitutional"
+    },
+    "241": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Appian versus Augustus on Triumvirate dates, constitutional"
+    },
+    "242": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Triumvirate termination argument, constitutional"
+    },
+    "243": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Triumvirate termination argument, constitutional"
+    },
+    "244": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Triumvirate termination argument, constitutional"
+    },
+    "245": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Princeps senatus and Augustan dating, not religious"
+    },
+    "246": {
+      "byName": "names 19 in-scope actors",
+      "relevant": true,
+      "why": "Antony's will, its deposit with Vestals, and the sacral dispute bear on the lead-up to Actium"
+    },
+    "247": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Vestals and sacred custody of Antony's will; forgery and religious propriety"
+    },
+    "248": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Oath of allegiance is political; Illyricum provincial status, not religious"
+    },
+    "249": {
+      "byName": "names 13 in-scope actors",
+      "relevant": true,
+      "why": "Oath of allegiance to Octavian as war leader; rituals of allegiance tied to Actium"
+    },
+    "250": {
+      "byName": "names 13 in-scope actors",
+      "relevant": false,
+      "why": "Political legitimacy and dating of oath; no religious matter"
+    },
+    "251": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Naval position and harbour geography; no religious content"
+    },
+    "252": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Desertion of Dellius; military and political, not religious"
+    },
+    "253": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleopatra and Antony's flight; divine associations and prearranged religious motive debated"
+    },
+    "254": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Motives and strategy of Cleopatra and Antony; political"
+    },
+    "255": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Antony's retreat and strategy; no religious content"
+    },
+    "256": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Sosius treachery and fleet dispositions; military"
+    },
+    "257": {
+      "byName": "names 15 in-scope actors",
+      "relevant": false,
+      "why": "Fleet strength and sources; military"
+    },
+    "258": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Ship counts and burning of fleet; military"
+    },
+    "259": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Storm and favourable wind omen around the battle day"
+    },
+    "260": {
+      "byName": "names 16 in-scope actors",
+      "relevant": false,
+      "why": "Fleet surrender statements; military"
+    },
+    "261": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Egyptian canals and Parthian hostages; not tied to the event"
+    },
+    "262": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Parthian hostage Tiridates; unrelated to Actium"
+    },
+    "263": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Census and censorial powers; not clearly tied to Actium lead-up"
+    },
+    "264": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Augustus's extraordinary command and oath of Italy for the war against Antony"
+    },
+    "265": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Principate titles and imperium; constitutional, not religious"
+    },
+    "266": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Debate on Augustus's imperium and 27 BCE settlement; no religious matter tied to Actium"
+    },
+    "267": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Continues imperium debate and Dio's speeches; no omens, rituals or divine claims tied to Actium"
+    },
+    "268": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Addenda on Cleopatra's poisoning, Denniston, Brutus letters; no religious matter tied to Actium"
+    },
+    "269": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index entries include Actium battle, Octavian's triumph and Caesar's worship at Ephesus"
+    },
+    "270": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index entries mention Antony hailed as Dionysus and Caesar's memory honoured"
+    },
+    "271": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Index of Antony's and Octavian's campaigns; sparse religious ties to Actium"
+    },
+    "272": {
+      "byName": "names 15 in-scope actors",
+      "relevant": true,
+      "why": "Index mentions Brutus's festival for Apollo and Caesar's shrine; lead-up religious matter, unclear link"
+    },
+    "273": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "Index covers Cleopatra's religious ties and Caesar's shrine dedication; uncertain relevance"
+    },
+    "274": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index on Cleopatra and Antony including Actium campaign and Antony's will; possible divine claims"
+    },
+    "275": {
+      "byName": "names 17 in-scope actors",
+      "relevant": true,
+      "why": "Index includes Egyptian gods Serapis and Isis tied to Octavian's Egypt settlement, possibly divine claims"
+    },
+    "276": {
+      "byName": "names 20 in-scope actors",
+      "relevant": true,
+      "why": "Index lists Octavian's Actium-related entries and triumph for victory; possible portents or rituals"
+    },
+    "277": {
+      "byName": "names 14 in-scope actors",
+      "relevant": true,
+      "why": "Index on Octavian's Ludi, temples and worship of Caesar; commemoration and festivals"
+    },
+    "278": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index on Octavian's deification in Asia and Actium campaign; divine claims and commemoration"
+    },
+    "279": {
+      "byName": "names 21 in-scope actors",
+      "relevant": true,
+      "why": "Index on Octavian's triumphs, deification in Asia and Principate; commemoration and divine honours"
+    },
+    "280": {
+      "byName": "names 17 in-scope actors",
+      "relevant": false,
+      "why": "Index of Plutarch and Pompey-related sources; no religious matter tied to Actium"
+    },
+    "281": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Index covers Senate honours, Caesar as Divine and Ships at Actium; uncertain relevance"
+    },
+    "282": {
+      "byName": "names 18 in-scope actors",
+      "relevant": true,
+      "why": "Index includes Syria and Antony's dynastic gifts; weak religious tie"
+    },
+    "283": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Index of Vesta, Venus Genetrix and Zygactes; mostly unrelated to Actium"
+    }
+  }
+}

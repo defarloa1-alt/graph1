@@ -1,0 +1,145 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-horace-carmina-odes",
+  "createdAt": "2026-11-25T20:43:11.534564+00:00",
+  "lens": "economic",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 13713,
+    "outputTokens": 3273,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "1.2",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.15",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 1
+    }
+  ],
+  "passages": 99,
+  "nameCandidates": 21,
+  "selected": [
+    "1.35",
+    "1.37",
+    "3.3",
+    "4.5",
+    "4.14",
+    "4.15"
+  ],
+  "verdicts": {
+    "1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Portents and civil guilt; no economic matter tied to Actium"
+    },
+    "1.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Literary dedication to Agrippa; no economic content"
+    },
+    "1.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Wine and retreat poem; no economic content"
+    },
+    "1.12": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Catalogue of gods and heroes; no economic content"
+    },
+    "1.21": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Hymn to Apollo; generic hunger mention, not tied to event"
+    },
+    "1.35": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Fortune ode mentions Rome's harvest, rapine and plunder amid civil war and eastern campaign"
+    },
+    "1.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Cleopatra and Egypt's fall after Actium, fleet escape, wealth of the defeated power"
+    },
+    "2.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "General moral on wealth and death; no event link"
+    },
+    "2.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Personal reminiscence of Philippi; no economic matter"
+    },
+    "2.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Consolation poem on grief; no economic matter"
+    },
+    "2.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Love poem; passing mention of captive kings, not tied to event economics"
+    },
+    "3.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Rome's power over Nile corn-lands and gold; imperial resources, unsure link"
+    },
+    "3.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Muses and poet's career; no economic matter"
+    },
+    "3.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Regulus legend on captivity; no tie to Actium"
+    },
+    "3.14": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Celebration of Augustus's return from Spain; no economic matter"
+    },
+    "3.25": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Bacchic invocation; no economic content"
+    },
+    "4.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pindar and triumph honours; no economic matter"
+    },
+    "4.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Drusus and Hasdrubal legends; no tie to Actium economics"
+    },
+    "4.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Augustus's return from the East brings peace, plenty and safe sea trade, aftermath link"
+    },
+    "4.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Submission of Egypt and eastern and western peoples; tribute and conquest aftermath, unsure"
+    },
+    "4.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Augustan-era aftermath claims about restored grain supply to fields and peace; tie to Actium is only general, so borderline"
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+  "createdAt": "2026-11-25T21:21:29.004843+00:00",
+  "lens": "religious",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 6507,
+    "outputTokens": 3355,
+    "calls": 2
+  },
+  "batches": [
+    {
+      "first": "1.1.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "5.14G.1",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 8
+    }
+  ],
+  "passages": 754,
+  "nameCandidates": 28,
+  "selected": [
+    "2.10.1",
+    "4.19.1",
+    "4.20.1",
+    "4.21.1",
+    "4.4L.37",
+    "4.22.1",
+    "5.5L.3",
+    "5.5L.4",
+    "5.5L.5",
+    "5.14G.1",
+    "5.25.1",
+    "6.6L.16",
+    "6.34.1",
+    "6.S2.1",
+    "6.S3.1"
+  ],
+  "verdicts": {
+    "1.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Preface listing the acts; no religious matter named"
+    },
+    "1.1G.14": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Raising an army and offices; no religious matter"
+    },
+    "1.5.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Refused dictatorship and grain charge; not religious"
+    },
+    "1.6.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Morals overseer and tribunician power; no ritual tied to Actium"
+    },
+    "2.8.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Census and lustrum, not tied to the war or event"
+    },
+    "2.10.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Salian hymn, sacred person, priesthood claim; unsure link"
+    },
+    "2.11.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Fortuna Redux altar tied to Syria return, not Actium"
+    },
+    "2.12.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Pax Augusta altar tied to Spain and Gaul, not Actium"
+    },
+    "3.14.1": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Sons' consulships and honours; not religious"
+    },
+    "3.16.1": {
+      "byName": "names 14 in-scope actors",
+      "relevant": false,
+      "why": "Land payments to veterans; financial"
+    },
+    "3.17.1": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Treasury contributions; financial"
+    },
+    "3.18.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Grain and tax tickets; financial"
+    },
+    "4.19.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": true,
+      "why": "Temple of Apollo and other temple dedications; unsure link to Actium"
+    },
+    "4.20.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Temple rebuilding and sacred works; unsure link to war"
+    },
+    "4.21.1": {
+      "byName": "names 6 in-scope actors",
+      "relevant": true,
+      "why": "Temple of Mars Ultor and offerings from war spoils"
+    },
+    "4.4L.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Secular Games festival, commemorative ritual"
+    },
+    "4.22.1": {
+      "byName": "names 7 in-scope actors",
+      "relevant": true,
+      "why": "Games and festivals including games of Mars"
+    },
+    "5.5L.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Oath of allegiance sworn to Augustus, ritual vow"
+    },
+    "5.5L.4": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Oath sworn to Augustus, explicitly tied to Actium"
+    },
+    "5.5L.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Provincial oath of allegiance, ritual vow"
+    },
+    "5.14G.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": true,
+      "why": "Fragment unintelligible; content cannot be confirmed, so kept for reader"
+    },
+    "5.25.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Oath of allegiance for Actium war; priests among his forces"
+    },
+    "5.5L.9": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Provincial fragment with no religious matter"
+    },
+    "5.27.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Armenia and Egypt territorial settlements, no religious matter"
+    },
+    "6.6L.16": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Post-war honours: senatorial title and laurels, commemoration"
+    },
+    "6.34.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Aftermath honours, sacral title Augustus, commemorative shield and crown"
+    },
+    "6.S2.1": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Temple and dedication building; link to Actium aftermath unstated"
+    },
+    "6.S3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "Restoration of temples and sacred buildings in the aftermath"
+    }
+  }
+}

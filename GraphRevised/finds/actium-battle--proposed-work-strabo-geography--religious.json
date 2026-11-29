@@ -1,0 +1,1468 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 11,
+  "workId": "chr:entity:proposed-work-strabo-geography",
+  "createdAt": "2026-11-25T21:18:42.824024+00:00",
+  "lens": "religious",
+  "promptVersion": "passage-finder-lens-v1-2e2d7c69",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 164097,
+    "outputTokens": 26037,
+    "calls": 14
+  },
+  "batches": [
+    {
+      "first": "1.2.10",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "2.5.31",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "4.3.4",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "6.2.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "8.5.5",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "10.2.8",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "11.11.6",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "12.1.3",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "12.3.31",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "12.8.14",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.1.37",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "14.5.8",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 20
+    },
+    {
+      "first": "16.1.24",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 19
+    },
+    {
+      "first": "17.1.29",
+      "attempt": 1,
+      "stopReason": "end_turn",
+      "verdicts": 9
+    }
+  ],
+  "passages": 1516,
+  "nameCandidates": 269,
+  "selected": [
+    "7.7.6",
+    "8.4.3",
+    "10.2.1",
+    "10.2.2",
+    "10.2.7",
+    "10.5.3",
+    "12.3.14",
+    "12.8.9",
+    "13.1.30",
+    "14.1.14",
+    "14.1.23",
+    "14.2.19",
+    "14.5.10",
+    "14.5.14",
+    "16.4.24",
+    "17.1.9",
+    "17.1.10"
+  ],
+  "verdicts": {
+    "1.2.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Argonaut and Homeric myth geography, no tie to Actium"
+    },
+    "1.3.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sea levels and river deposits; oracle concerns a river, not the event"
+    },
+    "1.4.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Eratosthenes on earth's shape, no religious tie"
+    },
+    "2.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geographic chart divisions, no religious or event tie"
+    },
+    "2.1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Latitude of India, geographic measurement only"
+    },
+    "2.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Distance estimates between regions, no event tie"
+    },
+    "2.1.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Taprobane and fertile regions, no event tie"
+    },
+    "2.1.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Climate and agriculture of Asian regions"
+    },
+    "2.1.22": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Hipparchus versus Eratosthenes on map sections"
+    },
+    "2.1.28": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geometric critique of map positions"
+    },
+    "2.1.29": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Triangulation of distances, geographic only"
+    },
+    "2.1.31": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Critique of map partitions, no religious tie"
+    },
+    "2.1.33": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Measurement lines across the known world"
+    },
+    "2.1.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Method of drawing map lines, no event tie"
+    },
+    "2.1.40": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Northern geography and headlands, no religious tie"
+    },
+    "2.3.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Eudoxus sacrifices at Corean games, but Ptolemaic era unconnected to Actium"
+    },
+    "2.5.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Peoples and Arabian expedition of Gallus, no religious tie"
+    },
+    "2.5.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Shape of inhabited earth, no event tie"
+    },
+    "2.5.19": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Western sea dimensions, no religious tie"
+    },
+    "2.5.28": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Keltica and Alps geography, no religious tie"
+    },
+    "2.5.31": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "geographical description of Asia, no religious tie"
+    },
+    "2.5.32": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "geographical description, no event link"
+    },
+    "3.2.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Spanish geography, unrelated to Actium"
+    },
+    "3.2.2": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Sextus Pompey's defeat, not religious and not Actium"
+    },
+    "3.2.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "ethnography and town names, no religious matter"
+    },
+    "3.3.8": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cantabrian pacification, no religious tie"
+    },
+    "3.4.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Iberian geography"
+    },
+    "3.4.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tarraco description, no religious tie"
+    },
+    "3.4.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "road and Caesar's march to Munda, not Actium or religious"
+    },
+    "3.4.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Iberian geography and Sertorian war, unrelated"
+    },
+    "3.4.13": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Keltiberian wars, unrelated to Actium"
+    },
+    "3.5.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cassiterides trade, no religious tie"
+    },
+    "4.1.1": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Gallic division, no event link"
+    },
+    "4.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "road distances; Pyrenaean Venus temonly as boundary"
+    },
+    "4.1.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Massilian Diana cult and statue unconnected to Actium"
+    },
+    "4.1.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "coastal cities, no religious tie"
+    },
+    "4.1.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fabian trophy and temples to Mars and Hercules, unrelated war"
+    },
+    "4.2.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Arverni wars against Rome, unrelated to Actium"
+    },
+    "4.3.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Augustus temple at Lugdunum, imperial cult not tied to Actium"
+    },
+    "4.3.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Rhine and Helvetii, no religious tie"
+    },
+    "4.3.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Rhine tribes; no religious tie to Actium"
+    },
+    "4.4.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Veneti naval battle and ships; not religious"
+    },
+    "4.5.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Britain crossing and landscape; no religious matter"
+    },
+    "4.5.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "British dedications to Capitol unrelated to Actium"
+    },
+    "4.6.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Alpine peoples and geography; no religious tie"
+    },
+    "4.6.7": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Salassi gold and wars; not tied to Actium"
+    },
+    "4.6.10": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Iapodes and Illyrian geography; no religious tie"
+    },
+    "4.6.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alpine road network; no religious tie"
+    },
+    "5.1.6": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Cisalpine settlement history; no religious tie"
+    },
+    "5.1.11": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Cisalpine cities and roads; festival unrelated to Actium"
+    },
+    "5.2.2": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Etruscan origins; divination unrelated to the event"
+    },
+    "5.3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sabine geography; no tie to Actium"
+    },
+    "5.3.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Latium legends and rituals; unrelated to Actium"
+    },
+    "5.3.7": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Rome's walls and fire service; not religious"
+    },
+    "5.3.8": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Roman monuments incl. Augustus mausoleum; not tied to Actium"
+    },
+    "5.4.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Campanian cities and tombs; unrelated to Actium"
+    },
+    "5.4.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Avernus oracle myths; unrelated to Actium"
+    },
+    "5.4.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lucrine lake and harbours; not religious"
+    },
+    "5.4.9": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Volcanic islands and myths; not tied to Actium"
+    },
+    "6.1.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Rhegium oracle and founding; Sextus war not Actium-linked"
+    },
+    "6.2.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Sicilian city history; Pompeian fleet is war, not religious matter"
+    },
+    "6.2.4": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Delphic oracle and Syracuse founding unrelated to Actium"
+    },
+    "6.2.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sea-flame portent and sacrifices concern a different, earlier event"
+    },
+    "6.4.2": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "General Roman expansion overview; no religious tie to Actium"
+    },
+    "7.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Rhine and Germanic geography; no link to Actium"
+    },
+    "7.1.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Germanic wars and triumph; priest led captive, unrelated"
+    },
+    "7.2.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cimbri tides and sacred caldron sent to Augustus; unrelated matter"
+    },
+    "7.3.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Zamolxis and Getae priesthood; unrelated to Actium"
+    },
+    "7.3.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Critique of Homeric geography; no Actium tie"
+    },
+    "7.3.11": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Boerebistas and Getae sorcerer; unrelated to Actium"
+    },
+    "7.5.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Illyrian coast description; no religious or Actium tie"
+    },
+    "7.5.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Dalmatian coast and islands; no Actium tie"
+    },
+    "7.6.1": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Pontic coast; Apollo temple dedication unrelated to Actium"
+    },
+    "7.7.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Epirote peoples and Dodona oracle; no link to the battle"
+    },
+    "7.7.6": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Temple of Apollo Actius, dedications of captured ships, Actian games after Actium"
+    },
+    "7.7.7": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Founding of Amphilochian Argos; mythic, unrelated to Actium"
+    },
+    "8.4.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Pylus and Spartan history; no Actium tie"
+    },
+    "8.4.3": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Mentions Actian war; but no religious element, so borderline"
+    },
+    "8.4.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Messenian Gulf temples unrelated to Actium"
+    },
+    "8.5.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Laconian geography and temples; unrelated to Actium"
+    },
+    "8.5.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Laconian government history; no link to Actium"
+    },
+    "8.6.23": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Corinth's sack and offerings, unconnected to Actium"
+    },
+    "8.7.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Achaean city list and cult sites; no Actium tie"
+    },
+    "8.7.5": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Mentions Actium aftermath troop station, but not a religious matter"
+    },
+    "8.8.1": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Arcadian geography; no Actium tie"
+    },
+    "9.1.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Attic coastal geography; no Actium tie"
+    },
+    "9.1.3": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Attic geography; no Actium tie"
+    },
+    "9.1.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Attic and Megarian geography; no Actium tie"
+    },
+    "9.2.42": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Orchomenus geography; no Actium tie"
+    },
+    "9.3.1": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Phocis geography; Actium only as coastal marker"
+    },
+    "9.3.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Delphi oracle, unrelated to the event"
+    },
+    "9.3.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pythian games, unrelated to Actium"
+    },
+    "9.5.20": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Thessalian geography; Cynoscephalae battle unrelated"
+    },
+    "10.1.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Euboean geography; no Actium tie"
+    },
+    "10.1.16": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Introductory note; no Actium tie"
+    },
+    "10.2.1": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Temple of Apollo Actius at battle site; uncertain tie"
+    },
+    "10.2.2": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Nicopolis, Augustan Actium foundation, implicit tie"
+    },
+    "10.2.3": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Aetolian regional description; no Actium tie"
+    },
+    "10.2.6": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Aetolian city history; no Actium tie"
+    },
+    "10.2.7": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Temple of Apollo Actius at the battle promontory"
+    },
+    "10.2.8": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Leucas geography and Corinthian colonisation, no religious matter"
+    },
+    "10.2.13": {
+      "byName": "names 5 in-scope actors",
+      "relevant": false,
+      "why": "Cephallenia cities and Caius Antonius exile, no religious matter tied to Actium"
+    },
+    "10.2.20": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Taphian islands and Teleboae legend, unrelated to the event"
+    },
+    "10.2.21": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Acarnanian coast; Actium appears only as a distance marker, sacred harbour unconnected to the event"
+    },
+    "10.2.22": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Aetolian and Acarnanian geography, no link to the event"
+    },
+    "10.5.2": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Delos cult and festivals, but not tied to Actium or its aftermath"
+    },
+    "10.5.3": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Caesar travelling to celebrate triumph after Actium; tribute matter is marginal, so kept for reader judgement"
+    },
+    "10.5.4": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Delos commerce and Mithridatic wars, unrelated to Actium"
+    },
+    "11.1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Taurus geography, no link to the event"
+    },
+    "11.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Taurus dimensions, no link to the event"
+    },
+    "11.1.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Taurus division by climate and rivers, no link to the event"
+    },
+    "11.1.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Posidonius and Pompey anecdote, unrelated to Actium"
+    },
+    "11.1.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Asian geographical divisions, no link to the event"
+    },
+    "11.2.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Caucasus geography, no link to the event"
+    },
+    "11.3.5": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Passes into Iberia; Canidius named but campaign unrelated to Actium religion"
+    },
+    "11.4.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Iberian and Albanian military and customs, unrelated to the event"
+    },
+    "11.5.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Amazons and Gargarenses customs, unrelated to the event"
+    },
+    "11.8.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Taurus range and peoples, no link to the event"
+    },
+    "11.8.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Sacaea festival at Zela, Persian origin, unrelated to Actium"
+    },
+    "11.9.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Parthian and Bactrian political history, unrelated to the event"
+    },
+    "11.11.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography and Alexander's campaigns; no religious matter tied to Actium"
+    },
+    "11.11.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geographical measurements; no religious matter"
+    },
+    "11.12.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Physical geography of Taurus; no religious matter"
+    },
+    "11.12.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mountain geography; no religious matter"
+    },
+    "11.12.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "River geography; no religious matter"
+    },
+    "11.12.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mountain ranges; no religious matter"
+    },
+    "11.12.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Eratosthenes' climate divisions; no religious matter"
+    },
+    "11.13.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Atropatene geography and politics; no religious matter"
+    },
+    "11.13.3": {
+      "byName": "names 7 in-scope actors",
+      "relevant": false,
+      "why": "Antony's Parthian expedition logistics; no religious matter"
+    },
+    "11.13.4": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Antony's Median march and Artavasdes' treachery; not religious"
+    },
+    "11.14.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Armenian geography; no religious matter"
+    },
+    "11.14.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "River and mountain geography; no religious matter"
+    },
+    "11.14.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Armenian territorial history; no religious matter"
+    },
+    "11.14.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Armenian cities and treasuries; no religious matter"
+    },
+    "11.14.9": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Mines and horse breeding; festival unconnected to Actium"
+    },
+    "11.14.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's tribute payments; no religious matter"
+    },
+    "11.14.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ethnic groups and a temple unconnected to Actium"
+    },
+    "11.14.15": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Political history; mentions Actiac war only as a political killing, not a religious matter"
+    },
+    "11.14.16": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Anaitis cult in Armenia; religious but not tied to the event"
+    },
+    "12.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cappadocian geography and peoples; no religious matter"
+    },
+    "12.1.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Asia Minor; no religious matter or Actium link"
+    },
+    "12.1.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Kingdom and province divisions; no religious matter"
+    },
+    "12.2.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mountain and plain geography"
+    },
+    "12.2.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Comana temple and priesthood, but unconnected to Actium"
+    },
+    "12.2.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "River description and oracle unconnected to the war"
+    },
+    "12.2.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Temples of Apollo and Jupiter, not tied to Actium"
+    },
+    "12.2.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Diana Perasia rites, unconnected to the event"
+    },
+    "12.2.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Regional produce and geography"
+    },
+    "12.2.11": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Royal appointments by Antony, no religious matter"
+    },
+    "12.3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pontic kingdom boundaries, no religious matter"
+    },
+    "12.3.5": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Ethnic history of the Caucones"
+    },
+    "12.3.6": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Adiatorix's pre-Actium attack is military and political, not religious"
+    },
+    "12.3.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Rivers and aconite; temple only as distance marker"
+    },
+    "12.3.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ethnography and Amazon reference"
+    },
+    "12.3.13": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Territory and wool; no religious matter"
+    },
+    "12.3.14": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Temples at Amisus and post-Actium liberty under Augustus; borderline, kept for reader judgement"
+    },
+    "12.3.15": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Rivers and fertility of Themiscyra"
+    },
+    "12.3.18": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mountain peoples and honey ambush, unconnected to Actium"
+    },
+    "12.3.28": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fortresses and treasure of Mithridates"
+    },
+    "12.3.30": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Valley towns and Mithridates' palace; no link to Actium"
+    },
+    "12.3.31": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mithridatic temples and oaths, unconnected to Actium"
+    },
+    "12.3.33": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Comana priesthood in Mithridatic-era Pontic politics"
+    },
+    "12.3.34": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Comana priesthood tied to Gabinius, not Actium"
+    },
+    "12.3.35": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Priesthood via Augustus after Adiatorix triumph, not Actium"
+    },
+    "12.3.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Zela temple of Anaitis, no link to Actium"
+    },
+    "12.3.38": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fortress and Pharnaces episode, unrelated"
+    },
+    "12.3.42": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Fossil fish geography"
+    },
+    "12.4.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ethnographic geography"
+    },
+    "12.5.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Galatian fortresses and Pompey's earlier command, not Actium"
+    },
+    "12.5.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Salt lake description"
+    },
+    "12.6.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Regional geography and flocks"
+    },
+    "12.6.2": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Isaurian brigands, unrelated"
+    },
+    "12.6.4": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Military campaigns against tribes, no religious tie"
+    },
+    "12.6.5": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Homonadeis campaign, unrelated"
+    },
+    "12.7.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pisidian tribal geography"
+    },
+    "12.7.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "City list and wine, unrelated"
+    },
+    "12.7.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Styrax incense and Selge founding, no Actium tie"
+    },
+    "12.8.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mountain geography near Troy"
+    },
+    "12.8.9": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Cleon: Actian war defection, Comana priesthood, goddess's anger"
+    },
+    "12.8.10": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Geography of Olympus region"
+    },
+    "12.8.14": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Priesthood of Men Arcaeus abolished after Amyntas; no tie to Actium"
+    },
+    "12.8.16": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Polemo's kingship under Antony and Augustus; civic, not religious"
+    },
+    "13.1.10": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Troad geography; no link to Actium"
+    },
+    "13.1.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Granicus battle and Memnon sepulchre; unrelated to Actium"
+    },
+    "13.1.19": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lampsacus colonies and scholars; no tie to war"
+    },
+    "13.1.27": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Ilium favours by Caesar; no religious link to Actium"
+    },
+    "13.1.28": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Dardanus and Sylla treaty; unrelated period"
+    },
+    "13.1.30": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony seized temple offerings and statue; Augustus restored them after the war"
+    },
+    "13.2.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Mitylene poets and tyrants; no Actium tie"
+    },
+    "13.3.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cyme anecdotes; no tie to Actium"
+    },
+    "13.4.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pergamene kings and votive offerings; predates Actium"
+    },
+    "13.4.3": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Mithridates and Apollodorus of Pergamum; unrelated"
+    },
+    "13.4.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Regional boundaries; no religious tie"
+    },
+    "13.4.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Maeander towns and sophists; no Actium tie"
+    },
+    "13.4.17": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Cibyra governance; unrelated"
+    },
+    "14.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Introductory geography; no tie"
+    },
+    "14.1.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Miletus notables and sieges; no Actium tie"
+    },
+    "14.1.14": {
+      "byName": "names 8 in-scope actors",
+      "relevant": true,
+      "why": "Antony removed Samian statues from Heraeum; Augustus restored them"
+    },
+    "14.1.23": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Antony doubled Ephesian asylum; Augustus abolished the privilege afterward"
+    },
+    "14.1.24": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Harbour engineering at Ephesus; no religious tie"
+    },
+    "14.1.37": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Dolabella and Smyrna's Homereium; no tie to Actium"
+    },
+    "14.1.38": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Aristonicus revolt; unrelated to Actium"
+    },
+    "14.1.41": {
+      "byName": "names 6 in-scope actors",
+      "relevant": false,
+      "why": "Anaxenor's sacred purple honours tied to Antony but not to the war"
+    },
+    "14.1.42": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Menodorus priesthood killed under Domitius Aenobarbus; unrelated to Actium"
+    },
+    "14.1.48": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Philosophers and grammarians; no religious tie to the event"
+    },
+    "14.2.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Caria"
+    },
+    "14.2.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Cnidus"
+    },
+    "14.2.19": {
+      "byName": "names 2 in-scope actors",
+      "relevant": true,
+      "why": "Votive temple; Augustus dedicates Venus painting, divine family claim; possible aftermath commemoration"
+    },
+    "14.2.25": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Hecate festival and Jupiter temple; no link to Actium"
+    },
+    "14.2.29": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Road distances; no religious tie"
+    },
+    "14.3.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Lycia and Pamphylia"
+    },
+    "14.3.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lycian league governance; no religious tie"
+    },
+    "14.3.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Taurus coast"
+    },
+    "14.4.3": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mythic origins of Pamphylians; no tie to Actium"
+    },
+    "14.5.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geography of Cilicia"
+    },
+    "14.5.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pirates and Tryphon; no religious tie"
+    },
+    "14.5.3": {
+      "byName": "names 8 in-scope actors",
+      "relevant": false,
+      "why": "Antony gives timber for Cleopatra's fleet; military, not religious"
+    },
+    "14.5.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Geography and philosophers of Seleucia"
+    },
+    "14.5.6": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Archelaus kingdom; no religious tie"
+    },
+    "14.5.7": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pirate stronghold of Zenicetus; no religious tie"
+    },
+    "14.5.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's resettlement of pirates and Stoic natives; no religious tie to Actium"
+    },
+    "14.5.10": {
+      "byName": "names 9 in-scope actors",
+      "relevant": true,
+      "why": "Temple of Jupiter priesthood at Olbe; Antony and Cleopatra conferred government on Aba"
+    },
+    "14.5.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Coastline and isthmus geography only"
+    },
+    "14.5.13": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Tarsus learning and schools; no event link"
+    },
+    "14.5.14": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony's commended poem on Philippi victory; commemoration tied to Antony"
+    },
+    "14.5.15": {
+      "byName": "next to a passage naming the event",
+      "relevant": false,
+      "why": "Philosophers and poets; no link to the event"
+    },
+    "14.5.18": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mountain and tyrant strongholds; no religious link"
+    },
+    "14.5.21": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ethnic origins of Cilicians; no event link"
+    },
+    "14.5.22": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Geographical dispute over peninsula; no event link"
+    },
+    "14.6.6": {
+      "byName": "names 12 in-scope actors",
+      "relevant": false,
+      "why": "Cyprus annexation; Antony's grant is political, not religious"
+    },
+    "15.1.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Introductory geography of India; no link"
+    },
+    "15.1.4": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Indian embassy and ascetic; not tied to Actium"
+    },
+    "15.1.11": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Indian boundaries and distances; no link"
+    },
+    "15.1.60": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Indian sages and practices; no link to event"
+    },
+    "15.1.73": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Indian embassy to Augustus; not tied to Actium"
+    },
+    "15.2.1": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ariana geography; no link"
+    },
+    "16.1.2": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Syrian ancient empires; no link"
+    },
+    "16.1.13": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Euphrates flooding dispute; no link"
+    },
+    "16.1.21": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Mesopotamia geography; no link"
+    },
+    "16.1.23": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Crassus's death, unrelated war; no link"
+    },
+    "16.1.24": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Tigranes and Pompey's eastern settlement, unrelated to Actium"
+    },
+    "16.1.28": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Parthian relations and Antony's campaign, not Actium's religious side"
+    },
+    "16.2.3": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Geographical description of Syria"
+    },
+    "16.2.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Ventidius's Parthian war, not Actium"
+    },
+    "16.2.9": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Laodiceia sieges, unrelated to Actium"
+    },
+    "16.2.18": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Lebanon robbers and Byblus's Adonis cult, unconnected to Actium"
+    },
+    "16.2.19": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Berytus restoration by Agrippa, no religious tie"
+    },
+    "16.2.33": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Pompey's burial and Casium temple, tied to his death not Actium"
+    },
+    "16.2.40": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Judaean priesthood and Pompey's siege, unrelated to Actium"
+    },
+    "16.2.46": {
+      "byName": "names 9 in-scope actors",
+      "relevant": false,
+      "why": "Herod's priesthood and sons, unrelated to Actium"
+    },
+    "16.4.22": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Aelius Gallus's Arabian expedition, no religious tie"
+    },
+    "16.4.23": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Gallus's Arabian campaign failures, no religious tie"
+    },
+    "16.4.24": {
+      "byName": "names 1 in-scope actor",
+      "relevant": true,
+      "why": "kept: no verdict returned"
+    },
+    "17.1.6": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alexandria's founding omen, unrelated to Actium"
+    },
+    "17.1.8": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Alexander's tomb and Museum priest, unrelated to Actium"
+    },
+    "17.1.9": {
+      "byName": "names the event",
+      "relevant": true,
+      "why": "Antony's Timonium built after Actium defeat; borderline aftermath, Neptune temple nearby"
+    },
+    "17.1.10": {
+      "byName": "names 10 in-scope actors",
+      "relevant": true,
+      "why": "Nicopolis temples and quinquennial games commemorating Augustus's victory at Actium"
+    },
+    "17.1.11": {
+      "byName": "names the event",
+      "relevant": false,
+      "why": "Cleopatra's dynastic narrative; Actium mentioned without religious matter"
+    },
+    "17.1.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Roman administration of Egypt, no religious matter"
+    },
+    "17.1.13": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Egyptian city administration and trade, no religious matter"
+    },
+    "17.1.29": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Heliopolis priests and astronomy; no tie to Actium or its war"
+    },
+    "17.1.46": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Theban temples, Memnon statue and priestly dedications; unconnected to the event"
+    },
+    "17.1.53": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Egyptian military dispositions and frontier raids; not religious"
+    },
+    "17.1.54": {
+      "byName": "names 2 in-scope actors",
+      "relevant": false,
+      "why": "Ethiopian invasion and Petronius campaign; no ritual or divine matter"
+    },
+    "17.3.7": {
+      "byName": "names 10 in-scope actors",
+      "relevant": false,
+      "why": "Mauretanian customs; mentions Cleopatra's line only as lineage, not religious"
+    },
+    "17.3.12": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "African wars against Scipio and Caesar; no religious matter"
+    },
+    "17.3.15": {
+      "byName": "names 1 in-scope actor",
+      "relevant": false,
+      "why": "Carthage's history and wars; no omens, rites or divine claims"
+    },
+    "17.3.20": {
+      "byName": "names 4 in-scope actors",
+      "relevant": false,
+      "why": "Syrtis coastal geography; temple of Venus is incidental and unconnected"
+    },
+    "17.3.25": {
+      "byName": "names 3 in-scope actors",
+      "relevant": false,
+      "why": "Augustan provincial organisation; no religious matter tied to the war"
+    }
+  }
+}

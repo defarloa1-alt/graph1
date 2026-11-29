@@ -77,32 +77,63 @@ class OfflineTests(unittest.TestCase):
                                                            "political": {"read": 0, "dryOnly": 0}}
         rows["2 sources read"]["sources"][1]["readers"]["political"] = {"read": 0, "dryOnly": 0}
         held = conditions(FOCUS, {"sources": SOURCES}, rows, ESTIMATES)
-        self.assertEqual(list(held["sourceUnreadByLens"]), ["military", "political"])
+        # every active lens reads every source once (D-182), in the catalogue's order
+        self.assertEqual(list(held["sourceUnreadByLens"]), ["military", "political", "economic", "social", "religious"])
+        self.assertEqual([s["workId"] for s in held["sourceUnreadByLens"]["military"]], ["chr:entity:w2"])
+
+    def test_each_source_is_indexed_once_and_its_drafting_waits_for_its_own_index(self):
+        from unittest import mock
+
+        inquiry = {"id": "chr:inquiry:no-such-test-inquiry", "sources": SOURCES}
+        with mock.patch("GraphRevised.orchestration.front_door._passages", return_value=200):
+            held = conditions(FOCUS, inquiry, report(), ESTIMATES)
+        self.assertEqual([(s["workId"], s["passages"]) for s in held["sourceNotIndexed"]],
+                         [("chr:entity:w1", 200), ("chr:entity:w2", 200)])
+        self.assertNotIn("sourceWithoutLensFinder", held)  # D-184: the indexer replaces the lens finders
+        held["sourceWithNearTriples"] = [SOURCES[0] | {"passages": 4}]  # as once w1's index has near triples
+        items, _, calls = plan_items(self.recipe, held, ESTIMATES, self.values, budget=50)
+        index = {i.target: i for i in items if i.action == "INDEX"}
+        self.assertEqual(index["chr:entity:w1"].budget_usd, 0.2)  # 200 passages at the indexer's $0.001
+        draft = next(i for i in items if i.action == "READ" and "--indexed" in calls[i.item_id]["arguments"])
+        self.assertIn(index["chr:entity:w1"].item_id, draft.depends_on)
+        self.assertNotIn(index["chr:entity:w2"].item_id, draft.depends_on)
+        self.assertEqual(calls[index["chr:entity:w1"].item_id]["arguments"],
+                         ["GraphRevised/inquiries/t.json", "--source", "chr:entity:w1", "--voices"])
+        self.assertFalse(any(i.lens for i in items))  # no lens readings are planned (D-184)
+
+    def test_the_drafter_reads_only_the_passages_with_near_triples_it_has_not_read(self):
+        from unittest import mock
+
+        inquiry = {"id": "chr:inquiry:no-such-test-inquiry", "sources": SOURCES[:1]}
+        with mock.patch("GraphRevised.orchestration.front_door.index_path") as path,                 mock.patch("GraphRevised.orchestration.front_door.near_triples",
+                           return_value={"1.1": [{}], "1.2": [{}], "1.3": [{}]}),                 mock.patch("GraphRevised.proposals.passage_reader.read_refs", return_value={"1.2"}):
+            path.return_value.exists.return_value = True
+            held = conditions(FOCUS, inquiry, report(), ESTIMATES)
+        self.assertEqual(held["sourceNotIndexed"], [])
+        self.assertEqual([(s["workId"], s["passages"]) for s in held["sourceWithNearTriples"]], [("chr:entity:w1", 2)])
 
     def test_the_plan_follows_the_recipe_within_the_budget(self):
-        held = conditions(FOCUS, {"sources": SOURCES * 2}, report(), ESTIMATES)
+        held = conditions(FOCUS, {"sources": SOURCES * 2}, report(general=(4, 10)), ESTIMATES)
         items, questions, calls = plan_items(self.recipe, held, ESTIMATES, self.values, budget=10)
         actions = [(i.action, i.lens, i.target) for i in items]
         self.assertEqual(actions[0][0], "FIND")
-        self.assertIn(("READ", "military", "chr:entity:w1"), actions)
+        self.assertIn(("READ", None, "chr:entity:w1"), actions)
         read = next(i for i in items if i.action == "READ" and i.target == "chr:entity:w2")
         find = next(i for i in items if i.action == "FIND" and i.target == "chr:entity:w2")
         self.assertIn(find.item_id, read.depends_on)  # a reading waits for its own source's finder
-        self.assertEqual(read.budget_usd, 0.1)  # 10 passages at $0.01, no start cost in these estimates
+        self.assertEqual(read.budget_usd, 0.06)  # 6 passages at $0.01, no start cost in these estimates
         self.assertEqual(calls[read.item_id]["arguments"],
-                         ["GraphRevised/inquiries/t.json", "--source", "chr:entity:w2", "--found", "--unread", "--lens", "military",
-                          "--submit"])
+                         ["GraphRevised/inquiries/t.json", "--source", "chr:entity:w2", "--found", "--unread", "--submit"])
         self.assertTrue(any(q.startswith("RECONCILE is not built") for q in questions))
         self.assertFalse(any(i.action in ("RECONCILE", "CRITIQUE", "ACCOUNT") for i in items))
 
     def test_a_tight_budget_keeps_a_prefix_and_says_what_it_left_out(self):
-        held = conditions(FOCUS, {"sources": SOURCES}, report(), ESTIMATES)
         estimates = ESTIMATES | {"minSources": 2}  # enough sources: no source plan
-        held = conditions(FOCUS, {"sources": SOURCES}, report(), estimates)
+        held = conditions(FOCUS, {"sources": SOURCES}, report(general=(0, 10)), estimates)
         items, questions, _ = plan_items(self.recipe, held, estimates, self.values, budget=0.35)
         self.assertEqual([i.action for i in items], ["FIND"])
         left = next(q for q in questions if q.startswith("Left out for the budget"))
-        self.assertIn("READ military One ($0.10)", left)  # it would fit, but the plan stays in recipe order
+        self.assertIn("READ One ($0.10)", left)  # it would fit, but the plan stays in recipe order
 
     def test_every_registry_source_is_listed_with_what_it_gives_and_its_rights(self):
         from GraphRevised.orchestration.front_door import REGISTRY, registry_federations
