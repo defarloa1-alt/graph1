@@ -373,6 +373,10 @@ and an `EntityKind` per subtype (`name` = the subtype label), joined by
 copy, rewritten on each sync after a registry bump; a predicate or kind the
 current version drops is marked retired, never deleted. They are never
 evidence, never a claim, and never joined to an Assertion by a relationship.
+Since registry v23 (D-190, [56](56-CIDOC-CRM-ALIGNMENT.md)) each Predicate and
+EntityKind also carries its CIDOC CRM mapping (`crmFit`, `crm`, `crmPath`):
+metadata for export and for agents choosing a shape, read by nothing that
+writes or validates claims. CRM stays an export profile, never this model.
 
 ## 1.1 Display-label rule
 

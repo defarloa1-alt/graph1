@@ -152,10 +152,12 @@ NODES: dict[str, dict[str, tuple[str, bool]]] = {
         "stance": (S, REQ), "reception": (S, REQ),
         "shortLabel": (S, False), "definition": (S, False), "kindPairs": (LS, False),
         "wikidata": (LS, False), "retiredIn": (S, False),
+        "crmFit": (S, False), "crm": (LS, False), "crmPath": (S, False),  # D-190, registry v23
     },
     "EntityKind": {
         "id": (S, REQ), "name": (S, REQ), "label": (S, REQ), "status": (S, REQ),
         "registryVersion": (S, REQ), "retiredIn": (S, False),
+        "crmFit": (S, False), "crm": (LS, False), "crmPath": (S, False),  # D-190, registry v23
     },
 }
 

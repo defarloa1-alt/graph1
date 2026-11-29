@@ -1,0 +1,2025 @@
+{
+ "description": "CIDOC CRM 7.1.3 class and property identifiers, extracted from the official RDFS encoding, for checking the registry crm mappings (D-190, doc 56). The RDFS adds P81a, P81b, P82a, P82b and inverse properties (suffix i) that the specification text does not number separately.",
+ "version": "7.1.3",
+ "namespace": "http://www.cidoc-crm.org/cidoc-crm/",
+ "source": "https://cidoc-crm.org/rdfs/7.1.3/CIDOC_CRM_v7.1.3.rdf",
+ "retrieved": "2026-11-29",
+ "sha256": "3f9c634092e34f65927ea73b6ac232cda724da927dd93ff9efb8624cfff562d2",
+ "classes": {
+  "E1_CRM_Entity": {
+   "label": "CRM Entity",
+   "subClassOf": []
+  },
+  "E2_Temporal_Entity": {
+   "label": "Temporal Entity",
+   "subClassOf": [
+    "E1_CRM_Entity"
+   ]
+  },
+  "E3_Condition_State": {
+   "label": "Condition State",
+   "subClassOf": [
+    "E2_Temporal_Entity"
+   ]
+  },
+  "E4_Period": {
+   "label": "Period",
+   "subClassOf": [
+    "E2_Temporal_Entity",
+    "E92_Spacetime_Volume"
+   ]
+  },
+  "E5_Event": {
+   "label": "Event",
+   "subClassOf": [
+    "E4_Period"
+   ]
+  },
+  "E6_Destruction": {
+   "label": "Destruction",
+   "subClassOf": [
+    "E64_End_of_Existence"
+   ]
+  },
+  "E7_Activity": {
+   "label": "Activity",
+   "subClassOf": [
+    "E5_Event"
+   ]
+  },
+  "E8_Acquisition": {
+   "label": "Acquisition",
+   "subClassOf": [
+    "E7_Activity"
+   ]
+  },
+  "E9_Move": {
+   "label": "Move",
+   "subClassOf": [
+    "E7_Activity"
+   ]
+  },
+  "E10_Transfer_of_Custody": {
+   "label": "Transfer of Custody",
+   "subClassOf": [
+    "E7_Activity"
+   ]
+  },
+  "E11_Modification": {
+   "label": "Modification",
+   "subClassOf": [
+    "E7_Activity"
+   ]
+  },
+  "E12_Production": {
+   "label": "Production",
+   "subClassOf": [
+    "E11_Modification",
+    "E63_Beginning_of_Existence"
+   ]
+  },
+  "E13_Attribute_Assignment": {
+   "label": "Attribute Assignment",
+   "subClassOf": [
+    "E7_Activity"
+   ]
+  },
+  "E14_Condition_Assessment": {
+   "label": "Condition Assessment",
+   "subClassOf": [
+    "E13_Attribute_Assignment"
+   ]
+  },
+  "E15_Identifier_Assignment": {
+   "label": "Identifier Assignment",
+   "subClassOf": [
+    "E13_Attribute_Assignment"
+   ]
+  },
+  "E16_Measurement": {
+   "label": "Measurement",
+   "subClassOf": [
+    "E13_Attribute_Assignment"
+   ]
+  },
+  "E17_Type_Assignment": {
+   "label": "Type Assignment",
+   "subClassOf": [
+    "E13_Attribute_Assignment"
+   ]
+  },
+  "E18_Physical_Thing": {
+   "label": "Physical Thing",
+   "subClassOf": [
+    "E72_Legal_Object"
+   ]
+  },
+  "E19_Physical_Object": {
+   "label": "Physical Object",
+   "subClassOf": [
+    "E18_Physical_Thing"
+   ]
+  },
+  "E20_Biological_Object": {
+   "label": "Biological Object",
+   "subClassOf": [
+    "E19_Physical_Object"
+   ]
+  },
+  "E21_Person": {
+   "label": "Person",
+   "subClassOf": [
+    "E20_Biological_Object",
+    "E39_Actor"
+   ]
+  },
+  "E22_Human-Made_Object": {
+   "label": "Human-Made Object",
+   "subClassOf": [
+    "E19_Physical_Object",
+    "E24_Physical_Human-Made_Thing"
+   ]
+  },
+  "E24_Physical_Human-Made_Thing": {
+   "label": "Physical Human-Made Thing",
+   "subClassOf": [
+    "E18_Physical_Thing",
+    "E71_Human-Made_Thing"
+   ]
+  },
+  "E25_Human-Made_Feature": {
+   "label": "Human-Made Feature",
+   "subClassOf": [
+    "E24_Physical_Human-Made_Thing",
+    "E26_Physical_Feature"
+   ]
+  },
+  "E26_Physical_Feature": {
+   "label": "Physical Feature",
+   "subClassOf": [
+    "E18_Physical_Thing"
+   ]
+  },
+  "E27_Site": {
+   "label": "Site",
+   "subClassOf": [
+    "E26_Physical_Feature"
+   ]
+  },
+  "E28_Conceptual_Object": {
+   "label": "Conceptual Object",
+   "subClassOf": [
+    "E71_Human-Made_Thing"
+   ]
+  },
+  "E29_Design_or_Procedure": {
+   "label": "Design or Procedure",
+   "subClassOf": [
+    "E73_Information_Object"
+   ]
+  },
+  "E30_Right": {
+   "label": "Right",
+   "subClassOf": [
+    "E89_Propositional_Object"
+   ]
+  },
+  "E31_Document": {
+   "label": "Document",
+   "subClassOf": [
+    "E73_Information_Object"
+   ]
+  },
+  "E32_Authority_Document": {
+   "label": "Authority Document",
+   "subClassOf": [
+    "E31_Document"
+   ]
+  },
+  "E33_E41_Linguistic_Appellation": {
+   "label": "Linguistic Appellation",
+   "subClassOf": [
+    "E33_Linguistic_Object",
+    "E41_Appellation"
+   ]
+  },
+  "E33_Linguistic_Object": {
+   "label": "Linguistic Object",
+   "subClassOf": [
+    "E73_Information_Object"
+   ]
+  },
+  "E34_Inscription": {
+   "label": "Inscription",
+   "subClassOf": [
+    "E33_Linguistic_Object",
+    "E37_Mark"
+   ]
+  },
+  "E35_Title": {
+   "label": "Title",
+   "subClassOf": [
+    "E33_Linguistic_Object",
+    "E41_Appellation"
+   ]
+  },
+  "E36_Visual_Item": {
+   "label": "Visual Item",
+   "subClassOf": [
+    "E73_Information_Object"
+   ]
+  },
+  "E37_Mark": {
+   "label": "Mark",
+   "subClassOf": [
+    "E36_Visual_Item"
+   ]
+  },
+  "E39_Actor": {
+   "label": "Actor",
+   "subClassOf": [
+    "E77_Persistent_Item"
+   ]
+  },
+  "E41_Appellation": {
+   "label": "Appellation",
+   "subClassOf": [
+    "E90_Symbolic_Object"
+   ]
+  },
+  "E42_Identifier": {
+   "label": "Identifier",
+   "subClassOf": [
+    "E41_Appellation"
+   ]
+  },
+  "E52_Time-Span": {
+   "label": "Time-Span",
+   "subClassOf": [
+    "E1_CRM_Entity"
+   ]
+  },
+  "E53_Place": {
+   "label": "Place",
+   "subClassOf": [
+    "E1_CRM_Entity"
+   ]
+  },
+  "E54_Dimension": {
+   "label": "Dimension",
+   "subClassOf": [
+    "E1_CRM_Entity"
+   ]
+  },
+  "E55_Type": {
+   "label": "Type",
+   "subClassOf": [
+    "E28_Conceptual_Object"
+   ]
+  },
+  "E56_Language": {
+   "label": "Language",
+   "subClassOf": [
+    "E55_Type"
+   ]
+  },
+  "E57_Material": {
+   "label": "Material",
+   "subClassOf": [
+    "E55_Type"
+   ]
+  },
+  "E58_Measurement_Unit": {
+   "label": "Measurement Unit",
+   "subClassOf": [
+    "E55_Type"
+   ]
+  },
+  "E63_Beginning_of_Existence": {
+   "label": "Beginning of Existence",
+   "subClassOf": [
+    "E5_Event"
+   ]
+  },
+  "E64_End_of_Existence": {
+   "label": "End of Existence",
+   "subClassOf": [
+    "E5_Event"
+   ]
+  },
+  "E65_Creation": {
+   "label": "Creation",
+   "subClassOf": [
+    "E7_Activity",
+    "E63_Beginning_of_Existence"
+   ]
+  },
+  "E66_Formation": {
+   "label": "Formation",
+   "subClassOf": [
+    "E7_Activity",
+    "E63_Beginning_of_Existence"
+   ]
+  },
+  "E67_Birth": {
+   "label": "Birth",
+   "subClassOf": [
+    "E63_Beginning_of_Existence"
+   ]
+  },
+  "E68_Dissolution": {
+   "label": "Dissolution",
+   "subClassOf": [
+    "E64_End_of_Existence"
+   ]
+  },
+  "E69_Death": {
+   "label": "Death",
+   "subClassOf": [
+    "E64_End_of_Existence"
+   ]
+  },
+  "E70_Thing": {
+   "label": "Thing",
+   "subClassOf": [
+    "E77_Persistent_Item"
+   ]
+  },
+  "E71_Human-Made_Thing": {
+   "label": "Human-Made Thing",
+   "subClassOf": [
+    "E70_Thing"
+   ]
+  },
+  "E72_Legal_Object": {
+   "label": "Legal Object",
+   "subClassOf": [
+    "E70_Thing"
+   ]
+  },
+  "E73_Information_Object": {
+   "label": "Information Object",
+   "subClassOf": [
+    "E89_Propositional_Object",
+    "E90_Symbolic_Object"
+   ]
+  },
+  "E74_Group": {
+   "label": "Group",
+   "subClassOf": [
+    "E39_Actor"
+   ]
+  },
+  "E77_Persistent_Item": {
+   "label": "Persistent Item",
+   "subClassOf": [
+    "E1_CRM_Entity"
+   ]
+  },
+  "E78_Curated_Holding": {
+   "label": "Curated Holding",
+   "subClassOf": [
+    "E24_Physical_Human-Made_Thing"
+   ]
+  },
+  "E79_Part_Addition": {
+   "label": "Part Addition",
+   "subClassOf": [
+    "E11_Modification"
+   ]
+  },
+  "E80_Part_Removal": {
+   "label": "Part Removal",
+   "subClassOf": [
+    "E11_Modification"
+   ]
+  },
+  "E81_Transformation": {
+   "label": "Transformation",
+   "subClassOf": [
+    "E63_Beginning_of_Existence",
+    "E64_End_of_Existence"
+   ]
+  },
+  "E83_Type_Creation": {
+   "label": "Type Creation",
+   "subClassOf": [
+    "E65_Creation"
+   ]
+  },
+  "E85_Joining": {
+   "label": "Joining",
+   "subClassOf": [
+    "E7_Activity"
+   ]
+  },
+  "E86_Leaving": {
+   "label": "Leaving",
+   "subClassOf": [
+    "E7_Activity"
+   ]
+  },
+  "E87_Curation_Activity": {
+   "label": "Curation Activity",
+   "subClassOf": [
+    "E7_Activity"
+   ]
+  },
+  "E89_Propositional_Object": {
+   "label": "Propositional Object",
+   "subClassOf": [
+    "E28_Conceptual_Object"
+   ]
+  },
+  "E90_Symbolic_Object": {
+   "label": "Symbolic Object",
+   "subClassOf": [
+    "E28_Conceptual_Object",
+    "E72_Legal_Object"
+   ]
+  },
+  "E92_Spacetime_Volume": {
+   "label": "Spacetime Volume",
+   "subClassOf": [
+    "E1_CRM_Entity"
+   ]
+  },
+  "E93_Presence": {
+   "label": "Presence",
+   "subClassOf": [
+    "E92_Spacetime_Volume"
+   ]
+  },
+  "E96_Purchase": {
+   "label": "Purchase",
+   "subClassOf": [
+    "E8_Acquisition"
+   ]
+  },
+  "E97_Monetary_Amount": {
+   "label": "Monetary Amount",
+   "subClassOf": [
+    "E54_Dimension"
+   ]
+  },
+  "E98_Currency": {
+   "label": "Currency",
+   "subClassOf": [
+    "E58_Measurement_Unit"
+   ]
+  },
+  "E99_Product_Type": {
+   "label": "Product Type",
+   "subClassOf": [
+    "E55_Type"
+   ]
+  }
+ },
+ "properties": {
+  "P1_is_identified_by": {
+   "label": "is identified by",
+   "domain": "E1_CRM_Entity",
+   "range": "E41_Appellation"
+  },
+  "P1i_identifies": {
+   "label": "identifies",
+   "domain": "E41_Appellation",
+   "range": "E1_CRM_Entity"
+  },
+  "P2_has_type": {
+   "label": "has type",
+   "domain": "E1_CRM_Entity",
+   "range": "E55_Type"
+  },
+  "P2i_is_type_of": {
+   "label": "is type of",
+   "domain": "E55_Type",
+   "range": "E1_CRM_Entity"
+  },
+  "P3_has_note": {
+   "label": "has note",
+   "domain": "E1_CRM_Entity",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P4_has_time-span": {
+   "label": "has time-span",
+   "domain": "E2_Temporal_Entity",
+   "range": "E52_Time-Span"
+  },
+  "P4i_is_time-span_of": {
+   "label": "is time-span of",
+   "domain": "E52_Time-Span",
+   "range": "E2_Temporal_Entity"
+  },
+  "P5_consists_of": {
+   "label": "consists of",
+   "domain": "E3_Condition_State",
+   "range": "E3_Condition_State"
+  },
+  "P5i_forms_part_of": {
+   "label": "forms part of",
+   "domain": "E3_Condition_State",
+   "range": "E3_Condition_State"
+  },
+  "P7_took_place_at": {
+   "label": "took place at",
+   "domain": "E4_Period",
+   "range": "E53_Place"
+  },
+  "P7i_witnessed": {
+   "label": "witnessed",
+   "domain": "E53_Place",
+   "range": "E4_Period"
+  },
+  "P8_took_place_on_or_within": {
+   "label": "took place on or within",
+   "domain": "E4_Period",
+   "range": "E18_Physical_Thing"
+  },
+  "P8i_witnessed": {
+   "label": "witnessed",
+   "domain": "E18_Physical_Thing",
+   "range": "E4_Period"
+  },
+  "P9_consists_of": {
+   "label": "consists of",
+   "domain": "E4_Period",
+   "range": "E4_Period"
+  },
+  "P9i_forms_part_of": {
+   "label": "forms part of",
+   "domain": "E4_Period",
+   "range": "E4_Period"
+  },
+  "P10_falls_within": {
+   "label": "falls within",
+   "domain": "E92_Spacetime_Volume",
+   "range": "E92_Spacetime_Volume"
+  },
+  "P10i_contains": {
+   "label": "contains",
+   "domain": "E92_Spacetime_Volume",
+   "range": "E92_Spacetime_Volume"
+  },
+  "P11_had_participant": {
+   "label": "had participant",
+   "domain": "E5_Event",
+   "range": "E39_Actor"
+  },
+  "P11i_participated_in": {
+   "label": "participated in",
+   "domain": "E39_Actor",
+   "range": "E5_Event"
+  },
+  "P12_occurred_in_the_presence_of": {
+   "label": "occurred in the presence of",
+   "domain": "E5_Event",
+   "range": "E77_Persistent_Item"
+  },
+  "P12i_was_present_at": {
+   "label": "was present at",
+   "domain": "E77_Persistent_Item",
+   "range": "E5_Event"
+  },
+  "P13_destroyed": {
+   "label": "destroyed",
+   "domain": "E6_Destruction",
+   "range": "E18_Physical_Thing"
+  },
+  "P13i_was_destroyed_by": {
+   "label": "was destroyed by",
+   "domain": "E18_Physical_Thing",
+   "range": "E6_Destruction"
+  },
+  "P14_carried_out_by": {
+   "label": "carried out by",
+   "domain": "E7_Activity",
+   "range": "E39_Actor"
+  },
+  "P14i_performed": {
+   "label": "performed",
+   "domain": "E39_Actor",
+   "range": "E7_Activity"
+  },
+  "P15_was_influenced_by": {
+   "label": "was influenced by",
+   "domain": "E7_Activity",
+   "range": "E1_CRM_Entity"
+  },
+  "P15i_influenced": {
+   "label": "influenced",
+   "domain": "E1_CRM_Entity",
+   "range": "E7_Activity"
+  },
+  "P16_used_specific_object": {
+   "label": "used specific object",
+   "domain": "E7_Activity",
+   "range": "E70_Thing"
+  },
+  "P16i_was_used_for": {
+   "label": "was used for",
+   "domain": "E70_Thing",
+   "range": "E7_Activity"
+  },
+  "P17_was_motivated_by": {
+   "label": "was motivated by",
+   "domain": "E7_Activity",
+   "range": "E1_CRM_Entity"
+  },
+  "P17i_motivated": {
+   "label": "motivated",
+   "domain": "E1_CRM_Entity",
+   "range": "E7_Activity"
+  },
+  "P19_was_intended_use_of": {
+   "label": "was intended use of",
+   "domain": "E7_Activity",
+   "range": "E71_Human-Made_Thing"
+  },
+  "P19i_was_made_for": {
+   "label": "was made for",
+   "domain": "E71_Human-Made_Thing",
+   "range": "E7_Activity"
+  },
+  "P20_had_specific_purpose": {
+   "label": "had specific purpose",
+   "domain": "E7_Activity",
+   "range": "E5_Event"
+  },
+  "P20i_was_purpose_of": {
+   "label": "was purpose of",
+   "domain": "E5_Event",
+   "range": "E7_Activity"
+  },
+  "P21_had_general_purpose": {
+   "label": "had general purpose",
+   "domain": "E7_Activity",
+   "range": "E55_Type"
+  },
+  "P21i_was_purpose_of": {
+   "label": "was purpose of",
+   "domain": "E55_Type",
+   "range": "E7_Activity"
+  },
+  "P22_transferred_title_to": {
+   "label": "transferred title to",
+   "domain": "E8_Acquisition",
+   "range": "E39_Actor"
+  },
+  "P22i_acquired_title_through": {
+   "label": "acquired title through",
+   "domain": "E39_Actor",
+   "range": "E8_Acquisition"
+  },
+  "P23_transferred_title_from": {
+   "label": "transferred title from",
+   "domain": "E8_Acquisition",
+   "range": "E39_Actor"
+  },
+  "P23i_surrendered_title_through": {
+   "label": "surrendered title through",
+   "domain": "E39_Actor",
+   "range": "E8_Acquisition"
+  },
+  "P24_transferred_title_of": {
+   "label": "transferred title of",
+   "domain": "E8_Acquisition",
+   "range": "E18_Physical_Thing"
+  },
+  "P24i_changed_ownership_through": {
+   "label": "changed ownership through",
+   "domain": "E18_Physical_Thing",
+   "range": "E8_Acquisition"
+  },
+  "P25_moved": {
+   "label": "moved",
+   "domain": "E9_Move",
+   "range": "E19_Physical_Object"
+  },
+  "P25i_moved_by": {
+   "label": "moved by",
+   "domain": "E19_Physical_Object",
+   "range": "E9_Move"
+  },
+  "P26_moved_to": {
+   "label": "moved to",
+   "domain": "E9_Move",
+   "range": "E53_Place"
+  },
+  "P26i_was_destination_of": {
+   "label": "was destination of",
+   "domain": "E53_Place",
+   "range": "E9_Move"
+  },
+  "P27_moved_from": {
+   "label": "moved from",
+   "domain": "E9_Move",
+   "range": "E53_Place"
+  },
+  "P27i_was_origin_of": {
+   "label": "was origin of",
+   "domain": "E53_Place",
+   "range": "E9_Move"
+  },
+  "P28_custody_surrendered_by": {
+   "label": "custody surrendered by",
+   "domain": "E10_Transfer_of_Custody",
+   "range": "E39_Actor"
+  },
+  "P28i_surrendered_custody_through": {
+   "label": "surrendered custody through",
+   "domain": "E39_Actor",
+   "range": "E10_Transfer_of_Custody"
+  },
+  "P29_custody_received_by": {
+   "label": "custody received by",
+   "domain": "E10_Transfer_of_Custody",
+   "range": "E39_Actor"
+  },
+  "P29i_received_custody_through": {
+   "label": "received custody through",
+   "domain": "E39_Actor",
+   "range": "E10_Transfer_of_Custody"
+  },
+  "P30_transferred_custody_of": {
+   "label": "transferred custody of",
+   "domain": "E10_Transfer_of_Custody",
+   "range": "E18_Physical_Thing"
+  },
+  "P30i_custody_transferred_through": {
+   "label": "custody transferred through",
+   "domain": "E18_Physical_Thing",
+   "range": "E10_Transfer_of_Custody"
+  },
+  "P31_has_modified": {
+   "label": "has modified",
+   "domain": "E11_Modification",
+   "range": "E18_Physical_Thing"
+  },
+  "P31i_was_modified_by": {
+   "label": "was modified by",
+   "domain": "E18_Physical_Thing",
+   "range": "E11_Modification"
+  },
+  "P32_used_general_technique": {
+   "label": "used general technique",
+   "domain": "E7_Activity",
+   "range": "E55_Type"
+  },
+  "P32i_was_technique_of": {
+   "label": "was technique of",
+   "domain": "E55_Type",
+   "range": "E7_Activity"
+  },
+  "P33_used_specific_technique": {
+   "label": "used specific technique",
+   "domain": "E7_Activity",
+   "range": "E29_Design_or_Procedure"
+  },
+  "P33i_was_used_by": {
+   "label": "was used by",
+   "domain": "E29_Design_or_Procedure",
+   "range": "E7_Activity"
+  },
+  "P34_concerned": {
+   "label": "concerned",
+   "domain": "E14_Condition_Assessment",
+   "range": "E18_Physical_Thing"
+  },
+  "P34i_was_assessed_by": {
+   "label": "was assessed by",
+   "domain": "E18_Physical_Thing",
+   "range": "E14_Condition_Assessment"
+  },
+  "P35_has_identified": {
+   "label": "has identified",
+   "domain": "E14_Condition_Assessment",
+   "range": "E3_Condition_State"
+  },
+  "P35i_was_identified_by": {
+   "label": "was identified by",
+   "domain": "E3_Condition_State",
+   "range": "E14_Condition_Assessment"
+  },
+  "P37_assigned": {
+   "label": "assigned",
+   "domain": "E15_Identifier_Assignment",
+   "range": "E42_Identifier"
+  },
+  "P37i_was_assigned_by": {
+   "label": "was assigned by",
+   "domain": "E42_Identifier",
+   "range": "E15_Identifier_Assignment"
+  },
+  "P38_deassigned": {
+   "label": "deassigned",
+   "domain": "E15_Identifier_Assignment",
+   "range": "E42_Identifier"
+  },
+  "P38i_was_deassigned_by": {
+   "label": "was deassigned by",
+   "domain": "E42_Identifier",
+   "range": "E15_Identifier_Assignment"
+  },
+  "P39_measured": {
+   "label": "measured",
+   "domain": "E16_Measurement",
+   "range": "E18_Physical_Thing"
+  },
+  "P39i_was_measured_by": {
+   "label": "was measured by",
+   "domain": "E18_Physical_Thing",
+   "range": "E16_Measurement"
+  },
+  "P40_observed_dimension": {
+   "label": "observed dimension",
+   "domain": "E16_Measurement",
+   "range": "E54_Dimension"
+  },
+  "P40i_was_observed_in": {
+   "label": "was observed in",
+   "domain": "E54_Dimension",
+   "range": "E16_Measurement"
+  },
+  "P41_classified": {
+   "label": "classified",
+   "domain": "E17_Type_Assignment",
+   "range": "E1_CRM_Entity"
+  },
+  "P41i_was_classified_by": {
+   "label": "was classified by",
+   "domain": "E1_CRM_Entity",
+   "range": "E17_Type_Assignment"
+  },
+  "P42_assigned": {
+   "label": "assigned",
+   "domain": "E17_Type_Assignment",
+   "range": "E55_Type"
+  },
+  "P42i_was_assigned_by": {
+   "label": "was assigned by",
+   "domain": "E55_Type",
+   "range": "E17_Type_Assignment"
+  },
+  "P43_has_dimension": {
+   "label": "has dimension",
+   "domain": "E70_Thing",
+   "range": "E54_Dimension"
+  },
+  "P43i_is_dimension_of": {
+   "label": "is dimension of",
+   "domain": "E54_Dimension",
+   "range": "E70_Thing"
+  },
+  "P44_has_condition": {
+   "label": "has condition",
+   "domain": "E18_Physical_Thing",
+   "range": "E3_Condition_State"
+  },
+  "P44i_is_condition_of": {
+   "label": "is condition of",
+   "domain": "E3_Condition_State",
+   "range": "E18_Physical_Thing"
+  },
+  "P45_consists_of": {
+   "label": "consists of",
+   "domain": "E18_Physical_Thing",
+   "range": "E57_Material"
+  },
+  "P45i_is_incorporated_in": {
+   "label": "is incorporated in",
+   "domain": "E57_Material",
+   "range": "E18_Physical_Thing"
+  },
+  "P46_is_composed_of": {
+   "label": "is composed of",
+   "domain": "E18_Physical_Thing",
+   "range": "E18_Physical_Thing"
+  },
+  "P46i_forms_part_of": {
+   "label": "forms part of",
+   "domain": "E18_Physical_Thing",
+   "range": "E18_Physical_Thing"
+  },
+  "P48_has_preferred_identifier": {
+   "label": "has preferred identifier",
+   "domain": "E1_CRM_Entity",
+   "range": "E42_Identifier"
+  },
+  "P48i_is_preferred_identifier_of": {
+   "label": "is preferred identifier of",
+   "domain": "E42_Identifier",
+   "range": "E1_CRM_Entity"
+  },
+  "P49_has_former_or_current_keeper": {
+   "label": "has former or current keeper",
+   "domain": "E18_Physical_Thing",
+   "range": "E39_Actor"
+  },
+  "P49i_is_former_or_current_keeper_of": {
+   "label": "is former or current keeper of",
+   "domain": "E39_Actor",
+   "range": "E18_Physical_Thing"
+  },
+  "P50_has_current_keeper": {
+   "label": "has current keeper",
+   "domain": "E18_Physical_Thing",
+   "range": "E39_Actor"
+  },
+  "P50i_is_current_keeper_of": {
+   "label": "is current keeper of",
+   "domain": "E39_Actor",
+   "range": "E18_Physical_Thing"
+  },
+  "P51_has_former_or_current_owner": {
+   "label": "has former or current owner",
+   "domain": "E18_Physical_Thing",
+   "range": "E39_Actor"
+  },
+  "P51i_is_former_or_current_owner_of": {
+   "label": "is former or current owner of",
+   "domain": "E39_Actor",
+   "range": "E18_Physical_Thing"
+  },
+  "P52_has_current_owner": {
+   "label": "has current owner",
+   "domain": "E18_Physical_Thing",
+   "range": "E39_Actor"
+  },
+  "P52i_is_current_owner_of": {
+   "label": "is current owner of",
+   "domain": "E39_Actor",
+   "range": "E18_Physical_Thing"
+  },
+  "P53_has_former_or_current_location": {
+   "label": "has former or current location",
+   "domain": "E18_Physical_Thing",
+   "range": "E53_Place"
+  },
+  "P53i_is_former_or_current_location_of": {
+   "label": "is former or current location of",
+   "domain": "E53_Place",
+   "range": "E18_Physical_Thing"
+  },
+  "P54_has_current_permanent_location": {
+   "label": "has current permanent location",
+   "domain": "E19_Physical_Object",
+   "range": "E53_Place"
+  },
+  "P54i_is_current_permanent_location_of": {
+   "label": "is current permanent location of",
+   "domain": "E53_Place",
+   "range": "E19_Physical_Object"
+  },
+  "P55_has_current_location": {
+   "label": "has current location",
+   "domain": "E19_Physical_Object",
+   "range": "E53_Place"
+  },
+  "P55i_currently_holds": {
+   "label": "currently holds",
+   "domain": "E53_Place",
+   "range": "E19_Physical_Object"
+  },
+  "P56_bears_feature": {
+   "label": "bears feature",
+   "domain": "E19_Physical_Object",
+   "range": "E26_Physical_Feature"
+  },
+  "P56i_is_found_on": {
+   "label": "is found on",
+   "domain": "E26_Physical_Feature",
+   "range": "E19_Physical_Object"
+  },
+  "P57_has_number_of_parts": {
+   "label": "has number of parts",
+   "domain": "E19_Physical_Object",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P59_has_section": {
+   "label": "has section",
+   "domain": "E18_Physical_Thing",
+   "range": "E53_Place"
+  },
+  "P59i_is_located_on_or_within": {
+   "label": "is located on or within",
+   "domain": "E53_Place",
+   "range": "E18_Physical_Thing"
+  },
+  "P62_depicts": {
+   "label": "depicts",
+   "domain": "E24_Physical_Human-Made_Thing",
+   "range": "E1_CRM_Entity"
+  },
+  "P62i_is_depicted_by": {
+   "label": "is depicted by",
+   "domain": "E1_CRM_Entity",
+   "range": "E24_Physical_Human-Made_Thing"
+  },
+  "P65_shows_visual_item": {
+   "label": "shows visual item",
+   "domain": "E24_Physical_Human-Made_Thing",
+   "range": "E36_Visual_Item"
+  },
+  "P65i_is_shown_by": {
+   "label": "is shown by",
+   "domain": "E36_Visual_Item",
+   "range": "E24_Physical_Human-Made_Thing"
+  },
+  "P67_refers_to": {
+   "label": "refers to",
+   "domain": "E89_Propositional_Object",
+   "range": "E1_CRM_Entity"
+  },
+  "P67i_is_referred_to_by": {
+   "label": "is referred to by",
+   "domain": "E1_CRM_Entity",
+   "range": "E89_Propositional_Object"
+  },
+  "P68_foresees_use_of": {
+   "label": "foresees use of",
+   "domain": "E29_Design_or_Procedure",
+   "range": "E57_Material"
+  },
+  "P68i_use_foreseen_by": {
+   "label": "use foreseen by",
+   "domain": "E57_Material",
+   "range": "E29_Design_or_Procedure"
+  },
+  "P69_has_association_with": {
+   "label": "has association with",
+   "domain": "E29_Design_or_Procedure",
+   "range": "E29_Design_or_Procedure"
+  },
+  "P69i_is_associated_with": {
+   "label": "is associated with",
+   "domain": "E29_Design_or_Procedure",
+   "range": "E29_Design_or_Procedure"
+  },
+  "P70_documents": {
+   "label": "documents",
+   "domain": "E31_Document",
+   "range": "E1_CRM_Entity"
+  },
+  "P70i_is_documented_in": {
+   "label": "is documented in",
+   "domain": "E1_CRM_Entity",
+   "range": "E31_Document"
+  },
+  "P71_lists": {
+   "label": "lists",
+   "domain": "E32_Authority_Document",
+   "range": "E1_CRM_Entity"
+  },
+  "P71i_is_listed_in": {
+   "label": "is listed in",
+   "domain": "E1_CRM_Entity",
+   "range": "E32_Authority_Document"
+  },
+  "P72_has_language": {
+   "label": "has language",
+   "domain": "E33_Linguistic_Object",
+   "range": "E56_Language"
+  },
+  "P72i_is_language_of": {
+   "label": "is language of",
+   "domain": "E56_Language",
+   "range": "E33_Linguistic_Object"
+  },
+  "P73_has_translation": {
+   "label": "has translation",
+   "domain": "E33_Linguistic_Object",
+   "range": "E33_Linguistic_Object"
+  },
+  "P73i_is_translation_of": {
+   "label": "is translation of",
+   "domain": "E33_Linguistic_Object",
+   "range": "E33_Linguistic_Object"
+  },
+  "P74_has_current_or_former_residence": {
+   "label": "has current or former residence",
+   "domain": "E39_Actor",
+   "range": "E53_Place"
+  },
+  "P74i_is_current_or_former_residence_of": {
+   "label": "is current or former residence of",
+   "domain": "E53_Place",
+   "range": "E39_Actor"
+  },
+  "P75_possesses": {
+   "label": "possesses",
+   "domain": "E39_Actor",
+   "range": "E30_Right"
+  },
+  "P75i_is_possessed_by": {
+   "label": "is possessed by",
+   "domain": "E30_Right",
+   "range": "E39_Actor"
+  },
+  "P76_has_contact_point": {
+   "label": "has contact point",
+   "domain": "E39_Actor",
+   "range": "E41_Appellation"
+  },
+  "P76i_provides_access_to": {
+   "label": "provides access to",
+   "domain": "E41_Appellation",
+   "range": "E39_Actor"
+  },
+  "P79_beginning_is_qualified_by": {
+   "label": "beginning is qualified by",
+   "domain": "E52_Time-Span",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P80_end_is_qualified_by": {
+   "label": "end is qualified by",
+   "domain": "E52_Time-Span",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P81_ongoing_throughout": {
+   "label": "ongoing throughout",
+   "domain": "E52_Time-Span",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P81a_end_of_the_begin": {
+   "label": "end of the begin",
+   "domain": "E52_Time-Span",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P81b_begin_of_the_end": {
+   "label": "begin of the end",
+   "domain": "E52_Time-Span",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P82_at_some_time_within": {
+   "label": "at some time within",
+   "domain": "E52_Time-Span",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P82a_begin_of_the_begin": {
+   "label": "begin of the begin",
+   "domain": "E52_Time-Span",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P82b_end_of_the_end": {
+   "label": "end of the end",
+   "domain": "E52_Time-Span",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P86_falls_within": {
+   "label": "falls within",
+   "domain": "E52_Time-Span",
+   "range": "E52_Time-Span"
+  },
+  "P86i_contains": {
+   "label": "contains",
+   "domain": "E52_Time-Span",
+   "range": "E52_Time-Span"
+  },
+  "P89_falls_within": {
+   "label": "falls within",
+   "domain": "E53_Place",
+   "range": "E53_Place"
+  },
+  "P89i_contains": {
+   "label": "contains",
+   "domain": "E53_Place",
+   "range": "E53_Place"
+  },
+  "P90_has_value": {
+   "label": "has value",
+   "domain": "E54_Dimension",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P90a_has_lower_value_limit": {
+   "label": "has lower value limit",
+   "domain": "E54_Dimension",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P90b_has_upper_value_limit": {
+   "label": "has upper value limit",
+   "domain": "E54_Dimension",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P91_has_unit": {
+   "label": "has unit",
+   "domain": "E54_Dimension",
+   "range": "E58_Measurement_Unit"
+  },
+  "P91i_is_unit_of": {
+   "label": "is unit of",
+   "domain": "E58_Measurement_Unit",
+   "range": "E54_Dimension"
+  },
+  "P92_brought_into_existence": {
+   "label": "brought into existence",
+   "domain": "E63_Beginning_of_Existence",
+   "range": "E77_Persistent_Item"
+  },
+  "P92i_was_brought_into_existence_by": {
+   "label": "was brought into existence by",
+   "domain": "E77_Persistent_Item",
+   "range": "E63_Beginning_of_Existence"
+  },
+  "P93_took_out_of_existence": {
+   "label": "took out of existence",
+   "domain": "E64_End_of_Existence",
+   "range": "E77_Persistent_Item"
+  },
+  "P93i_was_taken_out_of_existence_by": {
+   "label": "was taken out of existence by",
+   "domain": "E77_Persistent_Item",
+   "range": "E64_End_of_Existence"
+  },
+  "P94_has_created": {
+   "label": "has created",
+   "domain": "E65_Creation",
+   "range": "E28_Conceptual_Object"
+  },
+  "P94i_was_created_by": {
+   "label": "was created by",
+   "domain": "E28_Conceptual_Object",
+   "range": "E65_Creation"
+  },
+  "P95_has_formed": {
+   "label": "has formed",
+   "domain": "E66_Formation",
+   "range": "E74_Group"
+  },
+  "P95i_was_formed_by": {
+   "label": "was formed by",
+   "domain": "E74_Group",
+   "range": "E66_Formation"
+  },
+  "P96_by_mother": {
+   "label": "by mother",
+   "domain": "E67_Birth",
+   "range": "E21_Person"
+  },
+  "P96i_gave_birth": {
+   "label": "gave birth",
+   "domain": "E21_Person",
+   "range": "E67_Birth"
+  },
+  "P97_from_father": {
+   "label": "from father",
+   "domain": "E67_Birth",
+   "range": "E21_Person"
+  },
+  "P97i_was_father_for": {
+   "label": "was father for",
+   "domain": "E21_Person",
+   "range": "E67_Birth"
+  },
+  "P98_brought_into_life": {
+   "label": "brought into life",
+   "domain": "E67_Birth",
+   "range": "E21_Person"
+  },
+  "P98i_was_born": {
+   "label": "was born",
+   "domain": "E21_Person",
+   "range": "E67_Birth"
+  },
+  "P99_dissolved": {
+   "label": "dissolved",
+   "domain": "E68_Dissolution",
+   "range": "E74_Group"
+  },
+  "P99i_was_dissolved_by": {
+   "label": "was dissolved by",
+   "domain": "E74_Group",
+   "range": "E68_Dissolution"
+  },
+  "P100_was_death_of": {
+   "label": "was death of",
+   "domain": "E69_Death",
+   "range": "E21_Person"
+  },
+  "P100i_died_in": {
+   "label": "died in",
+   "domain": "E21_Person",
+   "range": "E69_Death"
+  },
+  "P101_had_as_general_use": {
+   "label": "had as general use",
+   "domain": "E70_Thing",
+   "range": "E55_Type"
+  },
+  "P101i_was_use_of": {
+   "label": "was use of",
+   "domain": "E55_Type",
+   "range": "E70_Thing"
+  },
+  "P102_has_title": {
+   "label": "has title",
+   "domain": "E71_Human-Made_Thing",
+   "range": "E35_Title"
+  },
+  "P102i_is_title_of": {
+   "label": "is title of",
+   "domain": "E35_Title",
+   "range": "E71_Human-Made_Thing"
+  },
+  "P103_was_intended_for": {
+   "label": "was intended for",
+   "domain": "E71_Human-Made_Thing",
+   "range": "E55_Type"
+  },
+  "P103i_was_intention_of": {
+   "label": "was intention of",
+   "domain": "E55_Type",
+   "range": "E71_Human-Made_Thing"
+  },
+  "P104_is_subject_to": {
+   "label": "is subject to",
+   "domain": "E72_Legal_Object",
+   "range": "E30_Right"
+  },
+  "P104i_applies_to": {
+   "label": "applies to",
+   "domain": "E30_Right",
+   "range": "E72_Legal_Object"
+  },
+  "P105_right_held_by": {
+   "label": "right held by",
+   "domain": "E72_Legal_Object",
+   "range": "E39_Actor"
+  },
+  "P105i_has_right_on": {
+   "label": "has right on",
+   "domain": "E39_Actor",
+   "range": "E72_Legal_Object"
+  },
+  "P106_is_composed_of": {
+   "label": "is composed of",
+   "domain": "E90_Symbolic_Object",
+   "range": "E90_Symbolic_Object"
+  },
+  "P106i_forms_part_of": {
+   "label": "forms part of",
+   "domain": "E90_Symbolic_Object",
+   "range": "E90_Symbolic_Object"
+  },
+  "P107_has_current_or_former_member": {
+   "label": "has current or former member",
+   "domain": "E74_Group",
+   "range": "E39_Actor"
+  },
+  "P107i_is_current_or_former_member_of": {
+   "label": "is current or former member of",
+   "domain": "E39_Actor",
+   "range": "E74_Group"
+  },
+  "P108_has_produced": {
+   "label": "has produced",
+   "domain": "E12_Production",
+   "range": "E24_Physical_Human-Made_Thing"
+  },
+  "P108i_was_produced_by": {
+   "label": "was produced by",
+   "domain": "E24_Physical_Human-Made_Thing",
+   "range": "E12_Production"
+  },
+  "P109_has_current_or_former_curator": {
+   "label": "has current or former curator",
+   "domain": "E78_Curated_Holding",
+   "range": "E39_Actor"
+  },
+  "P109i_is_current_or_former_curator_of": {
+   "label": "is current or former curator of",
+   "domain": "E39_Actor",
+   "range": "E78_Curated_Holding"
+  },
+  "P110_augmented": {
+   "label": "augmented",
+   "domain": "E79_Part_Addition",
+   "range": "E18_Physical_Thing"
+  },
+  "P110i_was_augmented_by": {
+   "label": "was augmented by",
+   "domain": "E18_Physical_Thing",
+   "range": "E79_Part_Addition"
+  },
+  "P111_added": {
+   "label": "added",
+   "domain": "E79_Part_Addition",
+   "range": "E18_Physical_Thing"
+  },
+  "P111i_was_added_by": {
+   "label": "was added by",
+   "domain": "E18_Physical_Thing",
+   "range": "E79_Part_Addition"
+  },
+  "P112_diminished": {
+   "label": "diminished",
+   "domain": "E80_Part_Removal",
+   "range": "E18_Physical_Thing"
+  },
+  "P112i_was_diminished_by": {
+   "label": "was diminished by",
+   "domain": "E18_Physical_Thing",
+   "range": "E80_Part_Removal"
+  },
+  "P113_removed": {
+   "label": "removed",
+   "domain": "E80_Part_Removal",
+   "range": "E18_Physical_Thing"
+  },
+  "P113i_was_removed_by": {
+   "label": "was removed by",
+   "domain": "E18_Physical_Thing",
+   "range": "E80_Part_Removal"
+  },
+  "P121_overlaps_with": {
+   "label": "overlaps with",
+   "domain": "E53_Place",
+   "range": "E53_Place"
+  },
+  "P122_borders_with": {
+   "label": "borders with",
+   "domain": "E53_Place",
+   "range": "E53_Place"
+  },
+  "P123_resulted_in": {
+   "label": "resulted in",
+   "domain": "E81_Transformation",
+   "range": "E18_Physical_Thing"
+  },
+  "P123i_resulted_from": {
+   "label": "resulted from",
+   "domain": "E18_Physical_Thing",
+   "range": "E81_Transformation"
+  },
+  "P124_transformed": {
+   "label": "transformed",
+   "domain": "E81_Transformation",
+   "range": "E18_Physical_Thing"
+  },
+  "P124i_was_transformed_by": {
+   "label": "was transformed by",
+   "domain": "E18_Physical_Thing",
+   "range": "E81_Transformation"
+  },
+  "P125_used_object_of_type": {
+   "label": "used object of type",
+   "domain": "E7_Activity",
+   "range": "E55_Type"
+  },
+  "P125i_was_type_of_object_used_in": {
+   "label": "was type of object used in",
+   "domain": "E55_Type",
+   "range": "E7_Activity"
+  },
+  "P126_employed": {
+   "label": "employed",
+   "domain": "E11_Modification",
+   "range": "E57_Material"
+  },
+  "P126i_was_employed_in": {
+   "label": "was employed in",
+   "domain": "E57_Material",
+   "range": "E11_Modification"
+  },
+  "P127_has_broader_term": {
+   "label": "has broader term",
+   "domain": "E55_Type",
+   "range": "E55_Type"
+  },
+  "P127i_has_narrower_term": {
+   "label": "has narrower term",
+   "domain": "E55_Type",
+   "range": "E55_Type"
+  },
+  "P128_carries": {
+   "label": "carries",
+   "domain": "E18_Physical_Thing",
+   "range": "E90_Symbolic_Object"
+  },
+  "P128i_is_carried_by": {
+   "label": "is carried by",
+   "domain": "E90_Symbolic_Object",
+   "range": "E18_Physical_Thing"
+  },
+  "P129_is_about": {
+   "label": "is about",
+   "domain": "E89_Propositional_Object",
+   "range": "E1_CRM_Entity"
+  },
+  "P129i_is_subject_of": {
+   "label": "is subject of",
+   "domain": "E1_CRM_Entity",
+   "range": "E89_Propositional_Object"
+  },
+  "P130_shows_features_of": {
+   "label": "shows features of",
+   "domain": "E70_Thing",
+   "range": "E70_Thing"
+  },
+  "P130i_features_are_also_found_on": {
+   "label": "features are also found on",
+   "domain": "E70_Thing",
+   "range": "E70_Thing"
+  },
+  "P132_spatiotemporally_overlaps_with": {
+   "label": "spatiotemporally overlaps with",
+   "domain": "E92_Spacetime_Volume",
+   "range": "E92_Spacetime_Volume"
+  },
+  "P133_is_spatiotemporally_separated_from": {
+   "label": "is spatiotemporally separated from",
+   "domain": "E92_Spacetime_Volume",
+   "range": "E92_Spacetime_Volume"
+  },
+  "P134_continued": {
+   "label": "continued",
+   "domain": "E7_Activity",
+   "range": "E7_Activity"
+  },
+  "P134i_was_continued_by": {
+   "label": "was continued by",
+   "domain": "E7_Activity",
+   "range": "E7_Activity"
+  },
+  "P135_created_type": {
+   "label": "created type",
+   "domain": "E83_Type_Creation",
+   "range": "E55_Type"
+  },
+  "P135i_was_created_by": {
+   "label": "was created by",
+   "domain": "E55_Type",
+   "range": "E83_Type_Creation"
+  },
+  "P136_was_based_on": {
+   "label": "was based on",
+   "domain": "E83_Type_Creation",
+   "range": "E1_CRM_Entity"
+  },
+  "P136i_supported_type_creation": {
+   "label": "supported type creation",
+   "domain": "E1_CRM_Entity",
+   "range": "E83_Type_Creation"
+  },
+  "P137_exemplifies": {
+   "label": "exemplifies",
+   "domain": "E1_CRM_Entity",
+   "range": "E55_Type"
+  },
+  "P137i_is_exemplified_by": {
+   "label": "is exemplified by",
+   "domain": "E55_Type",
+   "range": "E1_CRM_Entity"
+  },
+  "P138_represents": {
+   "label": "represents",
+   "domain": "E36_Visual_Item",
+   "range": "E1_CRM_Entity"
+  },
+  "P138i_has_representation": {
+   "label": "has representation",
+   "domain": "E1_CRM_Entity",
+   "range": "E36_Visual_Item"
+  },
+  "P139_has_alternative_form": {
+   "label": "has alternative form",
+   "domain": "E41_Appellation",
+   "range": "E41_Appellation"
+  },
+  "P139i_is_alternative_form_of": {
+   "label": "is alternative form of",
+   "domain": "E41_Appellation",
+   "range": "E41_Appellation"
+  },
+  "P140_assigned_attribute_to": {
+   "label": "assigned attribute to",
+   "domain": "E13_Attribute_Assignment",
+   "range": "E1_CRM_Entity"
+  },
+  "P140i_was_attributed_by": {
+   "label": "was attributed by",
+   "domain": "E1_CRM_Entity",
+   "range": "E13_Attribute_Assignment"
+  },
+  "P141_assigned": {
+   "label": "assigned",
+   "domain": "E13_Attribute_Assignment",
+   "range": "E1_CRM_Entity"
+  },
+  "P141i_was_assigned_by": {
+   "label": "was assigned by",
+   "domain": "E1_CRM_Entity",
+   "range": "E13_Attribute_Assignment"
+  },
+  "P142_used_constituent": {
+   "label": "used constituent",
+   "domain": "E15_Identifier_Assignment",
+   "range": "E90_Symbolic_Object"
+  },
+  "P142i_was_used_in": {
+   "label": "was used in",
+   "domain": "E90_Symbolic_Object",
+   "range": "E15_Identifier_Assignment"
+  },
+  "P143_joined": {
+   "label": "joined",
+   "domain": "E85_Joining",
+   "range": "E39_Actor"
+  },
+  "P143i_was_joined_by": {
+   "label": "was joined by",
+   "domain": "E39_Actor",
+   "range": "E85_Joining"
+  },
+  "P144_joined_with": {
+   "label": "joined with",
+   "domain": "E85_Joining",
+   "range": "E74_Group"
+  },
+  "P144i_gained_member_by": {
+   "label": "gained member by",
+   "domain": "E74_Group",
+   "range": "E85_Joining"
+  },
+  "P145_separated": {
+   "label": "separated",
+   "domain": "E86_Leaving",
+   "range": "E39_Actor"
+  },
+  "P145i_left_by": {
+   "label": "left by",
+   "domain": "E39_Actor",
+   "range": "E86_Leaving"
+  },
+  "P146_separated_from": {
+   "label": "separated from",
+   "domain": "E86_Leaving",
+   "range": "E74_Group"
+  },
+  "P146i_lost_member_by": {
+   "label": "lost member by",
+   "domain": "E74_Group",
+   "range": "E86_Leaving"
+  },
+  "P147_curated": {
+   "label": "curated",
+   "domain": "E87_Curation_Activity",
+   "range": "E78_Curated_Holding"
+  },
+  "P147i_was_curated_by": {
+   "label": "was curated by",
+   "domain": "E78_Curated_Holding",
+   "range": "E87_Curation_Activity"
+  },
+  "P148_has_component": {
+   "label": "has component",
+   "domain": "E89_Propositional_Object",
+   "range": "E89_Propositional_Object"
+  },
+  "P148i_is_component_of": {
+   "label": "is component of",
+   "domain": "E89_Propositional_Object",
+   "range": "E89_Propositional_Object"
+  },
+  "P150_defines_typical_parts_of": {
+   "label": "defines typical parts of",
+   "domain": "E55_Type",
+   "range": "E55_Type"
+  },
+  "P150i_defines_typical_wholes_for": {
+   "label": "defines typical wholes for",
+   "domain": "E55_Type",
+   "range": "E55_Type"
+  },
+  "P151_was_formed_from": {
+   "label": "was formed from",
+   "domain": "E66_Formation",
+   "range": "E74_Group"
+  },
+  "P151i_participated_in": {
+   "label": "participated in",
+   "domain": "E74_Group",
+   "range": "E66_Formation"
+  },
+  "P152_has_parent": {
+   "label": "has parent",
+   "domain": "E21_Person",
+   "range": "E21_Person"
+  },
+  "P152i_is_parent_of": {
+   "label": "is parent of",
+   "domain": "E21_Person",
+   "range": "E21_Person"
+  },
+  "P156_occupies": {
+   "label": "occupies",
+   "domain": "E18_Physical_Thing",
+   "range": "E53_Place"
+  },
+  "P156i_is_occupied_by": {
+   "label": "is occupied by",
+   "domain": "E53_Place",
+   "range": "E18_Physical_Thing"
+  },
+  "P157_is_at_rest_relative_to": {
+   "label": "is at rest relative to",
+   "domain": "E53_Place",
+   "range": "E18_Physical_Thing"
+  },
+  "P157i_provides_reference_space_for": {
+   "label": "provides reference space for",
+   "domain": "E18_Physical_Thing",
+   "range": "E53_Place"
+  },
+  "P160_has_temporal_projection": {
+   "label": "has temporal projection",
+   "domain": "E92_Spacetime_Volume",
+   "range": "E52_Time-Span"
+  },
+  "P160i_is_temporal_projection_of": {
+   "label": "is temporal projection of",
+   "domain": "E52_Time-Span",
+   "range": "E92_Spacetime_Volume"
+  },
+  "P161_has_spatial_projection": {
+   "label": "has spatial projection",
+   "domain": "E92_Spacetime_Volume",
+   "range": "E53_Place"
+  },
+  "P161i_is_spatial_projection_of": {
+   "label": "is spatial projection of",
+   "domain": "E53_Place",
+   "range": "E92_Spacetime_Volume"
+  },
+  "P164_is_temporally_specified_by": {
+   "label": "is temporally specified by",
+   "domain": "E93_Presence",
+   "range": "E52_Time-Span"
+  },
+  "P164i_temporally_specifies": {
+   "label": "temporally specifies",
+   "domain": "E52_Time-Span",
+   "range": "E93_Presence"
+  },
+  "P165_incorporates": {
+   "label": "incorporates",
+   "domain": "E73_Information_Object",
+   "range": "E90_Symbolic_Object"
+  },
+  "P165i_is_incorporated_in": {
+   "label": "is incorporated in",
+   "domain": "E90_Symbolic_Object",
+   "range": "E73_Information_Object"
+  },
+  "P166_was_a_presence_of": {
+   "label": "was a presence of",
+   "domain": "E93_Presence",
+   "range": "E92_Spacetime_Volume"
+  },
+  "P166i_had_presence": {
+   "label": "had presence",
+   "domain": "E92_Spacetime_Volume",
+   "range": "E93_Presence"
+  },
+  "P167_was_within": {
+   "label": "was within",
+   "domain": "E93_Presence",
+   "range": "E53_Place"
+  },
+  "P167i_includes": {
+   "label": "includes",
+   "domain": "E53_Place",
+   "range": "E93_Presence"
+  },
+  "P168_place_is_defined_by": {
+   "label": "place is defined by",
+   "domain": "E53_Place",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P169i_spacetime_volume_is_defined_by": {
+   "label": "spacetime volume is defined by",
+   "domain": "E92_Spacetime_Volume",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P170i_time_is_defined_by": {
+   "label": "time is defined by",
+   "domain": "E52_Time-Span",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P171_at_some_place_within": {
+   "label": "at some place within",
+   "domain": "E53_Place",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P172_contains": {
+   "label": "contains",
+   "domain": "E53_Place",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P173_starts_before_or_with_the_end_of": {
+   "label": "starts before or with the end of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P173i_ends_after_or_with_the_start_of": {
+   "label": "ends after or with the start of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P174_starts_before_the_end_of": {
+   "label": "starts before the end of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P174i_ends_after_the_start_of": {
+   "label": "ends after the start of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P175_starts_before_or_with_the_start_of": {
+   "label": "starts before or with the start of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P175i_starts_after_or_with_the_start_of": {
+   "label": "starts after or with the start of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P176_starts_before_the_start_of": {
+   "label": "starts before the start of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P176i_starts_after_the_start_of": {
+   "label": "starts after the start of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P177_assigned_property_of_type": {
+   "label": "assigned property of type",
+   "domain": "E13_Attribute_Assignment",
+   "range": "E55_Type"
+  },
+  "P177i_is_type_of_property_assigned": {
+   "label": "is type of property assigned",
+   "domain": "E55_Type",
+   "range": "E13_Attribute_Assignment"
+  },
+  "P179_had_sales_price": {
+   "label": "had sales price",
+   "domain": "E96_Purchase",
+   "range": "E97_Monetary_Amount"
+  },
+  "P179i_was_sales_price_of": {
+   "label": "was sales price of",
+   "domain": "E97_Monetary_Amount",
+   "range": "E96_Purchase"
+  },
+  "P180_has_currency": {
+   "label": "has currency",
+   "domain": "E97_Monetary_Amount",
+   "range": "E98_Currency"
+  },
+  "P180i_was_currency_of": {
+   "label": "was currency of",
+   "domain": "E98_Currency",
+   "range": "E97_Monetary_Amount"
+  },
+  "P182_ends_before_or_with_the_start_of": {
+   "label": "ends before or with the start of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P182i_starts_after_or_with_the_end_of": {
+   "label": "starts after or with the end of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P183_ends_before_the_start_of": {
+   "label": "ends before the start of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P183i_starts_after_the_end_of": {
+   "label": "starts after the end of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P184_ends_before_or_with_the_end_of": {
+   "label": "ends before or with the end of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P184i_ends_with_or_after_the_end_of": {
+   "label": "ends with or after the end of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P185_ends_before_the_end_of": {
+   "label": "ends before the end of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P185i_ends_after_the_end_of": {
+   "label": "ends after the end of",
+   "domain": "E2_Temporal_Entity",
+   "range": "E2_Temporal_Entity"
+  },
+  "P186_produced_thing_of_product_type": {
+   "label": "produced thing of product type",
+   "domain": "E12_Production",
+   "range": "E99_Product_Type"
+  },
+  "P186i_is_produced_by": {
+   "label": "is produced by",
+   "domain": "E99_Product_Type",
+   "range": "E12_Production"
+  },
+  "P187_has_production_plan": {
+   "label": "has production plan",
+   "domain": "E99_Product_Type",
+   "range": "E29_Design_or_Procedure"
+  },
+  "P187i_is_production_plan_for": {
+   "label": "is production plan for",
+   "domain": "E29_Design_or_Procedure",
+   "range": "E99_Product_Type"
+  },
+  "P188_requires_production_tool": {
+   "label": "requires production tool",
+   "domain": "E99_Product_Type",
+   "range": "E19_Physical_Object"
+  },
+  "P188i_is_production_tool_for": {
+   "label": "is production tool for",
+   "domain": "E19_Physical_Object",
+   "range": "E99_Product_Type"
+  },
+  "P189_approximates": {
+   "label": "approximates",
+   "domain": "E53_Place",
+   "range": "E53_Place"
+  },
+  "P189i_is_approximated_by": {
+   "label": "is approximated by",
+   "domain": "E53_Place",
+   "range": "E53_Place"
+  },
+  "P190_has_symbolic_content": {
+   "label": "has symbolic content",
+   "domain": "E90_Symbolic_Object",
+   "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+  },
+  "P191_had_duration": {
+   "label": "had duration",
+   "domain": "E52_Time-Span",
+   "range": "E54_Dimension"
+  },
+  "P191i_was_duration_of": {
+   "label": "was duration of",
+   "domain": "E54_Dimension",
+   "range": "E52_Time-Span"
+  },
+  "P195_was_a_presence_of": {
+   "label": "was a presence of",
+   "domain": "E93_Presence",
+   "range": "E18_Physical_Thing"
+  },
+  "P195i_had_presence": {
+   "label": "had presence",
+   "domain": "E18_Physical_Thing",
+   "range": "E93_Presence"
+  },
+  "P196_defines": {
+   "label": "defines",
+   "domain": "E18_Physical_Thing",
+   "range": "E92_Spacetime_Volume"
+  },
+  "P196i_is_defined_by": {
+   "label": "is defined by",
+   "domain": "E92_Spacetime_Volume",
+   "range": "E18_Physical_Thing"
+  },
+  "P197_covered_parts_of": {
+   "label": "covered parts of",
+   "domain": "E93_Presence",
+   "range": "E53_Place"
+  },
+  "P197i_was_partially_covered_by": {
+   "label": "was partially covered by",
+   "domain": "E53_Place",
+   "range": "E93_Presence"
+  },
+  "P198_holds_or_supports": {
+   "label": "holds or supports",
+   "domain": "E18_Physical_Thing",
+   "range": "E18_Physical_Thing"
+  },
+  "P198i_is_held_or_supported_by": {
+   "label": "is held or supported by",
+   "domain": "E18_Physical_Thing",
+   "range": "E18_Physical_Thing"
+  }
+ }
+}

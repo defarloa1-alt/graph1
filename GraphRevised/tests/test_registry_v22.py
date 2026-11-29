@@ -6,7 +6,7 @@ from GraphRevised.proposals.registry import REGISTRY_PATH, load_registry
 
 class RegistryV22Tests(unittest.TestCase):
     def setUp(self):
-        self.registry = load_registry()
+        self.registry = load_registry(REGISTRY_PATH.with_name("predicates.v22.json"))  # pinned: v23 is current (D-190)
         self.old = load_registry(REGISTRY_PATH.with_name("predicates.v21.json"))
 
     def test_only_the_two_memory_predicates_are_new(self):

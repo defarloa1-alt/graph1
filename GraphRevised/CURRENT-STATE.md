@@ -76,8 +76,17 @@ python -m pytest GraphRevised/tests -q   # 13 to 18 minutes; see §6 for the exp
   **After a registry bump:** `python -m GraphRevised.proposals.registry_graph --apply`,
   then `python -m GraphRevised.migrations.018_graph_type --apply`, then
   `python -m GraphRevised.export.fact_layer --apply`.
-- **Predicate registry v21**
-  ([proposals/predicates.v21.json](proposals/predicates.v21.json), 2026-11-22: kinds `Law` and
+- **Predicate registry v23**
+  ([proposals/predicates.v23.json](proposals/predicates.v23.json), 2026-11-29, D-190, [56](56-CIDOC-CRM-ALIGNMENT.md)):
+  a CIDOC CRM mapping on every kind (`entityKindCrm`) and predicate (`crm`), with its fit
+  (15 direct, 5 partial, 15 event, 7 crminf, 13 none), terms checked against CRM 7.1.3 and
+  CRMinf 1.2.1 (`CIDOC/*_terms.json`), and `crmProfile` for how a claim is told; metadata
+  only, synced to the graph (registry nodes, graph type, fact layer); every later predicate
+  and kind carries its `crm` mapping from its creation (`tests/test_registry_v23.py` checks
+  the current registry). Export profile decided (D-192): CRMinf as reference, Linked Art
+  derived, depicted events merged where `depictsSameAs` is accepted, `none` predicates in
+  a `chr:` namespace; built only when a consumer asks. v22 (D-180, doc
+  49): `commemorates`, `depicts`. v21 (2026-11-22: kinds `Law` and
   `Decree`, groupCategory `assembly`, `patronOf` (D-171, 48 §4); `adoptedBy` and `heldPosition`'s
   role and context (D-170)). v20 (2026-11-19): the gens as a Group category, `ofGens`, and
   `objectCategories`; draft schema v8.
@@ -525,8 +534,8 @@ Raised and not yet settled:
 - **King consort and King of Kings:** possible wrong identities (king consort
   is used in Mark Antony's `heldPosition`). They come up in the next Office
   review.
-- **Still open from 39 §10:** adding CIDOC mappings when a predicate is
-  created, the lens set, lens notes, and budgets. Review volume is set aside
+- **Still open from 39 §10:** the lens set, lens notes, and budgets (CIDOC
+  mappings at creation are built: registry v23, D-190). Review volume is set aside
   for now (sandbox).
 - **24 §10:** the period-or-not leads, and where a period applies.
 - **Set aside as trivial for now:** renaming the British Museum Work, and

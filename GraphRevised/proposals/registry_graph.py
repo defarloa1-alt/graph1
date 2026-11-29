@@ -16,7 +16,10 @@ queried where the entities are ("what can relate a Person to an Event?",
 An `EntityKind`'s `name` is the Neo4j subtype label (`Person`), so
 `MATCH (:EntityKind {name: "Person"})<-[:SUBJECT_KIND]-(p:Predicate)` lists
 what a Person may claim. A `Predicate`'s `name` is `Assertion.predicate`, and
-its `factLayerType` the fact layer's edge type (D-144).
+its `factLayerType` the fact layer's edge type (D-144). Since registry v23
+(D-190) both carry their CIDOC CRM mapping: `crmFit`, `crm` (the CRM and
+CRMinf terms) and `crmPath` (the path in words), so "which predicates have no
+CRM property?" is a query too.
 
 One PredicateRegistry node per version loaded; the newest has
 `current: true`. A Predicate or EntityKind carries the definition of the
@@ -38,7 +41,7 @@ from typing import Any
 from neo4j import GraphDatabase
 
 from GraphRevised.export.fact_layer import relationship_type
-from GraphRevised.proposals.registry import REGISTRY_PATH, PredicateRegistry, load_registry
+from GraphRevised.proposals.registry import REGISTRY_PATH, CrmMapping, PredicateRegistry, load_registry
 from GraphRevised import localdb
 
 REPOSITORY = Path(__file__).resolve().parents[2]
@@ -56,6 +59,14 @@ def registry_id(version: str) -> str:
     return f"chr:registry:{version}"
 
 
+def crm_properties(mapping: CrmMapping | None) -> dict[str, Any]:
+    """A kind's or predicate's CIDOC CRM mapping as node properties (D-190). A None value removes the
+    property on SET +=, so an empty terms list or a missing path is never stored as an empty value."""
+    if mapping is None:
+        return {"crmFit": None, "crm": None, "crmPath": None}
+    return {"crmFit": mapping.fit, "crm": list(mapping.terms) or None, "crmPath": mapping.path}
+
+
 def plan(registry: PredicateRegistry, path: Path = REGISTRY_PATH) -> dict[str, Any]:
     """The nodes and links one registry version draws, as plain data."""
     version = registry.version
@@ -68,7 +79,8 @@ def plan(registry: PredicateRegistry, path: Path = REGISTRY_PATH) -> dict[str, A
         "roleKind": registry.role_kind,
         "predicateCount": len(registry.predicates), "kindCount": len(registry.entity_kinds),
     }
-    kinds = [{"id": kind_id(name), "name": name, "label": name} for name in registry.entity_kinds]
+    kinds = [{"id": kind_id(name), "name": name, "label": name,
+              **crm_properties((registry.kind_crm or {}).get(name))} for name in registry.entity_kinds]
     predicates = []
     for definition in registry.predicates.values():
         q = definition.qualifiers
@@ -91,6 +103,7 @@ def plan(registry: PredicateRegistry, path: Path = REGISTRY_PATH) -> dict[str, A
                               if definition.kind_pairs is not None else None),
                 "wikidata": [f"{m.pid} {m.direction}" + (f" {m.bound}" if m.bound else "")
                              for m in definition.wikidata],
+                **crm_properties(definition.crm),
                 "factLayerType": relationship_type(definition.id),
                 "registryVersion": version, "status": "current",
             },

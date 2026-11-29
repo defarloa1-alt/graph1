@@ -1,0 +1,43 @@
+{
+ "description": "CRMinf 1.2.1 class and property identifiers, read from the official declarations page (no RDFS is published for 1.2.1 at the usual paths, checked 2026-11-29), for checking the registry crm mappings (D-190, doc 56). J6 is not declared in 1.2.1 (it was 'adopted' in v0.7); belief adoption is I7 Belief Adoption concluding (J2, since I7 is an I1) a belief. I1 is a subclass of CRM E7 Activity, so P14 carried out by names who argued.",
+ "version": "1.2.1",
+ "compatibleCrm": "7.1.3",
+ "namespace": "http://www.cidoc-crm.org/extensions/crminf/",
+ "source": "https://cidoc-crm.org/extensions/crminf/html/CRMinf_v1.2.1.html",
+ "retrieved": "2026-11-29",
+ "classes": {
+  "I1_Argumentation": {"label": "Argumentation", "subClassOf": ["E7_Activity"]},
+  "I2_Belief": {"label": "Belief", "subClassOf": ["E2_Temporal_Entity"]},
+  "I3_Inference_Logic": {"label": "Inference Logic", "subClassOf": ["E89_Propositional_Object"]},
+  "I4_Proposition_Set": {"label": "Proposition Set", "subClassOf": ["E89_Propositional_Object"]},
+  "I5_Inference_Making": {"label": "Inference Making", "subClassOf": ["I1_Argumentation"]},
+  "I6_Belief_Value": {"label": "Belief Value", "subClassOf": ["E59_Primitive_Value"], "values": ["TRUE", "FALSE", "UNKNOWN"]},
+  "I7_Belief_Adoption": {"label": "Belief Adoption", "subClassOf": ["I1_Argumentation"]},
+  "I10_Provenance_Statement": {"label": "Provenance Statement", "subClassOf": ["I4_Proposition_Set"]},
+  "I11_Situation": {"label": "Situation", "subClassOf": ["I4_Proposition_Set"]},
+  "I12_Adopted_Belief": {"label": "Adopted Belief", "subClassOf": ["I2_Belief"]},
+  "I13_Intended_Meaning_Belief": {"label": "Intended Meaning Belief", "subClassOf": ["I2_Belief"]},
+  "I14_Provenance_Belief": {"label": "Provenance Belief", "subClassOf": ["I2_Belief"]},
+  "I15_Provenance_Assessment": {"label": "Provenance Assessment", "subClassOf": ["I1_Argumentation"]},
+  "I16_Meaning_Comprehension": {"label": "Meaning Comprehension", "subClassOf": ["I1_Argumentation"]},
+  "I17_One-Proposition_Set": {"label": "One-Proposition Set", "subClassOf": ["I4_Proposition_Set"]}
+ },
+ "properties": {
+  "J1_used_as_premise": {"label": "used as premise", "domain": "I5_Inference_Making", "range": "I2_Belief"},
+  "J2_concluded_that": {"label": "concluded that", "domain": "I1_Argumentation", "range": "I2_Belief"},
+  "J3_applied": {"label": "applied", "domain": "I5_Inference_Making", "range": "I3_Inference_Logic"},
+  "J4_that": {"label": "that", "domain": "I2_Belief", "range": "I4_Proposition_Set"},
+  "J5_holds_to_be": {"label": "holds to be", "domain": "I2_Belief", "range": "I6_Belief_Value"},
+  "J7_is_based_on_evidence_from": {"label": "is based on evidence from", "domain": "I7_Belief_Adoption", "range": "E73_Information_Object"},
+  "J13_adopted_interpretation": {"label": "adopted interpretation", "domain": "I7_Belief_Adoption", "range": "I12_Adopted_Belief"},
+  "J14_adopted_interpretation_of": {"label": "adopted interpretation of", "domain": "I12_Adopted_Belief", "range": "E73_Information_Object"},
+  "J24_held_at_least_for": {"label": "held at least for", "domain": "I11_Situation", "range": "E52_Time-Span"},
+  "J28_contains_entity_reference": {"label": "contains entity reference", "domain": "I4_Proposition_Set", "range": "E1_CRM_Entity"},
+  "J29_contains_property_type": {"label": "contains property type", "domain": "I4_Proposition_Set", "range": "E55_Type"},
+  "J30_has_domain": {"label": "has domain", "domain": "I17_One-Proposition_Set", "range": "E1_CRM_Entity"},
+  "J31_has_range": {"label": "has range", "domain": "I17_One-Proposition_Set", "range": "E1_CRM_Entity"},
+  "J32_has_property_type": {"label": "has property type", "domain": "I17_One-Proposition_Set", "range": "E55_Type"},
+  "J33_assigned_propositions": {"label": "assigned propositions", "domain": "E13_Attribute_Assignment", "range": "I17_One-Proposition_Set"}
+ },
+ "notListed": "J15 to J23, J25 to J27 (meaning and provenance beliefs) exist on the page and are not used by the registry, so they are not listed here."
+}

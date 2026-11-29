@@ -259,6 +259,7 @@ file is the source ([30](30-LOGICAL-MODEL.md) §3.3).
 | Predicate | `context`, `role`, `time`, `quantity`, `stance`, `reception` | Enum | Required | The qualifier rules: none, optional, required, withRole (time) |
 | Predicate | `definition`, `kindPairs`, `wikidata`, `retiredIn`, `shortLabel` | String; Lists | Optional | `kindPairs` as "Event -> Event"; `wikidata` as "P361 forward" (with a bound) |
 | EntityKind | `id`, `name`, `label`, `status`, `registryVersion` | String | Required | `chr:kind:<name>`; `name` = the Neo4j subtype label |
+| Predicate, EntityKind | `crmFit`, `crm`, `crmPath` | Enum; List; String | Optional | The CIDOC CRM mapping (registry v23, D-190, [56](56-CIDOC-CRM-ALIGNMENT.md)): fit direct, partial, event, crminf or none; the CRM 7.1.3 and CRMinf 1.2.1 terms (absent when none); the path in words |
 
 ## 3. Stored relationships
 

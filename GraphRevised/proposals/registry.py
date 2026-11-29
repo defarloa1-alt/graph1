@@ -11,7 +11,7 @@ from typing import Any, Literal
 
 from .schema import ProposalDraft
 
-REGISTRY_PATH = Path(__file__).resolve().parent / "predicates.v22.json"
+REGISTRY_PATH = Path(__file__).resolve().parent / "predicates.v23.json"
 
 Requirement = Literal["none", "optional", "required"]
 TimeRequirement = Literal["none", "optional", "required", "withRole"]
@@ -24,6 +24,25 @@ class WikidataMapping:
     # A bound: the statement evidences only that end of the claim's interval (inception for the
     # start of a span, dissolution for its end), never the whole claim (registry v15).
     bound: Literal["start", "end"] | None = None
+
+
+CrmFit = Literal["direct", "partial", "event", "crminf", "none"]
+
+
+@dataclass(frozen=True)
+class CrmMapping:
+    """How a kind or predicate is told in CIDOC CRM 7.1.3 and CRMinf 1.2.1 (registry v23, D-190, doc 56).
+    Metadata for export and for agents choosing a shape; nothing in the graph's behaviour reads it."""
+
+    fit: CrmFit
+    terms: tuple[str, ...] = ()  # CRM (E, P) and CRMinf (I, J) identifiers, checked against CIDOC/*_terms.json
+    path: str | None = None  # in words: the event path, the part covered, or why there is no CRM property
+
+
+def _crm(item: dict[str, Any] | None) -> CrmMapping | None:
+    if item is None:
+        return None
+    return CrmMapping(fit=item["fit"], terms=tuple(item.get("terms", ())), path=item.get("path"))
 
 
 @dataclass(frozen=True)
@@ -57,6 +76,7 @@ class PredicateDefinition:
     once: bool = False  # a fact that happens once (born, occurred): differing sources dispute it
     # v20: the object's category (a Type's typeCategory or a Group's groupCategory) must be one of these
     object_categories: frozenset[str] | None = None
+    crm: CrmMapping | None = None  # v23 (D-190): its CIDOC CRM mapping
 
     def allows_kinds(self, subject_kind: str, object_kind: str | None) -> bool:
         """Whether a subject of one kind may take an object of the other (kindPairs, when declared)."""
@@ -88,6 +108,8 @@ class PredicateRegistry:
     creative_forms: frozenset[str] = frozenset()  # a claim attributed to a Work of one of these forms is imaginative
     stances: tuple[str, ...] = ()  # how a Work holds a Position (v17)
     receptions: tuple[str, ...] = ()  # how a Position stood in scholarship over a span (v17)
+    kind_crm: dict[str, CrmMapping] | None = None  # v23 (D-190): each entity kind's CIDOC CRM class
+    crm_profile: dict[str, Any] | None = None  # v23: the CRM versions and how a claim itself is told
 
     def get(self, predicate_id: str) -> PredicateDefinition | None:
         return self.predicates.get(predicate_id)
@@ -128,6 +150,7 @@ def load_registry(path: Path = REGISTRY_PATH) -> PredicateRegistry:
             kind_pairs=frozenset(tuple(pair) for pair in item["kindPairs"]) if "kindPairs" in item else None,
             once=item.get("once", False),
             object_categories=frozenset(item["objectCategories"]) if "objectCategories" in item else None,
+            crm=_crm(item.get("crm")),
         )
         for item in data["predicates"]
     }
@@ -144,6 +167,8 @@ def load_registry(path: Path = REGISTRY_PATH) -> PredicateRegistry:
         group_categories=frozenset(data.get("groupCategories", ())),
         stances=tuple(data.get("stances", ())),
         receptions=tuple(data.get("receptions", ())),
+        kind_crm={k: _crm(v) for k, v in data["entityKindCrm"].items()} if "entityKindCrm" in data else None,
+        crm_profile=data.get("crmProfile"),
     )
 
 

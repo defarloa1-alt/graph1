@@ -298,7 +298,8 @@ question is not paid for twice.
   - **Kept as they are:** Wikidata treats the two Domitias as separate
     women, one of them hypothetical. Whether the Campsite Memorial of
     Augustus is a Place or an Object is left open.
-- **CIDOC mapping at creation.** Each predicate added from a request carries
+- **CIDOC mapping at creation** (built: registry v23, D-190; `tests/test_registry_v23.py`
+  fails for a predicate or kind without one). Each predicate added from a request carries
   its `wikidata` and `crm` mapping, or says it has none (L2b, 25 §3), so L2b's
   backlog stays the existing predicates.
 - **Review volume.** Six or more specialists across the Republic would
