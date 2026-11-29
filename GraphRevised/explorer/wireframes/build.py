@@ -9,7 +9,6 @@ this script are the only tracked parts.
 
 from __future__ import annotations
 
-import hashlib
 import json
 import re
 from pathlib import Path
@@ -299,11 +298,14 @@ def load_scenes() -> dict:
                 "stale": n.get("sceneContentHash") != scene.get("contentHash"), "madeBy": n.get("madeBy"),
                 "madeAt": n.get("madeAt"), "warnings": len((n.get("check") or {}).get("warnings", [])),
                 "steps": {s["stepId"]: s["lines"] for s in n.get("steps", [])}}
-            # its voiced clips (narrative/voice_scene.py), used only if they voice this exact narration file
+            # its voiced clips (narrative/voice_scene.py): a clip is used only while it voices its line's exact
+            # words, so a file rewritten around unchanged lines (step fingerprints, a partial re-narration) keeps them
             apath = ROOT / "scenes" / "audio" / scene["id"].rsplit(":", 1)[-1] / n.get("persona", "browser") / "audio.json"
             if apath.exists():
                 rec = json.loads(apath.read_text(encoding="utf-8"))
-                if rec.get("narrationSha256") == hashlib.sha256(npath.read_bytes()).hexdigest():
+                said = {line["id"]: line["text"] for st in n.get("steps", []) for line in st["lines"]}
+                rec["clips"] = [c for c in rec["clips"] if said.get(c["id"]) == c.get("text")]
+                if rec["clips"]:
                     scene["narrations"][n.get("persona", "browser")]["audio"] = {
                         "dir": "../" + apath.parent.relative_to(ROOT).as_posix() + "/",
                         "voice": rec.get("voiceName") or rec.get("voice"), "generator": rec.get("generator"),
@@ -342,6 +344,14 @@ def load_phases() -> dict:
     return {event: [phase["key"] for phase in spec.get("phases", [])] for event, spec in events.items()}
 
 
+MAP_BASE = ROOT / "explorer" / "basemaps" / "mediterranean.json"
+
+
+def load_map_base() -> dict | None:
+    """The Map tab's land (doc 51, M1), cut by cut_basemap.py from Natural Earth (public domain); None until cut."""
+    return json.loads(MAP_BASE.read_text(encoding="utf-8")) if MAP_BASE.exists() else None
+
+
 def build() -> Path:
     export = json.loads(EXPORT.read_text(encoding="utf-8"))
     nodes = []
@@ -364,7 +374,7 @@ def build() -> Path:
         })
     edges = [trim_fact(e["data"]) for e in export["elements"]["edges"]]
     data = {"generatedBy": export.get("generated_by"), "nodes": nodes, "edges": edges,
-            "images": load_images(), "gallery": load_gallery(), "backdrops": load_backdrops(), "plans": load_plans(), "reach": load_reach(), "sceneSets": load_scenes(), "basemaps": BASEMAPS, "storyboards": load_storyboards(), "phases": load_phases()}
+            "images": load_images(), "gallery": load_gallery(), "backdrops": load_backdrops(), "plans": load_plans(), "reach": load_reach(), "sceneSets": load_scenes(), "basemaps": BASEMAPS, "storyboards": load_storyboards(), "phases": load_phases(), "mapBase": load_map_base()}
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     page = TEMPLATE.read_text(encoding="utf-8").replace("__GRAPH_DATA__", payload)
     OUTPUT.write_text(page, encoding="utf-8")

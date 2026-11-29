@@ -22,6 +22,7 @@
   --fs-body: 12px; --fs-chrome: 11.5px; --fs-small: 11.5px; --fs-label: 10.5px; --fs-mono: 10px; --fs-title: 14px; --fs-read: 14px;
   /* lenses: colours from the icons' materials, shown only for the active lens (curator, 2026-10-19) */
   --lens-military: #9B2C24; --lens-social: #B5653A; --lens-political: #6B2D5C; --lens-economic: #9C7A1E; --lens-religious: #C77A12;
+  --k-person: #257de0; --k-event: #e24d8b; --k-place: #008a17; /* kind palette (proposal, 2026-11-28): validated all-pairs, light and dark */
   --shadow: rgba(28, 31, 35, .14);
 }
 @media (prefers-color-scheme: dark) {
@@ -29,6 +30,7 @@
     --bg: #141719; --surface: #1c2023; --fill: #272c30; --line: #363c42;
     --ink: #e6e8ea; --ink-2: #b1b7bd; --ink-3: #7d858c; --strong: #eef0f2; --on-strong: #141719; --shadow: rgba(0, 0, 0, .5);
     --lens-military: #E07A70; --lens-social: #E39A6E; --lens-political: #C08BB5; --lens-economic: #D9B44E; --lens-religious: #EBA94A;
+    --k-person: #338ced; --k-event: #e24d8b; --k-place: #0aac23;
     color-scheme: dark;
   }
 }
@@ -36,6 +38,7 @@
   --bg: #141719; --surface: #1c2023; --fill: #272c30; --line: #363c42;
   --ink: #e6e8ea; --ink-2: #b1b7bd; --ink-3: #7d858c; --strong: #eef0f2; --on-strong: #141719; --shadow: rgba(0, 0, 0, .5);
     --lens-military: #E07A70; --lens-social: #E39A6E; --lens-political: #C08BB5; --lens-economic: #D9B44E; --lens-religious: #EBA94A;
+    --k-person: #338ced; --k-event: #e24d8b; --k-place: #0aac23;
   color-scheme: dark;
 }
 
@@ -207,6 +210,11 @@ a.ext::after { content: " ↗"; font-size: .85em; }
 /* map */
 .map { position: absolute; inset: 0; background: var(--fill); }
 .map svg { width: 100%; height: 100%; display: block; }
+.map { touch-action: none; user-select: none; }
+.map.dragging { cursor: grabbing; }
+.map .map-tray { position: absolute; left: var(--s3); bottom: var(--s3); background: var(--surface); z-index: 2; max-width: 40%; }
+.map .map-credit { position: absolute; right: 64px; bottom: var(--s2); font-size: var(--fs-label); color: var(--ink-3); background: var(--surface); padding: 1px 6px; border-radius: var(--r); z-index: 2; }
+.map .map-credit a { color: inherit; }
 .map .placeholder { position: absolute; left: 50%; top: var(--s3); transform: translateX(-50%); background: var(--surface); border: 1px dashed var(--ink-3); border-radius: var(--r); padding: 4px 10px; font-family: var(--font-mono); font-size: var(--fs-label); color: var(--ink-2); z-index: 2; text-align: center; max-width: 80%; }
 
 /* right card */
@@ -472,6 +480,41 @@ a.ext::after { content: " ↗"; font-size: .85em; }
 .sc-caption.b-not-checked { border: 1px dotted #b9ad92; }
 .anv.scene.poster .sc-caption { border: 1px solid #d4b36a; }
 .anv.scene.poster .sc-plate { bottom: auto; top: 8px; left: 50%; transform: translateX(-50%); max-width: 56%; text-align: center; }
+/* the scene's cover in the style of the curator's poster (2026-11-28, "match its style"): Antony's side red,
+   Octavian's blue, leaders in gold medallions over their side's banner, a cartouche with laurels, a double gold
+   frame. Style only: every statement, basis and passage is shown as before. */
+.anv.scene.poster { --side-o: #5a8de6; --side-a: #d9473b; --side-c: #e2b64e; --gold-hi: #f1d891; --gold-lo: #a9853a;
+  background: radial-gradient(ellipse 90% 70% at 35% 30%, #1b2a3a 0%, #0f1720 55%, #0a0f15 100%); }
+.anv.scene.poster .anv-map { border: 2px solid #d4b36a; outline: 1px solid rgba(212,179,106,.45); outline-offset: 3px; border-radius: 2px;
+  box-shadow: inset 0 0 70px rgba(0,0,0,.65), 0 0 24px rgba(212,179,106,.12); }
+.anv.scene.poster .anv-map::before, .anv.scene.poster .anv-map::after { content: ""; position: absolute; width: 22px; height: 22px; z-index: 4; pointer-events: none;
+  border: 2px solid #d4b36a; }
+.anv.scene.poster .anv-map::before { top: 5px; left: 5px; border-right: 0; border-bottom: 0; }
+.anv.scene.poster .anv-map::after { bottom: 5px; right: 5px; border-left: 0; border-top: 0; }
+.anv.scene.poster .sc-bust { width: min(11%, 118px); top: 14px; align-items: center; text-align: center; opacity: .5; filter: grayscale(.6); }
+.anv.scene.poster .sc-bust.l { left: 16px; } .anv.scene.poster .sc-bust.r { right: 16px; text-align: center; }
+.anv.scene.poster .sc-bust.on { opacity: 1; filter: none; }
+.anv.scene.poster .sc-bust img { aspect-ratio: 1; border-radius: 50%; -webkit-mask-image: none; mask-image: none; border: 2px solid #d4b36a;
+  box-shadow: 0 0 0 3px #0d1318, 0 0 0 4.5px var(--gold-lo), 0 0 22px rgba(212,179,106,.35); filter: sepia(.2) contrast(1.08) brightness(.95); }
+.anv.scene.poster .sc-bust figcaption { margin-top: 6px; }
+.anv.scene.poster .sc-bust figcaption b { display: inline-block; color: #f4ecd8; font-size: 12px; letter-spacing: .04em; padding: 2px 10px;
+  border: 1px solid #d4b36a; border-radius: 2px; background: var(--side-bg, #16222b); box-shadow: 0 0 0 2px rgba(13,19,24,.9); }
+.anv.scene.poster .sc-bust.side-a { --side-bg: linear-gradient(#7d1d17, #4e100c); }
+.anv.scene.poster .sc-bust.side-o { --side-bg: linear-gradient(#1f3f86, #12275a); }
+.anv.scene.poster .sc-bust figcaption span { margin-top: 3px; }
+.anv.scene.poster .sc-plate { border: 1.5px solid #d4b36a; outline: 1px solid rgba(212,179,106,.45); outline-offset: 3px;
+  background: linear-gradient(#1a2632, #0d1318); padding: 8px 30px; border-radius: 2px; overflow: visible; }
+.anv.scene.poster .sc-plate.slim { padding: 4px 24px; }
+.anv.scene.poster .sc-plate::before, .anv.scene.poster .sc-plate::after { content: ""; position: absolute; top: 2px; width: 40px; height: 33px; filter: drop-shadow(0 0 1.5px #0d1318) drop-shadow(0 0 3px #0d1318);
+  background: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2044%2036%22%3E%3Cpath%20d%3D%22M4%2032C14%2024%2026%2016%2042%2013%22%20fill%3D%22none%22%20stroke%3D%22%23d4b36a%22%20stroke-width%3D%221.4%22/%3E%3Cg%20fill%3D%22%23d4b36a%22%3E%3Cellipse%20cx%3D%2210%22%20cy%3D%2226%22%20rx%3D%225%22%20ry%3D%222.1%22%20transform%3D%22rotate%28-60%2010%2026%29%22/%3E%3Cellipse%20cx%3D%2216%22%20cy%3D%2221%22%20rx%3D%225%22%20ry%3D%222.1%22%20transform%3D%22rotate%28-40%2016%2021%29%22/%3E%3Cellipse%20cx%3D%2223%22%20cy%3D%2217%22%20rx%3D%225%22%20ry%3D%222.1%22%20transform%3D%22rotate%28-25%2023%2017%29%22/%3E%3Cellipse%20cx%3D%2231%22%20cy%3D%2214%22%20rx%3D%225%22%20ry%3D%222.1%22%20transform%3D%22rotate%28-12%2031%2014%29%22/%3E%3Cellipse%20cx%3D%2214%22%20cy%3D%2230%22%20rx%3D%225%22%20ry%3D%222.1%22%20transform%3D%22rotate%2830%2014%2030%29%22/%3E%3Cellipse%20cx%3D%2221%22%20cy%3D%2227%22%20rx%3D%225%22%20ry%3D%222.1%22%20transform%3D%22rotate%2820%2021%2027%29%22/%3E%3Cellipse%20cx%3D%2229%22%20cy%3D%2224%22%20rx%3D%225%22%20ry%3D%222.1%22%20transform%3D%22rotate%2810%2029%2024%29%22/%3E%3C/g%3E%3C/svg%3E") no-repeat center / contain; }
+.anv.scene.poster .sc-plate::before { left: -46px; top: 50%; transform: translateY(-50%) scaleX(-1); }
+.anv.scene.poster .sc-plate::after { right: -46px; top: 50%; transform: translateY(-50%); }
+.anv.scene.poster .sc-caption { background: linear-gradient(rgba(26,38,50,.94), rgba(13,19,24,.94)); border: 1.5px solid #d4b36a; outline: 1px solid rgba(212,179,106,.4); outline-offset: 3px; border-radius: 3px; }
+.anv.scene.poster .anv-strip button { border-radius: 2px; }
+.anv.scene.poster .anv-strip button.now, .anv.scene.poster .btn[aria-pressed="true"], .anv.scene.poster .seg button[aria-pressed="true"], .anv.scene.poster .btn.primary {
+  background: linear-gradient(var(--gold-hi), #d4b36a 55%, var(--gold-lo)); color: #0d1318; border-color: var(--gold-lo); }
+.anv.scene.poster .anv-side { border-left: 2px solid #d4b36a; box-shadow: inset 1px 0 0 rgba(212,179,106,.3); }
+.anv.scene.poster .sc-step h3 { letter-spacing: .03em; border-bottom: 1px solid rgba(212,179,106,.45); padding-bottom: 4px; }
 .stm.speaking, .sc-alt.speaking, .sc-corr.speaking, .sc-disp.speaking { background: rgba(212,179,106,.16); box-shadow: -4px 0 0 #d4b36a; border-radius: 4px; }
 .anv.scene.poster .sc-plate.slim { padding: 4px 14px; outline: 0; flex-direction: row; align-items: baseline; gap: 10px; max-width: 70%; white-space: nowrap; }
 .anv.scene.poster .sc-plate.slim h3 { font-size: 14px; overflow: hidden; text-overflow: ellipsis; }
@@ -667,6 +710,8 @@ body.fs #fsBtn { margin-left: auto; }
       <span class="seg viewseg" role="group" aria-label="What the stage shows" id="viewSeg"></span>
       <span class="lens-menu fs-hide"><span id="lensSlot"></span><div class="lens-pop" id="lensPop" hidden></div></span>
       <button class="btn fs-hide" id="keyBtn" style="margin-left:auto" aria-expanded="false">Key</button>
+      <button class="btn fs-hide" id="ringBtn" hidden title="Mock: compare the hub laid out by meaning with the earlier ring">Ring</button>
+      <button class="btn fs-hide" id="colourBtn" hidden aria-pressed="true" title="Proposal: colour by kind (people blue, events magenta, places green); the rest keep shape and icon">Colour</button>
       <button class="btn fs-hide" id="posterBtn" aria-pressed="false" hidden title="The order of battle over a generated illustration">Poster</button>
       <span class="seg fs-hide" role="group" aria-label="Who are you exploring as">
         <button data-persona="scholar" aria-pressed="true">Scholar</button>
@@ -781,7 +826,7 @@ const KIND_ICON = { // drawn for small sizes, like the lens icons
 };
 const kindIcon = k => KIND_ICON[k] ? `<svg class="kicon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${KIND_ICON[k]}</svg>` : "";
 /* the same icon as a canvas node's picture, drawn in the theme's ink */
-const kindIconUri = k => KIND_ICON[k] ? "data:image/svg+xml;utf8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="${cssVar("--ink-2")}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${KIND_ICON[k]}</svg>`) : "";
+const kindIconUri = k => KIND_ICON[k] ? "data:image/svg+xml;utf8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="${kindCol(k) || cssVar("--ink-2")}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${KIND_ICON[k]}</svg>`) : "";
 const lensIcon = k => `<svg class="licon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LENS_META[k][1]}</svg>`;
 const LENSES = { // mock mapping from lens to predicates; lenses filter claims (25 §12)
   military: ["participated in", "commanded", "held authority over", "served under", "part of", "occurred at"],
@@ -986,7 +1031,7 @@ const S = {
   crumbs: [ACTIUM], path: null, highlight: null, edgeLabels: false, group: null, sub: [], lens: "",
   kinds: new Set(KINDS), status: new Set(["accepted", "proposed"]),
   cats: new Set(["factual", "interpretive"]), att: new Set(ATT.map(a => a[0])), // fiction off by default (fix 2, curator 2026-11-18)
-  voice: "", from: -100, to: 20, drawerOpen: false, log: [], cites: [], myNotes: {}, mapZoom: 1,
+  voice: "", from: -100, to: 20, drawerOpen: false, log: [], cites: [], myNotes: {}, mapView: null, mapFitFor: null,
   fs: false, anim: { i: 0, playing: false },
   planDec: {}, sbDec: {}, planAllQ: false, scene: { i: 0, playing: false }, animMode: "scene", // the curator's approve / reject / defer per plan item, in this page only (the real write is InquiryPlan.decide)
 };
@@ -1092,6 +1137,31 @@ function cyStyle() {
     { selector: "node.cmdr.attributed", style: { "border-style": "double", "border-width": 3 } },
     { selector: "node.sidehead.on", style: { "border-width": 3, "border-color": ink } },
     ...(posterOn() ? POSTER_STYLE : []),
+    /* the hub laid out by meaning (drawHub2) */
+    ...(S.kindColour !== false ? KIND_COLOURED.flatMap(k => [
+      { selector: `node[kind = "${k}"]`, style: { "border-color": cssVar("--k-" + k.toLowerCase()), "border-width": 2 } },
+      { selector: `node.focus[kind = "${k}"]`, style: { "background-color": cssVar("--k-" + k.toLowerCase()), "background-opacity": .16, "border-color": cssVar("--k-" + k.toLowerCase()), "border-width": 3.5 } },
+    ]) : []),
+    { selector: "node.focus.hub2", style: { "text-max-width": 300, "font-size": 12.5, "line-height": 1.35 } },
+    { selector: "node.mini", style: { width: 26, height: 26, "font-size": 11, "text-max-width": 110 } },
+    { selector: "node.vwbar", style: { shape: "round-rectangle", width: "data(w)", height: 62, "background-color": surface, "background-opacity": .94, "border-width": 1, "border-color": cssVar("--line"), label: "", "z-index": 10 } },
+    { selector: "edge.h2", style: { width: 1, opacity: .5, "arrow-scale": .55 } },
+    { selector: "edge.h2:selected, edge.h2.hover", style: { opacity: 1 } },
+    { selector: 'node.mini[img != ""]', style: { width: 30, height: 30 } },
+    { selector: "node.sec", style: { shape: "round-rectangle", width: "label", height: "label", padding: 5, "text-valign": "center", "text-halign": "center", "text-margin-y": 0, "font-size": 11.5, "font-weight": "bold", "background-color": surface, "background-opacity": 1, "border-width": 1.2, "border-color": ink2, "text-background-opacity": 0, "text-max-width": 320 } },
+    { selector: "node.sec.more", style: { "border-style": "dashed", "font-weight": "normal", color: ink2, "border-color": ink3 } },
+    { selector: "node.sec.gap", style: { "border-style": "dashed", "font-weight": "normal", color: ink2, "border-color": ink3, "background-opacity": 0 } },
+    { selector: "node.sidehd, node.rowlab", style: { width: 1, height: 1, "background-opacity": 0, "border-width": 0, "text-valign": "center", "text-margin-y": 0, "font-size": 9.5, color: ink3, "text-transform": "uppercase", "text-background-opacity": 0, "text-max-width": 220 } },
+    { selector: "node.sidehd", style: { "font-size": 11, color: ink2, "font-weight": "bold" } },
+    { selector: "node.tickl", style: { width: 1, height: 1, "background-opacity": 0, "border-width": 0, "font-size": 10, color: ink3, "text-valign": "bottom", "text-margin-y": 0, "text-background-opacity": 0 } },
+    { selector: "node.anchor", style: { width: 1, height: 1, "background-opacity": 0, "border-width": 0, label: "", events: "no" } },
+    { selector: "node.phase", style: { shape: "round-rectangle", width: 16, height: 16, "font-size": 10, "text-max-width": 120, "background-color": fill, "border-width": 1.5 } },
+    { selector: "node.vw", style: { width: 22, height: 22, shape: "ellipse", "background-color": surface, "background-opacity": 1, "border-width": 1, "border-color": ink3, "background-image": "data(vicon)", "background-fit": "none", "background-width": "14px", "background-height": "14px", label: "", "z-index": 20 } },
+    { selector: "node.vw.show", style: { label: "data(label)", "font-size": 10.5, color: ink, "text-background-opacity": .9, "text-background-color": surface } },
+    { selector: "edge.band", style: { width: 3, "line-color": ink2, "curve-style": "straight", "target-arrow-shape": "none" } },
+    { selector: "edge.tick", style: { width: .8, "line-color": ink3, "line-style": "dotted", "curve-style": "straight", "target-arrow-shape": "none" } },
+    { selector: "edge.seq", style: { width: 1.4, "line-color": ink3, "target-arrow-color": ink3, "curve-style": "straight", "arrow-scale": .6 } },
+    { selector: "edge.dec", style: { width: 1, "line-color": ink3, "line-style": "dotted", "target-arrow-shape": "none", "curve-style": "straight" } },
     { selector: "edge.spine", style: { width: 2.4, "line-color": ink, "target-arrow-color": ink, "target-arrow-shape": "triangle", "curve-style": "straight" } },
   ];
 }
@@ -1107,6 +1177,8 @@ function initCy() {
   cy = cytoscape({ container: $("#cy"), style: cyStyle(), wheelSensitivity: .25, minZoom: .2, maxZoom: 3 });
   cy.on("tap", "node", ev => {
     const d = ev.target.data();
+    if (d.hub === "deco") return;
+    if (d.hub === "stand") return stand(ev.target.id());
     if (d.hub === "group") return openGroup(d.fam);
     if (d.hub === "sub") { S.sub.push(...d.key.split("|")); S.sel = null; S.crumbs.push(`group:${S.focus}|${S.group}|${S.sub.join("|")}`); return renderAll(); }
     if (d.hub === "read") return d.view === "video" ? addLog("video", "Video is a planned enhancement: a stage mode or media on a card, beside the account and the map. Not built.") : setView(d.view);
@@ -1119,6 +1191,8 @@ function initCy() {
   cy.on("dbltap", "node", ev => { const d = ev.target.data(); if (d.person) return stand(d.person); if (!d.hub) stand(ev.target.id()); });
   cy.on("tap", "edge", ev => select({ type: "edge", id: ev.target.id() }));
   cy.on("tap", ev => { if (ev.target === cy) select(null); });
+  cy.on("mouseover", "node.vw", ev => ev.target.addClass("show"));
+  cy.on("mouseout", "node.vw", ev => ev.target.removeClass("show"));
   cy.on("mouseover", "edge", ev => ev.target.addClass("hover"));
   cy.on("mouseout", "edge", ev => ev.target.removeClass("hover"));
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => cy.style(cyStyle()));
@@ -1126,12 +1200,16 @@ function initCy() {
 }
 let lastLayoutKey = "";
 function drawCanvas() {
+  $("#ringBtn").hidden = !(S.view === "graph" && !S.path && !S.group);
+  $("#ringBtn").textContent = S.hubStyle === "ring" ? "Hub by meaning" : "Ring";
+  $("#colourBtn").hidden = !["graph", "family"].includes(S.view);
+  $("#colourBtn").setAttribute("aria-pressed", String(S.kindColour !== false));
   $("#groupFoot").hidden = true; // drawGroup shows it again when the group is split by source
   $("#legendCmd").hidden = $("#legendCmdT").hidden = true; // drawOrder shows the portrait key again
   if (S.orderEv) { S.orderEv = null; applyPoster(); } // the poster belongs to the order of battle only
   if (S.view === "family" && nodeById.get(S.focus).kind === "Person") return drawFamily();
   if (!S.path && S.group) return drawGroup();
-  if (!S.path) return drawHub();
+  if (!S.path) return S.hubStyle === "ring" ? drawHub() : drawHub2();
   const p = projection();
   const key = p.nodes.map(n => n.id).join("|") + "#" + p.edges.length;
   const center = S.path ? null : S.focus;
@@ -1207,6 +1285,230 @@ function drawHub() {
   if (S.sel && S.sel.type === "node") cy.getElementById(S.sel.id).select();
   cy.fit(undefined, 30);
 }
+/* ---------- the hub, laid out by meaning (mock, curator 2026-11-28) ----------
+   The ring above stays behind the "Ring" button for comparison. Here the groups show their members, and
+   where a thing sits says what it is: for an event, what came before on the left and after on the right,
+   who fought above (by side), its moments and places below; for a person, family and allies above and
+   the life drawn as a band of years below. Display only: every line drawn to the centre is still one fact. */
+const VIEW_ICON = {
+  card: '<rect x="2.5" y="3" width="11" height="10" rx="1.5"/><path d="M5 6.5h6M5 9.5h4"/>',
+  timeline: '<path d="M2 8h12M4 6v4M8 5v6M12 6v4"/>',
+  map: '<path d="M2 4l4-1.5 4 1.5 4-1.5v9.5l-4 1.5-4-1.5-4 1.5zM6 2.5V12M10 4v9.5"/>',
+  account: '<path d="M3 2.5h7l3 3V13.5H3zM10 2.5v3h3M5.5 8h5M5.5 10.5h5"/>',
+  notes: '<path d="M2.5 3.5h4A1.5 1.5 0 0 1 8 5v8.5A1.5 1.5 0 0 0 6.5 12h-4zM13.5 3.5h-4A1.5 1.5 0 0 0 8 5v8.5A1.5 1.5 0 0 1 9.5 12h4z"/>',
+  family: '<circle cx="8" cy="3.5" r="1.5"/><circle cx="4" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><path d="M8 5v3M4 10.5V8h8v2.5"/>',
+  animation: '<rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="M6.5 6v4l3.5-2z"/>',
+  chart: '<path d="M2.5 13.5h11M4.5 13.5V9M8 13.5V4.5M11.5 13.5V7"/>',
+};
+const VIEW_WORD = { card: "Card", timeline: "Timeline", map: "Map", account: "Account", notes: "Notes", family: "Family tree", animation: "Animation", chart: "Chart" };
+const viewIconUri = v => "data:image/svg+xml;utf8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="none" stroke="${cssVar("--ink-2")}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${VIEW_ICON[v]}</svg>`);
+const KIND_COLOURED = ["Person", "Event", "Place"]; // three hues pass every colour check in both themes; a fourth does not (the rest keep shape and icon)
+const kindCol = k => S.kindColour !== false && KIND_COLOURED.includes(k) ? cssVar("--k-" + k.toLowerCase()) : "";
+const yearSpan = (a, b) => a === b ? yearText(a) : a < 0 && b < 0 ? `${-a}–${-b} BCE` : `${yearText(a)} – ${yearText(b)}`;
+const factYear = (n, pred) => ((n.facts || []).find(f => f.predicate === pred && f.years) || {}).years;
+const rankOf = m => (canvasImage(m) ? 1000 : 0) + (adj.get(m.id) || []).length; // portraits first, then the best connected
+function spread(items, x0, x1, y) { // evenly across [x0, x1] on one row
+  if (items.length === 1) return [{ x: (x0 + x1) / 2, y }];
+  return items.map((_, i) => ({ x: x0 + (x1 - x0) * i / (items.length - 1), y }));
+}
+function drawHub2() {
+  const F = S.focus, n = nodeById.get(F), { groups, reads, year } = hubModel(F);
+  const els = [], placed = new Set(), edges = [];
+  const add = (id, data, pos, cls = "") => { if (placed.has(id)) return false; placed.add(id); els.push({ group: "nodes", data: { id, ...data }, position: pos, classes: cls }); return true; };
+  const member = (m, pos, cls = "mini", extra = {}) => add(m.id, { label: m.label, kind: m.kind, img: canvasImage(m), kicon: kindIconUri(m.kind), ...extra }, pos, cls + (m.status === "proposed" ? " proposed" : ""));
+  const factsWith = id => (adj.get(F) || []).filter(e => other(e, F) === id && edgePasses(e));
+  const header = (id, label, pos, fam, cls = "sec") => add(id, fam ? { hub: "group", fam, label } : { hub: "deco", label }, pos, cls);
+  const more = (key, k, pos, fam) => k > 0 && header("more:" + key, `+${k} more`, pos, fam, "sec more");
+  const used = new Set(); // groups drawn by the layout; the rest go to the row of doors at the foot
+  const mem = f => [...(groups.get(f)?.members.values() || [])].sort((a, b) => rankOf(b) - rankOf(a));
+
+  // where you stand, with its core facts in its own label
+  let core = [];
+  if (n.kind === "Event") {
+    const when = n.hint || (factYear(n, "occurred") ? yearText(factYear(n, "occurred")[0]) : "");
+    const where = (adj.get(F) || []).filter(e => e.label === "occurred at" && e.source === F && edgePasses(e)).map(e => nodeById.get(e.target).label);
+    const within = (adj.get(F) || []).filter(e => e.label === "part of" && e.source === F && edgePasses(e)).map(e => nodeById.get(e.target).label);
+    core = [[when, where.slice(0, 2).join(", ")].filter(Boolean).join(" · "), within.length ? "in " + within[0] : ""];
+  } else if (n.kind === "Person") {
+    const b = factYear(n, "born"), d = factYear(n, "died");
+    const at = lab => ((adj.get(F) || []).find(e => e.label === lab && e.source === F) || {}).target;
+    const bp = at("born at"), dp = at("died at");
+    const offices = (adj.get(F) || []).filter(e => e.label === "held position" && e.years).sort((x, y) => rankOf(nodeById.get(y.target)) - rankOf(nodeById.get(x.target))).slice(0, 2).map(e => nodeById.get(e.target).label);
+    core = [[b && d ? `${yearText(b[0])} – ${yearText(d[0])}` : "", bp && dp ? `${nodeById.get(bp).label} → ${nodeById.get(dp).label}` : ""].filter(Boolean).join(" · "), offices.join(", ")];
+  } else if (n.description) core = [n.description.slice(0, 60)];
+  add(F, { label: [plainName(n), ...core.filter(Boolean)].join("\n"), kind: n.kind, img: canvasImage(n), kicon: kindIconUri(n.kind) }, { x: 0, y: 0 }, "focus hub2");
+
+  // the ways to read it, as icons beside the centre (they were nodes on the ring)
+  const views = ["card", "timeline", ...reads.map(r => r[0])].filter((v, i, a) => VIEW_ICON[v] && a.indexOf(v) === i);
+  const per = Math.ceil(views.length / 2), bx = 58;
+  add("vwbar", { hub: "deco", label: "" }, { x: bx + (per - 1) * 15, y: -22 }, "vwbar");
+  els[els.length - 1].data.w = per * 30 + 8;
+  views.forEach((v, i) => add("read:" + v, { hub: "read", view: v, label: VIEW_WORD[v], vicon: viewIconUri(v) }, { x: bx + (i % per) * 30, y: -36 + Math.floor(i / per) * 28 }, "vw"));
+
+  const W = n.kind === "Person" ? 520 : 470; // half the width the layout spans
+  if (n.kind === "Event") {
+    // before and after, from the relations the readers drafted
+    const before = [], after = [];
+    for (const e of adj.get(F) || []) {
+      if (!edgePasses(e)) continue;
+      const o = nodeById.get(other(e, F)); if (!S.kinds.has(o.kind) || o.kind !== "Event") continue;
+      if (e.label === "happened before") (e.target === F ? before : after).push([o, e]);
+      else if (e.label === "triggered by") (e.source === F ? before : after).push([o, e]);
+      else if (e.label === "led to") (e.target === F ? before : after).push([o, e]);
+    }
+    const column = (list, x, key, word) => {
+      const shown = list.slice(0, 4);
+      header("sec:" + key, `${word} · ${list.length}`, { x, y: -150 }, null);
+      if (!list.length) header("none:" + key, "nothing held yet", { x, y: -95 }, null, "sec gap");
+      shown.forEach(([o], i) => member(o, { x, y: -90 + i * 60 }));
+      shown.forEach(([o]) => edges.push(...factsWith(o.id)));
+      if (list.length > shown.length) header("more:" + key, `+${list.length - shown.length} more`, { x, y: -90 + shown.length * 60 - 12 }, null, "sec more");
+    };
+    column(before, -W, "before", "Before");
+    column(after, W, "after", "After");
+    // what it was part of, at the top
+    const within = (adj.get(F) || []).filter(e => e.label === "part of" && e.source === F && edgePasses(e) && !isPhase(e.target));
+    within.slice(0, 2).forEach((e, i) => { member(nodeById.get(e.target), { x: i * 220, y: -425 }); edges.push(e); });
+    // who took part, by side where the order of battle knows it
+    if (groups.has("Participants")) {
+      used.add("Participants");
+      const om = orderModel(n), sideOf = m => om ? (om.pside.has(m.id) ? om.pside.get(m.id) : om.side.has(m.id) ? om.side.get(m.id) : -1) : -1;
+      const ms = mem("Participants"), cols = [ms.filter(m => sideOf(m) === 0), ms.filter(m => sideOf(m) === 1), ms.filter(m => sideOf(m) < 0)];
+      header("sec:part", `Participants · ${ms.length}  ▸`, { x: 0, y: -335 }, "Participants");
+      const sideName = k => om && om.owners[k] ? `${om.owners[k]}'s side` : "";
+      const spans = om ? [[-W + 20, -90], [90, W - 20], [-110, 110]] : [[-W, W], [0, 0], [0, 0]];
+      cols.forEach((c, k) => {
+        if (!c.length) return;
+        const cap = k === 2 ? 3 : 5, shown = c.slice(0, cap);
+        if (sideName(k)) header("side:" + k, sideName(k), { x: (spans[k][0] + spans[k][1]) / 2, y: -290 }, "Participants", "sidehd");
+        if (k === 2 && om) header("lab:noside", "side not known", { x: 0, y: -175 }, null, "rowlab");
+        spread(shown, ...spans[k], k === 2 && om ? -135 : -215).forEach((p, i) => { member(shown[i], { x: p.x, y: p.y - (k === 2 ? 0 : (i % 2) * 34) }); edges.push(...factsWith(shown[i].id)); });
+        if (c.length > cap) header("more:side" + k, `+${c.length - cap}`, { x: k === 2 ? 165 : spans[k][1] + 40, y: k === 2 ? -135 : -232 }, "Participants", "sec more");
+      });
+    }
+    // its moments, as the phase strip
+    const phases = phaseList(F);
+    if (phases.length && groups.has(PARTS)) {
+      used.add(PARTS);
+      header("sec:moments", `Moments of the battle · ${groupCount(F, PARTS, groups.get(PARTS))} in ${phases.length} phases  ▸`, { x: 0, y: 150 }, PARTS);
+      const pos = spread(phases, -W + 40, W - 40, 225);
+      phases.forEach((ph, i) => add(ph.id, { hub: "stand", label: `${i + 1}. ${phaseName(ph).replace(/^Phase \d+:?\s*/i, "")}\n${placedIn(ph.id)} moments`, kind: "Event" }, { x: pos[i].x, y: pos[i].y + (i % 2) * 40 }, "phase"));
+      phases.slice(1).forEach((ph, i) => edges.push({ id: "seq:" + ph.id, source: phases[i].id, target: ph.id, deco: "seq" }));
+      edges.push({ id: "dec:moments", source: F, target: "sec:moments", deco: "dec" });
+    } else if (groups.has(PARTS)) used.delete(PARTS);
+    // its places and how it is read, at the foot
+    const foot = (f, x, key) => {
+      if (!groups.has(f)) return; used.add(f);
+      const ms = mem(f), shown = ms.slice(0, 3);
+      header("sec:" + key, `${famLabel(f, F)} · ${ms.length}  ▸`, { x, y: 345 }, f);
+      spread(shown, x - 120, x + 120, 405).forEach((p, i) => { member(shown[i], p); edges.push(...factsWith(shown[i].id)); });
+    };
+    foot("Places", -W + 140, "places"); foot("Interpretations", W - 140, "interp");
+  } else if (n.kind === "Person") {
+    // family, above left, in generations
+    if (groups.has("Family")) {
+      used.add("Family");
+      const fam = { parents: [], siblings: [], spouses: [], children: [] };
+      for (const e of groups.get("Family").edges) {
+        const o = nodeById.get(other(e, F));
+        const r = e.label === "spouse of" ? "spouses" : e.label === "sibling of" ? "siblings"
+          : e.label === "child of" ? (e.source === F ? "parents" : "children") : e.label === "parent of" ? (e.target === F ? "parents" : "children") : null;
+        if (r && !fam[r].some(([m]) => m.id === o.id)) fam[r].push([o, e]);
+      }
+      fam.spouses.sort((a, b) => (a[1].years?.[0] ?? 0) - (b[1].years?.[0] ?? 0));
+      header("sec:family", `Family · ${groups.get("Family").members.size}  ▸`, { x: -310, y: -450 }, "Family");
+      const row = (list, x0, x1, y, word, key) => {
+        if (!list.length) return;
+        const shown = list.slice(0, 5);
+        header("lab:" + key, word, { x: x0 - 62, y }, null, "rowlab");
+        spread(shown, x0, x1, y).forEach((p, i) => { member(shown[i][0], p, "mini", shown[i][1].years ? { label: `${shown[i][0].label}\n${yearSpan(...shown[i][1].years)}` } : {}); edges.push(...factsWith(shown[i][0].id)); });
+        more("fam" + key, list.length - shown.length, { x: x1 + 55, y }, "Family");
+      };
+      row(fam.parents, -470, -370, -385, "parents", "p");
+      row(fam.siblings, -470, -250, -315, "siblings", "s");
+      row(fam.spouses, -470, -100, -245, "spouses", "w");
+      row(fam.children, -470, -100, -165, "children", "c");
+    }
+    // allies and opponents, above right
+    if (groups.has("Allies and opponents")) {
+      used.add("Allies and opponents");
+      const g = groups.get("Allies and opponents"), friend = new Set(), foe = new Set();
+      for (const e of g.edges) (e.label === "opposed" ? foe : friend).add(other(e, F));
+      header("sec:allies", `Allies and opponents · ${g.members.size}  ▸`, { x: 330, y: -450 }, "Allies and opponents");
+      const lists = [[...friend].filter(id => !foe.has(id)), [...foe].filter(id => !friend.has(id)), [...friend].filter(id => foe.has(id))];
+      const xs = [200, 460, 330], words = ["allies", "opponents", "both, at different times"];
+      lists.forEach((ids, k) => {
+        if (!ids.length) return;
+        header("lab:ao" + k, words[k], { x: xs[k], y: k === 2 ? -190 : -400 }, null, "rowlab");
+        const shown = ids.map(id => nodeById.get(id)).sort((a, b) => rankOf(b) - rankOf(a)).slice(0, k === 2 ? 2 : 4);
+        shown.forEach((m, i) => { member(m, k === 2 ? { x: xs[k] - 50 + i * 100, y: -130 } : { x: xs[k], y: -340 + i * 56 }); edges.push(...factsWith(m.id)); });
+        more("ao" + k, ids.length - shown.length, { x: xs[k], y: -340 + shown.length * 56 }, "Allies and opponents");
+      });
+    }
+    // the life as a band of years, birth to death; dated offices below it, dated events above
+    const b = factYear(n, "born"), d = factYear(n, "died");
+    const dated = (adj.get(F) || []).filter(e => edgePasses(e) && e.source === F && ["held position", "held authority over", "held power"].includes(e.label) && e.years);
+    const evs = (adj.get(F) || []).filter(e => edgePasses(e) && e.label === "participated in" && e.source === F)
+      .map(e => [e, factYear(nodeById.get(e.target), "occurred")]).filter(([, y]) => y);
+    const all = [...dated.map(e => e.years[0]), ...evs.map(([, y]) => y[0])];
+    const y0 = b ? b[0] : Math.min(...all), y1 = d ? d[0] : Math.max(...all);
+    if (isFinite(y0) && isFinite(y1) && y1 > y0) {
+      const X = y => -W + (y - y0) / (y1 - y0) * 2 * W, BY = 165;
+      const at = lab => (adj.get(F) || []).find(e => e.label === lab && e.source === F && edgePasses(e));
+      const be = at("born at"), de = at("died at");
+      add("band:0", { hub: "deco", label: "" }, { x: X(y0), y: BY }, "anchor"); add("band:1", { hub: "deco", label: "" }, { x: X(y1), y: BY }, "anchor");
+      edges.push({ id: "band", source: "band:0", target: "band:1", deco: "band" });
+      for (let t = Math.ceil(y0 / 10) * 10; t <= y1; t += 10) if (t - y0 > 4 && y1 - t > 4) add("tick:" + t, { hub: "deco", label: yearText(t) }, { x: X(t), y: BY + 18 }, "tickl");
+      if (be) member(nodeById.get(be.target), { x: X(y0) - 40, y: BY }, "mini end", { fact: be.id, label: `born ${yearText(y0)}\n${nodeById.get(be.target).label}` });
+      if (de) member(nodeById.get(de.target), { x: X(y1) + 40, y: BY }, "mini end", { fact: de.id, label: `died ${yearText(y1)}\n${nodeById.get(de.target).label}` });
+      const stagger = (items, ys) => { const last = ys.map(() => -1e9); return items.sort((p, q) => p.x - q.x).map(it => { let r = last.findIndex(l => it.x - l > 120); if (r < 0) r = last.indexOf(Math.min(...last)); last[r] = it.x; return { ...it, y: ys[r] }; }); };
+      const offs = stagger(dated.map(e => ({ e, x: X(e.years[0]) })), [BY + 75, BY + 135, BY + 195]);
+      offs.forEach(({ e, x, y }) => { const o = nodeById.get(e.target); if (member(o, { x, y }, "mini", { fact: e.id, label: `${o.label}\n${yearSpan(...e.years)}` })) { add("anc:" + e.id, { hub: "deco", label: "" }, { x, y: BY }, "anchor"); edges.push({ id: "tick:" + e.id, source: "anc:" + e.id, target: o.id, deco: "tick" }); } });
+      const ev = stagger(evs.map(([e, y]) => ({ e, x: X(y[0]), yr: y[0] })), [BY - 60, BY - 115]);
+      ev.forEach(({ e, x, y, yr }) => { const o = nodeById.get(e.target); if (member(o, { x, y }, "mini", { fact: e.id, label: `${o.label}\n${yearText(yr)}` })) { add("anc:" + e.id, { hub: "deco", label: "" }, { x, y: BY }, "anchor"); edges.push({ id: "tick:" + e.id, source: "anc:" + e.id, target: o.id, deco: "tick" }); } });
+      header("lab:band", `offices and events with a year · ${offs.length + ev.length}`, { x: 0, y: BY + 255 }, null, "rowlab");
+      ["Offices and powers", "Places"].forEach(f => groups.has(f) && used.add(f));
+      if (groups.has("Battles and events")) { used.add("Battles and events"); header("sec:ev", `Battles and events · ${groups.get("Battles and events").members.size} · ${ev.length} with a year  ▸`, { x: -W + 150, y: BY - 75 }, "Battles and events"); }
+    }
+  } else {
+    // other kinds: each group a column of its members, above and below where you stand
+    const fams = [...groups.keys()].sort((a, b) => HUB_ORDER.indexOf(a) - HUB_ORDER.indexOf(b));
+    const top = fams.filter((_, i) => i % 2 === 0), bot = fams.filter((_, i) => i % 2 === 1);
+    [[top, -1], [bot, 1]].forEach(([fs, s]) => fs.forEach((f, i) => {
+      used.add(f);
+      const x = fs.length === 1 ? 0 : -W + 2 * W * i / (fs.length - 1), ms = mem(f);
+      header("sec:" + f, `${famLabel(f, F)} · ${groupCount(F, f, groups.get(f))}  ▸`, { x, y: s * 130 }, f);
+      if (fs.length === 1) { // the group has the row to itself: a grid, five across
+        const shown = ms.slice(0, 15);
+        shown.forEach((m, j) => { member(m, { x: -W + 60 + (j % 5) * (2 * W - 120) / 4, y: s * (200 + Math.floor(j / 5) * 70) }); edges.push(...factsWith(m.id)); });
+        more(f, ms.length - shown.length, { x: 0, y: s * (200 + Math.ceil(shown.length / 5) * 70) }, f);
+        return;
+      }
+      const shown = ms.slice(0, 4);
+      shown.forEach((m, j) => { member(m, { x, y: s * (190 + j * 56) }); edges.push(...factsWith(m.id)); });
+      more(f, ms.length - shown.length, { x, y: s * (190 + shown.length * 56) }, f);
+    }));
+  }
+  // the groups not laid out above, and the doors to what is not held, as a row at the foot
+  const doors = [...groups.keys()].filter(f => !used.has(f)).sort((a, b) => HUB_ORDER.indexOf(a) - HUB_ORDER.indexOf(b))
+    .map(f => ({ id: "grp:" + f, data: { hub: "group", fam: f, label: `${famLabel(f, F)} · ${groupCount(F, f, groups.get(f))}  ▸` }, cls: "sec" }));
+  if (year != null) doors.push({ id: "grp:elsewhere", data: { hub: "cmd", cmd: `elsewhere ${-year} BC`, label: `Elsewhere in ${yearText(year)}` }, cls: "sec gap" });
+  doors.push({ id: "grp:unread", data: { hub: "cmd", cmd: "help", label: `Not yet read: ${MOCK.unread[F] || "grow it"}` }, cls: "sec gap" });
+  const footY = n.kind === "Person" ? 470 : n.kind === "Event" ? 480 : 470;
+  spread(doors, -Math.min(W, doors.length * 110), Math.min(W, doors.length * 110), footY).forEach((p, i) => add(doors[i].id, doors[i].data, p, doors[i].cls));
+
+  lastLayoutKey = "hub2:" + F;
+  const seen = new Set();
+  cy.batch(() => {
+    cy.elements().remove();
+    cy.add(els);
+    cy.add(edges.filter(e => !seen.has(e.id) && seen.add(e.id) && placed.has(e.source) && placed.has(e.target)).map(e => e.deco
+      ? { group: "edges", data: { id: e.id, source: e.source, target: e.target }, classes: e.deco }
+      : { group: "edges", data: { id: e.id, source: e.source, target: e.target, label: e.label }, classes: [e.status, e.mode, e.category, outsideTime(e) ? "outside" : "", S.edgeLabels ? "labels" : "", S.lens ? "lens" : "", "h2"].join(" ") }));
+  });
+  if (S.sel && S.sel.type === "node") cy.getElementById(S.sel.id).select();
+  cy.fit(undefined, 24);
+}
 /* a group as the new centre: its members around it, each line still one fact */
 function openGroup(fam) {
   S.group = fam; S.sub = []; S.sel = null; S.view = "graph";
@@ -1217,7 +1519,7 @@ function openGroup(fam) {
 const PHASES = DATA.phases || {};
 const PARTS = "Part of, and its parts";
 /* a battle's parts are the sources' moments placed in its phases (D-070, D-091): sequence, not a relationship */
-function famLabel(f, id) { return f === PARTS && (PHASES[id] || []).length ? "Moments of the battle" : f; }
+function famLabel(f, id) { return f === PARTS && (PHASES[id] || []).length ? "Moments of the battle" : f === "Places" && nodeById.get(id)?.kind === "Place" ? "What happened here" : f; }
 const isPhase = id => id.startsWith("chr:entity:phase:");
 /* every moment of a battle: those placed in a phase plus those still loose on the battle itself.
    A moment in a phase is part of the battle through it (fix 1), so it counts once, here. */
@@ -1729,6 +2031,7 @@ function nodeCard(n, stage = false) {
       <span class="muted">${esc(n.description || "")}</span>
       ${buckets ? `<span class="small">In: ${buckets.map(b => `<button class="linkish" data-cmd="help">${esc(b)}</button>`).join(" · ")} <span class="mock">mock</span></span>` : ""}
       ${chain ? `<span class="small mono">${esc(chain)} ${MOCK.chain[n.fullLabel] ? '<span class="mock">mock</span>' : ""}</span>` : ""}
+      ${hereToday(n)}
       <span class="ends">${ACCOUNT[n.id] ? `<button class="btn primary" data-stand-view="${esc(n.id)}|account">Read Chrystallum's account</button>` : ""}${wiki ? `<a class="btn" href="${esc(wiki)}" target="_blank" rel="noopener">Read on Wikipedia ↗</a>` : ""}</span>
     </div>`;
   const go = `<div class="sec"><span class="label"><span>Where to go from here</span></span><div class="signposts">${signposts(n.id)}</div></div>`;
@@ -1760,6 +2063,12 @@ function readingsBlock(n, stage) {
   const noteItem = x => `<div class="reading-item"><span class="gist">${esc(x.text)}</span><span class="whose">${ext(passageUrl(x.locator), x.locator)} · the reader's summary, not the author's words</span></div>`;
   return `<div class="sec"><span class="label"><span>How it is read</span><span>${facts.length + notes.length}</span></span><div class="readings">${facts.map(factItem).join("")}${picks.map(noteItem).join("")}</div>
     ${notes.length > picks.length ? `<button class="btn" data-readings="${esc(n.id)}">All ${notes.length} interpretation notes</button>` : ""}</div>`;
+}
+function hereToday(n) { // a Place's site today, by its gazetteer point: links out, nothing taken from the map provider (doc 51, case 11)
+  const c = n.kind === "Place" && n.coordinates; if (!c) return "";
+  const at = `${(+c.lat).toFixed(5)},${(+c.lon).toFixed(5)}`, pl = /^Pleiades (\d+)$/.exec(c.source || "");
+  const from = pl ? `<a href="https://pleiades.stoa.org/places/${pl[1]}" target="_blank" rel="noopener">its Pleiades place</a>` : esc(c.source || "its gazetteer");
+  return `<span class="small">The site today: <a href="https://earth.google.com/web/@${at},0a,25000d,35y,0h,0t,0r" target="_blank" rel="noopener">Google Earth</a> · <a href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${at}&amp;zoom=12&amp;basemap=satellite" target="_blank" rel="noopener">Google Maps, satellite</a> <span class="muted">· the point is from ${from}</span></span>`;
 }
 function renderCardStage() {
   const el = $("#cardStage");
@@ -2446,27 +2755,111 @@ function renderMap() {
   $("#stageAnno").innerHTML = S.view === "family"
     ? "<b>Family on the stage.</b> A family tree, top down: grandparents, parents, then the person with siblings to the left and spouses to the right, then children under their known parents. Every line is still a fact with its voices."
     : S.view === "map"
-    ? "<b>Map on the stage.</b> Chosen from the top bar, it takes the whole centre. Pins are places near where you stand; the rest are faint. The time slider drives it too."
+    ? "<b>Map on the stage.</b> Drag to pan; wheel, pinch or + and − to zoom; ⤢ fits the places near where you stand. Dark pins are those places, the rest are faint; a click opens a place's card. The coastline is today's: in places the ancient one differed. The time slider does not drive the map yet (doc 51, M3)."
     : "<b>Centre stage.</b> You stand on one node; its neighbourhood rings it. One line is one fact, however many sources state it. Click a node or line for its card; double-click a node to stand on it. Provenance never appears as nodes here.";
   if (S.view !== "map") return;
+  const W = el.clientWidth || 1000, H = el.clientHeight || 560;
+  if (!S.mapView || S.mapFitFor !== S.focus) { S.mapView = mapFit(W, H); S.mapFitFor = S.focus; }
+  const v = S.mapView, u = v.w / W, h = H * u, vx = v.cx - v.w / 2, vy = v.cy - h / 2;
   const near = new Set(projection().nodes.map(n => n.id));
-  const lon0 = -2, lon1 = 40, lat0 = 28, lat1 = 47, W = 1000, H = 560;
-  const px = lon => ((lon - lon0) / (lon1 - lon0)) * W, py = lat => H - ((lat - lat0) / (lat1 - lat0)) * H;
-  const z = S.mapZoom, cx = px(20.75), cyy = py(38.95);
-  const vw = W / z, vh = H / z, vx = Math.min(Math.max(cx - vw / 2, 0), W - vw), vy = Math.min(Math.max(cyy - vh / 2, 0), H - vh);
-  const grat = [];
-  for (let lo = 0; lo <= 40; lo += 5) grat.push(`<line x1="${px(lo)}" x2="${px(lo)}" y1="0" y2="${H}" stroke="var(--line)"/><text x="${px(lo) + 3}" y="${H - 6}" font-size="${11 / z}" fill="var(--ink-3)">${lo}°E</text>`);
-  for (let la = 30; la <= 45; la += 5) grat.push(`<line y1="${py(la)}" y2="${py(la)}" x1="0" x2="${W}" stroke="var(--line)"/><text x="4" y="${py(la) - 3}" font-size="${11 / z}" fill="var(--ink-3)">${la}°N</text>`);
-  const places = DATA.nodes.filter(n => n.kind === "Place");
-  const pins = places.map(n => {
-    const c = PLACE_XY[n.fullLabel]; if (!c) return "";
-    const on = near.has(n.id) || S.sel?.id === n.id;
-    const r = (on ? 7 : 4) / z;
-    return `<g data-pin="${esc(n.id)}" style="cursor:pointer"><circle cx="${px(c[1])}" cy="${py(c[0])}" r="${r}" fill="${on ? "var(--ink)" : "var(--surface)"}" stroke="var(--ink-2)" stroke-width="${1.5 / z}"/><text x="${px(c[1]) + 9 / z}" y="${py(c[0]) + 4 / z}" font-size="${(on ? 13 : 11) / z}" fill="${on ? "var(--ink)" : "var(--ink-3)"}" font-weight="${on ? 700 : 400}">${esc(n.fullLabel)}</text></g>`;
-  }).join("");
-  el.innerHTML = `<div class="placeholder">Base map goes here: MapLibre, or Google Earth for terrain. Places from the gazetteer (Pleiades, 27).</div>
-    <svg viewBox="${vx} ${vy} ${vw} ${vh}" role="img" aria-label="Map of places in the graph">${grat.join("")}${pins}</svg>`;
+  // graticule: every 5 degrees, every degree when close
+  const step = v.w < 6 ? 1 : 5, grat = [];
+  const [lonA, lonB] = [Math.floor(vx / MAP_K / step) * step, Math.ceil((vx + v.w) / MAP_K / step) * step];
+  const [latA, latB] = [Math.floor(-(vy + h) / step) * step, Math.ceil(-vy / step) * step];
+  for (let lo = lonA; lo <= lonB; lo += step) grat.push(`<line x1="${lo * MAP_K}" x2="${lo * MAP_K}" y1="${vy}" y2="${vy + h}"/><text x="${lo * MAP_K + 3 * u}" y="${vy + h - 6 * u}" font-size="${10 * u}">${Math.abs(lo)}°${lo < 0 ? "W" : "E"}</text>`);
+  for (let la = latA; la <= latB; la += step) grat.push(`<line y1="${-la}" y2="${-la}" x1="${vx}" x2="${vx + v.w}"/><text x="${vx + 4 * u}" y="${-la - 3 * u}" font-size="${10 * u}">${la}°N</text>`);
+  // pins, then labels placed greedily in screen space so none overlaps another or a pin
+  const placed = DATA.nodes.filter(n => n.kind === "Place" && n.coordinates).map(n => {
+    const [x, y] = mproj(n.coordinates.lon, n.coordinates.lat), on = near.has(n.id) || S.sel?.id === n.id;
+    return { n, x, y, on, sel: S.sel?.id === n.id, sx: (x - vx) / u, sy: (y - vy) / u, rank: (S.sel?.id === n.id ? 1e6 : 0) + (on ? 1e3 : 0) + (n.facts || []).length };
+  }).filter(p => p.sx > -40 && p.sx < W + 40 && p.sy > -20 && p.sy < H + 20).sort((a, b) => b.rank - a.rank);
+  const boxes = placed.map(p => ({ x0: p.sx - 5, x1: p.sx + 5, y0: p.sy - 5, y1: p.sy + 5 }));
+  const hit = b => boxes.some(o => b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0);
+  const labels = [];
+  for (const p of placed) {
+    const fs = p.on ? 12.5 : 10.5, tw = p.n.fullLabel.length * fs * 0.56, th = fs + 2, r = p.on ? 9 : 7;
+    const tries = [[r, th / 2 - 2, "start"], [-r, th / 2 - 2, "end"], [0, -r - 2, "middle"], [0, r + th - 2, "middle"]];
+    for (const [dx, dy, anchor] of tries) {
+      const x0 = anchor === "start" ? p.sx + dx : anchor === "end" ? p.sx + dx - tw : p.sx - tw / 2;
+      const b = { x0, x1: x0 + tw, y0: p.sy + dy - fs, y1: p.sy + dy + 2 };
+      if (b.x0 < 0 || b.x1 > W || b.y0 < 0 || b.y1 > H || hit(b)) continue;
+      boxes.push(b);
+      labels.push(`<text data-pin="${esc(p.n.id)}" x="${p.x + dx * u}" y="${p.y + dy * u}" text-anchor="${anchor}" font-size="${fs * u}" font-weight="${p.on ? 700 : 400}" fill="${p.on ? "var(--ink)" : "var(--ink-3)"}" paint-order="stroke" stroke="var(--surface)" stroke-width="${3 * u}">${esc(p.n.fullLabel)}</text>`);
+      break;
+    }
+  }
+  const pins = placed.slice().reverse().map(p => `<circle data-pin="${esc(p.n.id)}" cx="${p.x}" cy="${p.y}" r="${(p.sel ? 7 : p.on ? 5.5 : 3.5) * u}" fill="${p.on ? "var(--ink)" : "var(--surface)"}" stroke="var(--ink-2)" stroke-width="${(p.sel ? 2.5 : 1.25) * u}"/>`).join("");
+  // a scale bar: one unit is a degree of latitude, about 111 km
+  const km = [10, 20, 50, 100, 200, 500, 1000].find(k => k / 111.2 / u >= 70) || 1000, bar = km / 111.2;
+  const sbx = vx + v.w - bar - 72 * u, sby = vy + h - 30 * u; // clear of the zoom buttons
+  const scale = `<g stroke="var(--ink-2)" stroke-width="${1.5 * u}"><line x1="${sbx}" x2="${sbx + bar}" y1="${sby}" y2="${sby}"/><line x1="${sbx}" x2="${sbx}" y1="${sby - 4 * u}" y2="${sby}"/><line x1="${sbx + bar}" x2="${sbx + bar}" y1="${sby - 4 * u}" y2="${sby}"/></g><text x="${sbx + bar / 2}" y="${sby - 6 * u}" text-anchor="middle" font-size="${10 * u}" fill="var(--ink-2)">${km} km</text>`;
+  const off = DATA.nodes.filter(n => n.kind === "Place" && !n.coordinates);
+  el.innerHTML = `<svg viewBox="${vx} ${vy} ${v.w} ${h}" role="img" aria-label="Map of the places in the graph">
+      <path d="${MAP_LAND}" fill="var(--surface)" stroke="var(--ink-3)" stroke-width="${0.8 * u}" stroke-linejoin="round"/>
+      <g stroke="var(--line)" stroke-width="${0.6 * u}" fill="var(--ink-3)">${grat.join("")}</g>
+      <g style="cursor:pointer">${pins}${labels.join("")}</g>${scale}</svg>
+    ${off.length ? `<div class="tray map-tray"><span class="label">Not on the map · ${off.length}</span>${off.map(n => `<button class="linkish" data-sel-node="${esc(n.id)}">${esc(n.fullLabel)}</button>`).join("")}<span class="muted small">No point in the gazetteer yet (27, fix 4b).</span></div>` : ""}
+    <span class="map-credit">${DATA.mapBase ? `${esc(DATA.mapBase.credit)} · places from <a href="https://pleiades.stoa.org" target="_blank" rel="noopener">Pleiades</a>` : "No basemap cut yet: run explorer/wireframes/cut_basemap.py"}</span>`;
 }
+
+/* ---------- the map's ground and its movement (doc 51, M1) ---------- */
+const MAP_K = Math.cos(38 * Math.PI / 180); // an equirectangular map, true in scale at 38°N (Actium's latitude)
+const mproj = (lon, lat) => [lon * MAP_K, -lat];
+const MAP_LAND = DATA.mapBase ? DATA.mapBase.rings.map(r => "M" + r.map(([lo, la]) => `${+(lo * MAP_K).toFixed(3)},${-la}`).join("L") + "Z").join("") : "";
+function mapFit(W, H) { // fit the places near where you stand, else every place with a point
+  const near = new Set(projection().nodes.map(n => n.id));
+  const all = DATA.nodes.filter(n => n.kind === "Place" && n.coordinates);
+  const pts = (all.filter(n => near.has(n.id)).length >= 2 ? all.filter(n => near.has(n.id)) : all).map(n => mproj(n.coordinates.lon, n.coordinates.lat));
+  if (!pts.length) return { cx: 20 * MAP_K, cy: -38, w: 30 };
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const w = Math.max(2.5, (x1 - x0) * 1.3, (y1 - y0) * 1.3 * W / H);
+  return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, w };
+}
+function mapZoomBy(f, mx, my) { // f > 1 zooms in, about the screen point (mx, my), the centre when not given
+  const el = $("#map"), W = el.clientWidth || 1000, H = el.clientHeight || 560, v = S.mapView; if (!v) return;
+  const sel = mx == null && S.sel?.type === "node" && nodeById.get(S.sel.id)?.coordinates; // + and − zoom on the chosen place
+  if (sel) { const [x, y] = mproj(sel.lon, sel.lat); mx = (x - (v.cx - v.w / 2)) / (v.w / W); my = (y - (v.cy - H * v.w / W / 2)) / (v.w / W); }
+  if (mx == null || mx < 0 || mx > W || my < 0 || my > H) { mx = W / 2; my = H / 2; }
+  const u = v.w / W, w = Math.min(70, Math.max(0.12, v.w / f)), u2 = w / W;
+  const px = v.cx - v.w / 2 + mx * u, py = v.cy - (H * u) / 2 + my * u;
+  S.mapView = { cx: px - mx * u2 + w / 2, cy: py - my * u2 + (H * u2) / 2, w };
+  renderMap();
+}
+const mapDrag = { pts: new Map(), moved: false, last: null, dist: 0 };
+(() => {
+  const el = $("#map");
+  const rel = e => { const r = el.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  el.addEventListener("wheel", e => { e.preventDefault(); const [mx, my] = rel(e); mapZoomBy(Math.pow(1.2, -e.deltaY / 100), mx, my); }, { passive: false });
+  el.addEventListener("pointerdown", e => {
+    if (e.target.closest(".map-tray, .map-credit")) return;
+    mapDrag.pts.set(e.pointerId, rel(e)); mapDrag.moved = false;
+    if (mapDrag.pts.size === 2) { const [a, b] = [...mapDrag.pts.values()]; mapDrag.dist = Math.hypot(a[0] - b[0], a[1] - b[1]); }
+  });
+  el.addEventListener("pointermove", e => {
+    if (!mapDrag.pts.has(e.pointerId) || !S.mapView) return;
+    const prev = mapDrag.pts.get(e.pointerId), now = rel(e);
+    mapDrag.pts.set(e.pointerId, now);
+    if (mapDrag.pts.size === 2) { // pinch: zoom about the midpoint
+      const [a, b] = [...mapDrag.pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+      if (mapDrag.dist) mapZoomBy(d / mapDrag.dist, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
+      mapDrag.dist = d; mapDrag.moved = true; return;
+    }
+    const dx = now[0] - prev[0], dy = now[1] - prev[1];
+    if (!mapDrag.moved && Math.hypot(dx, dy) < 3) return;
+    if (!mapDrag.moved) { mapDrag.moved = true; el.setPointerCapture(e.pointerId); el.classList.add("dragging"); }
+    const u = S.mapView.w / (el.clientWidth || 1000);
+    S.mapView.cx -= dx * u; S.mapView.cy -= dy * u;
+    const svg = el.querySelector("svg"), vb = svg && svg.viewBox.baseVal;
+    if (vb) { vb.x -= dx * u; vb.y -= dy * u; } // move the picture now; labels are laid out again on release
+  });
+  const up = e => {
+    mapDrag.pts.delete(e.pointerId); mapDrag.dist = 0;
+    if (mapDrag.moved && !mapDrag.pts.size) { el.classList.remove("dragging"); renderMap(); setTimeout(() => { mapDrag.moved = false; }, 0); }
+  };
+  el.addEventListener("pointerup", up); el.addEventListener("pointercancel", up);
+  new ResizeObserver(() => { if (S.view === "map") renderMap(); }).observe(el);
+})();
 
 /* ---------- the view switch and the filter chips (stage design, 18 Nov) ---------- */
 const VIEWS = [["card", "Card"], ["graph", "Graph"], ["timeline", "Timeline"], ["map", "Map"], ["chart", "Chart"], ["animation", "Animation"], ["account", "Account"], ["plan", "Plan"], ["storyboard", "Storyboard"]];
@@ -2701,7 +3094,8 @@ function renderScene(el) {
     const pts = [l.from, ...(l.via || []), l.to].map(p => xy(p.lonLat).join(",")).join(" ");
     const dash = l.basis === "inferred" ? `stroke-dasharray="${u(5)} ${u(4)}"` : "";
     const op = l.basis === "illustrative" ? 0.45 : 1;
-    return `<polyline points="${pts}" fill="none" stroke="${sceneUnitColour(l.unit)}" stroke-width="${u(2.2)}" ${dash} opacity="${op}" marker-end="url(#sc-ar)"><title>${esc(l.unit.label)}: ${esc(l.from.label)} to ${esc(l.to.label)} (${esc(BASIS_WORD[l.basis])}${l.accordingTo ? ", according to " + esc(l.accordingTo) : ""})${l.note ? ". " + esc(l.note) : ""}</title></polyline>`;
+    const casing = poster ? `<polyline points="${pts}" fill="none" stroke="#0d1318" stroke-width="${u(4.4)}" opacity=".75" stroke-linejoin="round"/>` : "";
+    return `${casing}<polyline points="${pts}" fill="none" stroke="${sceneUnitColour(l.unit)}" stroke-width="${u(2.4)}" ${dash} opacity="${op}" marker-end="url(#sc-ar)"><title>${esc(l.unit.label)}: ${esc(l.from.label)} to ${esc(l.to.label)} (${esc(BASIS_WORD[l.basis])}${l.accordingTo ? ", according to " + esc(l.accordingTo) : ""})${l.note ? ". " + esc(l.note) : ""}</title></polyline>`;
   }).join("");
   // placements (battle steps): each unit a short row of ships along its drawn line; all drawn, none sourced
   const ships = (battle ? st.placements || [] : []).map(pl => {
@@ -2710,15 +3104,16 @@ function renderScene(el) {
     const hull = Array.from({ length: n }, (_, k) => {
       const t = n === 1 ? .5 : k / (n - 1), x = a[0] + (b[0] - a[0]) * t, y = a[1] + (b[1] - a[1]) * t;
       if (!poster) return `<rect x="${(x - 3.5).toFixed(1)}" y="${(y - 2).toFixed(1)}" width="7" height="4" rx="1.5" fill="${c}" stroke="#fff" stroke-width=".5"/>`;
-      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})${east ? "" : " scale(-1,1)"}"><rect x="-8" y="-4.4" width="16" height="8.8" rx="2" fill="#e9dfc6" stroke="${c}" stroke-width="1.1"/><image href="${SHIP_SVG}" x="-7.2" y="-3.6" width="14.4" height="7.2"/></g>`;
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})${east ? "" : " scale(-1,1)"}"><rect x="-8" y="-4.4" width="16" height="8.8" rx="2" fill="#efe4c6" stroke="${c}" stroke-width="1.4"/><image href="${SHIP_SVG}" x="-7.2" y="-3.6" width="14.4" height="7.2"/></g>`;
     }).join("");
     return `<g opacity="${poster ? .85 : .78}"><title>${esc(pl.unit.label)}: position drawn, not sourced</title><line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${c}" stroke-width=".8" stroke-dasharray="2 2"/>${hull}</g>`;
   }).join("");
   const camps = battle ? ["Actium", "Octavian's camp"].map(k => sc.places[k]).filter(Boolean).map(p => { const [x, y] = xy(p.lonLat); const army = st.army && p.label === "Actium"; return `<rect x="${x - u(4)}" y="${y - u(4)}" width="${u(8)}" height="${u(8)}" fill="${army ? "var(--side-o)" : C.pin}" stroke="${poster ? GOLD : "#2f2a20"}" stroke-width="${u(1.2)}"/><text x="${x + u(8)}" y="${y + u(4)}" font-family="${C.font}" font-size="${u(10.5)}" fill="${C.ink}" ${HALO}>${esc(p.label === "Actium" ? "Antony's camp (Actium)" : p.label)}</text>`; }).join("") : "";
   const map = `<svg viewBox="0 0 470 440" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Step ${i + 1}: ${esc(st.title)}">
     <defs><marker id="sc-ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker>
-      <clipPath id="sc-clip"><path d="${battle ? G.zm : G.ov}"/></clipPath></defs>
-    <rect width="470" height="440" fill="${C.sea}"/>
+      <clipPath id="sc-clip"><path d="${battle ? G.zm : G.ov}"/></clipPath>
+      <radialGradient id="sc-sea" cx="45%" cy="40%" r="75%"><stop offset="0" stop-color="${poster ? "#24394d" : C.sea}"/><stop offset="1" stop-color="${poster ? "#0c141b" : C.sea}"/></radialGradient></defs>
+    <rect width="470" height="440" fill="url(#sc-sea)"/>
     <g class="sc-zoom" style="transform:${zFrom}">
     <path d="${battle ? G.zm : G.ov}" fill="${C.land}" stroke="${C.coast}" stroke-width="${poster ? .9 : .6}"/>
     <image href="${battle ? G.zmimg : G.ovimg}" x="${box[0]}" y="${box[1]}" width="${box[2]}" height="${box[3]}" clip-path="url(#sc-clip)" opacity="${C.shade}" preserveAspectRatio="none" ${poster ? 'style="mix-blend-mode:multiply"' : ""}/>
@@ -2747,7 +3142,7 @@ function renderScene(el) {
   const leaders = poster ? [["chr:entity:mark-antony", "Antony", "l"], ["chr:entity:augustus", "Octavian", "r"]]
     .map(([id, name, at]) => {
       const L = sceneLeader(id, name);
-      return L ? `<figure class="sc-bust ${at} ${acts(name) ? "on" : ""}"><img src="${L.src}" alt="${esc(name)}"><figcaption><b>${esc(name)}</b><span>${esc(L.what)}</span></figcaption></figure>` : "";
+      return L ? `<figure class="sc-bust ${at} side-${name === "Antony" ? "a" : "o"} ${acts(name) ? "on" : ""}"><img src="${L.src}" alt="${esc(name)}"><figcaption><b>${esc(name)}</b><span>${esc(L.what)}</span></figcaption></figure>` : "";
     }).join("") : "";
   const plate = !poster ? "" : line
     ? `<div class="sc-plate slim"><span class="sc-when">${esc(st.timeWords)}</span><h3>${esc(st.title)}</h3></div>`
@@ -3053,6 +3448,8 @@ document.addEventListener("click", ev => {
   if (d.readings) { if (d.readings !== S.focus) stand(d.readings); S.view = "notes"; S.notesPage = 0; renderAll(); const el = document.getElementById("ng-interpretation"), book = $("#book"); if (el && book) { S.notesPage = Math.floor(el.offsetLeft / (book.clientWidth + BOOK_GAP)); paginate(); } return; }
   if (t.id === "pgPrev") return turnPage(-1);
   if (t.id === "pgNext") return turnPage(1);
+  if (t.id === "ringBtn") { S.hubStyle = S.hubStyle === "ring" ? "" : "ring"; lastLayoutKey = ""; renderAll(); return; }
+  if (t.id === "colourBtn") { S.kindColour = S.kindColour === false; renderAll(); return; }
   if (t.id === "posterBtn") { S.poster = !posterOn(); applyPoster(); fitStage(30); return; }
   if (t.id === "keyBtn") { const lg = $("#legend"); lg.hidden = !lg.hidden; S.keyClosed = lg.hidden; S.keyByHand = !lg.hidden; t.setAttribute("aria-expanded", String(!lg.hidden)); return; }
   if (d.persona) return setPersona(d.persona);
@@ -3076,12 +3473,12 @@ document.addEventListener("click", ev => {
   if (d.mock) return addLog(d.mock === "grow" ? "grow" : "new subject", d.mock === "grow" ? `The concierge would check Wikidata for a match, propose the entity, and run the first-contact harvest (25 §10). Not built. <span class="mock">mock</span>` : `The concierge would propose a subject bucket and anchor it to a library heading where one exists (28). Not built. <span class="mock">mock</span>`);
   if (d.undated) { const p = projection(); const u = p.edges.filter(e => !e.years); return addLog("undated", `${u.length} facts here have no date. They stay on the stage whatever the slider says.<ul>${u.slice(0, 8).map(e => `<li><button class="linkish" data-open-edge="${esc(e.id)}">${esc(e.sentence)}</button></li>`).join("")}</ul>`); }
   if (d.tl != null) { const e = window.__tl[+d.tl]; if (e?.id && edgeById.has(e.id)) select({ type: "edge", id: e.id }); return; }
-  if (d.pin) { select({ type: "node", id: d.pin }); renderMap(); return; }
+  if (d.pin) { if (mapDrag.moved) return; select({ type: "node", id: d.pin }); renderMap(); return; }
   if (d.copyCites != null) { const text = S.cites.join("\n"); navigator.clipboard?.writeText(text).then(() => { t.textContent = "Copied"; }, () => { t.textContent = "Select and copy the list above"; }); return; }
   if (t.id === "drawerToggle") { S.drawerOpen = !S.drawerOpen; renderDrawer(); return; }
-  if (t.id === "zin") { if (S.view === "map") { S.mapZoom = Math.min(6, S.mapZoom * 1.5); renderMap(); } else cy.zoom({ level: cy.zoom() * 1.25, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }); return; }
-  if (t.id === "zout") { if (S.view === "map") { S.mapZoom = Math.max(1, S.mapZoom / 1.5); renderMap(); } else cy.zoom({ level: cy.zoom() / 1.25, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }); return; }
-  if (t.id === "zfit") { if (S.view === "map") { S.mapZoom = 1; renderMap(); } else fitStage(40); return; }
+  if (t.id === "zin") { if (S.view === "map") mapZoomBy(1.5); else cy.zoom({ level: cy.zoom() * 1.25, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }); return; }
+  if (t.id === "zout") { if (S.view === "map") mapZoomBy(1 / 1.5); else cy.zoom({ level: cy.zoom() / 1.25, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }); return; }
+  if (t.id === "zfit") { if (S.view === "map") { S.mapView = null; renderMap(); } else fitStage(40); return; }
 });
 document.addEventListener("change", ev => {
   const t = ev.target;

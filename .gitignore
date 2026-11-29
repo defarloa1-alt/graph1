@@ -160,6 +160,8 @@ GraphRevised/explorer/images/gallery.json
 GraphRevised/explorer/images/gallery-review.json
 GraphRevised/explorer/images/generated/
 GraphRevised/explorer/images/lenses/*.png
+# the Map tab's land, cut from Natural Earth by explorer/wireframes/cut_basemap.py (data, rebuilt by the script)
+GraphRevised/explorer/basemaps/
 
 # Old Aura credentials (instance deleted 2026-11-13); never track credential files
 Neo4j-*-Created-*.txt
