@@ -935,7 +935,7 @@ function litEntries(n) {
 /* How far the agents have harvested each source for the subject (curator, 2026-11-29): from the newest
    coverage report (discovery/coverage_report.py). The fill is the share of the subject's passages the
    general reader has read; the outer ring is the indexer; dashed means only found, not held. */
-function coverageFor() { const C = DATA.coverage || {}; return C[S.focus] || C[ACTIUM] || null; }
+function coverageFor() { const C = DATA.coverage || {}, ev = C[S.focus] ? S.focus : C[ACTIUM] ? ACTIUM : null; return ev ? { ...C[ev], ev, evLabel: (nodeById.get(ev) || {}).label || "the subject" } : null; }
 function harvestOf(workId, label) {
   const C = coverageFor();
   const c = C && C.sources.find(x => x.workId === workId);
@@ -944,7 +944,7 @@ function harvestOf(workId, label) {
     const g = c.readers.general || {}, ix = c.readers.indexer || {};
     const read = g.read || 0, of = c.assigned || 0, ixDone = ix.of ? ix.read / ix.of : 0;
     const state = !of ? "held" : read >= of ? "read" : read ? "part" : ixDone ? "indexed" : "held";
-    const words = { read: `read through: all ${of} passages on the subject`, part: `read ${read} of ${of} passages on the subject`, indexed: `indexed, not read yet: 0 of ${of} passages`, held: `held, not read yet: ${of} passages waiting` }[state];
+    const on = C.evLabel; const words = { read: `read through: all ${of} passages on ${on}`, part: `read ${read} of ${of} passages on ${on}`, indexed: `indexed, not read yet: 0 of ${of} passages`, held: `held, not read yet: ${of} passages waiting` }[state];
     const extra = [ix.of ? `indexer ${ix.read} of ${ix.of} sections` : "", (c.readers.drafter || {}).of ? `drafter ${c.readers.drafter.read} of ${c.readers.drafter.of}` : ""].filter(Boolean).join("; ");
     return { state, frac: of ? read / of : 0, ring: ixDone, words, title: `${c.voice}: ${words}${extra ? "; " + extra : ""}. Chosen by the ${c.by}. Coverage report, ${String(C.at || "").slice(0, 10)}.` };
   }
