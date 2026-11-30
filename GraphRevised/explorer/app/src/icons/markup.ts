@@ -18,6 +18,8 @@ export const KIND_SVG: Record<Kind, string> = {
   // Placeholders until the Figma pass (48 §4): a tablet with lines for a law; a sealed sheet for a decree.
   Law: '<rect x="3.5" y="2" width="9" height="12" rx="1.5"/><path d="M5.5 5h5M5.5 7.5h5M5.5 10h3"/>',
   Decree: '<path d="M3.5 2h9v8.5H3.5zM5.5 4.5h5M5.5 6.5h5"/><circle cx="8" cy="12.3" r="1.7"/>',
+  // Placeholder until the Figma pass (55, D-189): a cult statue on its base, the same for every religion.
+  Deity: '<circle cx="8" cy="3.6" r="1.8"/><path d="M5.6 10.5V8c0-1.4 1-2.4 2.4-2.4s2.4 1 2.4 2.4v2.5M3.5 10.5h9M5 10.5V14M11 10.5V14M4 14h8"/>',
 };
 
 export const LENS_SVG: Record<Lens, string> = {

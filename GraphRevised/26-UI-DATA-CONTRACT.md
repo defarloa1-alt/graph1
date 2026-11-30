@@ -4,14 +4,18 @@ authority: what the explorer receives (the shapes behind the read API)
 depends_on: [02-GRAPH-MODEL.md, 29-EVENT-CENTRED-INQUIRY.md, 32-RESEARCH-WORKSPACE.md]
 implemented_by: [export/cytoscape.py]
 superseded_by: null
-last_reviewed: 2026-10-19
+last_reviewed: 2026-11-29
 ---
 
 # 26 — UI Data Contract
 
-**Date:** 2026-10-13. **For:** the curator designing the explorer in Figma, and
+**Date:** 2026-10-13; reviewed 2026-11-29. **For:** the curator designing the explorer, and
 whoever builds the read API. **Status:** shapes 2 and 3 are built (the export
-emits them today); shapes 1, 4, 4a, 5, and 6 are specified here and not built.
+emits them and the wireframe draws them); shape 4 is mostly built (its table marks
+each field); shapes 1, 4a, 5, and 6 are specified here, shape 1 drawn by the
+wireframe. What the UI gained after October (the Map tab, the hub by meaning and
+the kind palette, Read more, Questions and Positions, the order of battle) is
+listed in §9, with the documents that specify it.
 Shapes 7 to 9 (movement and flyby scenes, pictures found and made, generation
 steps) are in the addendum [26a](26a-UI-DATA-CONTRACT-SCENES.md) (D-176).
 
@@ -19,7 +23,8 @@ The explorer never shows storage. Claims, Proposals, passages, and authority
 records stay behind the read API; the UI receives a few plain shapes. This
 document defines those shapes with real data from the graph as it stood on
 2026-10-13 (Mark Antony and the Battle of Actium), messy cases included, so
-designs meet what the graph actually returns.
+designs meet what the graph actually returns. The examples are kept from that
+date; the counts are updated (2026-11-29).
 
 ## 1. The screen
 
@@ -116,9 +121,10 @@ long reading text stays comfortable (D-105, D-121).
 
 One line per fact: every claim with the same subject, predicate, and object,
 from every source, drawn once. Imagined versions of a fact are a separate
-line (`category: imaginative`). The graph currently has 37 facts held by 96
-claims; the canvas draws 34 lines (the other 3 have no object and sit on
-their node).
+line (`category: imaginative`). On 2026-11-29 the graph holds 3,255 claims, 2,856
+of them live (891 accepted, 1,965 proposed), and the wireframe's export carries
+2,464 facts: 2,289 with an object, of which 2,042 can be drawn and 247 are folded
+by a display rule (D-162), and 175 with no object, which sit on their node.
 
 | Field | Meaning | Design use |
 |---|---|---|
@@ -143,8 +149,11 @@ yet*. A suffix names the modern and reference works that do not add a line:
 UI shows the base words as the badge and the suffix in the card. Each voice
 carries `basis` (reports, reconstructs, unknown, or none) and `restsOn` (the
 Works it retells), so the side panel can nest a modern retelling under the
-ancient passage it rests on. On 2026-11-15: 16 well attested, 649 attested,
-768 modern sources only, 575 reference only.
+ancient passage it rests on. On 2026-11-29, facts with an object: 25 well
+attested, 821 attested, 751 modern sources only, 548 reference only, 85 one
+author's reading, 10 a reading shared by several authors, 8 imagined (and 26
+*in its own words*, 15 *reported by* a modern author, which this list does not
+yet name).
 
 Real example (trimmed):
 
@@ -158,7 +167,7 @@ Real example (trimmed):
   "category": "factual",
   "status": "accepted",
   "mode": "asserted",
-  "attestation": "well attested (4 authors)",
+  "attestation": "well attested (4 ancient sources)",
   "times": [],
   "voices": ["…five voices, shape 3…"]
 }
@@ -347,7 +356,7 @@ These are real, not hypothetical:
 
 | Data | Values | Suggested encoding |
 |---|---|---|
-| Entity `kind` | Person, Group, Event, Place, Period, Work, Concept, Office, Polity, Type | Shape and colour |
+| Entity `kind` | Person, Group, Event, Place, Period, Work, Concept, Office, Polity, Type, Object, Question, Position, Law, Decree, Deity (registry v24, D-189), Other | Shape and icon for every kind; colour for three (D-187): Person blue, Event magenta, Place green, each with light and dark steps; the other kinds neutral |
 | Entity `status` | proposed | Faded fill, dashed outline |
 | Fact `status` | accepted, proposed | Solid, dashed |
 | Fact `mode` | attributed | Hollow marker at the start ("according to") |
@@ -368,4 +377,25 @@ Atkinson Hyperlegible and IBM Plex Mono, and a float shadow. The page
 "Components (2026-10-19)" holds Button, Segment, Chip, Pill, Attestation badge,
 Signpost, Command input, and the canvas set: Canvas node (kind × status), Focus
 node, Fact line (category × status × mode), Hub group, Reading node, drawn as
-the wireframe's Cytoscape stylesheet draws them. Colour by kind is not decided.
+the wireframe's Cytoscape stylesheet draws them. Colour by kind was decided on
+2026-11-28 (D-187, the table above): three hues validated for colour-blind
+separation in both themes, a fourth failed, so the rest stay neutral. The tokens
+are `--k-person`, `--k-event` and `--k-place` in the wireframe, kept apart from
+the warm lens colours on lines.
+
+## 9. Added since October: where each is specified
+
+These reached the screen after this contract was written. Each is specified in
+the document named; the shapes above are unchanged by them unless said.
+
+| What | Decision | Specified in | State |
+|---|---|---|---|
+| **Questions and Positions on the card.** An event's card lists its Questions one hop away (a "Debated" block); a Question shows its Positions, each with its holders and rejecters over time and the passages each rests on | D-153, D-156 | [44](44-HISTORIOGRAPHY-AND-DEBATES.md) §3 "What the explorer shows", §7 | built (wireframe) |
+| **The order of battle and its poster.** A battle's Participants group opens as a tree by side, commanders on their unit, drawn over a generated backdrop captioned as an illustration; uncited positions are Generalized Abstractions, never facts | D-172, D-173 | [26a](26a-UI-DATA-CONTRACT-SCENES.md); [20](20-EXPLORER-UI.md) §4a; [32](32-RESEARCH-WORKSPACE.md) §2.1b | built (wireframe) |
+| **The Map tab.** Places held, at their gazetteer `coordinates` (shape 4), on a cut of Natural Earth; a "Not on the map" tray | D-186 | [51](51-MAP-TAB-PLAN.md) | M1, M2 built (wireframe) |
+| **The Graph hub by meaning, and the kind palette.** Where you stand carries its core facts in its label; groups show members; position means something (part of above, sides beneath, before and after, phases below) | D-187 | `explorer/wireframes/template.html` (`drawHub2`); §8 above | built (wireframe) |
+| **Read more, and the literature.** A section on every card and a Literature view on the Subject: ancient, scholarship, popular, reference, fiction, film, each with its reason in words and where to get it (free, library, publisher); BibTeX and RIS export | D-188 | [54](54-LITERATURE.md) | mocked (wireframe) |
+| **How far each source is read.** A small gauge beside each source and each Read more entry, from the newest coverage report (`runs/coverage-*.json`) | D-188 | [54](54-LITERATURE.md) §10; REVIEW-CHECKLIST B11 | mocked (wireframe) |
+
+Registry nodes also carry `crmFit`, `crm` and `crmPath` (D-190, [56](56-CIDOC-CRM-ALIGNMENT.md) §4,
+[36](36-DATA-DICTIONARY.md) §2.10). The UI does not read them; nothing users see depends on them.

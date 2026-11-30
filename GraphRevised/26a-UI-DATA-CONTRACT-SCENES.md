@@ -4,7 +4,7 @@ authority: what the explorer receives for movement, flybys, and pictures found o
 depends_on: [26-UI-DATA-CONTRACT.md, 02-GRAPH-MODEL.md, 29-EVENT-CENTRED-INQUIRY.md, 31-ONE-COMMAND.md, 32-RESEARCH-WORKSPACE.md]
 implemented_by: [adapters/commons_images.py (pictures found), explorer/images/generated/*.json (pictures made), scenes/actium_campaign_31bc.py (the first scene), explorer/wireframes/build.py (gallery, backdrops, scenes)]
 superseded_by: null
-last_reviewed: 2026-11-24
+last_reviewed: 2026-11-29
 ---
 
 # 26a — Scenes, pictures and generated media (addendum to 26)
@@ -16,6 +16,10 @@ backdrop are built and shown in the wireframe, and so is the first movement scen
 (Actium, §3, drawn in the Animation view); flyby, the 3D model and video are
 specified here and not built. Shapes 7, 8 and 9 are new; the node card
 (shape 4) gains four fields (§6).
+
+**On hold (D-182, 2026-11-25):** no storyboard re-runs, scene builds or narration
+until the missing readers are written and every active lens has run. The shapes
+here stay specified; what is built stays as it is.
 
 This addendum adds the stage modes that draw *where and how things moved* and
 *what they looked like*, and the way they are requested. The rule that governs
@@ -575,8 +579,9 @@ The shapes above hold whatever sits behind them. For reference:
 - **Rendering:** MapLibre with deck.gl for Movement; CesiumJS with hosted
   terrain for Flyby; `<model-viewer>` for Model; Cytoscape for the graph and the
   poster.
-- **Provenance:** each picture record is written to the graph with `DEPICTS`
-  edges and `groundedIn` passage links (images themselves never go into Neo4j,
+- **Provenance:** each picture record is written to the graph with `SHOWS`
+  edges (curator, 2026-11-29; not `DEPICTS`, which is the fact layer's edge for
+  an imaginative work depicting an entity, registry v22) and `groundedIn` passage links (images themselves never go into Neo4j,
   D-096); each spec is held as a Proposal.
 
 ## 11. Decided, and open questions for the curator
@@ -601,9 +606,11 @@ Decided in this revision (D-176):
 
 Open:
 
-1. **Do accepted sourced legs become facts?** This draft says yes, with a
-   "moved to" style predicate so they appear on the unit's card with voices.
-   The curator to confirm and to name the predicate.
+1. **Do accepted sourced legs become facts?** This draft says yes, as
+   depicted Move Events with roles (the unit `participatedIn` with its role,
+   the places as from and to), so they appear on the unit's card with voices.
+   Not a "moved to" predicate: a move has its own time and place, so it is an
+   Event (D-138). Agreed by the curator, 2026-11-29, with the 26/26a review.
 2. **Who may accept a scene or a picture?** The same people who accept
    Proposals, or a lighter step for imagery.
 3. **How a media command reaches the plan:** a small builder that adds the
@@ -612,5 +619,6 @@ Open:
 4. **An ancient coastline.** At Actium the shore decides where a ship could
    be. Is an ancient surface (from the gazetteer, 27, or a held basemap) worth
    building before Flyby, so `terrain.source` can be `ancient`?
-5. **Colour by kind** is still undecided (26 §8); pictures and scenes will need
-   a place in it.
+5. **Colour by kind** is decided for three kinds (D-187, 26 §8): Person blue,
+   Event magenta, Place green, the rest neutral. Open: where pictures and scenes
+   sit beside it (sides already take their own colours, §9).

@@ -136,7 +136,7 @@ D-103 left the choice open: MapLibre with terrain tiles (`explorer/experiments/m
 - **The wireframe stays inline SVG.** It works offline, holds one file, and matches the Animation's code (zoom, counter-scaling, basemap). With 28 points, SVG is far from its limits.
 - **MapLibre comes with the React port of the Explorer.** It suits many more points, real tiles, terrain and an ancient-world tile set. That set is the Ancient World Mapping Center's (AWMC, CC BY 4.0). It is attribution-only, so it comes after public-domain Natural Earth, per public-domain-first.
 
-The data contract is the same for both. `coordinates` are already in shape 26 §3, and M2–M4 need only what `DATA` already carries, plus three derived lists:
+The data contract is the same for both. `coordinates` are already in shape 26 §4, and M2–M4 need only what `DATA` already carries, plus three derived lists:
 - `occurredAt`, `bornAt` and `diedAt` facts per Place, with their years;
 - a person's dated places;
 - the gap list.

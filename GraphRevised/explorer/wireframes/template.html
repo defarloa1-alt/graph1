@@ -1144,6 +1144,27 @@ function setSide(side, mode) {
   if (mode !== "hide") lastShown[side] = mode;
   L[side] = mode; saveLayout(); applyLayout();
 }
+
+/* Reader demand for the frontier ledger (doc 58 §6 item 5; curator, 2026-11-29: "log it"). Only an entity id,
+   the action (open: standing on it; expand: opening one of its groups) and the time. No account, name or
+   address. Kept in this browser only; nothing is sent. "Save counts" writes reader-demand.json, counts per
+   entity, for exports/; the ledger reads only the counts. */
+const DEMAND_KEY = "chrystallum.readerDemand.v1", DEMAND_MAX = 5000;
+function demandEvents() { try { return JSON.parse(localStorage.getItem(DEMAND_KEY) || "[]"); } catch (e) { return []; } }
+function logDemand(id, action) {
+  if (!id || String(id).startsWith("group:")) return;
+  try { const ev = demandEvents(); ev.push({ id, action, at: new Date().toISOString() }); localStorage.setItem(DEMAND_KEY, JSON.stringify(ev.slice(-DEMAND_MAX))); } catch (e) {}
+}
+function demandCounts() {
+  const ev = demandEvents(), entities = {};
+  for (const e of ev) { const c = entities[e.id] || (entities[e.id] = { open: 0, expand: 0 }); if (e.action in c) c[e.action]++; }
+  return { kind: "reader-demand", version: 1, about: "Counts per entity of readers opening it and expanding its groups, from one browser. No personal data (doc 58 §6 item 5).", from: ev.length ? ev[0].at.slice(0, 10) : null, to: ev.length ? ev[ev.length - 1].at.slice(0, 10) : null, events: ev.length, entities };
+}
+function saveDemand() {
+  const blob = new Blob([JSON.stringify(demandCounts(), null, 2)], { type: "application/json" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "reader-demand.json";
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
 function renderLayoutPop() {
   const seg = (key, opts) => `<span class="seg" role="group">${opts.map(([v, t]) => `<button data-layout="${key}" data-value="${v}" aria-pressed="${String(L[key]) === String(v)}">${t}</button>`).join("")}</span>`;
   $("#layoutPop").innerHTML = `
@@ -1153,7 +1174,9 @@ function renderLayoutPop() {
     <span>Time slider</span>${seg("timeline", [[true, "Shown"], [false, "Hidden"]])}
     <span>Theme</span>${seg("theme", [["system", "System"], ["light", "Light"], ["dark", "Dark"]])}
     <span class="hint">Floating panels sit over the stage and leave it full width. Hidden panels wait behind a tab on the stage edge ([ and ] toggle them; t changes the theme). Your layout is remembered on this device.</span>
-    <span></span><button class="btn" data-layout="reset">Reset layout</button>`;
+    <span></span><button class="btn" data-layout="reset">Reset layout</button>
+    <span>Reader demand</span><span class="seg" role="group"><button data-demand="save" title="Save the counts as reader-demand.json, for exports/ and the frontier ledger">Save counts (${demandEvents().length})</button><button data-demand="clear">Clear</button></span>
+    <span class="hint">Which entities you open and expand, with the time, is kept on this device only, to show the agents where readers want more (doc 58). No name, account or address is kept, and nothing is sent. Save the counts to pass them on.</span>`;
 }
 
 /* ---------- images: the user's (manifest) or a mock portrait ---------- */
@@ -1688,6 +1711,7 @@ function drawHub2() {
 }
 /* a group as the new centre: its members around it, each line still one fact */
 function openGroup(fam) {
+  if (fam !== S.group) logDemand(S.focus, "expand");
   S.group = fam; S.sub = []; S.sel = null; S.view = "graph";
   const key = `group:${S.focus}|${fam}`, at = S.crumbs.indexOf(key);
   if (at >= 0) S.crumbs = S.crumbs.slice(0, at + 1); else S.crumbs.push(key);
@@ -2047,6 +2071,7 @@ function familyModel(f) {
 /* ---------- actions ---------- */
 function stand(id, { crumb = true } = {}) {
   S.mapCard = null;
+  if (id !== S.focus) logDemand(id, "open");
   if (id !== S.focus) { clearInterval(animTimer); S.anim = { i: 0, playing: false }; }
   S.focus = id; S.path = null; S.highlight = null; S.group = null; S.sub = []; S.door = false; S.query = ""; S.openFact = null; S.notesPage = 0;
   if (S.view === "graph") S.view = "card"; // standing on something opens its card; the graph is one click away
@@ -3728,7 +3753,8 @@ document.addEventListener("click", ev => {
     }
     saveLayout(); applyLayout(); if (d.layout === "theme") renderAll(); else renderDrawer(); return;
   }
-  if (t.id === "layoutBtn") { const pop = $("#layoutPop"); pop.hidden = !pop.hidden; t.setAttribute("aria-expanded", String(!pop.hidden)); return; }
+  if (t.dataset && t.dataset.demand) { if (t.dataset.demand === "save") saveDemand(); else { try { localStorage.removeItem(DEMAND_KEY); } catch (e) {} } renderLayoutPop(); return; }
+  if (t.id === "layoutBtn") { const pop = $("#layoutPop"); if (pop.hidden) renderLayoutPop(); pop.hidden = !pop.hidden; t.setAttribute("aria-expanded", String(!pop.hidden)); return; }
   if (t.id === "routesToggle") { const r = $("#routes"); const c = r.classList.toggle("collapsed"); t.textContent = c ? "▾" : "▴"; t.setAttribute("aria-expanded", String(!c)); t.title = c ? "Show the routes as a graph" : "Show the routes as one line"; renderRoutes(); return; }
   if (d.later) { addLog("video", `Video is a planned enhancement: a stage mode or media on a card, beside the account and the map. Not built.`); return; }
   if (t.id === "hubBtn") { S.view = S.view === "card" ? "graph" : "card"; S.group = null; S.path = null; S.sub = []; S.sel = null; if (S.crumbs[S.crumbs.length - 1] !== S.focus) S.crumbs.push(S.focus); return renderAll(); }

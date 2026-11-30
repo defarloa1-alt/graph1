@@ -3,7 +3,7 @@
 
 export const KINDS = [
   "Person", "Event", "Place", "Group", "Office", "Work", "Concept", "Period", "Polity", "Type",
-  "Question", "Position", "Law", "Decree",
+  "Question", "Position", "Law", "Decree", "Deity",
 ] as const;
 export type Kind = (typeof KINDS)[number];
 
