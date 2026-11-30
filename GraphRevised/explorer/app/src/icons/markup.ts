@@ -20,6 +20,9 @@ export const KIND_SVG: Record<Kind, string> = {
   Decree: '<path d="M3.5 2h9v8.5H3.5zM5.5 4.5h5M5.5 6.5h5"/><circle cx="8" cy="12.3" r="1.7"/>',
   // Placeholder until the Figma pass (55, D-189): a cult statue on its base, the same for every religion.
   Deity: '<circle cx="8" cy="3.6" r="1.8"/><path d="M5.6 10.5V8c0-1.4 1-2.4 2.4-2.4s2.4 1 2.4 2.4v2.5M3.5 10.5h9M5 10.5V14M11 10.5V14M4 14h8"/>',
+  // Placeholders until the Figma pass: an amphora for a made thing; three dots for a kind not yet sorted.
+  Object: '<path d="M6.5 2h3M7 2v2.2C4.8 5 4 6.8 4 8.6c0 2.5 1.8 4.4 4 5.4 2.2-1 4-2.9 4-5.4 0-1.8-.8-3.6-3-4.4V2M7 4.2c-1.5-.2-2.8.4-3 1.6M9 4.2c1.5-.2 2.8.4 3 1.6"/>',
+  Other: '<circle cx="8" cy="8" r="6" stroke-dasharray="2 2"/><path d="M5.2 8h.01M8 8h.01M10.8 8h.01"/>',
 };
 
 export const LENS_SVG: Record<Lens, string> = {
