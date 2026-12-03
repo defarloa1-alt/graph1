@@ -1,0 +1,160 @@
+{
+  "inquiry": "chr:inquiry:actium-battle",
+  "inquiryVersion": 13,
+  "workId": "chr:entity:natural-history",
+  "createdAt": "2026-12-02T20:18:03.625360+00:00",
+  "promptVersion": "passage-indexer-v1-7d99f1f4",
+  "model": "claude-haiku-5-5",
+  "predicateRegistryVersion": "predicates-v24",
+  "usage": {
+    "inputTokens": 1344,
+    "cacheReadTokens": 23858,
+    "cacheWriteTokens": 0,
+    "outputTokens": 3279,
+    "calls": 1,
+    "unindexed": []
+  },
+  "passages": 1,
+  "refs": [
+    "9.58"
+  ],
+  "matchedAt": "2026-12-02T20:18:03.885825+00:00",
+  "voices": {
+    "added": 0,
+    "evidence": 0,
+    "toDrafter": 0
+  },
+  "classes": {
+    "existingVoice": 0,
+    "existing": 0,
+    "near": 0,
+    "act": 0,
+    "far": 0,
+    "unknownEntity": 3,
+    "newPredicate": 5,
+    "setAside": 0
+  },
+  "triples": {
+    "9.58": [
+      {
+        "ref": "9.58",
+        "subject_name": "Lollia Paulina",
+        "subject_id": "",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "the Emperor Caius",
+        "object_id": "",
+        "quotation": "the wife of the Emperor Caius",
+        "lenses": [
+          "social"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "9.58",
+        "subject_name": "Lollia Paulina",
+        "subject_id": "",
+        "predicate": "grandchildOf",
+        "new_predicate": true,
+        "object_name": "M. Lollius",
+        "object_id": "",
+        "quotation": "treasures which had descended to her from her grandfather",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'grandchildOf'"
+      },
+      {
+        "ref": "9.58",
+        "subject_name": "M. Lollius",
+        "subject_id": "",
+        "predicate": "extortedPresentsFrom",
+        "new_predicate": true,
+        "object_name": "the kings",
+        "object_id": "",
+        "quotation": "the presents which he extorted from the kings",
+        "lenses": [
+          "economic"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'extortedPresentsFrom'"
+      },
+      {
+        "ref": "9.58",
+        "subject_name": "M. Lollius",
+        "subject_id": "",
+        "predicate": "deniedFriendshipOf",
+        "new_predicate": true,
+        "object_name": "Caius Cæsar",
+        "object_id": "",
+        "quotation": "he was denied the friendship of Caius Cæsar",
+        "lenses": [
+          "social",
+          "political"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'deniedFriendshipOf'"
+      },
+      {
+        "ref": "9.58",
+        "subject_name": "Cleopatra",
+        "subject_id": "chr:entity:cleopatra",
+        "predicate": "owned",
+        "new_predicate": false,
+        "object_name": "two pearls",
+        "object_id": "",
+        "quotation": "Cleopatra, the last of the queens of Egypt, was in possession of them both",
+        "lenses": [
+          "economic"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "9.58",
+        "subject_name": "Cleopatra",
+        "subject_id": "chr:entity:cleopatra",
+        "predicate": "wageredWith",
+        "new_predicate": true,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "a wager was the result",
+        "lenses": [
+          "social"
+        ],
+        "class": "newPredicate",
+        "why": "no registry predicate 'wageredWith'"
+      },
+      {
+        "ref": "9.58",
+        "subject_name": "Lucius Plancus",
+        "subject_id": "chr:entity:lucius-munatius-plancus",
+        "predicate": "umpiredWager",
+        "new_predicate": true,
+        "object_name": "the wager",
+        "object_id": "",
+        "quotation": "Lucius Plancus, who had been named umpire in the wager",
+        "lenses": [],
+        "class": "newPredicate",
+        "why": "no registry predicate 'umpiredWager'"
+      },
+      {
+        "ref": "9.58",
+        "subject_name": "the second pearl",
+        "subject_id": "",
+        "predicate": "locatedIn",
+        "new_predicate": false,
+        "object_name": "the Pantheon at Rome",
+        "object_id": "",
+        "quotation": "in the Pantheon at Rome",
+        "lenses": [
+          "religious"
+        ],
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      }
+    ]
+  }
+}

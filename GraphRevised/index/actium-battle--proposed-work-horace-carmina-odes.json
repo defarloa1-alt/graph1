@@ -116,7 +116,7 @@
     "4.14",
     "4.15"
   ],
-  "matchedAt": "2026-11-26T03:15:48.216580+00:00",
+  "matchedAt": "2026-11-30T13:46:22.968866+00:00",
   "voices": {
     "added": 0,
     "evidence": 0,
@@ -126,9 +126,10 @@
     "existingVoice": 0,
     "existing": 0,
     "near": 0,
+    "act": 0,
     "far": 0,
-    "unknownEntity": 51,
-    "newPredicate": 22,
+    "unknownEntity": 52,
+    "newPredicate": 21,
     "setAside": 1
   },
   "triples": {
@@ -1023,8 +1024,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.19": [],

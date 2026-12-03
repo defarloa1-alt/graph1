@@ -1,0 +1,34 @@
+{
+  "_about": "What the frontier ledger (discovery/frontier_ledger.py, D-193, doc 58 §5 phase 1) expects an entity of each kind to have. Each expectation is a registry predicate and the side the entity stands on. An entity that lacks one has a gap, which the ledger states in words (\"no birth, death or parents\"). An entity is a leaf when it has at most leafAtMost live facts; a gap alone does not make it one. These are a curator's choice, not rules of the graph: change them freely. tests/test_frontier_ledger.py checks each predicate exists in the current registry and allows that kind on that side.",
+  "version": 1,
+  "leafAtMost": 3,
+  "expected": {
+    "Person": [
+      {"predicate": "born", "side": "subject", "words": "birth"},
+      {"predicate": "died", "side": "subject", "words": "death"},
+      {"predicate": "childOf", "side": "subject", "words": "parents"},
+      {"predicate": "heldPosition", "side": "subject", "words": "office"},
+      {"predicate": "participatedIn", "side": "subject", "words": "event taken part in"}
+    ],
+    "Event": [
+      {"predicate": "occurred", "side": "subject", "words": "date"},
+      {"predicate": "occurredAt", "side": "subject", "words": "place"},
+      {"predicate": "participatedIn", "side": "object", "words": "participants"}
+    ],
+    "Place": [
+      {"predicate": "locatedIn", "side": "subject", "words": "larger place it lies in"}
+    ],
+    "Group": [
+      {"predicate": "participatedIn", "side": "subject", "words": "event taken part in"},
+      {"predicate": "memberOf", "side": "object", "words": "members"}
+    ],
+    "Work": [
+      {"predicate": "authorOf", "side": "object", "words": "author"}
+    ],
+    "Office": [
+      {"predicate": "heldPosition", "side": "object", "words": "holder"}
+    ]
+  },
+  "skipKinds": ["Type", "Concept", "Question", "Position"],
+  "_skipKinds": "Kinds the explorers do not grow from: Types and Concepts are vocabulary, Questions and Positions are grown by the lens and historiography work (39, 44)."
+}

@@ -143,7 +143,8 @@ class ReaderObjectTests(unittest.TestCase):
 
     def test_the_curated_roles_carry_their_aliases(self):
         aliases = event_role_aliases()
-        self.assertEqual(len(aliases), 23)  # 22 of 2026-11-12, and dedicated (2026-11-13)
+        self.assertEqual(len(aliases), 40)  # 22 of 2026-11-12, dedicated (2026-11-13), 17 of D-189 (2026-11-29)
+        self.assertIn("dedicatee", aliases["chr:entity:role-honoured"])
         self.assertIn("prisoner", aliases["chr:entity:role-captive"])
         self.assertIn("votive", aliases["chr:entity:role-dedicated"])
 

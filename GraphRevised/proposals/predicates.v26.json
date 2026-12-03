@@ -1,0 +1,2440 @@
+{
+  "version": "predicates-v26",
+  "description": "Predicates a ProposalDraft may use. Wikidata mappings say which source statements can evidence each predicate: forward means the statement's entity is the assertion subject; inverse means the statement's value is the assertion subject. v2: commanded relates a person to a force (Group), not to an event. v3: authority held over a force (heldAuthorityOver) is separated from command actually exercised (commanded); evidence for one never counts for the other. v4: each predicate declares its qualifiers (context, role, time: none, optional, required, or withRole for time required only when a role is given) and its claim modes; adds the unary occurred and authorOf (22-CLAIM-QUALIFIERS.md). v5: each predicate declares a category (factual or interpretive); kinds Office and Concept; narrative links triggeredBy and resultedIn; interpretive exemplifies and ledTo (attributed only) and depictsSameAs (curator) (23-NARRATIVE-AND-NOTES.md). v6: occurred extends to Period (each source's bounds an attributed claim); subperiodOf and followedBy relate periods; partOf stays Event to Event (24-PERIODS-AND-TRANSFORMATION.md). v7: opposed relates people or groups who were opponents, symmetric, time required, with an optional context event (the war or battle); political, military, or personal opposition is not split. Works carry a form; a claim attributed to a Work of a creative form is imaginative, derived and never chosen (25-LIVES-AND-PLAYGROUND.md section 6). v8: born and died are dated unary claims (no date is a bare property; 25 section 10), from Wikidata P569 and P570; participatedIn also maps P1344 (participant in). v9 (2026-10-13; docs/Response - Roman Republican Institutions and Military Hierarchies.md): kinds Type (unit types, organizational patterns, roles, powers) and Polity (states); partOf extended to Groups and Types, its endpoint kinds paired (kindPairs) so an event is never part of a group; instanceOf, precedes, electedBy, exercisedPower, heldPower, servedUnder, memberOf; a quantity qualifier (minimum, maximum, typical) on partOf and electedBy; context and role kinds per predicate (contextKinds, roleKinds; defaults Event and the roleKind). P361 on a Person and P463 map to memberOf; which predicate a P361 statement evidences follows from its endpoints' kinds. Facts that happen once (once: true: born, died, occurred, bornAt, diedAt, occurredAt) are disputed when their sources give different times, places, contexts, or roles; any other fact may recur (two consulships, two marriages), so such differences are separate occasions, not a dispute. occurred extended to Polity: a state's existence, by each source's dates. v10 (2026-10-15; 29-EVENT-CENTRED-INQUIRY.md, 23-NARRATIVE-AND-NOTES.md section 2): happenedBefore orders events as a source narrates them (Event to Event, no time: the order itself is the content); it is separate from precedes, the dated order of offices. occurred takes an optional context event, so a depicted event's time marker can be anchored to the event it happens within (a relative offset). v11 (curator, 2026-10-15): participatedIn takes an optional time, so a participation is dated, or spanned from its start to its end, when the source or the Wikidata statement gives it; an undated participation stays undated. v12 (D-136): partOf also relates a Work to a Work (a Life within a collection). v13 (D-138, 2026-11-12; 39-LENS-SPECIALISTS.md): participatedIn takes a role of kind Office or Type, so the participants of an act carry the part the source gives them (captor, captured, deserter, hostage, envoy); roles of kind Type are Chrystallum entities like any other, reviewed before use. v14: involvedIn relates an Object to an Event it took part in only through a role it is required to carry (seized, dedicated, destroyed; a Type); participatedIn stays for agents (Group, Person, Polity), so who took part is never confused with what was taken (curator, 2026-11-12). No Wikidata mapping until one is checked at Wikidata. v15: a Type's typeCategory (D-039) comes from typeCategories: role, unit type, organizational pattern, power, or status (status added 2026-11-13: a recognised standing such as matrona, held rather than an office; a hadStatus predicate is requested in curation/predicate-needs.json). Also v15: a Wikidata mapping may carry a bound (start or end): the statement evidences that end of the claim's interval only (occurred: inception P571 or start time P580 for the start; dissolved P576 or end time P582 for the end), so one span claim rests on two statements. The deterministic proposer never drafts from a bound alone. v16 (curator, 2026-11-15; 43-ACTIUM-MILITARY-FRAME.md): hadStrength (a force numbered a count of ships or men at a time, by one source, never reconciled; the Type counted as its role), captured, surrenderedTo, defectedTo; a quantity may say its precision (exact, approximate, round, rhetorical); typeCategories add ship type and naval fitting; workForms add coinage (a coin series as a source, D-151). v17 (D-153, 44-HISTORIOGRAPHY-AND-DEBATES.md): kinds Question (a historical question scholars answer differently) and Position (one answer, shared by its holders); about (Question to the Event, Person, Group, Polity or Period it concerns), answers (Position to Question), holds and rejects (a Work argues for or against a Position: the Work, not its author, since a scholar may change their view; time when argued; holds takes an optional stance: originates, adopts, modifies), and the unary hadReception (how a Position stood in scholarship over a span: dominant, contested, minority, abandoned; always a voice's claim). All interpretive: an interpretation, ancient or modern, is never evidence for a fact, and how many held a view is never its attestation. The stance never makes a different claim; the reception does. v18 (45, D-160): animals, plants, metals and materials as Types (typeCategory taxon, material, product, denomination); subtypeOf (an authority's hierarchy), madeOf, struckIn, madeFrom, producedAt. v19 (45, D-160): colour as a Type category and hadColour (an object's colour, a link to a colour, never to a dye or a material); about may reach a Type (which modern species is Pliny's purpura). v20 (46, D-166): a Group's groupCategory, first value gens (a Roman clan); ofGens (Person to a Group of category gens: belonging to a clan for life, so no time, unlike memberOf; Wikidata P5025 gens); a predicate may require its object's category (objectCategories). Praenomen, nomen, cognomen and agnomen are properties of the Person, never entities. v21 (D-171, 48 §4): kinds Law (a lex or plebiscitum: an enactment that lasts, is cited, obeyed, challenged and repealed) and Decree (a senatus consultum: the Senate's formal advice, not law under the Republic, since a lex that clashed with it won); their acts are Events with roles (D-138): a proposal, a vote, a veto, a repeal. occurred extends to Law and Decree (the span in force, each source's dates an attributed claim); resultedIn may reach a Law or Decree (the vote that made it); involvedIn extends to Law and Decree (the measure in a vote, veto or repeal, through a required role); instanceOf extends to Decree (a use of a recurring form such as the senatus consultum ultimum, a Type); about may reach a Law or Decree. A vetoed Senate motion is a senatus auctoritas, the recorded outcome of the vote Event, not a Decree. groupCategory adds assembly (the comitia, the concilium plebis and the Senate). patronOf (a person stood as patron to a client, over a time; the client's side is the same claim read from the object, so no clientOf). Also v21 (D-170, the person-expert): adoptedBy (Person to Person, time required; the form, adoptio, adrogatio or adoption by will, as a role Type; childOf stays for birth); heldPosition takes an optional role (suffect, pro consule, a Type) and an optional context (the province, a Place or Polity), before any DPRR seeding. v22 (D-180, doc 49): commemorates, an object, work, place or event of its own time made or founded to remember an event or a person (evidence of memory, never of the event); depicts, a work or object shows an event, a person or a place (what it shows, not that it shows it truly; a work of a creative form stays imaginative). Objects made in their own time are modelled as Object, not as Works of a creative form. v23 (D-190, doc 56, L2b): every entity kind (entityKindCrm) and predicate (crm) carries a CIDOC CRM mapping beside its Wikidata one: its fit (direct, one CRM property; partial, a CRM property that covers part of it; event, CRM tells it as an event and the path says how; crminf, an interpretive claim told as a CRMinf belief; none, our own property, said so and never forced onto a wrong class), the CRM and CRMinf terms it uses, and the path in words. Targets CIDOC CRM 7.1.3 (ISO 21127:2023) and CRMinf 1.2.1, checked at cidoc-crm.org (CIDOC/CRM_v7.1.3_terms.json, CIDOC/CRMinf_v1.2.1_terms.json). crmProfile says how a claim itself is told. Metadata only: no predicate's meaning, kinds or qualifiers change. A new predicate carries its crm mapping from its creation. v24 (D-189, doc 55): the economic and religious lenses' states, and a kind for a god. Deity, a god as worshipped: claims about a Deity are claims of cult and belief, never that the god acted. sacredTo (a place, temple or object belongs to a god), worshipped (a person or community kept a god's cult), identifiedWith (interpretive: a person called or claiming to be a god, or two gods identified; evidence of the claim, never of divinity), buriedAt (once per person), owned (property, not territory and not slavery), tributaryTo (a community paid tribute to a power, with an optional quantity) and locatedIn (a place within a place, an object at a place). Acts (dedication, sacrifice, building, founding, payment, grant, bequest, seizure, supply, levy, trade) are depicted events with roles, never predicates (D-138; curation/act-families.json). No Wikidata mapping is given yet: each is checked at Wikidata before one is added. The crm mappings are doc 56 §4.3's. v25 (D-191, 2026-12-02): involvedIn takes a Place as well, with its required role, so a land granted, seized or sold is tied to the depicted event that moved it (the Donations of Alexandria: Plutarch, Antony 54.4; Dio 49.41); no new predicate. v26 (D-191, 2026-12-02): involvedIn takes a Polity as well, with its role: a kingdom given away (Dio 49.41.2: 'Egypt', the Ptolemaic kingdom) takes part in the grant as a land does.",
+  "entityKinds": [
+    "Concept",
+    "Decree",
+    "Deity",
+    "Event",
+    "Group",
+    "Law",
+    "Object",
+    "Office",
+    "Other",
+    "Period",
+    "Person",
+    "Place",
+    "Polity",
+    "Position",
+    "Question",
+    "Type",
+    "Work"
+  ],
+  "entityKindCrm": {
+    "Concept": {
+      "fit": "direct",
+      "terms": [
+        "E55_Type"
+      ],
+      "path": "An analytical idea used to classify; an argued thesis is an E89 Propositional Object."
+    },
+    "Decree": {
+      "fit": "direct",
+      "terms": [
+        "E73_Information_Object",
+        "E65_Creation"
+      ],
+      "path": "The senatus consultum as recorded advice; the vote that made it is its E65 Creation."
+    },
+    "Deity": {
+      "fit": "direct",
+      "terms": [
+        "E28_Conceptual_Object"
+      ],
+      "path": "The god as conceived and worshipped, never an Actor: in CRM a god cannot carry out (P14) or take part (P11) in anything."
+    },
+    "Event": {
+      "fit": "direct",
+      "terms": [
+        "E5_Event",
+        "E7_Activity"
+      ],
+      "path": "E7 Activity when people acted on purpose (a battle, a vote); E5 Event otherwise."
+    },
+    "Group": {
+      "fit": "direct",
+      "terms": [
+        "E74_Group"
+      ]
+    },
+    "Law": {
+      "fit": "direct",
+      "terms": [
+        "E73_Information_Object",
+        "E65_Creation"
+      ],
+      "path": "The lex or plebiscitum as an enactment; the vote that made it is its E65 Creation."
+    },
+    "Object": {
+      "fit": "direct",
+      "terms": [
+        "E22_Human-Made_Object",
+        "E20_Biological_Object"
+      ],
+      "path": "E20 Biological Object for a specimen or living thing."
+    },
+    "Office": {
+      "fit": "direct",
+      "terms": [
+        "E55_Type"
+      ],
+      "path": "An office is a Type used as a role (P14.1 in the role of, P107.1 kind of member), not an Actor."
+    },
+    "Other": {
+      "fit": "direct",
+      "terms": [
+        "E1_CRM_Entity"
+      ]
+    },
+    "Period": {
+      "fit": "direct",
+      "terms": [
+        "E4_Period"
+      ],
+      "path": "A phenomenon in space and time, never a state (the Polity is a Group)."
+    },
+    "Person": {
+      "fit": "direct",
+      "terms": [
+        "E21_Person"
+      ]
+    },
+    "Place": {
+      "fit": "direct",
+      "terms": [
+        "E53_Place"
+      ],
+      "path": "Coordinates by P168 place is defined by; Pleiades, GeoNames and TGN as P1 is identified by."
+    },
+    "Polity": {
+      "fit": "direct",
+      "terms": [
+        "E74_Group"
+      ],
+      "path": "A state as a Group, kept apart from the Period of the same name."
+    },
+    "Position": {
+      "fit": "crminf",
+      "terms": [
+        "I4_Proposition_Set"
+      ],
+      "path": "One answer to a Question, which Works hold (I2 Belief, J4 that) or reject."
+    },
+    "Question": {
+      "fit": "direct",
+      "terms": [
+        "E89_Propositional_Object"
+      ]
+    },
+    "Type": {
+      "fit": "direct",
+      "terms": [
+        "E55_Type",
+        "E57_Material",
+        "E99_Product_Type"
+      ],
+      "path": "E57 Material for a material, E99 Product Type for a denomination or product; AAT as P1 or an exact match."
+    },
+    "Work": {
+      "fit": "direct",
+      "terms": [
+        "E73_Information_Object"
+      ],
+      "path": "A text or record; LRMoo F1 Work and F2 Expression wait until editions are things in the graph (56 §5.3)."
+    }
+  },
+  "temporalQualifierPropertyIds": [
+    "P580",
+    "P582",
+    "P585",
+    "P1319",
+    "P1326"
+  ],
+  "roleQualifierPropertyIds": [
+    "P2868",
+    "P3831"
+  ],
+  "roleKind": "Office",
+  "predicates": [
+    {
+      "id": "participatedIn",
+      "display": "participated in",
+      "subjectKinds": [
+        "Group",
+        "Person",
+        "Polity"
+      ],
+      "objectKinds": [
+        "Event"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "optional",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P710",
+          "direction": "inverse"
+        },
+        {
+          "pid": "P607",
+          "direction": "forward"
+        },
+        {
+          "pid": "P1344",
+          "direction": "forward"
+        }
+      ],
+      "roleKinds": [
+        "Office",
+        "Type"
+      ],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P11i_participated_in"
+        ],
+        "path": "A role needs the event as an E7 Activity: P14 carried out by, P14.1 in the role of; P11 itself takes no role."
+      }
+    },
+    {
+      "id": "involvedIn",
+      "display": "involved in",
+      "subjectKinds": [
+        "Decree",
+        "Law",
+        "Object",
+        "Place",
+        "Polity"
+      ],
+      "objectKinds": [
+        "Event"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "required",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "roleKinds": [
+        "Type"
+      ],
+      "definition": "A thing took part in an event only through the role it is required to carry: an object seized, dedicated or destroyed; a law or decree proposed, voted on, vetoed or repealed; a place or a polity granted, seized or sold (a land or a kingdom, not where the event happened: that is occurredAt). Agents take part by participatedIn.",
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P12i_was_present_at",
+          "P16i_was_used_for"
+        ],
+        "path": "A Law, Decree or Object P12i was present at the Event, or P16i was used for an E7 Activity (P16.1 mode of use); the required role has no other CRM home. A Place's role (a land granted or seized) has no direct CRM home either: an E53 Place is not an E77 Persistent Item, so P12 does not apply; the export tells it with the role in words (D-191)."
+      }
+    },
+    {
+      "id": "commanded",
+      "display": "commanded",
+      "definition": "The person actually directed the force in action: led it, gave it orders, or fought at its head. Formal or supreme authority over a force is heldAuthorityOver, not commanded.",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Group"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "optional",
+        "role": "optional",
+        "time": "withRole"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E7_Activity",
+          "P14_carried_out_by",
+          "P11_had_participant"
+        ],
+        "path": "An E7 Activity of command, P14 carried out by the commander in the role of commander (P14.1), the force a P11 participant; or the force P107 has member the commander, P107.1 kind of member commander."
+      }
+    },
+    {
+      "id": "heldAuthorityOver",
+      "display": "held authority over",
+      "definition": "The person held formal or supreme authority over the force, whether or not they directed it in action. Directing it in action is commanded.",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Group"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "optional",
+        "role": "optional",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "Authority over a force whether or not it was directed in action; command's E7 path does not cover it."
+      }
+    },
+    {
+      "id": "alliedWith",
+      "display": "allied with",
+      "subjectKinds": [
+        "Group",
+        "Person",
+        "Polity"
+      ],
+      "objectKinds": [
+        "Group",
+        "Person",
+        "Polity"
+      ],
+      "symmetric": true,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "CRM has no property for a bond between actors."
+      }
+    },
+    {
+      "id": "opposed",
+      "display": "opposed",
+      "definition": "The two were opponents: rivals or enemies, in politics or at war. Give the war or battle as context when the passage names one. Feelings such as hatred or fear are passages of note, not this claim.",
+      "subjectKinds": [
+        "Group",
+        "Person",
+        "Polity"
+      ],
+      "objectKinds": [
+        "Group",
+        "Person",
+        "Polity"
+      ],
+      "symmetric": true,
+      "category": "factual",
+      "qualifiers": {
+        "context": "optional",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "CRM has no property for opposition (nor has Wikidata, 25 §6.1)."
+      }
+    },
+    {
+      "id": "occurredAt",
+      "display": "occurred at",
+      "subjectKinds": [
+        "Event"
+      ],
+      "objectKinds": [
+        "Place"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P276",
+          "direction": "forward"
+        }
+      ],
+      "once": true,
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P7_took_place_at"
+        ]
+      }
+    },
+    {
+      "id": "partOf",
+      "display": "part of",
+      "subjectKinds": [
+        "Event",
+        "Group",
+        "Type",
+        "Work"
+      ],
+      "objectKinds": [
+        "Event",
+        "Group",
+        "Type",
+        "Work"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional",
+        "quantity": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P361",
+          "direction": "forward"
+        }
+      ],
+      "kindPairs": [
+        [
+          "Event",
+          "Event"
+        ],
+        [
+          "Group",
+          "Group"
+        ],
+        [
+          "Type",
+          "Type"
+        ],
+        [
+          "Work",
+          "Work"
+        ]
+      ],
+      "definition": "The subject is a component of the object: an event within a larger event, a force within a larger force (a wing of a fleet), a unit type within an organizational pattern (with a quantity: how many such units), or a work within a collection or larger work. A separate Work is not identical to its collection; membership is an evidence-bearing claim, not inferred from identity. Never an event within a period (period membership is computed) or a person within a group (memberOf).",
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P9i_forms_part_of",
+          "P107i_is_current_or_former_member_of",
+          "P106i_forms_part_of",
+          "P148i_is_component_of"
+        ],
+        "path": "Event to Event P9i; Group to Group P107i (a squadron is a member of the fleet); Work to Work P106i or P148i; a Type's structural part has no CRM property."
+      }
+    },
+    {
+      "id": "triggeredBy",
+      "display": "triggered by",
+      "definition": "The source presents the event as set off by the other event (\"when he saw this\").",
+      "subjectKinds": [
+        "Event"
+      ],
+      "objectKinds": [
+        "Event"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "partial",
+        "terms": [
+          "P17_was_motivated_by",
+          "P15_was_influenced_by"
+        ],
+        "path": "Only when the later event is an E7 Activity (P17 and P15 need one); otherwise no CRM property."
+      }
+    },
+    {
+      "id": "resultedIn",
+      "display": "resulted in",
+      "definition": "The source presents the other event as an outcome of this one, within its narrative. A vote or an enactment may result in the Law or Decree it made.",
+      "subjectKinds": [
+        "Event"
+      ],
+      "objectKinds": [
+        "Decree",
+        "Event",
+        "Law"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "partial",
+        "terms": [
+          "E65_Creation",
+          "P9i_forms_part_of"
+        ],
+        "path": "A Law or Decree: its E65 Creation forms part of the vote Event. Event to Event has no CRM property."
+      }
+    },
+    {
+      "id": "happenedBefore",
+      "display": "happened before",
+      "definition": "In the source's account the subject event takes place before the object event: the source says so (\"then\", \"afterwards\", \"after this\"), or gives times that order them. The order in which the source tells the events is not enough, and an event set off by another is triggeredBy, not only after it.",
+      "subjectKinds": [
+        "Event"
+      ],
+      "objectKinds": [
+        "Event"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P183_ends_before_the_start_of",
+          "P182_ends_before_or_with_the_start_of"
+        ],
+        "path": "As the source narrates the order; P182 when the two may meet."
+      }
+    },
+    {
+      "id": "depictsSameAs",
+      "display": "depicts the same action as",
+      "definition": "Two sources' depicted events are of one historical action. An identification made by the curator.",
+      "subjectKinds": [
+        "Event"
+      ],
+      "objectKinds": [
+        "Event"
+      ],
+      "symmetric": true,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "crminf",
+        "terms": [
+          "I2_Belief",
+          "I17_One-Proposition_Set"
+        ],
+        "path": "The curator's belief that two depicted E5 Events are one action; merged into one E5 only in an export that says so (56 §3.3)."
+      }
+    },
+    {
+      "id": "subperiodOf",
+      "display": "is a subperiod of",
+      "definition": "The period is conventionally treated as a part of the larger period.",
+      "subjectKinds": [
+        "Period"
+      ],
+      "objectKinds": [
+        "Period"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P361",
+          "direction": "forward"
+        }
+      ],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P9i_forms_part_of"
+        ]
+      }
+    },
+    {
+      "id": "followedBy",
+      "display": "followed by",
+      "definition": "The period is conventionally followed by the other period.",
+      "subjectKinds": [
+        "Period"
+      ],
+      "objectKinds": [
+        "Period"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P156",
+          "direction": "forward"
+        }
+      ],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P182_ends_before_or_with_the_start_of"
+        ]
+      }
+    },
+    {
+      "id": "occurred",
+      "display": "occurred",
+      "definition": "The event took place, the period lasted, the state existed, or the law or decree was in force, over the time given by the claim's time qualifier. A unary claim: it has no object. For a period, each source's bounds are a separate attributed claim. A depicted event within a larger event may take that event as context, so its time marker (\"at the sixth hour\") can carry an offset from it.",
+      "subjectKinds": [
+        "Decree",
+        "Event",
+        "Law",
+        "Period",
+        "Polity"
+      ],
+      "objectKinds": [],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "optional",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P571",
+          "direction": "forward",
+          "bound": "start"
+        },
+        {
+          "pid": "P580",
+          "direction": "forward",
+          "bound": "start"
+        },
+        {
+          "pid": "P576",
+          "direction": "forward",
+          "bound": "end"
+        },
+        {
+          "pid": "P582",
+          "direction": "forward",
+          "bound": "end"
+        }
+      ],
+      "once": true,
+      "contextKinds": [
+        "Event"
+      ],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P4_has_time-span",
+          "E52_Time-Span",
+          "P82a_begin_of_the_begin",
+          "P82b_end_of_the_end"
+        ],
+        "path": "P4 to an E52 Time-Span; a window's bounds as P82a and P82b (in CRM's RDF encoding, not its numbered text). A Polity's span is its E66 Formation and E68 Dissolution; a Law's or Decree's begins with its E65 Creation."
+      }
+    },
+    {
+      "id": "bornAt",
+      "display": "born at",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Place"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P19",
+          "direction": "forward"
+        }
+      ],
+      "once": true,
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E67_Birth",
+          "P98i_was_born",
+          "P7_took_place_at"
+        ],
+        "path": "The Person P98i was born in an E67 Birth that P7 took place at the Place."
+      }
+    },
+    {
+      "id": "diedAt",
+      "display": "died at",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Place"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P20",
+          "direction": "forward"
+        }
+      ],
+      "once": true,
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E69_Death",
+          "P100i_died_in",
+          "P7_took_place_at"
+        ],
+        "path": "The Person P100i died in an E69 Death that P7 took place at the Place."
+      }
+    },
+    {
+      "id": "born",
+      "display": "was born",
+      "definition": "When the person born: a unary claim whose content is its time. The place is a separate claim (bornAt).",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P569",
+          "direction": "forward"
+        }
+      ],
+      "once": true,
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E67_Birth",
+          "P98i_was_born",
+          "P4_has_time-span"
+        ],
+        "path": "The E67 Birth's P4 time-span carries the date."
+      }
+    },
+    {
+      "id": "died",
+      "display": "died",
+      "definition": "When the person died: a unary claim whose content is its time. The place is a separate claim (diedAt).",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P570",
+          "direction": "forward"
+        }
+      ],
+      "once": true,
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E69_Death",
+          "P100i_died_in",
+          "P4_has_time-span"
+        ],
+        "path": "The E69 Death's P4 time-span carries the date."
+      }
+    },
+    {
+      "id": "childOf",
+      "display": "child of",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Person"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P22",
+          "direction": "forward"
+        },
+        {
+          "pid": "P25",
+          "direction": "forward"
+        },
+        {
+          "pid": "P40",
+          "direction": "inverse"
+        }
+      ],
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E67_Birth",
+          "P98i_was_born",
+          "P96_by_mother",
+          "P97_from_father",
+          "P11_had_participant"
+        ],
+        "path": "The child's E67 Birth P96 by mother or P97 from father, chosen by the parent's gender; with no gender recorded, the parent is a P11 participant of the Birth."
+      }
+    },
+    {
+      "id": "adoptedBy",
+      "display": "was adopted by",
+      "definition": "A person was adopted by another, who became their parent in law: Octavian by Caesar, by will. The role, when the source gives it, is the form, a Type of category role (adoptio, adrogatio, adoption by will). Birth parentage is childOf; the new gens is an ofGens claim of its own (46).",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Person"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "optional",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "roleKinds": [
+        "Type"
+      ],
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E7_Activity",
+          "P14_carried_out_by",
+          "P11_had_participant",
+          "P2_has_type",
+          "P4_has_time-span"
+        ],
+        "path": "An E7 Activity of type adoption (its form, adoptio, adrogatio or by will, a further P2), the adopter P14 carried out by, the adoptee P11 had participant, dated by P4."
+      }
+    },
+    {
+      "id": "spouseOf",
+      "display": "spouse of",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Person"
+      ],
+      "symmetric": true,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P26",
+          "direction": "forward"
+        }
+      ],
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E5_Event",
+          "P11_had_participant",
+          "P2_has_type",
+          "P4_has_time-span"
+        ],
+        "path": "A marriage as an E5 Event of type marriage with both spouses as P11 participants. CRM has no state of being married: the span stays on our claim."
+      }
+    },
+    {
+      "id": "siblingOf",
+      "display": "sibling of",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Person"
+      ],
+      "symmetric": true,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P3373",
+          "direction": "forward"
+        }
+      ],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "Derivable only through two E67 Births sharing P96 or P97, but sources usually state the bond without the parents."
+      }
+    },
+    {
+      "id": "heldPosition",
+      "display": "held position",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Office"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "optional",
+        "role": "optional",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P39",
+          "direction": "forward"
+        }
+      ],
+      "roleKinds": [
+        "Type"
+      ],
+      "contextKinds": [
+        "Place",
+        "Polity"
+      ],
+      "definition": "A person held an office over a time. The role, when the source gives it, is the way it was held, a Type of category role (suffect, pro consule); the context is the province or state it was held in or over. Holding the office's power for a task is heldPower.",
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E7_Activity",
+          "P14_carried_out_by",
+          "P2_has_type",
+          "P4_has_time-span"
+        ],
+        "path": "A tenure as an E7 Activity of the Office's type, P14 carried out by the Person in the role of (P14.1) the Office, dated by P4; its province or polity by P7 or P11."
+      }
+    },
+    {
+      "id": "describedBy",
+      "display": "described by",
+      "subjectKinds": [
+        "Concept",
+        "Event",
+        "Group",
+        "Object",
+        "Office",
+        "Other",
+        "Period",
+        "Person",
+        "Place",
+        "Polity",
+        "Type",
+        "Work"
+      ],
+      "objectKinds": [
+        "Work"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P1343",
+          "direction": "forward"
+        }
+      ],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P67i_is_referred_to_by",
+          "P129i_is_subject_of"
+        ]
+      }
+    },
+    {
+      "id": "authorOf",
+      "display": "author of",
+      "definition": "The person composed the work. The time qualifier, when given, is the date of composition.",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Work"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P50",
+          "direction": "inverse"
+        }
+      ],
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E65_Creation",
+          "P94_has_created",
+          "P14_carried_out_by"
+        ],
+        "path": "The Work's E65 Creation, P14 carried out by the author."
+      }
+    },
+    {
+      "id": "distinctFrom",
+      "display": "distinct from",
+      "subjectKinds": [
+        "Concept",
+        "Event",
+        "Group",
+        "Object",
+        "Office",
+        "Other",
+        "Period",
+        "Person",
+        "Place",
+        "Polity",
+        "Type",
+        "Work"
+      ],
+      "objectKinds": [
+        "Concept",
+        "Event",
+        "Group",
+        "Object",
+        "Office",
+        "Other",
+        "Period",
+        "Person",
+        "Place",
+        "Polity",
+        "Type",
+        "Work"
+      ],
+      "symmetric": true,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P1889",
+          "direction": "forward"
+        }
+      ],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "Not a statement about the world: owl:differentFrom in an export."
+      }
+    },
+    {
+      "id": "exemplifies",
+      "display": "exemplifies",
+      "definition": "In the author's reading, the subject is an instance of the concept. An interpretation, always attributed.",
+      "subjectKinds": [
+        "Event",
+        "Group",
+        "Person",
+        "Polity",
+        "Work"
+      ],
+      "objectKinds": [
+        "Concept"
+      ],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "crminf",
+        "terms": [
+          "I2_Belief",
+          "I17_One-Proposition_Set",
+          "P2_has_type"
+        ],
+        "path": "An author's belief that the subject P2 has type the Concept."
+      }
+    },
+    {
+      "id": "ledTo",
+      "display": "led to",
+      "definition": "In the author's reading, a long-range consequence of the event. An interpretation, always attributed; within a narrative use resultedIn.",
+      "subjectKinds": [
+        "Event"
+      ],
+      "objectKinds": [
+        "Concept",
+        "Event",
+        "Group",
+        "Period",
+        "Place",
+        "Polity"
+      ],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "crminf",
+        "terms": [
+          "I2_Belief",
+          "I17_One-Proposition_Set",
+          "P15i_influenced"
+        ],
+        "path": "An author's belief that the event influenced what followed."
+      }
+    },
+    {
+      "id": "instanceOf",
+      "display": "is an instance of",
+      "subjectKinds": [
+        "Decree",
+        "Group"
+      ],
+      "objectKinds": [
+        "Type"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "definition": "A historical force or body is an instance of a type: a unit of a given pattern, a body of a given type. Dated where the type changed. A decree may be an instance of a recurring form (the senatus consultum ultimum).",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P2_has_type"
+        ]
+      }
+    },
+    {
+      "id": "precedes",
+      "display": "precedes",
+      "subjectKinds": [
+        "Office"
+      ],
+      "objectKinds": [
+        "Office"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "definition": "In the order of offices (the cursus), the subject comes before the object, as fixed at a time; the order and its rules changed, so the claim is dated.",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "A rule of the cursus honorum between Offices (Types); CRM states facts about particular things, not rules about types."
+      }
+    },
+    {
+      "id": "electedBy",
+      "display": "is elected by",
+      "subjectKinds": [
+        "Office"
+      ],
+      "objectKinds": [
+        "Group"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "definition": "Holders of the office are elected by the assembly, at a time; a quantity gives how many were elected.",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "required",
+        "quantity": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "A rule about an office, true of every holder; no CRM property. A particular election is an E7 Activity."
+      }
+    },
+    {
+      "id": "exercisedPower",
+      "display": "carries the power",
+      "subjectKinds": [
+        "Office"
+      ],
+      "objectKinds": [
+        "Type"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "definition": "The office carries a power as its competence, at a time.",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "A rule about an office's competence; no CRM property."
+      }
+    },
+    {
+      "id": "heldPower",
+      "display": "held the power",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Type"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "definition": "A person held a power for a defined command within limits of time and task: the role is the office it was held through, the context the task, war, territory, or force it applied to. A power is never a permanent attribute: the claim is dated.",
+      "qualifiers": {
+        "context": "optional",
+        "role": "optional",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "contextKinds": [
+        "Event",
+        "Group",
+        "Place"
+      ],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "A power held over a span; the nearest is P2 has type on a tenure activity, not a held state."
+      }
+    },
+    {
+      "id": "servedUnder",
+      "display": "served under",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Person"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "definition": "A person served under another's command, in a role and a context (a war or a force), at a time. Replaces edges between command assignments, which the model does not have.",
+      "qualifiers": {
+        "context": "optional",
+        "role": "optional",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "contextKinds": [
+        "Event",
+        "Group"
+      ],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "Derivable where both took part in one E7 Activity of command, one as commander; otherwise no CRM property."
+      }
+    },
+    {
+      "id": "memberOf",
+      "display": "was a member of",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Group"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "definition": "A person belonged to a body: a college, an alliance, a council. Distinct from holding its office (heldPosition) and from an informal alliance between persons (alliedWith).",
+      "qualifiers": {
+        "context": "none",
+        "role": "optional",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P463",
+          "direction": "forward"
+        },
+        {
+          "pid": "P361",
+          "direction": "forward"
+        }
+      ],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P107i_is_current_or_former_member_of"
+        ],
+        "path": "The role as P107.1 kind of member; P107 takes no time, so a dated membership is an E85 Joining and E86 Leaving."
+      }
+    },
+    {
+      "id": "hadStrength",
+      "display": "had a strength of",
+      "definition": "A force numbered a given count of ships or men at a time, as one source states it. Each source's figure is its own voice and is never reconciled with another's. The role names what is counted when the source says (a ship type such as quinquereme, or legions); without a role the count is of the source's own unit, as its words give it.",
+      "subjectKinds": [
+        "Group"
+      ],
+      "objectKinds": [],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "optional",
+        "role": "optional",
+        "time": "required",
+        "quantity": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "roleKinds": [
+        "Type"
+      ],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "P43 has dimension is defined for E70 Thing and a Group is not one; each source's count stays its own claim."
+      }
+    },
+    {
+      "id": "captured",
+      "display": "captured",
+      "definition": "A force or person took enemy ships, men, or goods in an engagement. Give the engagement as context and the count as a quantity when the source gives one.",
+      "subjectKinds": [
+        "Group",
+        "Person"
+      ],
+      "objectKinds": [
+        "Group",
+        "Object"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "optional",
+        "role": "none",
+        "time": "required",
+        "quantity": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E8_Acquisition",
+          "E10_Transfer_of_Custody",
+          "E7_Activity",
+          "P14_carried_out_by",
+          "P11_had_participant"
+        ],
+        "path": "An Object: E8 Acquisition (title) or E10 Transfer of Custody; people and forces: an E7 Activity of type capture, the captor P14 carried out by, the captured P11."
+      }
+    },
+    {
+      "id": "surrenderedTo",
+      "display": "surrendered to",
+      "definition": "A force or person yielded to an enemy commander or force.",
+      "subjectKinds": [
+        "Group",
+        "Person"
+      ],
+      "objectKinds": [
+        "Group",
+        "Person"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "optional",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E7_Activity",
+          "P14_carried_out_by",
+          "P11_had_participant",
+          "P2_has_type"
+        ],
+        "path": "An E7 Activity of type surrender, the surrendering party P14 carried out by, the other P11."
+      }
+    },
+    {
+      "id": "defectedTo",
+      "display": "defected to",
+      "definition": "A person or force left one side and went over to the other. The object is the side or commander joined.",
+      "subjectKinds": [
+        "Group",
+        "Person"
+      ],
+      "objectKinds": [
+        "Group",
+        "Person"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "optional",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E86_Leaving",
+          "P145_separated",
+          "P146_separated_from",
+          "E85_Joining",
+          "P143_joined",
+          "P144_joined_with"
+        ],
+        "path": "An E86 Leaving of one side and an E85 Joining of the other; a defection to a person joins that person's side as a Group."
+      }
+    },
+    {
+      "id": "about",
+      "display": "is about",
+      "definition": "The question concerns this entity: what Antony meant to do at Actium is about the battle. A Question is reached one hop from what it is about. A Question may also be about a Type: which modern species an ancient name for a living thing names.",
+      "subjectKinds": [
+        "Question"
+      ],
+      "objectKinds": [
+        "Decree",
+        "Event",
+        "Group",
+        "Law",
+        "Period",
+        "Person",
+        "Polity",
+        "Type"
+      ],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P129_is_about"
+        ]
+      }
+    },
+    {
+      "id": "answers",
+      "display": "answers",
+      "definition": "The position is one answer to the question. Several positions answer one question; a debate is rarely two-sided.",
+      "subjectKinds": [
+        "Position"
+      ],
+      "objectKinds": [
+        "Question"
+      ],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "crminf",
+        "terms": [
+          "I4_Proposition_Set",
+          "P67_refers_to"
+        ],
+        "path": "The Position (I4) P67 refers to the Question (E89); CRM has no 'answers'."
+      }
+    },
+    {
+      "id": "holds",
+      "display": "holds",
+      "definition": "The work argues this position. The subject is the Work, not its author (one hop away through authorOf), since a scholar may change their view between works and an ancient author may be inconsistent within one. The time, when given, is when the work argued it; the stance, when the source says, whether the work originates the position, adopts it, or modifies it. Attributed to the Work that says so: a work stating its own view, or another reporting it (basis reports) until the holder is read. Never evidence for the fact the position concerns.",
+      "subjectKinds": [
+        "Work"
+      ],
+      "objectKinds": [
+        "Position"
+      ],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional",
+        "stance": "optional"
+      },
+      "modes": [
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "crminf",
+        "terms": [
+          "I1_Argumentation",
+          "P14_carried_out_by",
+          "J2_concluded_that",
+          "I2_Belief",
+          "J4_that",
+          "J5_holds_to_be"
+        ],
+        "path": "The Work documents an I1 Argumentation, P14 carried out by its author, that J2 concluded that an I2 Belief, J4 that the Position, J5 holds to be TRUE; the stance is a P2 type of the argumentation."
+      }
+    },
+    {
+      "id": "rejects",
+      "display": "rejects",
+      "definition": "The work argues against this position. Like holds: the Work is the subject, the time is when it argued, and it is attributed to the Work that says so.",
+      "subjectKinds": [
+        "Work"
+      ],
+      "objectKinds": [
+        "Position"
+      ],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "crminf",
+        "terms": [
+          "I1_Argumentation",
+          "P14_carried_out_by",
+          "J2_concluded_that",
+          "I2_Belief",
+          "J4_that",
+          "J5_holds_to_be"
+        ],
+        "path": "As holds, with J5 holds to be FALSE."
+      }
+    },
+    {
+      "id": "hadReception",
+      "display": "had a reception",
+      "definition": "How the position stood in scholarship over a span, as a source describes it: dominant (\"the dominant view ever since\"), contested, minority, or abandoned. A unary claim; the span and the reception are its content. Always a voice's claim, never ours, and never a score of the position.",
+      "subjectKinds": [
+        "Position"
+      ],
+      "objectKinds": [],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "required",
+        "reception": "required"
+      },
+      "modes": [
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "crminf",
+        "terms": [
+          "I2_Belief",
+          "I17_One-Proposition_Set",
+          "E13_Attribute_Assignment",
+          "P140_assigned_attribute_to",
+          "P141_assigned"
+        ],
+        "path": "The reporting Work's I2 Belief that the Position had the reception (an E55 Type) over the span; in Linked Art, an E13 Attribute Assignment to the Position (P140) of the reception (P141). CRM has no property for reception."
+      }
+    },
+    {
+      "id": "subtypeOf",
+      "display": "is a kind of",
+      "subjectKinds": [
+        "Type"
+      ],
+      "objectKinds": [
+        "Type"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "attributed"
+      ],
+      "wikidata": [],
+      "definition": "A kind of thing falls under a broader kind, as an authority's hierarchy places it: a species under its genus (GBIF Backbone Taxonomy), silver under nonferrous metal or the denarius under coins (Getty AAT). Always the authority's voice, from its record; the authority's organizing headings (AAT guide terms, hierarchy names, facets) are passed over, not made Types. Never a role or a unit pattern (partOf).",
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P127_has_broader_term"
+        ]
+      }
+    },
+    {
+      "id": "madeOf",
+      "display": "is made of",
+      "subjectKinds": [
+        "Object",
+        "Type"
+      ],
+      "objectKinds": [
+        "Type"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "definition": "A thing, or a kind of thing, is made of a material: a denarius of silver, as the coin records give it; a sail of linen. The object is a Type of category material or product. A colour is not a material: it is a property of the object (45 §4.2).",
+      "crm": {
+        "fit": "partial",
+        "terms": [
+          "P45_consists_of",
+          "E57_Material"
+        ],
+        "path": "An Object P45 consists of a Material; what a kind (a Type) is made of has no CRM property."
+      }
+    },
+    {
+      "id": "struckIn",
+      "display": "was struck in",
+      "subjectKinds": [
+        "Work"
+      ],
+      "objectKinds": [
+        "Type"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "definition": "A coinage (a Work of form coinage) was struck in a denomination (a Type of category denomination): Antony's legionary coinage in denarii and aurei, from its coin types' records.",
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E12_Production",
+          "P186_produced_thing_of_product_type"
+        ],
+        "path": "The coinage's E12 Production P186 produced thing of product type the denomination (an E99 Product Type)."
+      }
+    },
+    {
+      "id": "madeFrom",
+      "display": "is made from",
+      "subjectKinds": [
+        "Type"
+      ],
+      "objectKinds": [
+        "Type"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "definition": "A product is made from a source material or a living thing, as a source says: Tyrian purple from the murex. Not what a thing is made of (madeOf).",
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "What a kind of product is made from: a rule about types, not a particular production."
+      }
+    },
+    {
+      "id": "producedAt",
+      "display": "was produced at",
+      "subjectKinds": [
+        "Type"
+      ],
+      "objectKinds": [
+        "Place"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "definition": "A product or material was produced, mined or gathered at a place, as a source says: murex purple at Tyre, silver at Laurion. Dated where the source dates it.",
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E12_Production",
+          "P186_produced_thing_of_product_type",
+          "P7_took_place_at"
+        ],
+        "path": "An E12 Production of the product type that P7 took place at the Place."
+      }
+    },
+    {
+      "id": "hadColour",
+      "display": "was coloured",
+      "subjectKinds": [
+        "Object"
+      ],
+      "objectKinds": [
+        "Type"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "definition": "An object's colour, as a source gives it: Cleopatra's sails at Actium were purple (Pliny). The object is a Type of category colour (Getty AAT). A property of the object: it never says what the object was dyed with or made of (madeOf), which a source must state.",
+      "crm": {
+        "fit": "partial",
+        "terms": [
+          "P2_has_type"
+        ],
+        "path": "The Object P2 has type the colour, as Linked Art classifies colour; CRM has no colour property."
+      }
+    },
+    {
+      "id": "ofGens",
+      "display": "was of the gens",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Group"
+      ],
+      "objectCategories": [
+        "gens"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P5025",
+          "direction": "forward"
+        }
+      ],
+      "definition": "A person belonged to a Roman gens (clan), by birth or by adoption: Lucius Pinarius Scarpus was of the gens Pinaria. For life, so no time (memberOf requires one). An adopted person has two, each with its own source. The nomen is a word on the Person; the gens is the clan.",
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P107i_is_current_or_former_member_of"
+        ],
+        "path": "The gens as an E74 Group."
+      }
+    },
+    {
+      "id": "patronOf",
+      "display": "was patron of",
+      "definition": "A person stood as patron to a client, a person, a town or a community, over a time: the Roman bond of patrocinium and clientela, with duties both ways. The client's side is the same claim read from the object. Not an alliance between equals (alliedWith).",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Group",
+        "Person",
+        "Polity"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "required"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "CRM has no property for patron and client."
+      }
+    },
+    {
+      "id": "commemorates",
+      "display": "commemorates",
+      "definition": "An object, work, place or institution was made or founded to remember an event or a person: a coin type, a monument, a dedication, games. Asserted when the thing says so itself (its legend, its inscription); attributed when a source or a scholar reads it so. Evidence of how the event was remembered and used, never of what happened in it.",
+      "subjectKinds": [
+        "Event",
+        "Object",
+        "Place",
+        "Work"
+      ],
+      "objectKinds": [
+        "Event",
+        "Person"
+      ],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P547",
+          "direction": "forward"
+        }
+      ],
+      "crm": {
+        "fit": "partial",
+        "terms": [
+          "P67_refers_to",
+          "P17_was_motivated_by"
+        ],
+        "path": "A Work P67 refers to what it remembers; an Object's E12 Production, or a founded Event (E7), P17 was motivated by it. Interpretive, so exported as a voice's belief."
+      }
+    },
+    {
+      "id": "depicts",
+      "display": "depicts",
+      "definition": "A work or object shows an event, a person or a place: a painting of a battle, a relief, a scene in a play. Says what it shows, not that it shows it truly; a work of a creative form stays an imaginative work.",
+      "subjectKinds": [
+        "Object",
+        "Work"
+      ],
+      "objectKinds": [
+        "Event",
+        "Person",
+        "Place"
+      ],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "none"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [
+        {
+          "pid": "P180",
+          "direction": "forward"
+        }
+      ],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P62_depicts",
+          "P138_represents",
+          "P67_refers_to"
+        ],
+        "path": "An Object (E24) P62 depicts; a visual Work (E36) P138 represents; a text P67 refers to. A creative Work's depiction stays imaginative."
+      }
+    },
+    {
+      "id": "sacredTo",
+      "display": "sacred to",
+      "definition": "A place, a temple or an object belongs to a god: a sanctuary, a consecrated precinct, an offering, as a source says (\"Actium is a place sacred to Apollo\"). A standing, dated when the source dates it; the act of dedicating is a depicted event (a dedication, with its dedicator and the god honoured), never this claim.",
+      "subjectKinds": [
+        "Object",
+        "Place"
+      ],
+      "objectKinds": [
+        "Deity"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "A standing, not an act; the dedication that made it is an E7 Activity, P17 was motivated by the Deity."
+      }
+    },
+    {
+      "id": "worshipped",
+      "display": "worshipped",
+      "definition": "A person or a community worshipped a god over a time, as a source says: a cult kept, not one act of sacrifice or prayer (those are depicted events). Says what was worshipped, never that the god acted.",
+      "subjectKinds": [
+        "Group",
+        "Person",
+        "Polity"
+      ],
+      "objectKinds": [
+        "Deity"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E7_Activity",
+          "P14_carried_out_by",
+          "P2_has_type",
+          "P17_was_motivated_by"
+        ],
+        "path": "Cult as an E7 Activity of type worship, P14 carried out by the worshipper, P17 was motivated by the Deity; the span stays on our claim."
+      }
+    },
+    {
+      "id": "identifiedWith",
+      "display": "identified with",
+      "definition": "A person was called, hailed as, or claimed to be a god, a god's new form or a god's descendant, or one god was identified with another (\"he was called the New Dionysus\"). Asserted only when the thing says it of itself (a coin legend, an inscription); otherwise attributed to the source that reports it. Evidence of a claim of divinity, never of divinity.",
+      "subjectKinds": [
+        "Deity",
+        "Person"
+      ],
+      "objectKinds": [
+        "Deity"
+      ],
+      "symmetric": false,
+      "category": "interpretive",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "crminf",
+        "terms": [
+          "I2_Belief",
+          "I17_One-Proposition_Set"
+        ],
+        "path": "The belief, held by whoever says it of themselves, that the subject is the god: evidence of a claim of divinity, never of divinity."
+      }
+    },
+    {
+      "id": "buriedAt",
+      "display": "buried at",
+      "definition": "Where a person's body or ashes lie, as a source says. Once per person: differing sources dispute it, as for diedAt. The burial as an occasion with mourners is a depicted event.",
+      "subjectKinds": [
+        "Person"
+      ],
+      "objectKinds": [
+        "Place"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "once": true,
+      "crm": {
+        "fit": "event",
+        "terms": [
+          "E7_Activity",
+          "P2_has_type",
+          "P12_occurred_in_the_presence_of",
+          "P7_took_place_at"
+        ],
+        "path": "A burial as an E7 Activity of type burial, P12 occurred in the presence of the dead, P7 took place at the Place."
+      }
+    },
+    {
+      "id": "owned",
+      "display": "owned",
+      "definition": "A person or a body owned property over a time: an estate, a house, land, treasure, as a source says. Not rule over a territory (a political question), not slavery (a status for the social lens). A change of owner (a purchase, a grant, a confiscation) is a depicted event.",
+      "subjectKinds": [
+        "Group",
+        "Person",
+        "Polity"
+      ],
+      "objectKinds": [
+        "Object",
+        "Place"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P51i_is_former_or_current_owner_of"
+        ],
+        "path": "The owner P51i is former or current owner of the Object or Place (as land, an E27 Site); a change of owner is an E8 Acquisition."
+      }
+    },
+    {
+      "id": "tributaryTo",
+      "display": "tributary to",
+      "definition": "A community paid tribute to a power over a time (\"Augustus made Egypt tributary\" read from Egypt). The amount, when the source gives one, as a quantity. Imposing or levying the tribute is a depicted event (a levy).",
+      "subjectKinds": [
+        "Group",
+        "Place",
+        "Polity"
+      ],
+      "objectKinds": [
+        "Person",
+        "Polity"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional",
+        "quantity": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "none",
+        "terms": [],
+        "path": "CRM has no property for tribute owed; a payment is an E7 Activity (D-189's acts)."
+      }
+    },
+    {
+      "id": "locatedIn",
+      "display": "located in",
+      "definition": "A place lies within or at another place, or an object stands or is kept at a place, over a time where known (\"a place in Epeirus called Toruné\"; a monument on its site). Not where an event happened (occurredAt).",
+      "subjectKinds": [
+        "Object",
+        "Place"
+      ],
+      "objectKinds": [
+        "Place"
+      ],
+      "symmetric": false,
+      "category": "factual",
+      "qualifiers": {
+        "context": "none",
+        "role": "none",
+        "time": "optional"
+      },
+      "modes": [
+        "asserted",
+        "attributed"
+      ],
+      "wikidata": [],
+      "crm": {
+        "fit": "direct",
+        "terms": [
+          "P89_falls_within",
+          "P53_has_former_or_current_location"
+        ],
+        "path": "Place to Place P89 falls within; Object to Place P53 has former or current location."
+      }
+    }
+  ],
+  "workForms": [
+    "history",
+    "biography",
+    "chronicle",
+    "letters",
+    "speech",
+    "inscription",
+    "coinage",
+    "commentary",
+    "reference",
+    "dataset",
+    "poem",
+    "play",
+    "novel",
+    "short story",
+    "film",
+    "television series",
+    "painting",
+    "sculpture",
+    "opera",
+    "song",
+    "video game"
+  ],
+  "creativeForms": [
+    "poem",
+    "play",
+    "novel",
+    "short story",
+    "film",
+    "television series",
+    "painting",
+    "sculpture",
+    "opera",
+    "song",
+    "video game"
+  ],
+  "typeCategories": [
+    "role",
+    "unit type",
+    "organizational pattern",
+    "power",
+    "status",
+    "ship type",
+    "naval fitting",
+    "taxon",
+    "material",
+    "product",
+    "denomination",
+    "colour"
+  ],
+  "stances": [
+    "originates",
+    "adopts",
+    "modifies"
+  ],
+  "receptions": [
+    "dominant",
+    "contested",
+    "minority",
+    "abandoned"
+  ],
+  "groupCategories": [
+    "assembly",
+    "gens"
+  ],
+  "crmProfile": {
+    "crm": {
+      "version": "7.1.3",
+      "namespace": "http://www.cidoc-crm.org/cidoc-crm/"
+    },
+    "crminf": {
+      "version": "1.2.1",
+      "namespace": "http://www.cidoc-crm.org/extensions/crminf/"
+    },
+    "fits": {
+      "direct": "one CRM property states it",
+      "partial": "a CRM property states part of it; the path says which part",
+      "event": "CRM tells it as an event; the path gives the event and its properties",
+      "crminf": "an interpretive claim, told as a CRMinf belief",
+      "none": "no CRM property; our own, documented, never forced onto a wrong class"
+    },
+    "claims": {
+      "proposition": "An Assertion is an I17 One-Proposition Set: J30 has domain the subject, J31 has range the object, J32 has property type the predicate's CRM property; its qualifiers are the event path's P4, P7 and P14.1.",
+      "attributed": "The Work documents an I1 Argumentation, P14 carried out by its author, that J2 concluded that an I2 Belief, J4 that the proposition, J5 holds to be TRUE. In Linked Art: an E13 Attribute Assignment (J33 assigned propositions).",
+      "asserted": "Accepted: an I7 Belief Adoption by Chrystallum that J2 concluded that the belief, J7 is based on evidence from each supporting passage (an E33 Linguistic Object).",
+      "imaginative": "Never an I2 Belief: the Work P67 refers to (a text) or P138 represents (a visual work) what it shows.",
+      "notCrm": "Proposal status and review are workflow (PROV-O, 56 §7); attestation is computed in words and never exported as a J5 value."
+    }
+  }
+}

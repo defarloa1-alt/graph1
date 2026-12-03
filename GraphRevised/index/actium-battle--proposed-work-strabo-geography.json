@@ -1534,7 +1534,7 @@
     "17.3.24",
     "17.3.25"
   ],
-  "matchedAt": "2026-11-28T13:25:21.124149+00:00",
+  "matchedAt": "2026-11-30T13:46:33.370991+00:00",
   "voices": {
     "added": 1,
     "evidence": 2,
@@ -1544,9 +1544,10 @@
     "existingVoice": 9,
     "existing": 0,
     "near": 6,
+    "act": 3,
     "far": 0,
-    "unknownEntity": 1122,
-    "newPredicate": 3729,
+    "unknownEntity": 1552,
+    "newPredicate": 3296,
     "setAside": 49
   },
   "triples": {
@@ -2151,8 +2152,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.2.33": [
@@ -2168,8 +2170,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.2.33",
@@ -2274,8 +2277,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.2.38",
@@ -2379,8 +2383,9 @@
         "object_id": "",
         "quotation": "Founded their city, which a Greek would call The Town of Fugitives",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.2.40": [
@@ -3637,8 +3642,9 @@
         "object_id": "",
         "quotation": "the first built Babylon, which he made his royal residence",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.1.31",
@@ -4137,8 +4143,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.3.5": [],
@@ -5328,8 +5335,9 @@
         "object_id": "",
         "quotation": "it was founded by Hercules",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.1.7",
@@ -5592,11 +5600,12 @@
         "predicate": "foundedBy",
         "new_predicate": true,
         "object_name": "Marcellus",
-        "object_id": "",
+        "object_id": "chr:entity:marcellus",
         "quotation": "Corduba, founded by Marcellus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.2.1",
@@ -5791,8 +5800,9 @@
         "object_id": "",
         "quotation": "Of this number are Asta, Nebrissa, Onoba, Ossonoba, Maenoba",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.2.5",
@@ -5804,8 +5814,9 @@
         "object_id": "",
         "quotation": "Of this number are Asta, Nebrissa, Onoba, Ossonoba, Maenoba",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.2.5",
@@ -5817,8 +5828,9 @@
         "object_id": "",
         "quotation": "Of this number are Asta, Nebrissa, Onoba, Ossonoba, Maenoba",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.2.5",
@@ -5830,8 +5842,9 @@
         "object_id": "",
         "quotation": "Of this number are Asta, Nebrissa, Onoba, Ossonoba, Maenoba",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.2.5",
@@ -5843,8 +5856,9 @@
         "object_id": "",
         "quotation": "Of this number are Asta, Nebrissa, Onoba, Ossonoba, Maenoba",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.2.6": [
@@ -5860,8 +5874,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'exportedFrom'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.2.6",
@@ -5875,8 +5890,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'exportedFrom'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.2.6",
@@ -6118,8 +6134,8 @@
         "object_id": "",
         "quotation": "Both at Castlon and other places there are singular lead mines worked.",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.2.11": [
@@ -6575,8 +6591,8 @@
         "object_id": "",
         "quotation": "on a part of which Laccaea is situated",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.3.1",
@@ -6728,8 +6744,8 @@
         "object_id": "",
         "quotation": "Acontia, a city of the Vaccaei",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.3.2",
@@ -6782,8 +6798,8 @@
         "object_id": "",
         "quotation": "The finest cities of Oretania are Castulo and Oria",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.3.2",
@@ -6795,8 +6811,8 @@
         "object_id": "",
         "quotation": "The finest cities of Oretania are Castulo and Oria",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.3.3": [
@@ -7000,8 +7016,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.3.8": [
@@ -7205,8 +7222,9 @@
         "object_id": "",
         "quotation": "the city named Opsicella, founded by Ocela",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.4.3",
@@ -7304,8 +7322,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dispossessed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.4.6": [
@@ -7319,8 +7338,9 @@
         "object_id": "",
         "quotation": "New Carthage, founded by Asdrubal",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.4.6",
@@ -7362,8 +7382,9 @@
         "object_id": "",
         "quotation": "Saguntum, founded by the Zacynthians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.4.6",
@@ -7420,8 +7441,9 @@
         "object_id": "",
         "quotation": "Emporium was founded by the people of Marseilles",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.4.8",
@@ -7433,8 +7455,9 @@
         "object_id": "",
         "quotation": "it was founded by the Rhodians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.4.8",
@@ -8291,8 +8314,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidSoldiers'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.5.1": [
@@ -8373,8 +8397,9 @@
         "object_id": "",
         "quotation": "He it was who built the cities",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.5.1",
@@ -8505,8 +8530,9 @@
         "object_id": "",
         "quotation": "Balbus the Gaditanian, who received the honours of a triumph, added another to it which they call the New Town",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.5.3",
@@ -8531,8 +8557,9 @@
         "object_id": "",
         "quotation": "the sea-port which Balbus constructed for them on the opposite continent",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.5.3",
@@ -8707,8 +8734,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'erected'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.5.5",
@@ -8722,8 +8750,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'erected'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.5.5",
@@ -8737,8 +8766,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'erected'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.5.5",
@@ -8752,8 +8782,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.5.5",
@@ -8951,8 +8982,9 @@
         "object_id": "",
         "quotation": "founded by the Phocaeans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.1.4",
@@ -8981,8 +9013,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtTemple'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.1.4",
@@ -9204,8 +9237,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.1.5",
@@ -9306,8 +9340,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.1.8",
@@ -9321,8 +9356,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'levied'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.1.8",
@@ -11003,8 +11039,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.6.3",
@@ -11285,8 +11322,9 @@
         "object_id": "",
         "quotation": "Three thousand Romans sent out by Augustus founded the city of Augusta",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.6.7",
@@ -11300,8 +11338,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'exactedFrom'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.6.7",
@@ -11315,8 +11354,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.6.7",
@@ -11330,8 +11370,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.6.7",
@@ -11755,8 +11796,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.1.6",
@@ -11999,8 +12041,9 @@
         "object_id": "",
         "quotation": "Ravenna is reported to have been founded by Thessalians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.1.7",
@@ -12040,8 +12083,9 @@
         "object_id": "",
         "quotation": "was founded by the Romans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.1.8",
@@ -12055,8 +12099,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tradedWith'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.1.8",
@@ -12070,8 +12115,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.1.9": [
@@ -12100,8 +12146,9 @@
         "object_id": "",
         "quotation": "This city was anciently founded by the Colchians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.1.9",
@@ -12239,8 +12286,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.1.11",
@@ -12254,8 +12302,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.1.11",
@@ -12549,8 +12598,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedAt'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.2.3",
@@ -12575,8 +12625,9 @@
         "object_id": "",
         "quotation": "It is said to have been founded by Pelasgi from Thessaly",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.2.4": [
@@ -12659,8 +12710,9 @@
         "object_id": "",
         "quotation": "Pisa was founded by the Pisatae of the Peloponnesus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.2.5",
@@ -12689,8 +12741,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.2.6": [],
@@ -12723,8 +12776,9 @@
           "economic",
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.2.8",
@@ -12738,8 +12792,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.2.9": [
@@ -12965,8 +13020,9 @@
         "object_id": "",
         "quotation": "Ascanius founded Alba, on Mount Albanus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.3.2",
@@ -13128,8 +13184,9 @@
         "object_id": "",
         "quotation": "They then returned home and founded Rome",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.3.2",
@@ -13141,8 +13198,9 @@
         "object_id": "",
         "quotation": "They then returned home and founded Rome",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.3.2",
@@ -13186,8 +13244,9 @@
         "object_id": "",
         "quotation": "Rome was an Arcadian colony planted by Evander",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.3.3",
@@ -13276,8 +13335,9 @@
         "object_id": "",
         "quotation": "Such is the city of Ostia, founded by Ancus Martius",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.3.5",
@@ -13488,8 +13548,9 @@
         "object_id": "",
         "quotation": "were for the most part founded by the Romans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.3.10",
@@ -13845,8 +13906,9 @@
         "object_id": "",
         "quotation": "having been founded by the Syracusans who fled from the tyranny of Dionysius",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.2",
@@ -13860,8 +13922,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.2",
@@ -13875,8 +13938,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.2",
@@ -14022,8 +14086,9 @@
         "object_id": "",
         "quotation": "built there twelve cities",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.3",
@@ -14106,8 +14171,9 @@
         "object_id": "",
         "quotation": "it is said to have been founded by the Chalcidenses",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.4",
@@ -14194,8 +14260,9 @@
         "object_id": "",
         "quotation": "Perhaps Cocceius, who made this subterranean passage",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.4.6": [
@@ -14209,8 +14276,9 @@
         "object_id": "",
         "quotation": "this they say was constructed by Hercules",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.6",
@@ -14224,8 +14292,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'repaired'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.6",
@@ -14308,8 +14377,9 @@
         "object_id": "",
         "quotation": "mentions both the Phocaei and Cumaei as its founders",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.7",
@@ -14321,8 +14391,9 @@
         "object_id": "",
         "quotation": "mentions both the Phocaei and Cumaei as its founders",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.7",
@@ -14334,8 +14405,9 @@
         "object_id": "",
         "quotation": "Stephanus of Byzantium attributes its foundation to the Rhodians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.7",
@@ -14362,8 +14434,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'celebrates'"
+        "act": "games",
+        "class": "unknownEntity",
+        "why": "an act (games) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.7",
@@ -14440,8 +14513,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.4.9": [
@@ -14853,8 +14927,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4.13",
@@ -14946,8 +15021,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.1",
@@ -14972,8 +15048,9 @@
         "object_id": "",
         "quotation": "the city which the Phocaeans called Hyela when they founded it",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.1",
@@ -15073,8 +15150,9 @@
         "object_id": "",
         "quotation": "This colony was founded by Micythus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.1",
@@ -15329,8 +15407,9 @@
         "object_id": "",
         "quotation": "It owes its foundation to Philoctetes",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.3",
@@ -15372,8 +15451,9 @@
         "object_id": "",
         "quotation": "was also founded by Philoctetes",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.3",
@@ -15398,8 +15478,9 @@
         "object_id": "",
         "quotation": "built the city of Chone above it",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.3",
@@ -15480,8 +15561,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.3",
@@ -15595,8 +15677,9 @@
         "object_id": "",
         "quotation": "It was founded by the Ausonians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.5",
@@ -15765,8 +15848,9 @@
         "object_id": "",
         "quotation": "Hipponium, founded by the Locrians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.5",
@@ -15808,8 +15892,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.5",
@@ -15851,8 +15936,9 @@
         "object_id": "",
         "quotation": "Rhegium was founded by certain Chalcidenses",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.6",
@@ -15953,8 +16039,9 @@
         "object_id": "",
         "quotation": "a colony of Locrians transported by Evanthes from the Crissaean gulf",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "6.1.8": [
@@ -16090,8 +16177,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.9",
@@ -16163,8 +16251,9 @@
         "object_id": "",
         "quotation": "a colony of the Athenians, who set out under Menestheus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.10",
@@ -16268,8 +16357,9 @@
         "object_id": "",
         "quotation": "he returned and built Crotena",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.12",
@@ -16294,8 +16384,9 @@
         "object_id": "",
         "quotation": "Archias, the founder of Syracuse",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.12",
@@ -16363,8 +16454,9 @@
         "object_id": "",
         "quotation": "a colony settled by the Achoeans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.13",
@@ -16438,8 +16530,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dispossessed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.13",
@@ -16498,8 +16591,9 @@
         "object_id": "",
         "quotation": "it was originally settled by Epeius and the Phocenses",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.14",
@@ -16511,8 +16605,9 @@
         "object_id": "",
         "quotation": "the city Siris, founded by a Trojan colony",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.14",
@@ -16614,8 +16709,9 @@
         "object_id": "",
         "quotation": "Daulius, the tyrant of Crissa near Delphi, was the founder of Metapontium",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.1.15",
@@ -16715,8 +16811,9 @@
         "object_id": "",
         "quotation": "The Chalcidians founded Naxos, and the Dorians Megara",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.2",
@@ -16728,8 +16825,9 @@
         "object_id": "",
         "quotation": "The Chalcidians founded Naxos, and the Dorians Megara",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.2",
@@ -16769,8 +16867,9 @@
         "object_id": "",
         "quotation": "It was originally founded by the people of Naxos near Catana",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.3",
@@ -16828,8 +16927,9 @@
         "object_id": "",
         "quotation": "Catana was founded by people from Naxos",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.3",
@@ -16841,8 +16941,9 @@
         "object_id": "",
         "quotation": "Tauromenium by the Zanclaens of Hybla",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.3",
@@ -16854,8 +16955,9 @@
         "object_id": "",
         "quotation": "thou founder of Aetna",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "6.2.4": [
@@ -16892,11 +16994,12 @@
         "predicate": "founded",
         "new_predicate": true,
         "object_name": "Corcyra",
-        "object_id": "",
+        "object_id": "chr:entity:corfu",
         "quotation": "to settle the island now called Corcyra",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.4",
@@ -16969,8 +17072,9 @@
         "object_id": "",
         "quotation": "Caesar has not only restored this city, but Catana",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.4",
@@ -16982,8 +17086,9 @@
         "object_id": "",
         "quotation": "and likewise Centoripa",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.4",
@@ -16997,8 +17102,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'contributedTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "6.2.5": [
@@ -17012,8 +17118,9 @@
         "object_id": "",
         "quotation": "Acragas, which was a colony of the Geloi",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.5",
@@ -17040,8 +17147,9 @@
         "object_id": "",
         "quotation": "Aegesta was founded by the Greeks who passed over",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "6.2.6": [
@@ -17085,8 +17193,9 @@
         "object_id": "",
         "quotation": "the Zanclaei of Myloe founded Himera",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.6",
@@ -17098,8 +17207,9 @@
         "object_id": "",
         "quotation": "the people of Naxos, Callipolis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.6",
@@ -17111,8 +17221,9 @@
         "object_id": "",
         "quotation": "the Megaraeans of Sicily, Selinus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.2.6",
@@ -17124,8 +17235,9 @@
         "object_id": "",
         "quotation": "the Leontini Euboea",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "6.2.7": [],
@@ -17355,8 +17467,9 @@
           "religious",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedBy'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.3.1",
@@ -17805,8 +17918,9 @@
         "object_id": "",
         "quotation": "founded by the Cretans who strayed from the fleet of Minos",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.3.6",
@@ -17880,8 +17994,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.3.9",
@@ -17908,8 +18023,9 @@
         "object_id": "",
         "quotation": "They are said to have been both founded by Diomed",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.3.9",
@@ -17921,8 +18037,9 @@
         "object_id": "",
         "quotation": "They are said to have been both founded by Diomed",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.3.9",
@@ -17934,8 +18051,9 @@
         "object_id": "",
         "quotation": "It is thought also that Sipus was a settlement founded by Diomed",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.3.9",
@@ -18947,8 +19065,9 @@
         "object_id": "",
         "quotation": "a foundation of the Milesians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.3.17",
@@ -19166,8 +19285,9 @@
         "object_id": "",
         "quotation": "It was founded by the Milesians.",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.4.4",
@@ -19363,8 +19483,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.4.7",
@@ -19393,8 +19514,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.4.7",
@@ -19725,8 +19847,9 @@
         "object_id": "",
         "quotation": "Tragurium, founded by Isseans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.5.5",
@@ -19738,8 +19861,9 @@
         "object_id": "",
         "quotation": "Pharos, formerly Paros, founded by Parians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.5.5",
@@ -19822,8 +19946,9 @@
         "object_id": "",
         "quotation": "a city founded by the Cnidians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "7.5.6": [
@@ -19885,8 +20010,9 @@
         "object_id": "",
         "quotation": "Epidamnus, the present Dyrrhachium, founded by Corcyraeans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.5.8",
@@ -19898,8 +20024,9 @@
         "object_id": "",
         "quotation": "It was founded by Corinthians and Corcyraeans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.5.8",
@@ -19911,8 +20038,9 @@
         "object_id": "",
         "quotation": "It was founded by Corinthians and Corcyraeans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.5.8",
@@ -20092,8 +20220,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.5.12",
@@ -20140,8 +20269,9 @@
           "economic",
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.6.1",
@@ -20155,8 +20285,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.6.1",
@@ -20194,8 +20325,9 @@
         "object_id": "",
         "quotation": "Ister, a small town founded by Milesians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.6.1",
@@ -20366,8 +20498,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.7.1",
@@ -20639,8 +20772,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "act",
+        "why": "an act (founding), both ends within one hop of the event: a depicted event"
       }
     ],
     "7.7.6": [
@@ -20656,8 +20790,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.7.6",
@@ -20697,8 +20832,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "act",
+        "why": "an act (founding), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "7.7.6",
@@ -20759,8 +20895,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'instituted'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.7.6",
@@ -20787,8 +20924,9 @@
         "object_id": "",
         "quotation": "Pyrrhus, however, embellished it more than any other person",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'embellished'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.7.6",
@@ -20800,8 +20938,9 @@
         "object_id": "",
         "quotation": "was founded by Gorgus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.7.6",
@@ -20841,8 +20980,9 @@
         "object_id": "",
         "quotation": "remained in Acarnania, founded Argos",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.7.7",
@@ -20869,8 +21009,9 @@
         "object_id": "",
         "quotation": "had built a city called Orestic Argos",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.7.8",
@@ -21028,8 +21169,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "7.7.11": [
@@ -21149,8 +21291,8 @@
         "object_id": "",
         "quotation": "Rhium is a promontory of Achaia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.2.3",
@@ -21175,8 +21317,8 @@
         "object_id": "",
         "quotation": "situated on the confines of Aetolia and Locris",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.2.3",
@@ -21188,8 +21330,8 @@
         "object_id": "",
         "quotation": "situated on the confines of Aetolia and Locris",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.2.3",
@@ -21276,8 +21418,8 @@
         "object_id": "",
         "quotation": "Pisatis, of which Olympia is a part",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.3",
@@ -21400,11 +21542,11 @@
         "predicate": "locatedIn",
         "new_predicate": false,
         "object_name": "Peloponnesus",
-        "object_id": "",
+        "object_id": "chr:entity:peloponnese",
         "quotation": "Chelonatas, the most westerly point of the Peloponnesus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.4",
@@ -21418,8 +21560,8 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.3.5": [
@@ -21433,8 +21575,8 @@
         "object_id": "",
         "quotation": "On this river is situated Ephyra",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.5",
@@ -21531,11 +21673,11 @@
         "predicate": "locatedIn",
         "new_predicate": false,
         "object_name": "Sicyon",
-        "object_id": "",
+        "object_id": "chr:entity:sicyon",
         "quotation": "There is also near Sicyon a river, Selleis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.5",
@@ -21547,8 +21689,8 @@
         "object_id": "",
         "quotation": "a village Ephyra in the territory of Agraea in Aetolia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.5",
@@ -21575,8 +21717,9 @@
         "object_id": "",
         "quotation": "from whom he borrows most of his information",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'borrowedFrom'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.6",
@@ -21588,8 +21731,8 @@
         "object_id": "",
         "quotation": "but in Elis, near the Thesprotic Ephyra",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.6",
@@ -21616,8 +21759,8 @@
         "object_id": "",
         "quotation": "between the mouths of the Peneius and the Selleis near Scollis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.7",
@@ -21642,8 +21785,8 @@
         "object_id": "",
         "quotation": "in their territory there is a place better known, called Gerena",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.3.8": [
@@ -21657,8 +21800,8 @@
         "object_id": "",
         "quotation": "Buprasium then was a part of Elis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.8",
@@ -21713,8 +21856,8 @@
         "object_id": "",
         "quotation": "Hyrminē and Myrsinus belong to the territory of Eleia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.9",
@@ -21726,8 +21869,8 @@
         "object_id": "",
         "quotation": "Hyrminē and Myrsinus belong to the territory of Eleia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.3.10": [
@@ -21741,8 +21884,8 @@
         "object_id": "",
         "quotation": "a mountainous promontory near Cyllene, called Hormina or Hyrmina",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.10",
@@ -21780,8 +21923,8 @@
         "object_id": "",
         "quotation": "Lampeia, another mountain in Arcadia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.10",
@@ -21793,8 +21936,8 @@
         "object_id": "",
         "quotation": "Formerly, it was a city of the Pisatis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.3.11": [
@@ -21808,8 +21951,8 @@
         "object_id": "",
         "quotation": "a tribe of Caucones is mentioned in Triphylia near Messenia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.11",
@@ -22055,8 +22198,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.3.15": [
@@ -22128,8 +22272,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.16",
@@ -22272,8 +22417,9 @@
         "object_id": "",
         "quotation": "founded Thera, the capital of Cyrene",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.19",
@@ -22335,8 +22481,9 @@
         "object_id": "",
         "quotation": "Pteleum was founded by the colony that came from Pteleum in Thessaly",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.25",
@@ -22535,8 +22682,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'instituted'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.30",
@@ -22580,8 +22728,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'instituted'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.30",
@@ -22882,8 +23031,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'instituted'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.3.33",
@@ -23185,8 +23335,9 @@
         "object_id": "",
         "quotation": "Pelops is said to have founded Leuctrum",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.4.4",
@@ -23409,8 +23560,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.4.9": [
@@ -23732,8 +23884,9 @@
         "object_id": "",
         "quotation": "They say that it was founded by Helius the son of Perseus.",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.5.2",
@@ -23745,8 +23898,8 @@
         "object_id": "",
         "quotation": "There is also Asopus, a city in Laconia.",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.5.3": [
@@ -23760,8 +23913,8 @@
         "object_id": "",
         "quotation": "Messoa is not a part of Laconia, but a part of Sparta itself",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.5.3",
@@ -24240,8 +24393,8 @@
         "object_id": "",
         "quotation": "To the Saronic Gulf belong Epidaurus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.6.4",
@@ -24281,8 +24434,8 @@
         "object_id": "",
         "quotation": "At Schoenus is the Diolcus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.6.4",
@@ -24311,8 +24464,8 @@
         "object_id": "",
         "quotation": "It has a citadel called Larisa",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.6.7",
@@ -24326,8 +24479,8 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.6.7",
@@ -24438,8 +24591,9 @@
         "object_id": "",
         "quotation": "Danaus is said to have built the citadel of the Argives",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.6.9",
@@ -24499,8 +24653,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'annexed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.6.10",
@@ -24818,8 +24973,9 @@
         "object_id": "",
         "quotation": "set sail, and founded Halicarnassus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.6.15": [
@@ -24937,8 +25093,9 @@
         "object_id": "",
         "quotation": "It was founded by Perseus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.6.19",
@@ -25040,8 +25197,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.6.21": [
@@ -26020,8 +26178,9 @@
         "object_id": "",
         "quotation": "Nisus obtained, by lot, Megaris, and founded Nisaea",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "9.1.7": [
@@ -26141,8 +26300,9 @@
         "object_id": "",
         "quotation": "and founded the city Megara",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.1.7",
@@ -26424,8 +26584,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.1.12",
@@ -26439,8 +26600,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.1.12",
@@ -26532,8 +26694,9 @@
         "object_id": "",
         "quotation": "here also was the armoury, the work of Philon",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "9.1.16": [
@@ -26549,8 +26712,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.1.16",
@@ -26564,8 +26728,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.1.16",
@@ -26656,8 +26821,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "9.1.18": [
@@ -27040,8 +27206,9 @@
         "object_id": "",
         "quotation": "The Phoenicians founded Thebes",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.2.3",
@@ -27066,8 +27233,9 @@
         "object_id": "",
         "quotation": "The Hyantes founded Hyampolis in Phocis.",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.2.3",
@@ -27650,8 +27818,9 @@
         "object_id": "",
         "quotation": "was founded by Nycteus, the father of Antiope",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.2.12",
@@ -27992,8 +28161,9 @@
         "object_id": "",
         "quotation": "These cities are said to have been founded by Cecrops",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.2.18",
@@ -28521,8 +28691,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.2.29",
@@ -28626,8 +28797,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.2.31",
@@ -28641,8 +28813,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'instituted'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.2.31",
@@ -29726,8 +29899,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "9.3.8": [
@@ -29744,8 +29918,9 @@
           "religious",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'pillaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.3.8",
@@ -29760,8 +29935,9 @@
           "religious",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'pillaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "9.3.9": [
@@ -29807,8 +29983,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "9.3.10": [
@@ -29824,8 +30001,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'institutedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.3.10",
@@ -29839,8 +30017,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'institutedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.3.10",
@@ -30438,8 +30617,8 @@
         "object_id": "",
         "quotation": "Amphissa is situated at the extremity of the Crissaean plain",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.4.8",
@@ -30723,8 +30902,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "9.4.14": [],
@@ -30790,8 +30970,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredSacrificeAt'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.4.17",
@@ -31136,8 +31317,9 @@
         "object_id": "",
         "quotation": "Athamas founded Halus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.5.8",
@@ -31605,8 +31787,9 @@
         "object_id": "",
         "quotation": "Demetrias was founded by Demetrius Poliorcetes",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.5.15",
@@ -32206,8 +32389,9 @@
         "object_id": "",
         "quotation": "Cothus, who is said to have founded Ellopia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.1.3",
@@ -32374,8 +32558,9 @@
         "object_id": "",
         "quotation": "Athenae Diades, a town founded by Athenians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.1.5",
@@ -32544,8 +32729,9 @@
         "object_id": "",
         "quotation": "Both these cities are said to have been founded by Athenians before the Trojan war",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.1.8",
@@ -32557,8 +32743,9 @@
         "object_id": "",
         "quotation": "Both these cities are said to have been founded by Athenians before the Trojan war",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.1.8",
@@ -32570,8 +32757,9 @@
         "object_id": "",
         "quotation": "the former to found Eretria",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.1.8",
@@ -32583,8 +32771,9 @@
         "object_id": "",
         "quotation": "and Cothus, Chalcis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.1.8",
@@ -32708,8 +32897,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.1.10",
@@ -32910,8 +33100,9 @@
         "object_id": "",
         "quotation": "a Euboea in Sicily, founded by the Chalcideans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.1.15",
@@ -33070,8 +33261,9 @@
         "object_id": "",
         "quotation": "Ambracia and Anactorium were both founded",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.2.8",
@@ -33083,8 +33275,9 @@
         "object_id": "",
         "quotation": "Ambracia and Anactorium were both founded",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.2.8",
@@ -34100,8 +34293,9 @@
         "object_id": "",
         "quotation": "founded ten of the most ancient cities in Aetolia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.3.2",
@@ -34113,8 +34307,9 @@
         "object_id": "",
         "quotation": "Elis was founded, in conjunction with that people, by Oxylus, the son of Haemon",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.3.2",
@@ -34232,8 +34427,9 @@
         "object_id": "",
         "quotation": "the Curetes had their settlement at Chalcis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'settledAt'"
+        "act": "settlement",
+        "class": "unknownEntity",
+        "why": "an act (settlement) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.3.6",
@@ -34870,8 +35066,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "10.3.18": [
@@ -35463,8 +35660,9 @@
         "object_id": "",
         "quotation": "the Dorians, who were settled about Parnassus, migrated",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'settledAt'"
+        "act": "settlement",
+        "class": "unknownEntity",
+        "why": "an act (settlement) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.4.6",
@@ -35489,8 +35687,9 @@
         "object_id": "",
         "quotation": "founded Erineum, Boeum, and Cytinium",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.4.6",
@@ -35502,8 +35701,9 @@
         "object_id": "",
         "quotation": "founded Erineum, Boeum, and Cytinium",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.4.6",
@@ -35515,8 +35715,9 @@
         "object_id": "",
         "quotation": "founded Erineum, Boeum, and Cytinium",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "10.4.7": [
@@ -36220,8 +36421,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'ravaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "10.5.5": [
@@ -36388,8 +36590,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.5.6",
@@ -36429,8 +36632,9 @@
         "object_id": "",
         "quotation": "Thasos was founded by Parians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.5.7",
@@ -37141,8 +37345,9 @@
         "object_id": "",
         "quotation": "a city Tanaïs, founded by the Greeks, who possess the Bosporus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.2.3",
@@ -37199,8 +37404,9 @@
         "object_id": "",
         "quotation": "who founded Panticapaeum, and the other cities on the Bosporus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.2.6": [
@@ -37453,8 +37659,9 @@
         "object_id": "",
         "quotation": "the Achaei Phthio$tae founded the Achaia there",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.2.13": [],
@@ -37668,8 +37875,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.2.17",
@@ -37718,8 +37926,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedFrom'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.2.18",
@@ -38498,8 +38707,9 @@
         "object_id": "chr:entity:ephesus",
         "quotation": "They are said to have founded cities, and to have given their names to them, as Ephesus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.5.4",
@@ -38511,8 +38721,9 @@
         "object_id": "",
         "quotation": "as Ephesus, Smyrna, Cyme, Myrina",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.5.4",
@@ -38524,8 +38735,9 @@
         "object_id": "",
         "quotation": "as Ephesus, Smyrna, Cyme, Myrina",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.5.4",
@@ -38537,8 +38749,9 @@
         "object_id": "",
         "quotation": "as Ephesus, Smyrna, Cyme, Myrina",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.5.4",
@@ -38982,8 +39195,9 @@
         "object_id": "",
         "quotation": "the $SAEnianes built a wailed city in the territory of the Vitii",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.7.1",
@@ -39325,8 +39539,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.8.7": [],
@@ -39706,8 +39921,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.9.2",
@@ -39878,8 +40094,9 @@
         "object_id": "",
         "quotation": "he enclosed a circle of 1500 stadia with a wall, and founded a city, Antiocheia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.11.1": [
@@ -40071,8 +40288,9 @@
         "object_id": "",
         "quotation": "Alexander, it is said, founded eight cities in Bactriana and Sogdiana",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.11.4",
@@ -40114,8 +40332,9 @@
         "object_id": "",
         "quotation": "the last of the places founded by Cyrus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.11.4",
@@ -41259,8 +41478,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.13.6",
@@ -41363,8 +41583,9 @@
         "object_id": "",
         "quotation": "The Persians had their principal settlements on the Gulf of Persia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'settledAt'"
+        "act": "settlement",
+        "class": "unknownEntity",
+        "why": "an act (settlement) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.13.10": [
@@ -41688,8 +41909,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookTerritoryFrom'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.14.6": [
@@ -41703,8 +41925,9 @@
         "object_id": "",
         "quotation": "built by Hannibal for the king Artaxias",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.14.6",
@@ -41925,8 +42148,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'distributedMoneyTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.14.11": [],
@@ -41958,8 +42182,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.14.12",
@@ -42473,8 +42698,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'soldTo'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.2.1",
@@ -42489,8 +42715,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'presentedTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "12.2.2": [
@@ -43002,8 +43229,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidIndemnityTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.2.8",
@@ -43075,8 +43303,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidIndemnityTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "12.2.9": [
@@ -43837,8 +44066,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.3.10",
@@ -43884,8 +44114,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.3.11",
@@ -44086,8 +44317,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritoryTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.3.13",
@@ -44148,8 +44380,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.3.14",
@@ -44191,8 +44424,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'embellished'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.3.14",
@@ -44834,8 +45068,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.3.28",
@@ -44863,8 +45098,9 @@
         "object_id": "chr:entity:nicopolis",
         "quotation": "Pompey built near this same place in the Lesser Armenia Nicopolis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "12.3.29": [
@@ -44998,8 +45234,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "12.3.32": [
@@ -45015,8 +45252,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "12.3.33": [
@@ -45499,8 +45737,9 @@
         "object_id": "",
         "quotation": "Chal cedon, founded by the Megareans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.4.2",
@@ -45512,8 +45751,9 @@
         "object_id": "",
         "quotation": "a city founded by Megareans and Athenians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.4.2",
@@ -45544,8 +45784,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.4.3",
@@ -45572,8 +45813,9 @@
         "object_id": "",
         "quotation": "it was founded by Cyrus, who made war against Croesus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.4.3",
@@ -45662,8 +45904,9 @@
         "object_id": "",
         "quotation": "It was then rebuilt by Lysimachus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rebuilt'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.4.7",
@@ -45933,7 +46176,7 @@
       {
         "ref": "12.5.2",
         "subject_name": "Pompey",
-        "subject_id": "chr:entity:pompey",
+        "subject_id": "",
         "predicate": "gaveTo",
         "new_predicate": true,
         "object_name": "Bogodiatarus",
@@ -45942,8 +46185,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.5.2",
@@ -46266,8 +46510,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritoryTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.6.3",
@@ -46467,8 +46712,9 @@
         "object_id": "",
         "quotation": "when founded by tle Lacedaemonians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.7.3",
@@ -46480,8 +46726,9 @@
         "object_id": "",
         "quotation": "at a still earlier period by Calchas",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.7.3",
@@ -46677,8 +46924,9 @@
         "object_id": "",
         "quotation": "of which the founder was Sarpedon",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.8.5",
@@ -46962,8 +47210,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.8.11",
@@ -46977,8 +47226,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.8.11",
@@ -47106,8 +47356,9 @@
         "object_id": "",
         "quotation": "This was founded by the Magnetes, who live near the Maeander",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.8.14",
@@ -47243,8 +47494,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.8.16",
@@ -47258,8 +47510,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'embellished'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.8.16",
@@ -47454,8 +47707,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'donatedTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.8.18",
@@ -47482,8 +47736,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'donatedTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.8.18",
@@ -47823,8 +48078,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.3",
@@ -47881,8 +48137,9 @@
         "object_id": "",
         "quotation": "founded Cyme, to which they gave the name of Phriconis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.4": [],
@@ -48178,8 +48435,9 @@
         "object_id": "",
         "quotation": "it was built by Milesians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.12",
@@ -48240,8 +48498,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.13",
@@ -48285,8 +48544,9 @@
         "object_id": "",
         "quotation": "Parium was founded by Milesians, Erythraeans, and Parians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.14",
@@ -48298,8 +48558,9 @@
         "object_id": "",
         "quotation": "Parium was founded by Milesians, Erythraeans, and Parians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.14",
@@ -48311,8 +48572,9 @@
         "object_id": "",
         "quotation": "Parium was founded by Milesians, Erythraeans, and Parians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.15": [
@@ -48383,8 +48645,8 @@
         "object_id": "",
         "quotation": "On the opposite territory in Cherronesus is Callipolis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.19": [
@@ -48602,8 +48864,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.23": [],
@@ -48651,8 +48914,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.26": [
@@ -48668,8 +48932,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.27": [
@@ -48805,8 +49070,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.30": [
@@ -48945,8 +49211,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'ravaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.32",
@@ -49172,8 +49439,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.38",
@@ -49262,8 +49530,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.38",
@@ -49275,8 +49544,9 @@
         "object_id": "",
         "quotation": "They had indeed founded most of the settlements",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.39": [
@@ -49305,8 +49575,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.39",
@@ -49564,8 +49835,9 @@
         "object_id": "",
         "quotation": "The Astypalaeans, who were in possession of Rhoeteium, were the first persons that founded Polium",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.42",
@@ -49726,8 +49998,9 @@
         "object_id": "",
         "quotation": "the Asclepieium, founded by Lysimachus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.45": [],
@@ -49806,8 +50079,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.49": [],
@@ -50023,8 +50297,9 @@
         "object_id": "",
         "quotation": "he settled about the Macedonian Olympus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'settledAt'"
+        "act": "settlement",
+        "class": "unknownEntity",
+        "why": "an act (settlement) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.53",
@@ -50036,8 +50311,9 @@
         "object_id": "",
         "quotation": "he founded Capuae, near Mantineia in Arcadia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.53",
@@ -50064,8 +50340,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.54": [
@@ -50135,8 +50412,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.54",
@@ -50150,8 +50428,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.54",
@@ -50180,8 +50459,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'soldTo'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.54",
@@ -50536,8 +50816,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.57",
@@ -50566,8 +50847,9 @@
         "object_id": "",
         "quotation": "Assus was founded by Methymnaeans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.58",
@@ -50622,8 +50904,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.58",
@@ -50959,8 +51242,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.1.63": [
@@ -51197,8 +51481,9 @@
         "object_id": "",
         "quotation": "the city having been founded, it is said, by Lydians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.65",
@@ -51358,8 +51643,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.1.67",
@@ -52338,8 +52624,9 @@
         "object_id": "",
         "quotation": "They took Larisa, founded Cyme",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.3.3",
@@ -52351,8 +52638,9 @@
         "object_id": "",
         "quotation": "the Pelasgi from Thessaly were their founders",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.3.3",
@@ -52829,8 +53117,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'embellished'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.4.2",
@@ -52983,8 +53272,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.4.2",
@@ -53407,8 +53697,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.4.8": [
@@ -53857,8 +54148,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'annexed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.4.17",
@@ -54568,8 +54860,9 @@
         "lenses": [
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.1.18": [
@@ -54673,8 +54966,9 @@
         "object_id": "",
         "quotation": "It was founded by Agamemnon",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.1.20",
@@ -54750,8 +55044,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'architectOf'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.1.22",
@@ -54782,8 +55077,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'architectOf'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.1.23",
@@ -54795,8 +55091,9 @@
         "object_id": "chr:entity:alexandria",
         "quotation": "the same person who built Alexandria",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'architectOf'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.1.23",
@@ -55026,8 +55323,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.1.27": [
@@ -55269,8 +55567,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'settledAt'"
+        "act": "settlement",
+        "class": "unknownEntity",
+        "why": "an act (settlement) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.1.29",
@@ -55406,8 +55705,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.1.31",
@@ -55483,8 +55783,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.1.33": [
@@ -56199,8 +56500,9 @@
         "object_id": "",
         "quotation": "It is said to have been founded by Argives and a body of Tralli Thracians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.1.43": [
@@ -56244,8 +56546,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'celebratedAt'"
+        "act": "games",
+        "class": "unknownEntity",
+        "why": "an act (games) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.1.45": [
@@ -56274,8 +56577,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.1.46": [
@@ -56315,8 +56619,9 @@
         "object_id": "",
         "quotation": "coming hither from Lacedaemon, founded (three?) cities, to which they gave their own names",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.1.46",
@@ -56685,8 +56990,9 @@
         "object_id": "",
         "quotation": "Some of the Dorians, who founded Megara after the death of Codrus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.2.6",
@@ -56868,8 +57174,9 @@
         "object_id": "",
         "quotation": "who founded the cities called after their names— Lindus, Ialysus, and the white Cameirus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.2.8",
@@ -56881,8 +57188,9 @@
         "object_id": "",
         "quotation": "Others say, that Tlepolemus founded them",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.2.9": [
@@ -56954,8 +57262,9 @@
         "object_id": "",
         "quotation": "they founded Parthenope among the Opici",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.2.10",
@@ -56967,8 +57276,9 @@
         "object_id": "",
         "quotation": "and Elpiae in Daunia, with the assistance of Coans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.2.10",
@@ -57038,8 +57348,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.2.11",
@@ -57053,8 +57364,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'settledAt'"
+        "act": "settlement",
+        "class": "unknownEntity",
+        "why": "an act (settlement) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.2.11",
@@ -57358,8 +57670,9 @@
         "object_id": "",
         "quotation": "Artemisia erected it, in honour of her husband",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.2.16",
@@ -57412,8 +57725,9 @@
         "object_id": "",
         "quotation": "It had, among others, as its founders, Anthes and a body of Troezenians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.2.16",
@@ -57425,8 +57739,9 @@
         "object_id": "",
         "quotation": "It had, among others, as its founders, Anthes and a body of Troezenians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.2.16",
@@ -57664,8 +57979,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedBy'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.2.20": [
@@ -57989,8 +58305,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dispossessed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.2.28": [
@@ -58337,8 +58654,9 @@
         "object_id": "",
         "quotation": "Its founder was Patarus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.3.6",
@@ -58358,7 +58676,7 @@
       {
         "ref": "14.3.6",
         "subject_name": "Ptolemy Philadelphus",
-        "subject_id": "",
+        "subject_id": "chr:entity:ptolemy-philadelphus",
         "predicate": "repaired",
         "new_predicate": true,
         "object_name": "Patara",
@@ -58367,8 +58685,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'repaired'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.3.6",
@@ -58491,8 +58810,9 @@
         "object_id": "",
         "quotation": "so called from its founder Attalus Philadelphus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.4.1",
@@ -58562,8 +58882,9 @@
         "object_id": "",
         "quotation": "a well-peopled city, founded by Argives",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.4.3": [
@@ -58951,8 +59272,9 @@
         "object_id": "",
         "quotation": "It was founded by Achaeans, and by Rhodians from Lindus.",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.5.8",
@@ -58964,8 +59286,9 @@
         "object_id": "",
         "quotation": "It was founded by Achaeans, and by Rhodians from Lindus.",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.5.8",
@@ -59061,8 +59384,9 @@
         "object_id": "",
         "quotation": "Anchiale, a little above the sea, built by Sardanapalus, according to Aristobulus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.5.9",
@@ -59087,8 +59411,9 @@
         "object_id": "",
         "quotation": "BUILT ANCHIALE AND TARSUS IN ONE DAY",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.5.10": [
@@ -59104,8 +59429,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.5.10",
@@ -59208,8 +59534,9 @@
         "object_id": "",
         "quotation": "It was founded by Argives, who accompanied Triptolemus in his search after Io.",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.5.13": [],
@@ -59540,8 +59867,9 @@
         "object_id": "",
         "quotation": "founded by Amphilochus, and Mopsus, the son of Apollo, and Mantus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.5.16",
@@ -59553,8 +59881,9 @@
         "object_id": "",
         "quotation": "founded by Amphilochus, and Mopsus, the son of Apollo, and Mantus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.5.16",
@@ -59566,8 +59895,9 @@
         "object_id": "",
         "quotation": "founded by Amphilochus, and Mopsus, the son of Apollo, and Mantus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.5.16",
@@ -59714,8 +60044,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedFor'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.5.17",
@@ -60132,8 +60463,9 @@
         "object_id": "",
         "quotation": "it was founded by Laconians and Praxander",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.6.3",
@@ -60145,8 +60477,9 @@
         "object_id": "",
         "quotation": "Teucer, the founder of Salamis in Cyprus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.6.3",
@@ -60212,8 +60545,9 @@
         "object_id": "",
         "quotation": "the city Curium, with a harbour, founded by Argives",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.6.3",
@@ -60225,8 +60559,9 @@
         "object_id": "",
         "quotation": "Paphos, founded by Agapenor",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.6.3",
@@ -60238,8 +60573,9 @@
         "object_id": "",
         "quotation": "It was founded by Phalerus and Acamas, who were Athenians.",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.6.3",
@@ -60360,8 +60696,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'confiscated'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.6.6",
@@ -60376,8 +60713,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTo'"
+        "act": "grant",
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "14.6.6",
@@ -60392,8 +60730,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.1.1": [],
@@ -61169,8 +61508,9 @@
         "object_id": "",
         "quotation": "One of these cities he called Bucephalia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.1.29",
@@ -61182,8 +61522,9 @@
         "object_id": "",
         "quotation": "The other city he called Nicaea",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.1.29",
@@ -61227,8 +61568,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.1.30": [
@@ -62020,8 +62362,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'collectsTaxes'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.1.50",
@@ -62110,8 +62453,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'collectsTaxes'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.1.52": [],
@@ -62910,8 +63254,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'deprivedOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.2.9",
@@ -63163,8 +63508,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.2.14",
@@ -63288,8 +63634,8 @@
         "object_id": "",
         "quotation": "has a very considerable city, Susa",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.3.2",
@@ -63331,8 +63677,9 @@
         "object_id": "",
         "quotation": "It is said to have been founded by Tithonus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.3.2",
@@ -63402,8 +63749,8 @@
         "object_id": "",
         "quotation": "There was another palace at Gabae, in the upper parts of Persia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.3.3",
@@ -63464,8 +63811,8 @@
         "object_id": "",
         "quotation": "Susa is situated in the interior, upon the river Choaspes",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.3.4",
@@ -63984,8 +64331,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'importedFrom'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.3.22",
@@ -63999,8 +64347,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'importedFrom'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.3.22",
@@ -64014,8 +64363,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'importedFrom'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.3.23": [
@@ -64331,8 +64681,8 @@
         "object_id": "",
         "quotation": "Aturia, in which is Nineveh",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.1.1",
@@ -64344,8 +64694,8 @@
         "object_id": "",
         "quotation": "the Mygdones about Nisibis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.1.2": [
@@ -64372,8 +64722,9 @@
         "object_id": "",
         "quotation": "Ninus, who built Nineveh in Aturia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.1.2",
@@ -64430,8 +64781,9 @@
         "object_id": "",
         "quotation": "who succeeded her husband, and founded Babylon",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.1.2",
@@ -64559,8 +64911,8 @@
         "object_id": "",
         "quotation": "In Aturia is situated Gaugamela, a village",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.1.3",
@@ -64630,8 +64982,9 @@
         "object_id": "",
         "quotation": "founded, as it is said, by Arbelus, son of Athmoneus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.1.3",
@@ -64673,8 +65026,8 @@
         "object_id": "",
         "quotation": "Near Arbela is the city Demetrias",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'locatedIn'"
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.1.4",
@@ -64688,8 +65041,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.1.5": [
@@ -64884,8 +65238,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.1.9",
@@ -64917,8 +65272,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.1.11",
@@ -64978,8 +65334,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.1.12": [],
@@ -66108,8 +66465,9 @@
         "object_id": "",
         "quotation": "They were founded by Seleucus Nicator",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.4",
@@ -66179,8 +66537,9 @@
         "object_id": "",
         "quotation": "Nicator founded the first of these portions",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.4",
@@ -66192,8 +66551,9 @@
         "object_id": "",
         "quotation": "Antigonus, son of Philip, had built near it",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.4",
@@ -66218,8 +66578,9 @@
         "object_id": "",
         "quotation": "the third by Seleucus, the son of Callinicus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.4",
@@ -66244,8 +66605,9 @@
         "object_id": "",
         "quotation": "the fourth by Antiochus, the son of Epiphanes",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.4",
@@ -66332,8 +66694,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'celebratedFestivalFor'"
+        "act": "games",
+        "class": "unknownEntity",
+        "why": "an act (games) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.5",
@@ -66345,8 +66708,9 @@
         "object_id": "",
         "quotation": "some of his Argive companions separated from him and founded Tarsus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.5",
@@ -66358,8 +66722,9 @@
         "object_id": "",
         "quotation": "founded a colony in Gordyaea",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.5",
@@ -67081,8 +67446,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.19",
@@ -67111,8 +67477,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritory'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.2.20": [],
@@ -67772,8 +68139,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.37",
@@ -67787,8 +68155,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'ravaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.37",
@@ -67802,8 +68171,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'ravaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.2.37",
@@ -68920,8 +69290,9 @@
         "object_id": "",
         "quotation": "it was founded by Satyrus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.4.5",
@@ -69007,8 +69378,9 @@
         "object_id": "",
         "quotation": "founded by Eumedes, who was sent by Philadelphus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.4.7",
@@ -69035,8 +69407,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.4.8": [
@@ -69078,8 +69451,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.4.8",
@@ -69907,8 +70281,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'annexed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.5",
@@ -69965,8 +70340,9 @@
         "object_id": "",
         "quotation": "Sostratus of Cnidus, a friend of the kings, erected it for the safety of mariners",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'erected'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.6",
@@ -70037,8 +70413,9 @@
         "object_id": "chr:entity:alexandria",
         "quotation": "he determined to build the city on the (natural) harbour",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "17.1.7": [
@@ -70084,8 +70461,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'erected'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.8",
@@ -70158,8 +70536,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.8",
@@ -70234,8 +70613,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.8",
@@ -70249,8 +70629,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.8",
@@ -70277,8 +70658,9 @@
         "object_id": "",
         "quotation": "built at the extremity a royal mansion, which he called Timonium",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "17.1.10": [
@@ -70582,8 +70964,9 @@
         "object_id": "",
         "quotation": "founded the city Naucratis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.18",
@@ -71042,8 +71425,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.25",
@@ -71183,8 +71567,9 @@
         "object_id": "",
         "quotation": "built by some Babylonians who had taken refuge there",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.30",
@@ -71256,8 +71641,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'celebratedAt'"
+        "act": "games",
+        "class": "unknownEntity",
+        "why": "an act (games) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.31",
@@ -71406,8 +71792,9 @@
         "object_id": "",
         "quotation": "a village called Troy, an ancient settlement of the captive Trojans who had accompanied Menelaus and settled there",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'settledAt'"
+        "act": "settlement",
+        "class": "unknownEntity",
+        "why": "an act (settlement) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.34",
@@ -71703,8 +72090,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.40",
@@ -71926,8 +72314,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.42",
@@ -72160,8 +72549,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.1.46",
@@ -72839,8 +73229,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.3.4",
@@ -73340,8 +73731,9 @@
         "object_id": "",
         "quotation": "Carthage was founded by Dido, who brought her people from Tyre",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.3.15",
@@ -73499,8 +73891,9 @@
         "object_id": "",
         "quotation": "a walled darn, constructed by the Carthaginians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "17.3.19": [
@@ -73591,8 +73984,9 @@
         "object_id": "",
         "quotation": "Cyrene was founded by the inhabitants of Thera",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.3.21",
@@ -73604,8 +73998,9 @@
         "object_id": "",
         "quotation": "Cyrene is said to have been founded by Battus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.3.21",

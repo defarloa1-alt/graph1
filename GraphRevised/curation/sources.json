@@ -1144,6 +1144,360 @@
         "note": "Non-commercial; a reference voice to consult, never evidence; no bulk access."
       },
       "nonCommercial": true
+    },
+    {
+      "id": "openalex",
+      "label": "OpenAlex",
+      "homepage": "https://openalex.org/",
+      "status": "registered",
+      "kind": "scholarly works index",
+      "coverage": {
+        "languages": [
+          "eng",
+          "and others"
+        ],
+        "description": "Scholarly works (articles, books, chapters) with authors, venues, DOIs, concepts and citation links between works. Evidence of what a catalogue records about a work, never of what the work says.",
+        "evidence": [
+          "bibliographic record",
+          "citation link"
+        ]
+      },
+      "rights": {
+        "class": "A",
+        "statement": "Every record is released under a CC0 public-domain license, with no “personal use only” carve-out and no permission to ask.",
+        "statementUri": "https://help.openalex.org/hc/en-us/articles/24397762024087-Pricing",
+        "alsoStated": "The same page: 'All OpenAlex data is free. Keeping up to date with it is the paid service.'",
+        "checkedAt": "2026-11-29",
+        "obligations": [],
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54 §5, §7 q5); terms read at the source by graph1-1a the same day"
+      },
+      "limitations": [
+        "help.openalex.org rate limits page (checked 2026-11-29): access is by API key; 'a free API key: it raises your daily budget 10×'; the free tier is '$1 of usage per day'; 10 requests a second with no key, 30 with a key; over budget answers HTTP 429: 'Implement exponential backoff when you hit a 429.'",
+        "An API key is an account credential: it goes in .env, never in a committed file."
+      ],
+      "access": "REST https://api.openalex.org/works?search=... or ?filter=...; per work api.openalex.org/works/{id}",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": false
+    },
+    {
+      "id": "crossref",
+      "label": "Crossref",
+      "homepage": "https://www.crossref.org/",
+      "status": "registered",
+      "kind": "DOI registration agency metadata",
+      "coverage": {
+        "languages": [
+          "eng",
+          "and others"
+        ],
+        "description": "Metadata for articles, books and chapters registered with a DOI: title, authors, publisher, dates, ISBN/ISSN, references. Evidence of what the publisher deposited, never of what the work says.",
+        "evidence": [
+          "bibliographic record"
+        ]
+      },
+      "rights": {
+        "class": "A",
+        "statement": "almost none of the metadata is subject to copyright, and you may use it for any purpose.",
+        "statementUri": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+        "alsoStated": "https://www.crossref.org/documentation/retrieve-metadata/ (checked 2026-11-29): 'Almost all of the metadata we hold is reusable without restriction, with the exception of abstracts'; its table: Crossref-generated data CC0; 'Bibliographic metadata, including references': 'Facts, not subject to copyright'; Abstracts: 'Copyright held by publisher or author'.",
+        "checkedAt": "2026-11-29",
+        "rule": "Abstracts are never preserved or quoted: they keep their publisher's or author's licence.",
+        "perItem": "Abstracts only.",
+        "obligations": [],
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54 §5, §7 q5); terms read at the source by graph1-1a the same day"
+      },
+      "limitations": [
+        "Tips page (https://www.crossref.org/documentation/retrieve-metadata/rest-api/tips-for-using-the-crossref-rest-api/): 'back off if you start seeing 429 statuses'; 'Cache your results.' No numeric limit is given.",
+        "The polite pool wants a contact email ('Email address in a request parameter or agent header'): which address to send is the curator's choice; none is sent until chosen."
+      ],
+      "access": "REST https://api.crossref.org/works?query.bibliographic=...; per DOI api.crossref.org/works/{doi}",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": false
+    },
+    {
+      "id": "open-library",
+      "label": "Open Library",
+      "homepage": "https://openlibrary.org/",
+      "status": "registered",
+      "kind": "library catalogue",
+      "coverage": {
+        "languages": [
+          "eng",
+          "and others"
+        ],
+        "description": "Editions and works with ISBNs, subjects (fiction subjects among them), authors, and read-online or borrow links to Internet Archive copies. Evidence of what the catalogue records, never of what the book says.",
+        "evidence": [
+          "bibliographic record"
+        ]
+      },
+      "rights": {
+        "class": "C",
+        "statement": "The Internet Archive does not assert any new copyright or other proprietary rights over any of the material in the Open Library database.",
+        "statementUri": "https://openlibrary.org/developers/licensing",
+        "alsoStated": "The same page: 'There may be existing rights issues on some contributions and in some jurisdictions.' No open licence is stated. https://openlibrary.org/developers/api: the APIs are 'not intended to serve as a data backend for third-party services'; 'Please do not use our APIs to bulk download metadata'; do not 'Use Open Library as a backend for high-traffic commercial services'.",
+        "checkedAt": "2026-11-29",
+        "rule": "Look up and cite: record identifiers (OLID, ISBN), subjects and access links for a Work; cache what is fetched; never bulk-download through the API, never serve the app from it. Cover images are not used: no terms for them were found.",
+        "perItem": "Contributions may carry their own rights ('existing rights issues on some contributions').",
+        "obligations": [
+          "identify the application with a User-Agent"
+        ],
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54 §5, §7 q5); terms read at the source by graph1-1a the same day"
+      },
+      "limitations": [
+        "API page (checked 2026-11-29): 'Default (non-identified requests): 1 request per second'; 'Identified requests (with User-Agent and email): 3 requests per second'; 'Cache responses whenever possible'; use search.json rather than 'hundreds of single-book requests'.",
+        "Identified requests want an email: which address to send is the curator's choice; until chosen, requests go unidentified at 1 a second.",
+        "The Internet Archive terms (https://archive.org/about/terms.php) linked in the footer were not read."
+      ],
+      "access": "REST https://openlibrary.org/search.json?q=...; /isbn/{isbn}.json; /subjects/{subject}.json",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": false
+    },
+    {
+      "id": "hathitrust",
+      "label": "HathiTrust Digital Library",
+      "homepage": "https://www.hathitrust.org/",
+      "status": "candidate",
+      "kind": "digital library",
+      "rights": {
+        "class": null,
+        "statement": null,
+        "checkedAt": "2026-11-29",
+        "note": "Terms not read: hathitrust.org answered HTTP 403 to an automated fetch on 2026-11-29 (the Bibliographic API page and the access and use policy). The curator reads them in a browser: https://www.hathitrust.org/the-collection/terms-conditions/ and the Bibliographic API page.",
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54 §5, §7 q5); terms read at the source by graph1-1a the same day"
+      },
+      "access": "Bibliographic API https://catalog.hathitrust.org/api/volumes/brief/isbn/{isbn}.json (not yet used)",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": null
+    },
+    {
+      "id": "bookshop-org",
+      "label": "Bookshop.org",
+      "homepage": "https://bookshop.org/",
+      "status": "candidate",
+      "kind": "bookseller (outbound links only)",
+      "rights": {
+        "class": null,
+        "statement": null,
+        "checkedAt": "2026-11-29",
+        "note": "Terms not read: bookshop.org answered HTTP 403 to an automated fetch on 2026-11-29. Nothing is ever fetched from it (doc 54); only a plain, non-affiliate link by ISBN is wanted. The curator reads its terms of use in a browser for linking rules and the URL pattern of a non-affiliate ISBN link.",
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54 §5, §7 q5); terms read at the source by graph1-1a the same day"
+      },
+      "access": "none: outbound links only, pattern to be confirmed",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": null
+    },
+    {
+      "id": "unpaywall",
+      "label": "Unpaywall",
+      "homepage": "https://unpaywall.org/",
+      "status": "candidate",
+      "kind": "open-access locator",
+      "rights": {
+        "class": null,
+        "statement": null,
+        "checkedAt": "2026-11-29",
+        "note": "Terms not read: unpaywall.org's pages (/products/api, /legal, /data-format) render by JavaScript and gave no text to an automated fetch on 2026-11-29. The API refuses a placeholder address: 'Please use your own email address in API calls.' The curator reads the terms in a browser and chooses the contact email.",
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54), relayed by graph1-94 (second batch: \"yes, send them and add to the mock\", doc 54 §9); terms read at the source by graph1-1a the same day"
+      },
+      "access": "REST https://api.unpaywall.org/v2/{doi}?email=... (needs the curator's chosen address)",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": null
+    },
+    {
+      "id": "bmcr",
+      "label": "Bryn Mawr Classical Review",
+      "homepage": "https://bmcr.brynmawr.edu/",
+      "status": "candidate",
+      "kind": "review journal",
+      "rights": {
+        "class": null,
+        "statement": null,
+        "checkedAt": "2026-11-29",
+        "note": "Licence not found: the homepage calls BMCR 'open-access, peer-reviewed reviews' but states no licence; /about/ is password-protected ('This content is password-protected'), 2026-11-29. Until the curator finds the terms (or asks bmcr@bmcreview.org), a review is recorded by link, reviewer and date only, never quoted.",
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54), relayed by graph1-94 (second batch: \"yes, send them and add to the mock\", doc 54 §9); terms read at the source by graph1-1a the same day"
+      },
+      "access": "links to bmcr.brynmawr.edu/{year}/{id}; nothing preserved",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": null
+    },
+    {
+      "id": "oapen",
+      "label": "OAPEN Library",
+      "homepage": "https://library.oapen.org/",
+      "status": "registered",
+      "kind": "open-access book repository",
+      "coverage": {
+        "languages": [
+          "eng",
+          "and others"
+        ],
+        "description": "Open-access scholarly books, each with its own licence, and their metadata.",
+        "evidence": [
+          "bibliographic record",
+          "full text"
+        ]
+      },
+      "rights": {
+        "class": "B",
+        "statement": "If not noted otherwise all contents are available under Attribution 4.0 International (CC BY 4.0)",
+        "statementUri": "https://library.oapen.org/page/about",
+        "alsoStated": "https://www.oapen.org/: 'Unless noted otherwise, all content is available under CC BY 4.0'.",
+        "checkedAt": "2026-11-29",
+        "perItem": "Each book carries its own licence (CC BY, CC BY-NC, CC BY-NC-ND and others): read on the book's record before a text is preserved; a NC book is used only behind the NC switch.",
+        "obligations": [
+          "attribute per the book's own licence",
+          "attribute OAPEN for site content (CC BY 4.0)"
+        ],
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54), relayed by graph1-94 (second batch: \"yes, send them and add to the mock\", doc 54 §9); terms read at the source by graph1-1a the same day"
+      },
+      "access": "DSpace REST/OAI at library.oapen.org; metadata files with DOAB's at memo.doabooks.org/file/oapen/",
+      "gives": [
+        "works",
+        "passages"
+      ],
+      "nonCommercial": false
+    },
+    {
+      "id": "doab",
+      "label": "Directory of Open Access Books (DOAB)",
+      "homepage": "https://www.doabooks.org/",
+      "status": "registered",
+      "kind": "open-access book directory",
+      "coverage": {
+        "languages": [
+          "eng",
+          "and others"
+        ],
+        "description": "Metadata for peer-reviewed open-access books, with each book's licence and links.",
+        "evidence": [
+          "bibliographic record"
+        ]
+      },
+      "rights": {
+        "class": "A",
+        "statement": "All metadata is openly available under a CC0 license",
+        "statementUri": "https://www.doabooks.org/en/librarians/doab-metadata",
+        "alsoStated": "The same page: 'All DOAB services are free of charge and all data is freely available.' Site content: 'If not noted otherwise all contents are available under Attribution 4.0 International.'",
+        "checkedAt": "2026-11-29",
+        "perItem": "The books themselves carry their own licences (read on the book, as for OAPEN).",
+        "obligations": [],
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54), relayed by graph1-94 (second batch: \"yes, send them and add to the mock\", doc 54 §9); terms read at the source by graph1-1a the same day"
+      },
+      "access": "OAI-PMH https://directory.doabooks.org/oai/request; bulk files at memo.doabooks.org/file/oapen/",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": false
+    },
+    {
+      "id": "doaj",
+      "label": "Directory of Open Access Journals (DOAJ)",
+      "homepage": "https://doaj.org/",
+      "status": "registered",
+      "kind": "open-access journal directory",
+      "coverage": {
+        "languages": [
+          "eng",
+          "and others"
+        ],
+        "description": "Journal- and article-level metadata for open-access journals.",
+        "evidence": [
+          "bibliographic record"
+        ]
+      },
+      "rights": {
+        "class": "A",
+        "statement": "The article metadata provided to us by publishers or that we collect from EuropePMC, which we then process and display, is available with a CC0 waiver.",
+        "statementUri": "https://doaj.org/terms/",
+        "alsoStated": "The same page: 'The journal-level metadata is available with a CC0 waiver.' The site itself 'defaults to all rights reserved unless otherwise specified'; the name and acronym 'are protected as trade names'.",
+        "checkedAt": "2026-11-29",
+        "rule": "Use the metadata under CC0; never copy the site's own pages; name DOAJ only as the source, never as an endorsement or with its logo.",
+        "obligations": [],
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54), relayed by graph1-94 (second batch: \"yes, send them and add to the mock\", doc 54 §9); terms read at the source by graph1-1a the same day"
+      },
+      "limitations": [
+        "https://doaj.org/docs/api/: 'There is a rate limit of two requests per second on all API routes.' No key is needed to search ('API keys are usually only available to publishers')."
+      ],
+      "access": "REST https://doaj.org/api/search/articles/{query}",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": false
+    },
+    {
+      "id": "core",
+      "label": "CORE",
+      "homepage": "https://core.ac.uk/",
+      "status": "candidate",
+      "kind": "repository aggregator",
+      "rights": {
+        "class": null,
+        "statement": null,
+        "checkedAt": "2026-11-29",
+        "note": "Terms not read: core.ac.uk answered HTTP 403 to an automated fetch of /terms and /services/api on 2026-11-29. The curator reads them in a browser, in particular whether commercial use of the API needs a paid licence.",
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54), relayed by graph1-94 (second batch: \"yes, send them and add to the mock\", doc 54 §9); terms read at the source by graph1-1a the same day"
+      },
+      "access": "REST https://api.core.ac.uk/v3/ (API key; not yet used)",
+      "gives": [
+        "works",
+        "passages"
+      ],
+      "nonCommercial": null
+    },
+    {
+      "id": "gnomon",
+      "label": "Gnomon Bibliographische Datenbank",
+      "homepage": "https://www.gbd.digital/",
+      "status": "candidate",
+      "kind": "classics bibliography",
+      "rights": {
+        "class": null,
+        "statement": null,
+        "checkedAt": "2026-11-29",
+        "note": "Terms not read: gnomon-online.de redirects to gbd.digital, which answered an automated fetch with a bot-protection 'Access Denied' page on 2026-11-29. Automated access is refused; until the curator reads its terms, it is at most a link for a person in a browser.",
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54), relayed by graph1-94 (second batch: \"yes, send them and add to the mock\", doc 54 §9); terms read at the source by graph1-1a the same day"
+      },
+      "access": "none: links only, pattern to be confirmed",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": null
+    },
+    {
+      "id": "jstor",
+      "label": "JSTOR",
+      "homepage": "https://www.jstor.org/",
+      "status": "registered",
+      "kind": "journal archive (links only)",
+      "rights": {
+        "class": "C",
+        "statement": "# Disallow crawling for the purposes of training models",
+        "statementUri": "https://www.jstor.org/robots.txt",
+        "alsoStated": "robots.txt, read 2026-11-29: under 'User-agent: *', 'Disallow: /action', 'Disallow: /api', 'Disallow: /doi/abs', 'Disallow: /stable/full', 'Disallow: /stable/view'; one group of 'User-agent: ClaudeBot', 'CCBot', 'GPTBot', 'Google-Extended' ends 'Disallow: /' (consecutive user-agent lines share the group's rules, RFC 9309). graph1-94 found a plain page request answered by a JavaScript 'Client Challenge' (doc 54 §8).",
+        "checkedAt": "2026-11-29",
+        "rule": "Links only: https://www.jstor.org/stable/{id} and the DOI, both taken from OpenAlex. Nothing is ever fetched from JSTOR by an agent; a person follows the link in a browser (doc 54 §8).",
+        "obligations": [],
+        "decision": "REGISTER approved by the curator 2026-11-29 for the literature finder (D-188, doc 54), relayed by graph1-94 (second batch: \"yes, send them and add to the mock\", doc 54 §9); terms read at the source by graph1-1a the same day"
+      },
+      "access": "none: outbound links built from OpenAlex data",
+      "gives": [
+        "works"
+      ],
+      "nonCommercial": false
     }
   ],
   "gives": {

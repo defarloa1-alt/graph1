@@ -21,6 +21,7 @@
     {
       "type": "lacuscurtius-html",
       "pages": [
+        "phase-9-source/lacuscurtius-cassius-dio-49-html-733ccf1c.html",
         "phase-6-source/lacuscurtius-cassius-dio-50-html-1f50fd6b.html",
         "phase-6-source/lacuscurtius-cassius-dio-51-html-688a84b4.html"
       ],
@@ -244,6 +245,16 @@
         "before": 2,
         "after": 1
       }
+    },
+    {
+      "type": "perseus-tei",
+      "edition": "phase-9-source/perseus-phi0978.phi001.perseus-eng1-73723c273e0a3da6189d0fe09c0e6d724d87376b.xml",
+      "workId": "chr:entity:natural-history",
+      "voice": "Pliny",
+      "contextWindow": {
+        "before": 1,
+        "after": 1
+      }
     }
   ],
   "proposableKinds": [
@@ -258,5 +269,21 @@
     "cleopatra",
     "cleopatra's",
     "octavian"
+  ],
+  "candidateEntityIds": [
+    "chr:entity:artavasdes-ii-of-armenia",
+    "chr:entity:alexander-helios",
+    "chr:entity:ptolemy-philadelphus",
+    "chr:entity:cleopatra-selene-ii",
+    "chr:entity:proposed-place-cyprus",
+    "chr:entity:proposed-place-libya",
+    "chr:entity:proposed-place-coele-syria",
+    "chr:entity:proposed-place-armenia",
+    "chr:entity:proposed-place-media",
+    "chr:entity:proposed-place-parthia",
+    "chr:entity:proposed-place-phoenicia",
+    "chr:entity:proposed-place-syria",
+    "chr:entity:proposed-place-cilicia",
+    "chr:entity:ptolemaic-kingdom"
   ]
 }

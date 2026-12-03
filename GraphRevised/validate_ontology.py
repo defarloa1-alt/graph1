@@ -34,6 +34,7 @@ SUBTYPES = (
     "Position",
     "Law",
     "Decree",
+    "Deity",
     "Other",
 )
 

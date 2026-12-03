@@ -1,0 +1,304 @@
+{
+  "description": "Act families (D-189, doc 55 §5). The indexer may propose a predicate name for an act; under D-138 an act is a depicted event with roles, never a predicate. The matcher classes a triple whose proposed name is listed here `act` when both ends are within the inquiry's scope, and the drafter drafts it as a depicted event (rule 15). A passive name (builtBy) has the act's object as its subject. The roles are hints for the drafter: it keeps a role only when the passage names the part played. The lists grow by curation, not by code.",
+  "version": 1,
+  "decision": "D-189 (curator, 2026-11-29: \"yes to all six recommendations\")",
+  "families": [
+    {
+      "id": "dedication",
+      "label": "dedication",
+      "names": [
+        "dedicated",
+        "dedicatedAt",
+        "dedicatedTo",
+        "madeVow",
+        "permittedDedicationAt",
+        "promisedToBuild",
+        "vowed",
+        "vowedTo"
+      ],
+      "passiveNames": [
+        "dedicatedBy"
+      ],
+      "subjectRole": "chr:entity:role-dedicator",
+      "objectRole": "chr:entity:role-honoured",
+      "otherRoles": [
+        "chr:entity:role-dedicated"
+      ]
+    },
+    {
+      "id": "sacrifice",
+      "label": "sacrifice or prayer",
+      "names": [
+        "invoked",
+        "offeredSacrifice",
+        "offeredSacrificeAt",
+        "offeredSacrificeTo",
+        "prayedTo",
+        "sacrificed",
+        "sacrificedFor",
+        "sacrificedTo"
+      ],
+      "passiveNames": [],
+      "subjectRole": "chr:entity:role-officiant",
+      "objectRole": "chr:entity:role-honoured",
+      "otherRoles": []
+    },
+    {
+      "id": "building",
+      "label": "building",
+      "names": [
+        "architectOf",
+        "built",
+        "builtTemple",
+        "constructed",
+        "embellished",
+        "erected",
+        "rebuilt",
+        "repaired",
+        "restored"
+      ],
+      "passiveNames": [
+        "builtBy"
+      ],
+      "subjectRole": "chr:entity:role-builder",
+      "objectRole": null,
+      "otherRoles": []
+    },
+    {
+      "id": "founding",
+      "label": "founding",
+      "names": [
+        "founded",
+        "foundedAt",
+        "foundedSect",
+        "instituted"
+      ],
+      "passiveNames": [
+        "foundedBy",
+        "institutedBy"
+      ],
+      "subjectRole": "chr:entity:role-founder",
+      "objectRole": null,
+      "otherRoles": []
+    },
+    {
+      "id": "settlement",
+      "label": "settlement",
+      "names": [
+        "settledAt"
+      ],
+      "passiveNames": [],
+      "subjectRole": "chr:entity:role-settler",
+      "objectRole": null,
+      "otherRoles": []
+    },
+    {
+      "id": "games",
+      "label": "games or festival",
+      "names": [
+        "celebratedAt",
+        "celebratedFestivalFor",
+        "celebrates",
+        "gaveGamesTo",
+        "heldGames"
+      ],
+      "passiveNames": [],
+      "subjectRole": "chr:entity:role-giver-of-games",
+      "objectRole": "chr:entity:role-honoured",
+      "otherRoles": []
+    },
+    {
+      "id": "payment",
+      "label": "payment",
+      "names": [
+        "bribed",
+        "contributedMoneyTo",
+        "contributedTo",
+        "distributedMoneyTo",
+        "financed",
+        "gaveLargessTo",
+        "gaveMoneyTo",
+        "offeredRewardFor",
+        "paidIndemnityTo",
+        "paidMoneyTo",
+        "paidSoldiers",
+        "paidTo",
+        "paidWagesTo",
+        "promisedMoneyTo",
+        "promisedPayment",
+        "promisedPaymentTo",
+        "rewarded",
+        "rewardedWith",
+        "subsidized"
+      ],
+      "passiveNames": [
+        "borrowedFrom",
+        "bribedBy",
+        "fundedBy"
+      ],
+      "subjectRole": "chr:entity:role-payer",
+      "objectRole": "chr:entity:role-payee",
+      "otherRoles": []
+    },
+    {
+      "id": "grant",
+      "label": "gift or grant",
+      "names": [
+        "allottedSpoil",
+        "assignedLand",
+        "assignedLandTo",
+        "bestowedOn",
+        "bestowedPossessionsOn",
+        "bestowedPropertyOn",
+        "donatedTo",
+        "gaveGiftTo",
+        "gaveGiftsTo",
+        "gaveTo",
+        "granted",
+        "grantedEstateTo",
+        "grantedLand",
+        "grantedLandTo",
+        "grantedRealmTo",
+        "grantedTerritory",
+        "grantedTerritoryTo",
+        "grantedTo",
+        "presentedTo",
+        "sentGiftsTo",
+        "allottedTerritory",
+        "assignedProvince",
+        "assignedTerritory",
+        "gaveKingdomTo",
+        "grantedKingdom"
+      ],
+      "passiveNames": [],
+      "subjectRole": "chr:entity:role-grantor",
+      "objectRole": "chr:entity:role-recipient",
+      "otherRoles": [
+        "chr:entity:role-granted"
+      ]
+    },
+    {
+      "id": "bequest",
+      "label": "bequest",
+      "names": [
+        "bequeathed",
+        "bequeathedLandTo",
+        "bequeathedTo"
+      ],
+      "passiveNames": [],
+      "subjectRole": "chr:entity:role-testator",
+      "objectRole": "chr:entity:role-heir",
+      "otherRoles": [
+        "chr:entity:role-granted",
+        "chr:entity:role-witness"
+      ]
+    },
+    {
+      "id": "seizure",
+      "label": "seizure",
+      "names": [
+        "annexed",
+        "auctionedPossessionsOf",
+        "confiscated",
+        "deprivedOf",
+        "deprivedOfLands",
+        "dispossessed",
+        "laidWaste",
+        "pillaged",
+        "plundered",
+        "putUpForAuction",
+        "ravaged",
+        "seized",
+        "tookPossessionOf",
+        "tookTerritoryFrom",
+        "tookTreasureFrom"
+      ],
+      "passiveNames": [],
+      "subjectRole": "chr:entity:role-captor",
+      "objectRole": null,
+      "otherRoles": [
+        "chr:entity:role-seized"
+      ]
+    },
+    {
+      "id": "supply",
+      "label": "supply",
+      "names": [
+        "furnishedTicketsTo",
+        "sentSuppliesTo",
+        "supplied",
+        "suppliedAmmunitionTo",
+        "suppliedFrom",
+        "suppliedProvisionsTo",
+        "suppliedTo",
+        "suppliedWith"
+      ],
+      "passiveNames": [],
+      "subjectRole": "chr:entity:role-supplier",
+      "objectRole": "chr:entity:role-recipient",
+      "otherRoles": []
+    },
+    {
+      "id": "levy",
+      "label": "levy",
+      "names": [
+        "collectsTaxes",
+        "demandedTribute",
+        "exactedFrom",
+        "imposedFines",
+        "levied"
+      ],
+      "passiveNames": [
+        "orderedToContribute",
+        "taxedAt"
+      ],
+      "subjectRole": null,
+      "objectRole": "chr:entity:role-taxpayer",
+      "otherRoles": [
+        "chr:entity:role-conscript"
+      ]
+    },
+    {
+      "id": "trade",
+      "label": "trade",
+      "names": [
+        "boughtFrom",
+        "exportedFrom",
+        "importedFrom",
+        "purchased",
+        "purchasedFrom",
+        "soldFor",
+        "tradedWith"
+      ],
+      "passiveNames": [
+        "purchasedBy",
+        "soldTo"
+      ],
+      "subjectRole": "chr:entity:role-buyer",
+      "objectRole": "chr:entity:role-seller",
+      "otherRoles": []
+    },
+    {
+      "id": "triumph",
+      "label": "triumph or triumphal procession",
+      "names": [
+        "celebratedTriumph",
+        "celebratedTriumphAt",
+        "celebratedTriumphOver",
+        "heldTriumph",
+        "ledInTriumph",
+        "triumphedOver"
+      ],
+      "passiveNames": [
+        "ledInTriumphBy"
+      ],
+      "subjectRole": "chr:entity:role-victor",
+      "objectRole": null,
+      "otherRoles": [
+        "chr:entity:role-captive",
+        "chr:entity:role-onlooker"
+      ],
+      "addedBy": "Claude, 2026-12-02, curator approved (book note on Beard, SPQR: Plutarch, Antony 50.4)"
+    }
+  ]
+}

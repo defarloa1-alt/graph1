@@ -1,0 +1,635 @@
+{
+  "description": "Names that hold within one source only (D-189, doc 55 §8 Q4), recorded by hand until each name a person bore is dated by reasoning. A name entry says which entity a name means, and for a person's name when he bore it ('during'); its readings say where in a source the bare name means that person, and the matcher uses a reading only where the model gave no id the graph holds. A correction is a hand reading of one quotation and wins over the model's id. Each is Claude's reading for the curator's review or veto. Years: negative is BC (Julian), no year zero. Refs: inclusive spans of the source's own refs. An entry whose entity is not in the graph does nothing until it is (its 'pending' says why).",
+  "version": 1,
+  "decision": "D-189",
+  "names": [
+    {
+      "id": "augustus-as-caesar",
+      "entity": "chr:entity:augustus",
+      "name": "Caesar",
+      "during": {
+        "from": -44,
+        "to": -27,
+        "basis": "He took his adoptive father's name in 44 BC, when Julius Caesar's will made him heir; from January 27 BC he was Augustus as well. These readings cover the span before that; how he was called after it is left to names over time."
+      },
+      "readings": [
+        {
+          "source": "chr:entity:cassius-dio-roman-history",
+          "refs": {
+            "from": "50.1.1",
+            "to": "51.27.3"
+          },
+          "basis": "Books 50 and 51 tell 32-29 BC; Dio calls Octavian 'Caesar' throughout, and names the dictator as Octavian's father when he means him (51.20.6)."
+        },
+        {
+          "source": "chr:entity:plutarch-life-of-antony",
+          "refs": {
+            "from": "16.1",
+            "to": "87.4"
+          },
+          "basis": "From 16.1 ('the young Caesar came to Rome, a son of the dead Caesar') Plutarch's bare 'Caesar' is Octavian; before it, it is the dictator. The few later mentions of the dictator are corrected below or carry the model's own id."
+        }
+      ],
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "herod-the-great-as-herod",
+      "entity": "chr:entity:herod-the-great",
+      "name": "Herod",
+      "during": {
+        "from": -73,
+        "to": -4,
+        "basis": "Herod the Great, born about 73 BC; Josephus tells his death and will at Antiquities 17.188."
+      },
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-josephus-jewish-antiquities",
+          "refs": {
+            "from": "7.392",
+            "to": "17.354"
+          },
+          "basis": "In Antiquities 7.392 (David's tomb opened) and books 14-17 the bare name is Herod the Great; his sons are named apart (Archelaus, Antipas, Philip). From book 18 'Herod' also means Antipas and the Herod of Chalcis, so the span stops at 17.354."
+        },
+        {
+          "source": "chr:entity:proposed-work-strabo-geography",
+          "refs": {
+            "from": "16.2.34",
+            "to": "16.2.46"
+          },
+          "basis": "Strabo 16.2.34-46: Herod who renamed Samaria Sebaste and was made king by Antony and Augustus."
+        },
+        {
+          "source": "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+          "refs": {},
+          "basis": "Holmes's Herod is the king of Judaea of Augustus's reign throughout."
+        },
+        {
+          "source": "chr:entity:weigall-life-and-times-of-cleopatra",
+          "refs": {},
+          "basis": "Weigall's Herod is the king of Judaea of Antony's and Cleopatra's day throughout."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "herod-the-great-as-king-herod",
+      "entity": "chr:entity:herod-the-great",
+      "name": "King Herod",
+      "during": {
+        "from": -73,
+        "to": -4,
+        "basis": "Herod the Great, born about 73 BC; Josephus tells his death and will at Antiquities 17.188."
+      },
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-josephus-jewish-antiquities",
+          "refs": {
+            "from": "7.392",
+            "to": "17.354"
+          },
+          "basis": "In Antiquities 7.392 (David's tomb opened) and books 14-17 the bare name is Herod the Great; his sons are named apart (Archelaus, Antipas, Philip). From book 18 'Herod' also means Antipas and the Herod of Chalcis, so the span stops at 17.354."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "herod-the-great-as-herod-the-king",
+      "entity": "chr:entity:herod-the-great",
+      "name": "Herod the king",
+      "during": {
+        "from": -73,
+        "to": -4,
+        "basis": "Herod the Great, born about 73 BC; Josephus tells his death and will at Antiquities 17.188."
+      },
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-josephus-jewish-antiquities",
+          "refs": {
+            "from": "7.392",
+            "to": "17.354"
+          },
+          "basis": "In Antiquities 7.392 (David's tomb opened) and books 14-17 the bare name is Herod the Great; his sons are named apart (Archelaus, Antipas, Philip). From book 18 'Herod' also means Antipas and the Herod of Chalcis, so the span stops at 17.354."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "herod-the-great-as-herod-the-jew",
+      "entity": "chr:entity:herod-the-great",
+      "name": "Herod the Jew",
+      "during": {
+        "from": -73,
+        "to": -4,
+        "basis": "Herod the Great, born about 73 BC; Josephus tells his death and will at Antiquities 17.188."
+      },
+      "readings": [
+        {
+          "source": "chr:entity:plutarch-life-of-antony",
+          "refs": {},
+          "basis": "Plutarch 61.2, 71.1: the king of Judaea among Antony's allies, who goes over to Octavian."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "apollo-of-actium",
+      "entity": "chr:entity:apollo",
+      "name": "Apollo of Actium",
+      "readings": [
+        {
+          "source": "chr:entity:cassius-dio-roman-history",
+          "refs": {},
+          "basis": "Dio 51.1.2: Octavian dedicates ships to Apollo of Actium; the god under his Actian epithet."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "apollo-actius",
+      "entity": "chr:entity:apollo",
+      "name": "Apollo Actius",
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-strabo-geography",
+          "refs": {},
+          "basis": "Strabo 7.7.6: the god of the Actian temple and games."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "apollo-aktios",
+      "entity": "chr:entity:apollo",
+      "name": "Apollo Aktios",
+      "readings": [
+        {
+          "source": "chr:entity:wikipedia-en-battle-of-actium",
+          "refs": {},
+          "basis": "The article's name for the god of Actium."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "dionysus-as-dionysos",
+      "entity": "chr:entity:dionysus",
+      "name": "Dionysos",
+      "readings": [
+        {
+          "source": "chr:entity:weigall-life-and-times-of-cleopatra",
+          "refs": {},
+          "basis": "Weigall's spelling of the god."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "dionysus-bacchus-or-dionysos",
+      "entity": "chr:entity:dionysus",
+      "name": "Bacchus or Dionysos",
+      "readings": [
+        {
+          "source": "chr:entity:weigall-life-and-times-of-cleopatra",
+          "refs": {},
+          "basis": "Weigall names the one god by both names."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "dionysus-giver-of-joy",
+      "entity": "chr:entity:dionysus",
+      "name": "Dionysus Giver of Joy and Beneficent",
+      "readings": [
+        {
+          "source": "chr:entity:plutarch-life-of-antony",
+          "refs": {},
+          "basis": "Plutarch 24.3: the god under the titles the people of Ephesus hailed Antony by."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "dionysus-incarnate",
+      "entity": "chr:entity:dionysus",
+      "name": "Dionysus incarnate",
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-holmes-the-architect-of-the-roman-empire",
+          "refs": {},
+          "basis": "Holmes: Antony as the god made flesh; the god is Dionysus."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "isis-new-isis",
+      "entity": "chr:entity:isis",
+      "name": "New Isis",
+      "readings": [
+        {
+          "source": "chr:entity:plutarch-life-of-antony",
+          "refs": {},
+          "basis": "Plutarch 54.6: Cleopatra addressed as the New Isis; the goddess is Isis."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "venus-genetrix",
+      "entity": "chr:entity:venus",
+      "name": "Venus Genetrix",
+      "readings": [
+        {
+          "source": "chr:entity:weigall-life-and-times-of-cleopatra",
+          "refs": {},
+          "basis": "Weigall 8.9, 9.21: Venus as the Julian ancestress."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "palatine-temple-of-apollo",
+      "entity": "chr:entity:temple-of-apollo-palatinus",
+      "name": "temple of Apollo on the Palatine",
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+          "refs": {},
+          "basis": "Res Gestae 19.1."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "palatine-temple-as-temple-of-apollo",
+      "entity": "chr:entity:temple-of-apollo-palatinus",
+      "name": "temple of Apollo",
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+          "refs": {},
+          "basis": "The Res Gestae names one temple of Apollo, the one Augustus built on the Palatine (19.1); 24.1's offerings are placed in it."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "capitolium",
+      "entity": "chr:entity:temple-of-jupiter-optimus-maximus",
+      "name": "Capitolium",
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-augustus-res-gestae-divi-augusti",
+          "refs": {},
+          "basis": "Res Gestae 20.1 (and the Latin 4.4L.9): the temple Augustus restored, named with the theatre of Pompey."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "actian-temple-actius",
+      "entity": "chr:entity:temple-of-apollo-at-actium",
+      "name": "temple of Apollo Actius",
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-strabo-geography",
+          "refs": {},
+          "basis": "Strabo 7.7.6: the temple by the entrance of the gulf."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "actian-temple-aktios",
+      "entity": "chr:entity:temple-of-apollo-at-actium",
+      "name": "Temple of Apollo Aktios",
+      "readings": [
+        {
+          "source": "chr:entity:wikipedia-en-battle-of-actium",
+          "refs": {},
+          "basis": "The article's temple at Actium."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "actian-temple-in-hale",
+      "entity": "chr:entity:temple-of-apollo-at-actium",
+      "name": "The temple of Apollo",
+      "readings": [
+        {
+          "source": "chr:entity:hale-famous-sea-fights",
+          "refs": {
+            "from": "2.35",
+            "to": "2.35"
+          },
+          "basis": "Hale 2.35: 'The temple of Apollo, on the point of Actium'."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "actian-games-the-actia",
+      "entity": "chr:entity:actian-games",
+      "name": "the Actia",
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-strabo-geography",
+          "refs": {
+            "from": "7.7.6",
+            "to": "7.7.6"
+          },
+          "basis": "Strabo 7.7.6."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "actian-games-olympian",
+      "entity": "chr:entity:actian-games",
+      "name": "The Olympian game, called the Actia",
+      "readings": [
+        {
+          "source": "chr:entity:proposed-work-strabo-geography",
+          "refs": {
+            "from": "7.7.6",
+            "to": "7.7.6"
+          },
+          "basis": "Strabo 7.7.6."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "actian-games-in-hale",
+      "entity": "chr:entity:actian-games",
+      "name": "the \"Actian games\"",
+      "readings": [
+        {
+          "source": "chr:entity:hale-famous-sea-fights",
+          "refs": {
+            "from": "2.35",
+            "to": "2.35"
+          },
+          "basis": "Hale 2.35."
+        }
+      ],
+      "pending": "Takes effect when the curator accepts the entity (curation/d189-entities.json).",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "id": "alexander-helios-as-alexander",
+      "entity": "chr:entity:alexander-helios",
+      "name": "Alexander",
+      "readings": [
+        {
+          "source": "chr:entity:plutarch-life-of-antony",
+          "refs": {
+            "from": "54.4",
+            "to": "54.6"
+          },
+          "basis": "The Donations: 'Alexander' is the son Cleopatra bore Antony, named beside his brother Ptolemy and given Armenia, Media and Parthia; Alexander the Great is not in these sections."
+        },
+        {
+          "source": "chr:entity:cassius-dio-roman-history",
+          "refs": {
+            "from": "49.41.2",
+            "to": "49.41.3"
+          },
+          "basis": "The Donations: 'Alexander' is Antony's son by Cleopatra, given Armenia and the lands east of the Euphrates."
+        }
+      ],
+      "recordedBy": "Claude for the curator (approved 2026-12-02: 'unblock' the Donations of Alexandria)",
+      "recordedAt": "2026-12-02"
+    },
+    {
+      "id": "ptolemy-philadelphus-as-ptolemy",
+      "entity": "chr:entity:ptolemy-philadelphus",
+      "name": "Ptolemy",
+      "readings": [
+        {
+          "source": "chr:entity:plutarch-life-of-antony",
+          "refs": {
+            "from": "54.4",
+            "to": "54.6"
+          },
+          "basis": "The Donations: 'Ptolemy' is Antony's younger son by Cleopatra, given Phoenicia, Syria and Cilicia; Caesarion is named as Caesarion here."
+        },
+        {
+          "source": "chr:entity:cassius-dio-roman-history",
+          "refs": {
+            "from": "49.41.2",
+            "to": "49.41.3"
+          },
+          "basis": "The Donations: 'Ptolemy' is Antony's son by Cleopatra, given Syria and the lands west of the Euphrates. Not 49.41.1, where 'Ptolemy, whom they named Caesarion' is Caesarion."
+        }
+      ],
+      "recordedBy": "Claude for the curator (approved 2026-12-02: 'unblock' the Donations of Alexandria)",
+      "recordedAt": "2026-12-02"
+    },
+    {
+      "id": "ptolemaic-kingdom-as-egypt",
+      "entity": "chr:entity:ptolemaic-kingdom",
+      "name": "Egypt",
+      "readings": [
+        {
+          "source": "chr:entity:cassius-dio-roman-history",
+          "refs": {
+            "from": "49.41.2",
+            "to": "49.41.2"
+          },
+          "basis": "The Donations: the 'Egypt' given to Cleopatra and Caesarion is the Ptolemaic kingdom she ruled (curator, 2026-12-02: 'yes for egypt')."
+        }
+      ],
+      "recordedBy": "Claude for the curator (2026-12-02)",
+      "recordedAt": "2026-12-02"
+    }
+  ],
+  "corrections": [
+    {
+      "source": "chr:entity:plutarch-life-of-antony",
+      "ref": "18.1",
+      "name": "Caesar",
+      "quotation": "had reaped much advantage from Caesar's friendship",
+      "entity": "chr:entity:julius-caesar",
+      "basis": "Lepidus's gain from the dictator's friendship, told of the past (43 BC); not Octavian.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:plutarch-life-of-antony",
+      "ref": "55.1",
+      "name": "Caesar",
+      "quotation": "Caesar tried to inflame the multitude against Antony",
+      "entity": "chr:entity:augustus",
+      "basis": "Plutarch 55.1 tells the quarrel of the triumvirs before Actium (33-32 BC): the Caesar who takes Sicily from Pompey and ejects Lepidus is Octavian; the dictator was dead eleven years.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:plutarch-life-of-antony",
+      "ref": "55.1",
+      "name": "Caesar",
+      "quotation": "Antony, too, kept sending counter-accusations against Caesar",
+      "entity": "chr:entity:augustus",
+      "basis": "Plutarch 55.1 tells the quarrel of the triumvirs before Actium (33-32 BC): the Caesar who takes Sicily from Pompey and ejects Lepidus is Octavian; the dictator was dead eleven years.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:plutarch-life-of-antony",
+      "ref": "55.1",
+      "name": "Caesar",
+      "quotation": "after taking Sicily away from Pompey",
+      "entity": "chr:entity:augustus",
+      "basis": "Plutarch 55.1 tells the quarrel of the triumvirs before Actium (33-32 BC): the Caesar who takes Sicily from Pompey and ejects Lepidus is Octavian; the dictator was dead eleven years.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:plutarch-life-of-antony",
+      "ref": "55.1",
+      "name": "Caesar",
+      "quotation": "after borrowing ships from him for the war",
+      "entity": "chr:entity:augustus",
+      "basis": "Plutarch 55.1 tells the quarrel of the triumvirs before Actium (33-32 BC): the Caesar who takes Sicily from Pompey and ejects Lepidus is Octavian; the dictator was dead eleven years.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:plutarch-life-of-antony",
+      "ref": "55.1",
+      "name": "Caesar",
+      "quotation": "after ejecting his colleague Lepidus from office and degrading him",
+      "entity": "chr:entity:augustus",
+      "basis": "Plutarch 55.1 tells the quarrel of the triumvirs before Actium (33-32 BC): the Caesar who takes Sicily from Pompey and ejects Lepidus is Octavian; the dictator was dead eleven years.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:plutarch-life-of-antony",
+      "ref": "55.1",
+      "name": "Caesar",
+      "quotation": "his colleague Lepidus",
+      "entity": "chr:entity:augustus",
+      "basis": "Plutarch 55.1 tells the quarrel of the triumvirs before Actium (33-32 BC): the Caesar who takes Sicily from Pompey and ejects Lepidus is Octavian; the dictator was dead eleven years.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:plutarch-life-of-antony",
+      "ref": "63.2",
+      "name": "Caesar",
+      "quotation": "went over to Caesar",
+      "entity": "chr:entity:augustus",
+      "basis": "Plutarch 63.2-3: Domitius, Amyntas and Deiotarus desert Antony before Actium (31 BC); they go over to Octavian.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:plutarch-life-of-antony",
+      "ref": "63.3",
+      "name": "Caesar",
+      "quotation": "Amyntas and Deiotarus went over to Caesar",
+      "entity": "chr:entity:augustus",
+      "basis": "Plutarch 63.2-3: Domitius, Amyntas and Deiotarus desert Antony before Actium (31 BC); they go over to Octavian.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:cassius-dio-roman-history",
+      "ref": "50.20.5",
+      "name": "Caesar",
+      "quotation": "I was chosen a partner and colleague of Caesar",
+      "entity": "chr:entity:augustus",
+      "basis": "Antony's speech before Actium: his partner and colleague with equal powers who has stripped him of them is Octavian, his fellow triumvir.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:cassius-dio-roman-history",
+      "ref": "50.31.2",
+      "name": "Caesar",
+      "quotation": "He was restrained, however, by Agrippa",
+      "entity": "chr:entity:augustus",
+      "basis": "Dio 50.31.2: Agrippa restrains his commander at Actium (31 BC), Octavian.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:cassius-dio-roman-history",
+      "ref": "51.10.2",
+      "name": "Caesar",
+      "quotation": "he joined battle also with his infantry and was defeated",
+      "entity": "chr:entity:augustus",
+      "basis": "Dio 51.10.2-3: the leaflets shot into the camp at Alexandria (30 BC); the camp and the soldiers are Octavian's.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:cassius-dio-roman-history",
+      "ref": "51.10.3",
+      "name": "Caesar",
+      "quotation": "reviling Antony",
+      "entity": "chr:entity:augustus",
+      "basis": "Dio 51.10.2-3: the leaflets shot into the camp at Alexandria (30 BC); the camp and the soldiers are Octavian's.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    },
+    {
+      "source": "chr:entity:cassius-dio-roman-history",
+      "ref": "51.10.3",
+      "name": "Caesar",
+      "quotation": "Caesar of his own accord personally read the leaflets to his soldiers",
+      "entity": "chr:entity:augustus",
+      "basis": "Dio 51.10.2-3: the leaflets shot into the camp at Alexandria (30 BC); the camp and the soldiers are Octavian's.",
+      "recordedBy": "Claude for the curator (D-189, approved 2026-11-29)",
+      "recordedAt": "2026-11-29"
+    }
+  ]
+}

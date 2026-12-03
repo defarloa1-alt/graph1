@@ -359,7 +359,7 @@
     },
     {
       "name": "capturedAsBooty",
-      "status": "open",
+      "status": "event",
       "definitions": [
         "A side took ships, treasure or goods from the enemy in an engagement at a given time."
       ],
@@ -409,11 +409,14 @@
         "basis": "Taking booty is an act within an engagement.",
         "by": "Claude (proposed under D-138, 2026-11-12; for the curator to confirm)",
         "at": "2026-11-12T12:44:44+00:00"
-      }
+      },
+      "ruledAt": "2026-11-29",
+      "ruledBy": "curator (D-189, doc 55)",
+      "ruling": "An act, never a predicate (D-138): a depicted event of the seizure family (curation/act-families.json), its parties joined by roles."
     },
     {
       "name": "claimedDivineAssociation",
-      "status": "open",
+      "status": "adopted",
       "definitions": [
         "A person publicly associates himself or herself with a deity during a time span."
       ],
@@ -445,7 +448,11 @@
         "basis": "An association with a deity is held over time.",
         "by": "Claude (proposed under D-138, 2026-11-12; for the curator to confirm)",
         "at": "2026-11-12T12:44:44+00:00"
-      }
+      },
+      "adoptedIn": "predicates-v24",
+      "adoptedAt": "2026-11-29",
+      "adoptedBy": "curator (D-189, doc 55)",
+      "adoptedAs": "identifiedWith"
     },
     {
       "name": "commemorates",
@@ -715,7 +722,7 @@
     },
     {
       "name": "dedicatedSpoils",
-      "status": "open",
+      "status": "event",
       "definitions": [
         "A person consecrated captured goods or ships to a deity or sanctuary at a given time."
       ],
@@ -751,11 +758,14 @@
         "basis": "A dedication is a ceremony with a dedicator, an object, and a god.",
         "by": "Claude (proposed under D-138, 2026-11-12; for the curator to confirm)",
         "at": "2026-11-12T12:44:44+00:00"
-      }
+      },
+      "ruledAt": "2026-11-29",
+      "ruledBy": "curator (D-189, doc 55)",
+      "ruling": "An act, never a predicate (D-138): a depicted event of the dedication family (curation/act-families.json), its parties joined by roles."
     },
     {
       "name": "dedicatedTo",
-      "status": "open",
+      "status": "event",
       "definitions": [
         "A person dedicates an object (spoils, ships, building) to a deity at a given date."
       ],
@@ -789,7 +799,10 @@
         "basis": "A dedication is an act with a date and a dedicator.",
         "by": "Claude (proposed under D-138, 2026-11-12; for the curator to confirm)",
         "at": "2026-11-12T12:44:44+00:00"
-      }
+      },
+      "ruledAt": "2026-11-29",
+      "ruledBy": "curator (D-189, doc 55)",
+      "ruling": "An act, never a predicate (D-138): a depicted event of the dedication family (curation/act-families.json), its parties joined by roles."
     },
     {
       "name": "delegatedCommandTo",
@@ -1120,7 +1133,7 @@
     },
     {
       "name": "instituted",
-      "status": "open",
+      "status": "event",
       "definitions": [
         "A person founds recurring games, a festival or a cult at a date."
       ],
@@ -1166,7 +1179,10 @@
         "basis": "Instituting a rite or games is a founding act.",
         "by": "Claude (proposed under D-138, 2026-11-12; for the curator to confirm)",
         "at": "2026-11-12T12:44:44+00:00"
-      }
+      },
+      "ruledAt": "2026-11-29",
+      "ruledBy": "curator (D-189, doc 55)",
+      "ruling": "An act, never a predicate (D-138): a depicted event of the founding family (curation/act-families.json), its parties joined by roles."
     },
     {
       "name": "intercededFor",
@@ -1206,7 +1222,7 @@
     },
     {
       "name": "leviedOn",
-      "status": "open",
+      "status": "event",
       "definitions": [
         "A person or authority imposed a tax, levy or contribution on a group or place at a given time."
       ],
@@ -1241,11 +1257,14 @@
         "basis": "A levy or tax imposed is an act with several parties.",
         "by": "Claude (proposed under D-138, 2026-11-12; for the curator to confirm)",
         "at": "2026-11-12T12:44:44+00:00"
-      }
+      },
+      "ruledAt": "2026-11-29",
+      "ruledBy": "curator (D-189, doc 55)",
+      "ruling": "An act, never a predicate (D-138): a depicted event of the levy family (curation/act-families.json), its parties joined by roles."
     },
     {
       "name": "locatedAt",
-      "status": "open",
+      "status": "adopted",
       "definitions": [
         "An object stands or is kept at a place (a monument on its site, an inscription in a city), over a time where known."
       ],
@@ -1330,7 +1349,11 @@
         "basis": "Where an object stands is a standing relation between an Object and a Place, not an act.",
         "by": "curator, 2026-11-13",
         "at": "2026-11-13T10:10:37+00:00"
-      }
+      },
+      "adoptedIn": "predicates-v24",
+      "adoptedAt": "2026-11-29",
+      "adoptedBy": "curator (D-189, doc 55)",
+      "adoptedAs": "locatedIn"
     },
     {
       "name": "patronOf",
@@ -1561,7 +1584,7 @@
     },
     {
       "name": "requisitionedFrom",
-      "status": "open",
+      "status": "event",
       "definitions": [
         "A commander or army compulsorily took grain, materials, animals or labour from a community at a given time."
       ],
@@ -1595,11 +1618,14 @@
         "basis": "A requisition is an act with several parties.",
         "by": "Claude (proposed under D-138, 2026-11-12; for the curator to confirm)",
         "at": "2026-11-12T12:44:44+00:00"
-      }
+      },
+      "ruledAt": "2026-11-29",
+      "ruledBy": "curator (D-189, doc 55)",
+      "ruling": "An act, never a predicate (D-138): a depicted event of the levy family (curation/act-families.json), its parties joined by roles."
     },
     {
       "name": "settledAt",
-      "status": "open",
+      "status": "event",
       "definitions": [
         "Discharged soldiers of a force were settled on land at a place at a stated date."
       ],
@@ -1633,11 +1659,14 @@
         "basis": "Settling veterans is an act of distribution.",
         "by": "Claude (proposed under D-138, 2026-11-12; for the curator to confirm)",
         "at": "2026-11-12T12:44:44+00:00"
-      }
+      },
+      "ruledAt": "2026-11-29",
+      "ruledBy": "curator (D-189, doc 55)",
+      "ruling": "An act, never a predicate (D-138): a depicted event of the settlement family (curation/act-families.json), its parties joined by roles."
     },
     {
       "name": "settledOn",
-      "status": "open",
+      "status": "event",
       "definitions": [
         "A person or authority assigned land at a place to settlers or veterans at a given time."
       ],
@@ -1672,7 +1701,10 @@
         "basis": "Settling veterans on land is an act of distribution.",
         "by": "Claude (proposed under D-138, 2026-11-12; for the curator to confirm)",
         "at": "2026-11-12T12:44:44+00:00"
-      }
+      },
+      "ruledAt": "2026-11-29",
+      "ruledBy": "curator (D-189, doc 55)",
+      "ruling": "An act, never a predicate (D-138): a depicted event of the settlement family (curation/act-families.json), its parties joined by roles."
     },
     {
       "name": "sparedBy",

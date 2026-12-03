@@ -864,19 +864,20 @@
     "14.132",
     "14.133"
   ],
-  "matchedAt": "2026-11-26T06:58:01.479425+00:00",
+  "matchedAt": "2026-11-30T13:46:13.530017+00:00",
   "voices": {
     "added": 2,
     "evidence": 5,
     "toDrafter": 1
   },
   "classes": {
-    "existingVoice": 11,
-    "existing": 2,
-    "near": 7,
+    "existingVoice": 14,
+    "existing": 0,
+    "near": 6,
+    "act": 1,
     "far": 0,
-    "unknownEntity": 783,
-    "newPredicate": 369,
+    "unknownEntity": 796,
+    "newPredicate": 355,
     "setAside": 22
   },
   "triples": {
@@ -2029,9 +2030,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (8 voice(s))",
-        "voice": "chr:assertion:mark-antony:spouse-of:octavia-the-younger:q0eaaf6ef02"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "2.2",
@@ -2148,13 +2148,14 @@
         "predicate": "suppliedFrom",
         "new_predicate": true,
         "object_name": "Alexandria",
-        "object_id": "alexandria",
+        "object_id": "chr:entity:alexandria",
         "quotation": "was kept supplied with grain by ships from Alexandria",
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedFrom'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.4": [
@@ -2390,8 +2391,9 @@
         "object_id": "chr:entity:augustus",
         "quotation": "On the site of the camp Octavian afterwards founded Nicopolis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "act",
+        "why": "an act (founding), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "2.11",
@@ -2460,8 +2462,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:mark-antony:held-authority-over:antony-army-at-actium:q0eaaf6ef02"
+        "why": "this source already voices the fact"
       }
     ],
     "2.17": [],
@@ -2512,8 +2513,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:marcus-vipsanius-agrippa:commanded:octavian-fleet-at-actium:q0eaaf6ef02"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "2.20",
@@ -2527,9 +2527,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:augustus:commanded:octavian-fleet-at-actium:q0eaaf6ef02"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "2.20",
@@ -2544,8 +2543,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:marcus-vipsanius-agrippa:held-authority-over:octavian-fleet-at-actium:q0eaaf6ef02"
+        "why": "this source already voices the fact"
       }
     ],
     "2.21": [],
@@ -2613,8 +2611,8 @@
         "lenses": [
           "military"
         ],
-        "class": "near",
-        "why": "quotation too short for a voice; the drafter quotes more"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "2.26",
@@ -2832,8 +2830,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.5": [
@@ -4288,8 +4287,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.2",
@@ -4400,8 +4400,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'annexed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.4",
@@ -4625,8 +4626,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'subsidized'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.14": [
@@ -5894,8 +5896,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:participated-in:battle-of-actium:q0eaaf6ef02"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "5.67",
@@ -5910,8 +5911,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:participated-in:battle-of-actium:q0eaaf6ef02"
+        "why": "this source already voices the fact"
       }
     ],
     "5.68": [
@@ -8361,8 +8361,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "7.2": [
@@ -8872,8 +8873,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'financed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "7.17": [
@@ -13394,8 +13396,9 @@
         "object_id": "",
         "quotation": "She was Ericsson's ironclad turret-ship",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "10.39": [
@@ -13789,8 +13792,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "10.65": [
@@ -16283,8 +16287,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedAmmunitionTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "12.53": [
@@ -16614,8 +16619,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'purchasedBy'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.15",
@@ -17699,8 +17705,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'annexed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.8": [
@@ -17874,8 +17881,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'purchasedFrom'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.13": [

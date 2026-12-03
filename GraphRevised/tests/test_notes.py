@@ -146,6 +146,30 @@ class NoteTests(unittest.TestCase):
         self.assertTrue(ranked[0]["whole"])
         self.assertEqual(ranked[2]["matched"], ["antony", "army", "actium"])
 
+    def test_suggestions_find_a_person_by_an_alias_and_prefer_the_entity_with_more_relations(self):
+        """Doc 57: Beard writes "Antony", "Octavian" and "Octavia"; the labels are otherwise."""
+        from GraphRevised.capture.notes import suggest_concerns
+        text = BOOK.replace("The first line of the passage,", "Octavian read Antony's will; Antony had divorced Octavia").replace(
+            "and its second line.", "that year.")
+        note = read_note(self.write("Note", text))
+        rows = [{"id": "legion", "label": "Antony's Legion I", "kind": "Group", "status": "proposed", "degree": 4,
+                 "names": ["Antony's Legion I"]},
+                {"id": "antony", "label": "Mark Antony", "kind": "Person", "status": "proposed", "degree": 900,
+                 "names": ["Mark Antony", "Marcus Antonius"]},
+                {"id": "augustus", "label": "Augustus", "kind": "Person", "status": "proposed", "degree": 600,
+                 "names": ["Augustus", "Caesar Octavianus"]},
+                {"id": "octavia", "label": "Octavia the Younger", "kind": "Person", "status": "proposed", "degree": 100,
+                 "names": ["Octavia the Younger", "Octavia"]},
+                {"id": "money", "label": "moneyer", "kind": "Type", "status": "proposed", "degree": 1,
+                 "names": ["moneyer"]}]
+        ranked = {r["id"]: r for r in suggest_concerns(note, rows)}
+        self.assertTrue(ranked["octavia"]["whole"])
+        self.assertEqual(ranked["octavia"]["matchedName"], "Octavia")
+        self.assertEqual(ranked["augustus"]["matched"], ["octavianus"])  # "octavian" starts it
+        self.assertEqual(list(ranked)[:3], ["octavia", "antony", "augustus"])  # a half name each; Antony has more relations
+        self.assertLess(list(ranked).index("antony"), list(ranked).index("legion"))  # same share, more relations
+        self.assertNotIn("money", ranked)  # a short word is not a prefix
+
     def test_templates_are_skipped(self):
         self.assertNotIn("note", notes_in(self.folder))
         self.assertIn("Other", notes_in(self.folder))

@@ -150,6 +150,10 @@ its stated outcome), after (the source says it came after the other). Each link 
 that show it, at least 15 characters. The order in which the source tells events is not a link. \
 Depicted events replace separate claims about the same action: do not also draft participatedIn, \
 partOf, or occurredAt claims for them.
+Empty answer. When you draft no claims, say why in empty_reason, in one sentence naming what kept \
+them out (for example: the passage concerns a time or matter outside the inquiry's subject; it names \
+no in-scope entity; no listed predicate fits what it states). When you draft any claim, leave \
+empty_reason empty.
 """
 
 # Added to the system prompt only when the reader reads through a lens (39-LENS-SPECIALISTS.md).
@@ -264,6 +268,7 @@ class ReaderOutput(BaseModel):
     notes: list[ReaderNote]
     periods: list[ReaderPeriod]
     depicted_events: list[ReaderDepictedEvent] = Field(default_factory=list)
+    empty_reason: Text = ""  # why no claims were drafted (doc 57 §4.5); empty when any were
 
 
 class LensPredicateNeed(BaseModel):
@@ -291,6 +296,7 @@ class LensReaderOutput(BaseModel):
     notes: list[ReaderNote]
     depicted_events: list[ReaderDepictedEvent]
     predicate_needs: list[LensPredicateNeed]
+    empty_reason: Text = ""
 
 
 class HistoriographyLensOutput(BaseModel):
@@ -300,6 +306,7 @@ class HistoriographyLensOutput(BaseModel):
     the API's limit (probed 2026-11-16)."""
     claims: list[ReaderClaim]
     historiography: HistoriographyOutput
+    empty_reason: Text = ""
 
 
 @dataclass(frozen=True)
@@ -336,6 +343,29 @@ class Inquiry:
 
 
 EVENT_ROLES_PATH = GRAPH_REVISED / "curation" / "event-roles.json"
+ACT_FAMILIES_PATH = GRAPH_REVISED / "curation" / "act-families.json"
+
+
+def act_role_hints(path: Path = ACT_FAMILIES_PATH) -> dict[str, str]:
+    """Each act family (D-189) to a hint for the drafter: its label and the roles it usually takes."""
+    if not path.exists():
+        return {}
+    hints = {}
+    for family in json.loads(path.read_text(encoding="utf-8"))["families"]:
+        roles = [r for r in (family.get("subjectRole"), family.get("objectRole"), *family.get("otherRoles", [])) if r]
+        hints[family["id"]] = family["label"] + (f"; roles it may take: {', '.join(roles)}" if roles else "")
+    return hints
+
+
+def indexed_line(triple: dict[str, Any], act_roles: dict[str, str]) -> str:
+    """One indexed relation as the drafter reads it; an act (D-189) says so, with its family's roles."""
+    line = (f"- {triple['subject_name']} ({triple['subject_id']}) {triple['predicate']} "
+            + (f"{triple['object_name']} ({triple['object_id']})" if triple["object_id"] else "(no object)")
+            + f": “{triple['quotation']}”")
+    if triple.get("class") == "act":
+        family = triple.get("act", "")
+        line += f" [an act: {act_roles.get(family, family)}]"
+    return line
 
 
 def event_role_aliases(path: Path = EVENT_ROLES_PATH) -> dict[str, list[str]]:
@@ -690,8 +720,9 @@ def reader_request(
             "The indexer found these relations in the target passage, new to the graph and within the "
             "inquiry's scope. Draft each one the passage supports as a full claim: the predicate's own "
             "qualifiers (role, time, context) where the passage gives them, a verbatim quotation, and your "
-            "rationale. Drop one the passage does not support, and say why in a note. Draft nothing else "
-            "except a depicted event the passage narrates:\n" + inquiry.indexed + "\n\n")
+            "rationale. A relation marked as an act is not a claim: depict it as an event (rule 15), with "
+            "the roles the passage names. Drop one the passage does not support, and say why in a note. "
+            "Draft nothing else except a depicted event the passage narrates:\n" + inquiry.indexed + "\n\n")
     if inquiry.curator_note:
         already += (
             "The curator's own note on the target passage. It is not a source: never quote it, never "
@@ -732,12 +763,13 @@ def from_lens_output(output: LensReaderOutput | None, meta: dict[str, Any]) -> R
         meta["historiographyDrafted"] = output.historiography.model_dump()
     return ReaderOutput(claims=output.claims, unresolved_mentions=getattr(output, "unresolved_mentions", []),
                         notes=getattr(output, "notes", []), periods=[],
-                        depicted_events=getattr(output, "depicted_events", []))
+                        depicted_events=getattr(output, "depicted_events", []),
+                        empty_reason=getattr(output, "empty_reason", ""))
 
 
-PROMPT_VERSION = prompt_version("passage-reader-v14", SYSTEM_PROMPT, predicate_guide, graph_context_text,
+PROMPT_VERSION = prompt_version("passage-reader-v15", SYSTEM_PROMPT, predicate_guide, graph_context_text,
                                 read_passage, reader_request)
-LENS_PROMPT_VERSION = prompt_version("lens-reader-v1", SYSTEM_PROMPT, LENS_RULES, HISTORIOGRAPHY_RULES, lens_text,
+LENS_PROMPT_VERSION = prompt_version("lens-reader-v2", SYSTEM_PROMPT, LENS_RULES, HISTORIOGRAPHY_RULES, lens_text,
                                      historiography_text, predicate_guide,
                                      graph_context_text, read_passage, reader_request)
 
@@ -1201,14 +1233,18 @@ def _read_source(args, inquiry: Inquiry, session, dry, operations, registry, cli
     scope_ids = {entity["id"] for entity in inquiry.scope}
     edition = open_source(inquiry.source, GRAPH_REVISED)
     finds = None
-    if args.sections:
-        refs = args.sections.split(",")
-    elif getattr(args, "indexed", False):
+    if getattr(args, "indexed", False):
         from GraphRevised.discovery.passage_indexer import near_triples  # discovery builds on the reader
         near = near_triples(inquiry.id, inquiry.work_id)
+        act_roles = act_role_hints()
         if near is None:
             raise ValueError(f"no index for {inquiry.work_id}; run discovery.passage_indexer first")
         refs = [ref for ref in edition.refs(None) if ref in near]
+        if args.sections:  # the drafter on chosen passages only (a pilot, or one passage the curator named)
+            chosen = set(args.sections.split(","))
+            refs = [ref for ref in refs if ref in chosen]
+    elif args.sections:
+        refs = args.sections.split(",")
     elif getattr(args, "found", False):
         # discovery builds on the reader, not the reverse
         from GraphRevised.discovery.passage_finder import lens_refs, load_finds
@@ -1259,10 +1295,7 @@ def _read_source(args, inquiry: Inquiry, session, dry, operations, registry, cli
         ]
         active_inquiry = inquiry
         if getattr(args, "indexed", False):
-            active_inquiry = replace(inquiry, indexed="\n".join(
-                f"- {t['subject_name']} ({t['subject_id']}) {t['predicate']} "
-                + (f"{t['object_name']} ({t['object_id']})" if t["object_id"] else "(no object)")
-                + f": “{t['quotation']}”" for t in near[ref]))
+            active_inquiry = replace(inquiry, indexed="\n".join(indexed_line(t, act_roles) for t in near[ref]))
         passage_scope_ids = set(scope_ids)
         lookup_report = None
         if getattr(args, "graph_lookup", False):
@@ -1438,6 +1471,8 @@ def _read_source(args, inquiry: Inquiry, session, dry, operations, registry, cli
         record["depictedEvents"] = events
         record["refusedEvents"] = refused_events
         record["unresolvedMentions"] = [m.model_dump() for m in output.unresolved_mentions]
+        if not output.claims:
+            record["emptyReason"] = output.empty_reason or "(the reader gave no reason)"
         if inquiry.lens is not None:
             record["predicateNeeds"] = needs
             record["refusedPredicateNeeds"] = refused_needs
@@ -1470,6 +1505,8 @@ def _read_source(args, inquiry: Inquiry, session, dry, operations, registry, cli
                 print(f"{ref}: predicate need {need['name']}: {need['definition'][:80]}")
         names = ", ".join(m.name for m in output.unresolved_mentions)
         print(f"{ref}: {len(drafts)} draft(s), {len(events)} event(s), {len(notes)} note(s); unresolved: {names or '-'}")
+        if not output.claims:
+            print(f"{ref}: no claims -- {output.empty_reason or '(the reader gave no reason)'}")
     return periodo
 
 

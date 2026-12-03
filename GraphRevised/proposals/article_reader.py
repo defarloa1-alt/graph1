@@ -256,6 +256,9 @@ def read_page(session, args, client, inquiry, edition, registry, operations, art
     existing |= {e["id"] for e in stored["entities"]}  # later pages reuse them
     record |= {"stored": stored, "unresolvedHolders": plan.unresolved_holders, "refused": plan.refused,
                "refusedClaims": refused_claims}
+    if not output.claims:
+        record["emptyReason"] = output.empty_reason or "(the reader gave no reason)"
+        print(f"  {locator}: no claims -- {record['emptyReason']}")
     log.write(json.dumps(record, ensure_ascii=False) + "\n")
     log.flush()
     kept = sum(d["stored"] for d in stored["drafts"])

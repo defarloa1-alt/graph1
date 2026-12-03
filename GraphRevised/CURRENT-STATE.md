@@ -76,8 +76,24 @@ python -m pytest GraphRevised/tests -q   # 13 to 18 minutes; see §6 for the exp
   **After a registry bump:** `python -m GraphRevised.proposals.registry_graph --apply`,
   then `python -m GraphRevised.migrations.018_graph_type --apply`, then
   `python -m GraphRevised.export.fact_layer --apply`.
-- **Predicate registry v23**
-  ([proposals/predicates.v23.json](proposals/predicates.v23.json), 2026-11-29, D-190, [56](56-CIDOC-CRM-ALIGNMENT.md)):
+- **Reader for modern authors** (D-194, doc [57](57-MODERN-AUTHOR-READER.md), 2026-12-03): steps 1 and 2 built. Every reader now says why when it drafts no claims (`empty_reason`, logged as `emptyReason`; passage-reader-v15, lens-reader-v2), and note triage finds entities by Wikidata alias and prefix ("Octavian"). Steps 3 to 7 (relevance steps, the duty to trace, three tools, lens groundings, the Beard/Strauss test) wait for the Philippi test. The wider inquiry for modern surveys covers the civil wars of 44–30 BC (curator, 2026-12-03); its file is not yet written.
+- **Predicate registry v26** ([proposals/predicates.v26.json](proposals/predicates.v26.json), 2026-12-02, D-191; v25 the day before it): `involvedIn` takes a Place or a Polity
+  with its required role (a land granted, seized or sold), synced to the graph; the matcher splits list ends into one triple per item.
+  First use: the Donations of Alexandria (Plutarch 54.4, Dio 49.41; nine lands as Places with Pleiades records, migration 037), all proposed.
+- **Predicate registry v24**
+  ([proposals/predicates.v24.json](proposals/predicates.v24.json), 2026-11-29, D-189, [55](55-ECONOMIC-AND-RELIGIOUS-PREDICATES.md)):
+  the economic and religious lenses' states, `sacredTo`, `worshipped`, `identifiedWith`
+  (interpretive), `buriedAt`, `owned`, `tributaryTo`, `locatedIn`, and the kind `Deity`, each
+  with its `crm` mapping (doc 56 §4.3); synced to the graph. Acts are depicted events with
+  roles, never predicates: the matcher's class `act` (`curation/act-families.json`) goes to
+  the drafter, and seventeen roles joined `curation/event-roles.json` (v5; migration 036).
+  A name may hold within one source (`curation/source-aliases.json`): readings over a ref span
+  ("Caesar" is Augustus in Dio 50-51 and Plutarch 16-87) and hand corrections of single
+  quotations (14), applied by the matcher; Dio and Plutarch re-matched (near 56 to 71). The
+  gods, cult places, Herod and the Actian Games (13) are PROPOSED in
+  `curation/d189-entities.json`, Wikidata read 2026-11-29, dry run clean; awaiting the
+  curator, then apply, add to the inquiry's candidates, re-match. Deity added to the
+  operations, exports and validator (the explorer's kind list is graph1-94's). v23 (D-190, [56](56-CIDOC-CRM-ALIGNMENT.md)):
   a CIDOC CRM mapping on every kind (`entityKindCrm`) and predicate (`crm`), with its fit
   (15 direct, 5 partial, 15 event, 7 crminf, 13 none), terms checked against CRM 7.1.3 and
   CRMinf 1.2.1 (`CIDOC/*_terms.json`), and `crmProfile` for how a claim is told; metadata
@@ -570,6 +586,8 @@ If many live tests fail at once, check that Neo4j is running before reading
 the failures: a stopped Neo4j looked like 92 failures on 2026-11-15.
 
 ## 7. Next steps
+
+**Leaf explorers (D-193, [58](58-LEAF-EXPLORERS.md), 2026-11-29):** open for agent review in 58 §9. Phase 1 built: `python -m GraphRevised.discovery.frontier_ledger [--save]` (208 leaves of 309; 58 §5.1). Reader logging approved, for the UI session to build (58 §6). Phase 4 built: `curation/explorers.json` with the pilot `actium-commanders` as a draft (its `explorers` budget not opened; 58 §5.2). Phase 2 built 2026-11-30: `python -m GraphRevised.discovery.lead_pools [--wikidata N] [--save]` (4,732 pools within sources, ranked by links into the graph; 58 §5.3) and the identity guard in `operations.run_write` (no second live Entity for an identifier already held). The split step for bare names waits for the API. Phase 3 (leaf scope in the matcher) waits for graph1-6f's source-alias change; phases 5 to 7 wait for the API (2026-12-01) and Philippi.
 
 **Start here next session (handoff, 2026-11-21, updated 2026-11-22; D-169 to D-171).**
 

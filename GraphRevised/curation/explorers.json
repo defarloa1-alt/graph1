@@ -1,0 +1,27 @@
+{
+  "_about": "Leaf explorers (D-193, doc 58 §5 phase 4): standing missions that grow the graph from its leaves, one round at a time. Each names how it picks its leaves, the curator's budget it spends from (curation/budgets.json; budgets are opened only by the curator), a depth tier (53 §3.2), and when it stops. An explorer proposes only: its paid items wait for the curator's approval like any plan item. Status 'draft' means it may not run; the curator sets 'active'. Loaded and checked by orchestration/explorers.py.",
+  "version": 1,
+  "selectors": {
+    "participantsOf": "the entities with a live participatedIn claim on this Event (its own one hop)",
+    "kinds": "every entity of these kinds",
+    "ids": "these entities, listed"
+  },
+  "explorers": [
+    {
+      "id": "actium-commanders",
+      "mission": "Grow the lives of the people who fought at Actium: birth, death, parents, offices and the other events they took part in, from the sources already indexed first.",
+      "select": {"participantsOf": "chr:entity:battle-of-actium", "kinds": ["Person"]},
+      "budget": "explorers",
+      "tier": 2,
+      "leavesPerRound": 5,
+      "stop": {
+        "whenNoGaps": true,
+        "idleRounds": 3,
+        "_": "Stop when every selected entity has the claims its kind expects (curation/frontier.json), or after this many rounds that proposed nothing new, or when the budget is spent."
+      },
+      "mayOpenSubjects": false,
+      "status": "draft",
+      "note": "The pilot (58 §5 phase 7). Waits for the API (2026-12-01), the Philippi score and the identity register (53 §3.3); the 'explorers' budget is not opened yet."
+    }
+  ]
+}

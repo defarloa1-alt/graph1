@@ -30,7 +30,7 @@ from neo4j import GraphDatabase
 from pydantic import BaseModel, ValidationError
 
 from GraphRevised.adapters.sources import PassageSource, open_source
-from GraphRevised.discovery.matcher import CLASSES, LEADS, GraphView, classify, read_graph
+from GraphRevised.discovery.matcher import CLASSES, LEADS, GraphView, classify, for_passage, load_source_aliases, read_graph, split_lists
 from GraphRevised.operations import load_operations, run_write
 from GraphRevised.proposals.passage_reader import Inquiry, anthropic_client, load_inquiries, predicate_guide
 from GraphRevised.proposals.prompt_version import prompt_version
@@ -141,11 +141,12 @@ def load_index(inquiry_id: str, work_id: str, directory: Path = INDEX_DIRECTORY)
 
 
 def near_triples(inquiry_id: str, work_id: str, directory: Path = INDEX_DIRECTORY) -> dict[str, list[dict]] | None:
-    """The drafter's work: each passage's new triples within one hop of the event, by ref. None: no index."""
+    """The drafter's work: each passage's new triples within one hop of the event, by ref: claims to draft
+    (near) and acts to depict (act, D-189). None: no index."""
     index = load_index(inquiry_id, work_id, directory)
     if index is None:
         return None
-    near = {ref: [t for t in rows if t["class"] == "near"] for ref, rows in index["triples"].items()}
+    near = {ref: [t for t in rows if t["class"] in ("near", "act")] for ref, rows in index["triples"].items()}
     return {ref: rows for ref, rows in near.items() if rows}
 
 
@@ -177,7 +178,13 @@ def index_source(client, model: str, system: str, source: PassageSource, refs: l
 
 
 def match(triples: dict[str, list[dict]], texts: dict[str, str], work_id: str, view: GraphView) -> dict[str, list[dict]]:
-    return {ref: [classify(t, texts[ref], work_id, view) for t in rows] for ref, rows in triples.items()}
+    aliases = load_source_aliases()  # D-189: names that hold within one source
+    out: dict[str, list[dict]] = {}
+    for ref, rows in triples.items():
+        passage_view = for_passage(view, work_id, ref, aliases)
+        # a list end ("Armenia, Media and Parthia") becomes one triple per item before it is classed
+        out[ref] = [classify(s, texts[ref], work_id, passage_view) for t in rows for s in split_lists(t, passage_view)]
+    return out
 
 
 def voice_draft(triple: dict[str, Any], observation_id: str, inquiry: Inquiry, model: str) -> ProposalDraft:
@@ -291,6 +298,7 @@ def main(argv: list[str] | None = None) -> int:
                     filled, usage = (index_source(anthropic_client(), args.model, system, source, fill, args.batch)
                                      if fill else ({}, {"unindexed": []}))
                     raw |= filled
+                    texts |= {ref: source.observation(ref)["passageText"] for ref in filled}  # the filled refs' text, for matching
                     record["usage"] = {k: record["usage"].get(k, 0) + v for k, v in usage.items() if k != "unindexed"} \
                         | {"unindexed": usage["unindexed"], "filledAt": datetime.now(timezone.utc).isoformat()}
             else:

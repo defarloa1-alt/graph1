@@ -154,6 +154,7 @@ STYLE = [
     {"selector": "node[kind = 'Position']", "style": {"background-color": "#8f7fe0", "shape": "round-diamond"}},
     {"selector": "node[kind = 'Law']", "style": {"background-color": "#9a6b2f", "shape": "cut-rectangle"}},
     {"selector": "node[kind = 'Decree']", "style": {"background-color": "#b58a52", "shape": "cut-rectangle"}},
+    {"selector": "node[kind = 'Deity']", "style": {"background-color": "#c9a227", "shape": "round-pentagon"}},
     {"selector": "node[status = 'proposed']", "style": {"background-opacity": 0.35, "border-width": 2,
                                                          "border-style": "dashed", "border-color": "#777"}},
     {"selector": "node[status = 'deprecated']", "style": {"opacity": 0.35}},

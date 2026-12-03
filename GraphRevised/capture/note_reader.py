@@ -93,7 +93,8 @@ def unfilled(note: Note) -> bool:
 def triage_request(model: str, note: Note, candidates: list[dict[str, Any]], lenses: list[dict[str, str]],
                    descriptions: dict[str, str]) -> dict[str, Any]:
     entity_lines = "\n".join(
-        f"- {c['id']} | {c['label']} | {c['kind']} | {descriptions.get(c['id']) or ''}" for c in candidates)
+        f"- {c['id']} | {c['label']}" + (f" (also named \"{c['matchedName']}\")" if c.get("matchedName") else "")
+        + f" | {c['kind']} | {descriptions.get(c['id']) or ''}" for c in candidates)
     lens_lines = "\n".join(f"- {l['id']} | {l['label']} | {l['purpose']}" for l in lenses)
     footnotes = "\n".join(f"[{f.mark}] {f.text}" for f in note.footnotes)
     user = (f"Book's words ({note.locator() or 'no locator'}):\n{note.quote}\n\n"
@@ -294,6 +295,8 @@ def run_read(args: argparse.Namespace, session: Any, client: Any) -> Decimal:
     print(f"  {len(stored['drafts'])} draft(s), {kept} {'stored' if args.submit else 'pass validation (rolled back)'}; "
           f"{len(stored['entities'])} question(s) and position(s); {len(plan.unresolved_holders)} unresolved "
           f"holder(s); {len(plan.refused) + len(refused)} refused")
+    if not output.claims:
+        print(f"  no claims -- {output.empty_reason or '(the reader gave no reason)'}")
     for d in stored["drafts"]:
         print(f"    {d['outcome']}: {d['subject']} {d['predicate']} {d['object'] or ''}"
               + (f"  ({'; '.join(d['reasons'])})" if d["reasons"] else ""))

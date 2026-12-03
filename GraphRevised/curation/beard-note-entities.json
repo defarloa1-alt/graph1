@@ -1,0 +1,25 @@
+{
+  "description": "The person the Alexandrian 'triumph' needs (Plutarch, Antony 50.4; Dio 49.39-40), from the curator's book note on Beard, SPQR (obsidian_book_notes/Actium). Approved by the curator on 2026-12-02 ('yes to all three'). The Wikidata identity was read at Wikidata on 2026-12-02 with its label, description and classes (the review block, which apply_curation ignores); the LCNAF id is as Wikidata gives it, still to be checked at id.loc.gov.",
+  "version": 1,
+  "status": "accepted",
+  "decision": "curator, 2026-12-02 (book note: Beard on Background to Actium)",
+  "draftedBy": "Claude, 2026-12-02",
+  "approvedBy": "curator, 2026-12-02",
+  "identities": [
+    {
+      "id": "chr:entity:artavasdes-ii-of-armenia",
+      "kind": "Person",
+      "qid": "Q363394",
+      "label": "Artavasdes II of Armenia",
+      "shortLabel": "Artavasdes",
+      "review": {
+        "wikidata": "Artavasdes II of Armenia (Q363394): king of Armenia",
+        "instanceOf": ["human (Q5)"],
+        "dates": "born c. 100 BC; died 34 BC or 31 BC (Wikidata gives both)",
+        "why": "Seized by Antony and led in chains to Alexandria, where Antony 'celebrated a triumph' (Plutarch, Antony 50.4; Dio 49.39-40). The indexer named him 'Artavasdes'; no Entity held him.",
+        "lcnafToCheck": "no2018119227",
+        "notToConfuse": "Artavasdes I of Media Atropatene (Q706206), a different king also in the 30s BC narrative"
+      }
+    }
+  ]
+}

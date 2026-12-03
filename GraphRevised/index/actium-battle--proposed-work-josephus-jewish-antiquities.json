@@ -1461,19 +1461,20 @@
     "20.259",
     "20.266"
   ],
-  "matchedAt": "2026-11-26T04:56:04.096350+00:00",
+  "matchedAt": "2026-11-30T13:46:28.245472+00:00",
   "voices": {
     "added": 3,
     "evidence": 3,
     "toDrafter": 0
   },
   "classes": {
-    "existingVoice": 0,
-    "existing": 6,
+    "existingVoice": 6,
+    "existing": 0,
     "near": 11,
+    "act": 2,
     "far": 5,
-    "unknownEntity": 2488,
-    "newPredicate": 1773,
+    "unknownEntity": 2706,
+    "newPredicate": 1553,
     "setAside": 134
   },
   "triples": {
@@ -1525,8 +1526,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'celebrates'"
+        "act": "games",
+        "class": "unknownEntity",
+        "why": "an act (games) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.34": [
@@ -1808,8 +1810,9 @@
         "lenses": [
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.60",
@@ -1823,8 +1826,9 @@
         "lenses": [
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.60",
@@ -2003,8 +2007,9 @@
         "lenses": [
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'erected'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.60",
@@ -2121,8 +2126,9 @@
         "object_id": "",
         "quotation": "they made two pillars, the one of brick, the other of stone",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.72": [
@@ -2198,8 +2204,9 @@
         "object_id": "",
         "quotation": "That he should make an ark of four stories high",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.75",
@@ -2509,8 +2516,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.89",
@@ -2663,8 +2671,9 @@
         "object_id": "",
         "quotation": "For Gomer founded those whom the Greeks now call Galatians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2676,8 +2685,9 @@
         "object_id": "",
         "quotation": "Magog founded those that from him were named Magogites",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2689,8 +2699,9 @@
         "object_id": "",
         "quotation": "from Madai came the Madeans, who are called Medes",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2702,8 +2713,9 @@
         "object_id": "",
         "quotation": "Thobel founded the Thobelites",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2715,8 +2727,9 @@
         "object_id": "",
         "quotation": "the Mosocheni were founded by Mosoch",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2728,8 +2741,9 @@
         "object_id": "",
         "quotation": "Thiras also called those whom he ruled over Thirasians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2741,8 +2755,9 @@
         "object_id": "",
         "quotation": "Aschanax founded the Aschanaxians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2754,8 +2769,9 @@
         "object_id": "",
         "quotation": "So did Riphath found the Ripheans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2767,8 +2783,9 @@
         "object_id": "",
         "quotation": "and Thrugramma the Thrugrammeans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2780,8 +2797,9 @@
         "object_id": "",
         "quotation": "Elisa gave name to the Eliseans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.122",
@@ -2823,8 +2841,9 @@
         "object_id": "",
         "quotation": "Phut also was the founder of Libya",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.130",
@@ -2866,8 +2885,9 @@
         "object_id": "",
         "quotation": "Sidonius, who also built a city of the same name",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.140": [],
@@ -2897,8 +2917,9 @@
         "object_id": "",
         "quotation": "For Elam left behind him the Elamites",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.143",
@@ -2910,8 +2931,9 @@
         "object_id": "",
         "quotation": "Ashur lived at the city Nineve; and named his subjects Assyrians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.143",
@@ -2923,8 +2945,9 @@
         "object_id": "",
         "quotation": "Arphaxad named the Arphaxadites",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.143",
@@ -2936,8 +2959,9 @@
         "object_id": "",
         "quotation": "Aram had the Aramites",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.143",
@@ -2949,8 +2973,9 @@
         "object_id": "",
         "quotation": "as Laud founded the Laudites",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.143",
@@ -2962,8 +2987,9 @@
         "object_id": "",
         "quotation": "Uz founded Trachonitis and Damascus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.143",
@@ -2975,8 +3001,9 @@
         "object_id": "",
         "quotation": "Ul founded Armenia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.143",
@@ -3416,7 +3443,7 @@
       {
         "ref": "1.161",
         "subject_name": "Pharaoh",
-        "subject_id": "",
+        "subject_id": "chr:entity:pharaoh",
         "predicate": "gaveGiftTo",
         "new_predicate": true,
         "object_name": "Abram",
@@ -3425,8 +3452,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.166": [
@@ -3863,8 +3891,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.183",
@@ -4167,8 +4196,9 @@
         "object_id": "",
         "quotation": "fled to a certain small place, encompassed with the fire, and settled in it",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'settledAt'"
+        "act": "settlement",
+        "class": "unknownEntity",
+        "why": "an act (settlement) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.202",
@@ -4728,8 +4758,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.228": [],
@@ -4775,8 +4806,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'boughtFrom'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.238": [
@@ -5683,8 +5715,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'vowed'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.284",
@@ -6468,8 +6501,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredSacrificeAt'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.341",
@@ -6483,8 +6517,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'vowed'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.343": [
@@ -7096,8 +7131,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'soldTo'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.35": [
@@ -7664,8 +7700,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sentGiftsTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.120": [],
@@ -8225,8 +8262,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedLandTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.210",
@@ -8240,8 +8278,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedLandTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.210",
@@ -8859,8 +8898,9 @@
         "object_id": "",
         "quotation": "when Cambyses laid Egypt waste",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'laidWaste'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.315",
@@ -9023,8 +9063,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'prayedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.9": [
@@ -9121,8 +9162,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.39": [
@@ -10843,8 +10885,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "4.87",
@@ -11038,8 +11081,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredSacrificeTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "4.102": [
@@ -11507,8 +11551,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedLand'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "4.172": [
@@ -11524,8 +11569,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "4.174": [
@@ -11739,8 +11785,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "4.208": [],
@@ -11834,8 +11881,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'borrowedFrom'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "4.271": [],
@@ -12133,8 +12181,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedLandTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.31": [
@@ -12921,8 +12970,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedLandTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.125",
@@ -12967,8 +13017,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedLandTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.128": [
@@ -14412,8 +14463,9 @@
           "military",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'laidWaste'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.255",
@@ -14427,8 +14479,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.255",
@@ -14534,8 +14587,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidWagesTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.261": [
@@ -14706,8 +14760,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificed'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "5.267": [
@@ -16179,8 +16234,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookTerritoryFrom'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.29",
@@ -17922,8 +17978,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "6.193": [
@@ -18312,8 +18369,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "6.245": [
@@ -20706,8 +20764,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.104",
@@ -21027,8 +21086,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedEstateTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.111",
@@ -22078,8 +22138,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedProvisionsTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.228",
@@ -22093,8 +22154,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedProvisionsTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.228",
@@ -22108,8 +22170,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedProvisionsTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "7.232": [
@@ -23402,8 +23465,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'boughtFrom'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "7.335": [
@@ -23419,8 +23483,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "7.337": [
@@ -23977,8 +24042,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.392",
@@ -23992,8 +24058,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookTreasureFrom'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.392",
@@ -24022,8 +24089,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookTreasureFrom'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.1": [
@@ -24306,8 +24374,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.21",
@@ -24321,8 +24390,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredSacrificeAt'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.21",
@@ -24336,8 +24406,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.26": [],
@@ -24721,8 +24792,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sentSuppliesTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.57",
@@ -24736,8 +24808,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sentSuppliesTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.57",
@@ -24811,8 +24884,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.63": [
@@ -24906,8 +24980,9 @@
         "object_id": "",
         "quotation": "He also built round about the temple thirty small rooms",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.71": [
@@ -24923,8 +24998,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedBy'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.76": [
@@ -25033,8 +25109,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedBy'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.91": [
@@ -25067,8 +25144,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedBy'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.95",
@@ -25161,8 +25239,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.111": [
@@ -25196,8 +25275,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificed'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.124": [],
@@ -25212,8 +25292,9 @@
         "object_id": "",
         "quotation": "the king laid the foundation of his palace",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.133": [
@@ -25227,8 +25308,9 @@
         "object_id": "",
         "quotation": "which Solomon built to contain a multitnde for hearing causes",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.141": [
@@ -25244,8 +25326,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'contributedTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.141",
@@ -25259,8 +25342,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rewardedWith'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.141",
@@ -25289,8 +25373,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'granted'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.141",
@@ -25426,8 +25511,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rebuilt'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.144",
@@ -25439,8 +25525,9 @@
         "object_id": "",
         "quotation": "he built two other cities not far from it, Beth-horon was the name of one of them",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.144",
@@ -25452,8 +25539,9 @@
         "object_id": "",
         "quotation": "he built two other cities not far from it, Beth-horon was the name of one of them",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.144",
@@ -25465,8 +25553,9 @@
         "object_id": "",
         "quotation": "built there a very great city, which was distant two days' journey",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.150": [
@@ -25480,8 +25569,9 @@
         "object_id": "",
         "quotation": "Menes, who built Memphis",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.150",
@@ -25559,8 +25649,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.160",
@@ -25705,8 +25796,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.165",
@@ -25720,8 +25812,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.174": [
@@ -26792,8 +26885,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.304",
@@ -26807,8 +26901,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.304",
@@ -26960,8 +27055,9 @@
         "object_id": "",
         "quotation": "the mountain whereon he built it",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.309",
@@ -27097,8 +27193,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtTemple'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.316",
@@ -27213,8 +27310,9 @@
         "object_id": "",
         "quotation": "This Ethbaal built the city Botrys in Phoenicia",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.319",
@@ -27245,8 +27343,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'prayedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.328": [
@@ -27358,8 +27457,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "8.343": [
@@ -27695,8 +27795,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedTo'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "8.395",
@@ -28376,8 +28477,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificed'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.37",
@@ -29537,8 +29639,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "9.156": [
@@ -30027,8 +30130,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookTerritoryFrom'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.184",
@@ -31164,8 +31268,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'demandedTribute'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "9.268",
@@ -31555,8 +31660,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'demandedTribute'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "10.1",
@@ -33060,8 +33166,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedBy'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "10.151": [
@@ -33199,8 +33306,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedBy'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "10.155": [
@@ -34110,8 +34218,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.19",
@@ -34336,8 +34445,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'madeVow'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.31",
@@ -34450,8 +34560,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'madeVow'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.59": [
@@ -35054,8 +35165,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'presentedTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.139": [],
@@ -35561,8 +35673,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'promisedPayment'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "11.215": [
@@ -35578,8 +35691,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'granted'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.215",
@@ -35732,8 +35846,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'prayedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.229",
@@ -35747,8 +35862,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'prayedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.229",
@@ -35965,8 +36081,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedEstateTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.269",
@@ -35980,8 +36097,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedEstateTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.269",
@@ -36513,8 +36631,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'promisedToBuild'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "11.306",
@@ -36969,8 +37088,9 @@
           "religious",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.40",
@@ -36985,8 +37105,9 @@
           "economic",
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'donatedTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "12.51": [
@@ -37085,8 +37206,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "12.94": [
@@ -37540,8 +37662,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'borrowedFrom'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.167",
@@ -37650,8 +37773,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'borrowedFrom'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.180",
@@ -37696,8 +37820,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftsTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.180",
@@ -37706,14 +37831,15 @@
         "predicate": "gaveGiftsTo",
         "new_predicate": true,
         "object_name": "Cleopatra",
-        "object_id": "",
+        "object_id": "chr:entity:cleopatra",
         "quotation": "privately sent many presents to the king, and to Cleopatra, and to their friends",
         "lenses": [
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftsTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.180",
@@ -38234,8 +38360,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'erected'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "12.265": [
@@ -39676,8 +39803,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtTemple'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "12.382",
@@ -40801,8 +40929,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.43",
@@ -41101,8 +41230,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.72",
@@ -41225,8 +41355,9 @@
           "religious",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'donatedTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.80": [
@@ -41535,8 +41666,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedLand'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.103": [
@@ -41694,8 +41826,9 @@
           "military",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'ravaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.116",
@@ -42084,8 +42217,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rewarded'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.135",
@@ -42241,8 +42375,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftsTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.145",
@@ -43295,8 +43430,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'supplied'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.225": [
@@ -43640,8 +43776,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidIndemnityTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "13.249": [
@@ -43657,8 +43794,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.249",
@@ -46071,8 +46209,9 @@
           "military",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'laidWaste'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.419",
@@ -46516,8 +46655,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'promisedMoneyTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.29",
@@ -46673,8 +46813,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidWagesTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.37",
@@ -47017,8 +47158,9 @@
         "object_id": "",
         "quotation": "he rebuilt Gadara, which had been demolished a little before",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rebuilt'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.69",
@@ -47045,8 +47187,9 @@
         "object_id": "",
         "quotation": "Strato's Tower; which last Herod rebuilt after a glorious manner",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rebuilt'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.69",
@@ -47157,8 +47300,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedWith'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.80",
@@ -47654,8 +47798,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.98",
@@ -47670,8 +47815,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedWith'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.98",
@@ -49302,9 +49448,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (5 voice(s))",
-        "voice": "chr:assertion:mark-antony:held-position:roman-consul:qd6158dafe3"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "14.217",
@@ -49350,9 +49495,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (5 voice(s))",
-        "voice": "chr:assertion:mark-antony:held-position:roman-consul:qd6158dafe3"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "14.219",
@@ -50879,8 +51023,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.297",
@@ -51002,8 +51147,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.306": [
@@ -51285,8 +51431,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.330": [
@@ -51517,8 +51664,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'promisedPaymentTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.342",
@@ -51643,8 +51791,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "14.359",
@@ -51656,8 +51805,9 @@
         "object_id": "",
         "quotation": "he some time afterward build a most excellent palace, and a city round about it, and called it Herodium",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.365": [
@@ -51964,8 +52114,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "14.413": [
@@ -52376,8 +52527,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.5",
@@ -52647,8 +52799,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'financed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.21",
@@ -53173,8 +53326,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritory'"
+        "act": "grant",
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       }
     ],
     "15.80": [
@@ -53253,8 +53407,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritoryTo'"
+        "act": "grant",
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       }
     ],
     "15.96": [
@@ -53415,9 +53570,8 @@
           "military",
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (8 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:qd6158dafe3"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "15.121",
@@ -53431,9 +53585,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:battle-of-actium:occurred-at:actium-promontory:qd6158dafe3"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "15.127": [
@@ -53479,8 +53632,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidMoneyTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.127",
@@ -53590,9 +53744,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (8 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:qd6158dafe3"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "15.161",
@@ -53948,8 +54101,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftsTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.202": [
@@ -53999,8 +54153,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftsTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.218": [
@@ -54239,8 +54394,9 @@
         "object_id": "",
         "quotation": "built a theater at Jerusalem",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.277": [],
@@ -54305,8 +54461,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.292",
@@ -54509,8 +54666,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedLand'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.342",
@@ -54768,8 +54926,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.354",
@@ -54846,8 +55005,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.380",
@@ -54861,8 +55021,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.380",
@@ -54876,8 +55037,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.380",
@@ -54956,8 +55118,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.391",
@@ -54972,8 +55135,9 @@
           "economic",
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.403": [
@@ -54989,8 +55153,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.403",
@@ -55144,8 +55309,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.421": [
@@ -55161,8 +55327,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.421",
@@ -55176,8 +55343,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredSacrifice'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.424": [
@@ -55191,8 +55359,9 @@
         "object_id": "",
         "quotation": "There was also an occult passage built for the king",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.424",
@@ -55217,8 +55386,9 @@
         "object_id": "",
         "quotation": "over which he also erected for himself a tower",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.1": [
@@ -55388,8 +55558,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredSacrifice'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.16": [
@@ -55499,8 +55670,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredSacrifice'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.58": [
@@ -55785,8 +55957,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.121": [
@@ -55897,8 +56070,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "16.142": [
@@ -55959,8 +56133,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.146",
@@ -56743,8 +56918,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.300",
@@ -56758,8 +56934,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.300",
@@ -56773,8 +56950,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.300",
@@ -56884,8 +57062,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rewarded'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.313",
@@ -58115,8 +58294,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedLandTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.23",
@@ -59071,8 +59251,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribedBy'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "17.142": [
@@ -59167,8 +59348,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "17.155": [],
@@ -59296,8 +59478,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidSoldiers'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "17.180": [],
@@ -59466,8 +59649,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.188",
@@ -59481,8 +59665,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.188",
@@ -59977,8 +60162,9 @@
           "military",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.271",
@@ -60478,8 +60664,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "17.304": [
@@ -60869,8 +61056,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'confiscated'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.342",
@@ -61283,8 +61471,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedSect'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.1",
@@ -61298,8 +61487,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedSect'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.1",
@@ -61456,8 +61646,9 @@
         "object_id": "",
         "quotation": "Judas the Galilean was the author",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedSect'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.23",
@@ -61488,8 +61679,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'deprivedOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.26",
@@ -61549,9 +61741,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (8 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:qd6158dafe3"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "18.29": [
@@ -61612,8 +61803,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.29",
@@ -61700,8 +61892,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'deprivedOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.29",
@@ -62363,8 +62556,9 @@
           "military",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'levied'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "18.85": [
@@ -62550,8 +62744,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.90",
@@ -62595,8 +62790,9 @@
         "object_id": "",
         "quotation": "this man built a tower near the temple",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.90",
@@ -62608,8 +62804,9 @@
         "object_id": "",
         "quotation": "he rebuilt this tower",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rebuilt'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.90",
@@ -62654,8 +62851,9 @@
           "economic",
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "18.96": [
@@ -62719,8 +62917,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.96",
@@ -64405,13 +64604,14 @@
         "predicate": "grantedTo",
         "new_predicate": true,
         "object_name": "Agrippa",
-        "object_id": "",
+        "object_id": "chr:entity:marcus-vipsanius-agrippa",
         "quotation": "he granted him what he had requested",
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.298",
@@ -64751,8 +64951,9 @@
         "object_id": "",
         "quotation": "which was built by Seleucus Nicator",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "18.374": [
@@ -65639,8 +65840,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "19.201",
@@ -66322,7 +66524,7 @@
       {
         "ref": "19.343",
         "subject_name": "Agrippa",
-        "subject_id": "",
+        "subject_id": "chr:entity:marcus-vipsanius-agrippa",
         "predicate": "borrowedFrom",
         "new_predicate": true,
         "object_name": "others",
@@ -66331,8 +66533,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'borrowedFrom'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "19.353": [
@@ -66829,8 +67032,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedLandTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.24",
@@ -67144,8 +67348,9 @@
           "social",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rewarded'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.66",
@@ -67160,8 +67365,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritoryTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "20.69": [
@@ -67469,8 +67675,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'prayedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.81",
@@ -67546,8 +67753,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'erected'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.92",
@@ -67960,8 +68168,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribedBy'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.118",
@@ -68972,8 +69181,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.173",
@@ -69162,8 +69372,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.189",
@@ -69177,8 +69388,9 @@
         "lenses": [
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.189",
@@ -69492,8 +69704,9 @@
         "object_id": "",
         "quotation": "king Agrippa built Cesarea Philippi larger than it was before",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.211",
@@ -69698,8 +69911,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "20.224": [
@@ -70043,8 +70257,9 @@
           "political",
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "20.242",

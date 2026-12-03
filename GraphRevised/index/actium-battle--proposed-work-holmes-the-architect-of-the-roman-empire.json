@@ -300,19 +300,20 @@
     "284",
     "285"
   ],
-  "matchedAt": "2026-11-28T13:23:18.335950+00:00",
+  "matchedAt": "2026-11-30T13:46:21.849400+00:00",
   "voices": {
     "added": 26,
     "evidence": 22,
     "toDrafter": 1
   },
   "classes": {
-    "existingVoice": 44,
-    "existing": 4,
-    "near": 102,
+    "existingVoice": 48,
+    "existing": 1,
+    "near": 101,
+    "act": 2,
     "far": 5,
-    "unknownEntity": 276,
-    "newPredicate": 147,
+    "unknownEntity": 283,
+    "newPredicate": 138,
     "setAside": 163
   },
   "triples": {
@@ -4726,8 +4727,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'exactedFrom'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "118",
@@ -5355,8 +5357,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'celebratedFestivalFor'"
+        "act": "games",
+        "class": "act",
+        "why": "an act (games), both ends within one hop of the event: a depicted event"
       }
     ],
     "129": [
@@ -5750,8 +5753,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'repaired'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "136",
@@ -5765,8 +5769,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "136",
@@ -6703,8 +6708,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:participated-in:battle-of-actium:qcaee14ceba"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "156",
@@ -6731,9 +6735,8 @@
         "object_id": "chr:entity:type-purple",
         "quotation": "with her purple sails all set",
         "lenses": [],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:proposed-object-purple-sails-of-cleopatra-s-royal-ship-at-actium:had-colour:type-purple:qcaee14ceba"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "157": [
@@ -6750,8 +6753,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:mark-antony:participated-in:battle-of-actium:qcaee14ceba"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "157",
@@ -6893,8 +6895,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rewardedWith'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "159",
@@ -7098,9 +7101,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (6 voice(s))",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:qcaee14ceba"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "161",
@@ -7114,9 +7116,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (5 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:qcaee14ceba"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "161",
@@ -7131,8 +7132,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:qcaee14ceba"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "161",
@@ -7147,8 +7147,9 @@
           "military",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'levied'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "161",
@@ -7239,8 +7240,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "act",
+        "why": "an act (seizure), both ends within one hop of the event: a depicted event"
       }
     ],
     "163": [
@@ -7256,8 +7258,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'contributedMoneyTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "163",
@@ -7572,8 +7575,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'annexed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "170",
@@ -10801,9 +10805,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (6 voice(s))",
-        "voice": "chr:assertion:marcus-vipsanius-agrippa:participated-in:battle-of-actium:qcaee14ceba"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "269",
@@ -11076,8 +11079,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:qcaee14ceba"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "270",
@@ -11194,8 +11196,8 @@
         "object_id": "",
         "quotation": "dies, 164",
         "lenses": [],
-        "class": "near",
-        "why": "quotation too short for a voice; the drafter quotes more"
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))"
       }
     ],
     "271": [
@@ -11212,8 +11214,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:qcaee14ceba"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "271",
@@ -11471,8 +11472,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:participated-in:battle-of-actium:qcaee14ceba"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "274",
@@ -11487,8 +11487,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:qcaee14ceba"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "274",

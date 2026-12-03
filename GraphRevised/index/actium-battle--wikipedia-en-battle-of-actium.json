@@ -48,14 +48,15 @@
     "3.5",
     "3.6"
   ],
-  "matchedAt": "2026-11-25T22:28:12.920588+00:00",
+  "matchedAt": "2026-11-30T13:46:41.443777+00:00",
   "classes": {
     "existingVoice": 35,
-    "existing": 0,
-    "near": 27,
+    "existing": 3,
+    "near": 24,
+    "act": 0,
     "far": 1,
-    "unknownEntity": 13,
-    "newPredicate": 18,
+    "unknownEntity": 15,
+    "newPredicate": 16,
     "setAside": 0
   },
   "triples": {
@@ -266,8 +267,8 @@
         "object_id": "",
         "quotation": "Octavian pursued them and defeated their forces in Alexandria on 1 August 30 BC—after which Antony and Cleopatra took their own lives",
         "lenses": [],
-        "class": "near",
-        "why": "matches a fact but does not validate as a bare triple (deferred: undated: died expects a time)"
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))"
       },
       {
         "ref": "0.3",
@@ -279,8 +280,8 @@
         "object_id": "",
         "quotation": "after which Antony and Cleopatra took their own lives",
         "lenses": [],
-        "class": "near",
-        "why": "matches a fact but does not validate as a bare triple (deferred: undated: died expects a time)"
+        "class": "existing",
+        "why": "the graph holds the fact (1 voice(s))"
       }
     ],
     "0.4": [
@@ -1381,8 +1382,8 @@
         "lenses": [
           "religious"
         ],
-        "class": "near",
-        "why": "new, both ends within one hop of the event"
+        "class": "existing",
+        "why": "the graph holds the fact (1 voice(s))"
       },
       {
         "ref": "3.6",
@@ -1450,8 +1451,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.6",
@@ -1494,8 +1496,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'invoked'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.6",

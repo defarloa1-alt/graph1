@@ -4,8 +4,9 @@
     python -m GraphRevised.capture.notes apply [--folder <dir>] [--note <name>] [--apply]
     python -m GraphRevised.capture.notes suggest [--folder <dir>] [--note <name>]
 
-`suggest` lists, for each note whose `concerns` is unfilled, the entities whose labels the note's
-words cover, ready to paste (code only, no model; it never changes the note).
+`suggest` lists, for each note whose `concerns` is unfilled, the entities whose names the note's
+words cover, ready to paste (code only, no model; it never changes the note). A name is the label,
+the short label, an alternative name, or a Wikidata alias, so a short or older name finds the entity its label names otherwise (doc 57).
 
 This is the sync without its watcher: what it does when a note is saved. A note is a Markdown file
 in the folder (subfolders and files whose name starts with "_" are skipped: templates live there)
@@ -45,12 +46,14 @@ import re
 import sys
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Protocol
 
 import yaml
 
 from GraphRevised.adapters.lc_catalog import SOURCE_DIRECTORY, isbn_digits, isbn_valid, parse_record
+from GraphRevised.adapters.wikidata_context import entity_context
 from GraphRevised.capture.core import annotation_id, annotation_label, transcription_id
 from GraphRevised.operations import run_write
 from GraphRevised import localdb
@@ -220,13 +223,33 @@ class Neo4jNoteReader:
 
 
     def candidates(self, words: list[str]) -> list[dict[str, Any]]:
-        """Live entities (not Works, not one source's depicted event) whose label holds one of the words."""
-        return self.tx.run(
+        """Live entities (not Works, not one source's depicted event) one of whose names holds one of
+        the words, whole or as the start of a word ("octavian" in "octavianus"). Each row
+        carries its `names` (label first) and its `degree`, the relations it has, for ranking."""
+        rows = self.tx.run(
             "MATCH (e:Entity) WHERE NOT e.status IN ['rejected', 'deprecated'] AND NOT e:Work "
             "AND NOT e.id STARTS WITH 'chr:entity:depicted:' "
-            "AND any(w IN $words WHERE toLower(e.label) CONTAINS w) "
+            "OPTIONAL MATCH (e)-[l:HAS_AUTHORITY_RECORD]->(r:AuthorityRecord {system: 'Wikidata'}) "
+            "WHERE l.role = 'entity_identity' AND coalesce(l.status, 'accepted') <> 'rejected' "
+            "WITH e, head(collect(r.identifier)) AS qid, head(collect(r.rawPayloadUri)) AS payload "
             "RETURN e.id AS id, e.label AS label, [l IN labels(e) WHERE l <> 'Entity'][0] AS kind, "
-            "e.status AS status", words=words).data()
+            "e.status AS status, e.shortLabel AS shortLabel, coalesce(e.alternativeNames, []) AS alternativeNames, "
+            "qid, payload, COUNT { (e)--() } AS degree").data()
+        wanted = set(words)
+        found = []
+        for row in rows:
+            names = list(dict.fromkeys(n for n in (row["label"], row["shortLabel"], *row["alternativeNames"],
+                                                   *wikidata_aliases(row["payload"], row["qid"])) if n))
+            if any(name_words_matched(significant_words(n), wanted) for n in names):
+                found.append({"id": row["id"], "label": row["label"], "kind": row["kind"], "status": row["status"],
+                              "names": names, "degree": row["degree"]})
+        return found
+
+
+@lru_cache(maxsize=4096)
+def wikidata_aliases(payload_uri: str | None, qid: str | None) -> tuple[str, ...]:
+    """An entity's English aliases from its preserved Wikidata payload (none when it has none)."""
+    return tuple(entity_context(payload_uri, qid).get("aliases", []))
 
 
 # --- Suggesting what a note concerns ---------------------------------------------------------------
@@ -246,24 +269,43 @@ def significant_words(text: str) -> list[str]:
     return [w for w in dict.fromkeys(words) if len(w) >= 4 and w not in STOPWORDS]
 
 
-def suggest_concerns(note: Note, rows: list[dict[str, Any]], limit: int = 10) -> list[dict[str, Any]]:
-    """Rank entities by how much of their label the note's words cover; a whole label first.
+def name_words_matched(name_words: list[str], words: set[str]) -> list[str]:
+    """The name's words the note has: the same word, or a word of the note
+    (seven letters or more) that the name's word starts with ("octavian" for "octavianus")."""
+    return [w for w in name_words if w in words or any(len(n) >= 7 and w.startswith(n) for n in words)]
 
-    Code only, no model: a label word counts when it is one of the note's significant words.
-    Suggestions are printed for the curator, never written into the note."""
-    text = " ".join([note.quote, note.text]).lower()
+
+def suggest_concerns(note: Note, rows: list[dict[str, Any]], limit: int = 10) -> list[dict[str, Any]]:
+    """Rank entities by how much of one of their names the note's words cover; a whole name first,
+    then the larger share, then the entity with more relations (a commander before one of his legions).
+
+    A row's names are its `names` (label, short label, alternative names, Wikidata aliases) or,
+    without them, its label. Code only, no model: suggestions are printed for the curator, or
+    offered to triage, never written into the note by this function."""
+    text = " ".join([note.quote, note.text]).lower().replace("’", "'")
     words = set(significant_words(text))
     ranked = []
     for row in rows:
-        label_words = significant_words(row["label"] or "")
-        if not label_words:
+        best = None
+        for name in row.get("names") or [row["label"] or ""]:
+            name_words = significant_words(name)
+            if not name_words:
+                continue
+            matched = name_words_matched(name_words, words)
+            if not matched:
+                continue
+            whole = re.search(r"(?<![a-z])" + re.escape(name.lower().replace("’", "'")) + r"(?![a-z])", text) is not None
+            score = (whole, len(matched) / len(name_words), len(matched))
+            if best is None or score > best[0]:
+                best = (score, name, matched)
+        if best is None:
             continue
-        matched = [w for w in label_words if w in words]
-        if not matched:
-            continue
-        whole = (row["label"] or "").lower().replace("’", "'") in text.replace("’", "'")
-        ranked.append({**row, "matched": matched, "whole": whole, "share": len(matched) / len(label_words)})
-    ranked.sort(key=lambda r: (not r["whole"], -r["share"], -len(r["matched"]), r["label"]))
+        (whole, share, _), name, matched = best
+        found = {**row, "matched": matched, "whole": whole, "share": share}
+        if name != row["label"]:
+            found["matchedName"] = name
+        ranked.append(found)
+    ranked.sort(key=lambda r: (not r["whole"], -r["share"], -r.get("degree", 0), -len(r["matched"]), r["label"]))
     return ranked[:limit]
 
 
@@ -435,11 +477,13 @@ def print_suggestions(note: Note, reader: Any, *, every: bool = False) -> None:
     found = suggest_concerns(note, reader.candidates(words) if words else [])
     print(f"{note.name}" + ("" if unfilled else "  (concerns already filled)"))
     if not found:
-        print("    no entity's label matches the note's words; use the Cypher lookup or name a new entity")
+        print("    no entity's name matches the note's words; use the Cypher lookup or name a new entity")
         return
     print("    concerns:")
     for row in found:
         why = "whole label in the note" if row["whole"] else "words: " + ", ".join(row["matched"])
+        if row.get("matchedName"):
+            why = f"as \"{row['matchedName']}\"; " + ("whole name in the note" if row["whole"] else "words: " + ", ".join(row["matched"]))
         print(f"      - {row['id']:<55} # {row['label']} ({row['kind']}, {row['status']}; {why})")
 
 

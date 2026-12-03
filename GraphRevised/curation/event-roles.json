@@ -1,6 +1,6 @@
 {
-  "description": "Roles a participant or object plays in a depicted event (D-138; registry v13 participatedIn and v14 involvedIn take a role of kind Type), approved by the curator on 2026-11-12 and applied as a curation manifest (python -m GraphRevised.slices.apply_curation GraphRevised/curation/event-roles.json): each is a local Entity:Type with status provisional. Aliases, origins and system terms stay here, not on the entity. Wikidata identities (closeMatch) were checked at Wikidata on 2026-11-12 and accepted by the curator the same day for ten roles where the item is the same concept; near matches (envoy/diplomat, seized/prize of war, fugitive from custody, desertion and surrender as acts) are deliberately left unlinked. Sources: the February 2026 role reference (../Relationships/role_qualifier_reference.json; its Wikidata properties and confidence numbers are not carried over) and the predicate requests ruled events (curation/predicate-needs.json). Offices (consul, praetor) stay Office entities; kinship stays predicates; occupations and status wait for the social and economic lenses.",
-  "version": 4,
+  "description": "Roles a participant or object plays in a depicted event (D-138; registry v13 participatedIn and v14 involvedIn take a role of kind Type), approved by the curator on 2026-11-12 and applied as a curation manifest (python -m GraphRevised.slices.apply_curation GraphRevised/curation/event-roles.json): each is a local Entity:Type with status provisional. Aliases, origins and system terms stay here, not on the entity. Wikidata identities (closeMatch) were checked at Wikidata on 2026-11-12 and accepted by the curator the same day for ten roles where the item is the same concept; near matches (envoy/diplomat, seized/prize of war, fugitive from custody, desertion and surrender as acts) are deliberately left unlinked. Sources: the February 2026 role reference (../Relationships/role_qualifier_reference.json; its Wikidata properties and confidence numbers are not carried over) and the predicate requests ruled events (curation/predicate-needs.json). Offices (consul, praetor) stay Office entities; kinship stays predicates; occupations and status wait for the social and economic lenses. Version 5 (D-189, curator 2026-11-29): seventeen roles for acts the economic and religious lenses find (doc 55 §5, curation/act-families.json), with no Wikidata identity yet.",
+  "version": 5,
   "status": "approved",
   "draftedBy": "Claude, 2026-11-12, for the curator to review; revised the same day after the curator split deserter from defector, kept captive for people, and added seized for objects",
   "approvedBy": "curator, 2026-11-12",
@@ -303,6 +303,170 @@
         "vanquished"
       ],
       "from": "added: outcome of an engagement"
+    },
+    {
+      "id": "chr:entity:role-officiant",
+      "kind": "Type",
+      "label": "officiant",
+      "description": "One who performs a sacrifice, a prayer or a rite.",
+      "aliases": [
+        "sacrificer"
+      ],
+      "from": "D-189 (doc 55 §5): sacrifice or prayer"
+    },
+    {
+      "id": "chr:entity:role-builder",
+      "kind": "Type",
+      "label": "builder",
+      "description": "One who builds, rebuilds or restores a building or a work, or has it built at their own expense.",
+      "aliases": [
+        "restorer"
+      ],
+      "from": "D-189 (doc 55 §5): building"
+    },
+    {
+      "id": "chr:entity:role-founder",
+      "kind": "Type",
+      "label": "founder",
+      "description": "One who founds a city, a colony, a cult, games or an institution.",
+      "aliases": [],
+      "from": "D-189 (doc 55 §5): founding"
+    },
+    {
+      "id": "chr:entity:role-settler",
+      "kind": "Type",
+      "label": "settler",
+      "description": "One settled at a place by the act: veterans in a colony, a community moved from its land.",
+      "aliases": [
+        "colonist"
+      ],
+      "from": "D-189 (doc 55 §5): settlement"
+    },
+    {
+      "id": "chr:entity:role-giver-of-games",
+      "kind": "Type",
+      "label": "giver of games",
+      "description": "One who gives games, a spectacle or a festival, in their own name or for another.",
+      "aliases": [
+        "editor (of games)"
+      ],
+      "from": "D-189 (doc 55 §5): games or festival"
+    },
+    {
+      "id": "chr:entity:role-payer",
+      "kind": "Type",
+      "label": "payer",
+      "description": "One who pays money: wages, a bribe, largess, a subsidy, an indemnity or a loan.",
+      "aliases": [
+        "lender"
+      ],
+      "from": "D-189 (doc 55 §5): payment"
+    },
+    {
+      "id": "chr:entity:role-payee",
+      "kind": "Type",
+      "label": "payee",
+      "description": "One who receives a payment.",
+      "aliases": [
+        "borrower"
+      ],
+      "from": "D-189 (doc 55 §5): payment"
+    },
+    {
+      "id": "chr:entity:role-grantor",
+      "kind": "Type",
+      "label": "grantor",
+      "description": "One who gives or grants a gift, land, a territory or a realm.",
+      "aliases": [
+        "donor"
+      ],
+      "from": "D-189 (doc 55 §5): gift or grant"
+    },
+    {
+      "id": "chr:entity:role-recipient",
+      "kind": "Type",
+      "label": "recipient",
+      "description": "One who receives a gift, a grant or supplies.",
+      "aliases": [
+        "grantee"
+      ],
+      "from": "D-189 (doc 55 §5): gift or grant, supply"
+    },
+    {
+      "id": "chr:entity:role-granted",
+      "kind": "Type",
+      "label": "granted",
+      "description": "A thing given or granted: land, a territory, property, a gift. Things taken are seized.",
+      "aliases": [
+        "gift"
+      ],
+      "from": "D-189 (doc 55 §5): gift or grant, bequest"
+    },
+    {
+      "id": "chr:entity:role-testator",
+      "kind": "Type",
+      "label": "testator",
+      "description": "One whose will makes the bequest.",
+      "aliases": [],
+      "from": "D-189 (doc 55 §5): bequest"
+    },
+    {
+      "id": "chr:entity:role-heir",
+      "kind": "Type",
+      "label": "heir",
+      "description": "One a will names to receive the estate or a bequest.",
+      "aliases": [
+        "legatee"
+      ],
+      "from": "D-189 (doc 55 §5): bequest"
+    },
+    {
+      "id": "chr:entity:role-supplier",
+      "kind": "Type",
+      "label": "supplier",
+      "description": "One who furnishes ships, troops, money or provisions to another.",
+      "aliases": [],
+      "from": "D-189 (doc 55 §5): supply"
+    },
+    {
+      "id": "chr:entity:role-taxpayer",
+      "kind": "Type",
+      "label": "taxpayer",
+      "description": "One assessed or made to pay a tax, a levy, a tribute or a contribution.",
+      "aliases": [
+        "contributor"
+      ],
+      "from": "D-189 (doc 55 §5): levy"
+    },
+    {
+      "id": "chr:entity:role-buyer",
+      "kind": "Type",
+      "label": "buyer",
+      "description": "One who buys in the act.",
+      "aliases": [
+        "purchaser"
+      ],
+      "from": "D-189 (doc 55 §5): trade"
+    },
+    {
+      "id": "chr:entity:role-seller",
+      "kind": "Type",
+      "label": "seller",
+      "description": "One who sells in the act.",
+      "aliases": [
+        "vendor"
+      ],
+      "from": "D-189 (doc 55 §5): trade"
+    },
+    {
+      "id": "chr:entity:role-honoured",
+      "kind": "Type",
+      "label": "honoured",
+      "description": "A god, a person or an event the act is made for: the god a dedication, a sacrifice or a prayer is made to, the one games are held for.",
+      "aliases": [
+        "dedicatee"
+      ],
+      "from": "D-189 (doc 55 §5): dedication, sacrifice or prayer, games or festival"
     }
   ],
   "decided": {

@@ -652,19 +652,20 @@
     "2.131.1",
     "2.131.2"
   ],
-  "matchedAt": "2026-11-26T02:46:48.460395+00:00",
+  "matchedAt": "2026-11-30T13:46:36.509688+00:00",
   "voices": {
     "added": 5,
     "evidence": 2,
     "toDrafter": 0
   },
   "classes": {
-    "existingVoice": 5,
-    "existing": 7,
+    "existingVoice": 12,
+    "existing": 0,
     "near": 32,
+    "act": 0,
     "far": 6,
-    "unknownEntity": 552,
-    "newPredicate": 491,
+    "unknownEntity": 597,
+    "newPredicate": 446,
     "setAside": 58
   },
   "triples": {
@@ -681,8 +682,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.1.1",
@@ -711,8 +713,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.1.1",
@@ -769,8 +772,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.1.2",
@@ -784,8 +788,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.1.2",
@@ -799,8 +804,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.1.2",
@@ -1091,8 +1097,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.2.2",
@@ -1134,8 +1141,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.2.3",
@@ -1149,8 +1157,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.2.3",
@@ -1503,8 +1512,9 @@
         "object_id": "",
         "quotation": "Ninus and Semiramis, who had founded Babylon",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.6.3": [
@@ -1535,8 +1545,9 @@
         "object_id": "",
         "quotation": "Carthage was established by the Tyrian Elissa",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.6.5": [
@@ -1627,8 +1638,9 @@
         "object_id": "",
         "quotation": "Capua and Nola were founded by the Etruscans",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.7.3": [
@@ -1662,8 +1674,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'institutedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.8.1",
@@ -1786,8 +1799,9 @@
         "object_id": "",
         "quotation": "founded the city of Rome on the Palatine",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.8.4",
@@ -1967,8 +1981,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'contributedTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.10.1": [
@@ -2080,8 +2095,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'prayedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.10.5": [],
@@ -2203,8 +2219,9 @@
           "military",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.11.2": [
@@ -2282,8 +2299,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.11.3",
@@ -2330,8 +2348,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.11.6": [],
@@ -3355,8 +3374,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedAt'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.2",
@@ -3370,8 +3390,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedAt'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.2",
@@ -3385,8 +3406,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedAt'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.2",
@@ -3400,8 +3422,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedAt'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.2",
@@ -3415,8 +3438,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedAt'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.2",
@@ -3430,8 +3454,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedAt'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.2",
@@ -3653,8 +3678,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.4",
@@ -3668,8 +3694,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.4",
@@ -3683,8 +3710,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.4",
@@ -3698,8 +3726,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.15.5": [
@@ -3715,8 +3744,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedAt'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.15.5",
@@ -4448,8 +4478,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathed'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.4.1",
@@ -4464,8 +4495,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathed'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.4.1",
@@ -4480,8 +4512,9 @@
           "political",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.4.1",
@@ -4836,8 +4869,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredRewardFor'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.6.5",
@@ -6823,8 +6857,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.18.1",
@@ -8095,8 +8130,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'vowedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.25.4",
@@ -8110,8 +8146,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.26.1": [
@@ -8828,8 +8865,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.31.2",
@@ -9958,8 +9996,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.39.2",
@@ -10100,8 +10139,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'contributedTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.40.4": [
@@ -11169,8 +11209,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'constructed'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.48.3": [
@@ -12303,9 +12344,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:mark-antony:held-position:roman-consul:q98b5c04788"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "2.58.2",
@@ -12622,9 +12662,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:mark-antony:held-position:roman-consul:q98b5c04788"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "2.60.4": [
@@ -12655,8 +12694,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.60.5": [
@@ -12769,9 +12809,8 @@
           "military",
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (7 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q98b5c04788"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "2.61.4": [],
@@ -13263,8 +13302,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredRewardFor'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.66.3",
@@ -13590,9 +13630,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:gaius-antonius:sibling-of:mark-antony:q98b5c04788"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "2.69.4": [],
@@ -14002,8 +14041,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.73.3",
@@ -14616,9 +14656,8 @@
           "political",
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (7 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q98b5c04788"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "2.76.4": [
@@ -14761,9 +14800,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (6 voice(s))",
-        "voice": "chr:assertion:mark-antony:spouse-of:octavia-the-younger:q98b5c04788"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "2.78.1",
@@ -15172,8 +15210,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'promisedToBuild'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.82.1": [],
@@ -15563,9 +15602,8 @@
           "military",
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (3 voice(s))",
-        "voice": "chr:assertion:marcus-vipsanius-agrippa:held-authority-over:octavian-fleet-at-actium:q98b5c04788"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "2.85.2",
@@ -18838,8 +18876,9 @@
         "object_id": "",
         "quotation": "did he restore the works of Gnaeus Pompey",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'restored'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.130.2": [

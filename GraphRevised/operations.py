@@ -101,8 +101,35 @@ def load_operations(path: Path = OPERATIONS_PATH) -> dict[str, str]:
     return dict(zip(OPERATION_NAMES, statements))
 
 
+# D-193 (58 §4): no second Entity for an identifier already held. Read in the write's own transaction,
+# so two writes cannot race past it. A deprecated or rejected holder (a merge's loser) does not count.
+IDENTITY_HELD = """
+MATCH (other:Entity)-[link:HAS_AUTHORITY_RECORD {role: 'entity_identity'}]->
+      (:AuthorityRecord {system: $system, identifier: $identifier})
+WHERE other.id <> $entityId AND NOT coalesce(other.status, '') IN ['deprecated', 'rejected']
+RETURN other.id AS id, other.label AS label
+"""
+
+
+class IdentityHeld(RefusedWrite):
+    """An authority identifier would become a second live Entity's identity."""
+
+
+def identity_held_by(tx: Any, params: dict[str, Any]) -> list[dict]:
+    """The other live entities that already hold this identifier as their identity; empty when none."""
+    return tx.run(IDENTITY_HELD, {k: params.get(k) for k in ("system", "identifier", "entityId")}).data()
+
+
 def run_write(tx: Any, operations: dict[str, str], name: str, params: dict[str, Any]) -> list[dict]:
-    """Run a guarded write, raising RefusedWrite when it returns zero rows."""
+    """Run a guarded write, raising RefusedWrite when it returns zero rows. An identity link
+    (upsert_authority with role entity_identity) to an identifier another live Entity holds is refused
+    with IdentityHeld (D-193): the curator merges or splits; a write never does."""
+    if name == "upsert_authority" and params.get("role") == "entity_identity":
+        holders = identity_held_by(tx, params)
+        if holders:
+            names = ", ".join(f"{h['label']} ({h['id']})" for h in holders)
+            raise IdentityHeld(f"{params.get('system')} {params.get('identifier')} is already the identity of "
+                               f"{names}; not linked to {params.get('entityId')}")
     rows = tx.run(operations[name], params).data()
     if not rows:
         raise RefusedWrite(f"{name} refused: {params}")

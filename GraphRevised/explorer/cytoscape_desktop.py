@@ -26,7 +26,7 @@ SHAPES = {"Person": "ELLIPSE", "Event": "DIAMOND", "Place": "TRIANGLE", "Group":
           "Office": "HEXAGON", "Work": "RECTANGLE", "Concept": "OCTAGON", "Period": "PARALLELOGRAM",
           "Polity": "PARALLELOGRAM", "Type": "VEE",
           "Question": "STAR", "Position": "ROUND_DIAMOND",
-          "Law": "RECTANGLE", "Decree": "RECTANGLE"}
+          "Law": "RECTANGLE", "Decree": "RECTANGLE", "Deity": "OCTAGON"}
 
 
 def flat(data: dict) -> dict:

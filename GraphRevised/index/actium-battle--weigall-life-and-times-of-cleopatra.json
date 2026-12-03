@@ -482,19 +482,20 @@
     "20.31",
     "20.32"
   ],
-  "matchedAt": "2026-11-26T07:25:22.022181+00:00",
+  "matchedAt": "2026-11-30T13:46:40.220353+00:00",
   "voices": {
     "added": 10,
     "evidence": 53,
     "toDrafter": 5
   },
   "classes": {
-    "existingVoice": 57,
-    "existing": 24,
-    "near": 111,
+    "existingVoice": 83,
+    "existing": 3,
+    "near": 106,
+    "act": 3,
     "far": 1,
-    "unknownEntity": 349,
-    "newPredicate": 326,
+    "unknownEntity": 377,
+    "newPredicate": 295,
     "setAside": 15
   },
   "triples": {
@@ -577,9 +578,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:mark-antony:spouse-of:octavia-the-younger:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "1.6": [],
@@ -842,8 +842,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "2.1": [
@@ -880,15 +879,16 @@
       {
         "ref": "2.2",
         "subject_name": "Alexandria",
-        "subject_id": "",
+        "subject_id": "chr:entity:alexandria",
         "predicate": "foundedBy",
         "new_predicate": true,
         "object_name": "Alexander",
         "object_id": "",
         "quotation": "selected by its illustrious founder",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.2",
@@ -964,8 +964,9 @@
         "object_id": "",
         "quotation": "It had been built during the reign of Ptolemy Philadelphus by Sostratus of Cnidus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.11": [
@@ -1854,8 +1855,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.17": [
@@ -1887,8 +1889,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "3.17",
@@ -1902,8 +1905,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'borrowedFrom'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "3.18": [
@@ -2043,8 +2047,8 @@
         "object_id": "",
         "quotation": "having been born in the winter of B.C. 69–68",
         "lenses": [],
-        "class": "near",
-        "why": "matches a fact but does not validate as a bare triple (deferred: undated: born expects a time)"
+        "class": "existing",
+        "why": "the graph holds the fact (1 voice(s))"
       },
       {
         "ref": "3.21",
@@ -3863,8 +3867,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'annexed'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.3",
@@ -3972,8 +3977,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedWith'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "6.4",
@@ -4049,8 +4055,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "6.6": [
@@ -4496,8 +4503,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritory'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "7.1",
@@ -4968,8 +4976,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "8.5",
@@ -5635,8 +5642,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "9.17": [
@@ -5749,8 +5755,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "9.22": [
@@ -5829,8 +5836,9 @@
         "lenses": [
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftsTo'"
+        "act": "grant",
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       }
     ],
     "10.1": [
@@ -6731,8 +6739,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "10.21": [],
@@ -6780,8 +6789,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "10.23": [
@@ -7110,8 +7118,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "11.2": [
@@ -7384,8 +7391,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:mark-antony:served-under:julius-caesar:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "11.12": [],
@@ -7436,8 +7442,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:mark-antony:served-under:julius-caesar:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "11.15": [],
@@ -7771,9 +7776,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (5 voice(s))",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "11.25",
@@ -8012,8 +8016,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "12.9": [],
@@ -8099,8 +8102,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "12.17": [
@@ -8427,8 +8429,9 @@
         "lenses": [
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.14",
@@ -8442,8 +8445,9 @@
         "lenses": [
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "13.14",
@@ -8587,8 +8591,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "13.19": [
@@ -8668,9 +8671,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:alexander-helios:child-of:cleopatra:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "14.1",
@@ -8822,9 +8824,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:mark-antony:spouse-of:octavia-the-younger:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "14.3",
@@ -9185,9 +9186,8 @@
           "social",
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:mark-antony:spouse-of:octavia-the-younger:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "14.11",
@@ -9289,8 +9289,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "14.18",
@@ -9351,8 +9350,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedLand'"
+        "act": "grant",
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       }
     ],
     "14.20": [
@@ -9387,8 +9387,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "14.22": [],
@@ -9425,8 +9424,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "14.26": [
@@ -9460,8 +9458,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "14.28": [
@@ -9587,8 +9584,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "15.1",
@@ -9617,8 +9613,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'financed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.2": [
@@ -9756,9 +9753,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:mark-antony:spouse-of:octavia-the-younger:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "15.4",
@@ -9820,9 +9816,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:alexander-helios:child-of:mark-antony:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "15.5",
@@ -9919,9 +9914,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (6 voice(s))",
-        "voice": "chr:assertion:augustus:sibling-of:octavia-the-younger:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "15.9": [],
@@ -9939,8 +9933,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'offeredSacrificeTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.11",
@@ -10020,9 +10015,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:alexander-helios:child-of:mark-antony:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "15.13",
@@ -10112,8 +10106,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritoryTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.13",
@@ -10193,8 +10188,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "15.17": [
@@ -10211,8 +10205,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'purchased'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "15.18": [
@@ -10337,9 +10332,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "15.20",
@@ -10415,9 +10409,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "15.22": [
@@ -10450,8 +10443,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritory'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.22",
@@ -10466,8 +10460,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritory'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "15.22",
@@ -10871,8 +10866,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "16.5": [
@@ -10968,8 +10962,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "16.8": [
@@ -11036,9 +11029,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "16.12",
@@ -11052,9 +11044,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:mark-antony:spouse-of:octavia-the-younger:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "16.12",
@@ -11118,8 +11109,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "16.15": [
@@ -11283,8 +11273,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'deprivedOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.21",
@@ -11413,8 +11404,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "16.25",
@@ -11443,9 +11435,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (3 voice(s))",
-        "voice": "chr:assertion:mark-antony:commanded:antony-fleet-at-actium:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "17.1": [],
@@ -11560,8 +11551,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "17.4",
@@ -11573,8 +11563,9 @@
         "object_id": "",
         "quotation": "a small township founded by him at Pisaurum",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.4",
@@ -11670,8 +11661,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'supplied'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.5",
@@ -11685,8 +11677,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'supplied'"
+        "act": "supply",
+        "class": "unknownEntity",
+        "why": "an act (supply) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "17.5",
@@ -11737,8 +11730,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "17.7",
@@ -12155,8 +12147,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "17.21": [
@@ -12173,8 +12164,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "17.21",
@@ -12189,8 +12179,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "17.21",
@@ -12432,8 +12421,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "18.2": [
@@ -12481,9 +12469,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:alexander-helios:child-of:cleopatra:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "18.3",
@@ -12498,8 +12485,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritoryTo'"
+        "act": "grant",
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       }
     ],
     "18.4": [],
@@ -12517,9 +12505,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:alexander-helios:child-of:mark-antony:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "18.6",
@@ -12533,9 +12520,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:alexander-helios:child-of:cleopatra:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "18.6",
@@ -12614,8 +12600,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "18.8",
@@ -12660,8 +12645,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tradedWith'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "18.9": [
@@ -12678,8 +12664,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "18.10": [
@@ -12825,8 +12810,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "18.17",
@@ -12885,9 +12869,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "18.18",
@@ -12902,8 +12885,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "18.19": [
@@ -12917,8 +12899,9 @@
         "object_id": "",
         "quotation": "the banqueting club which he had founded",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'founded'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "18.19",
@@ -13084,8 +13067,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "19.2": [
@@ -13102,8 +13084,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "19.2",
@@ -13146,8 +13127,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "19.2",
@@ -13209,8 +13189,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "19.4": [
@@ -13244,9 +13223,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "19.6",
@@ -13304,8 +13282,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:antony-fleet-at-actium:participated-in:battle-of-actium:q2ca4231938"
+        "why": "this source already voices the fact"
       }
     ],
     "19.7": [],
@@ -13439,8 +13416,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "19.15",
@@ -13489,8 +13465,8 @@
         "object_id": "",
         "quotation": "soon had breathed his last in the arms of the woman",
         "lenses": [],
-        "class": "near",
-        "why": "matches a fact but does not validate as a bare triple (deferred: undated: died expects a time)"
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))"
       }
     ],
     "20.1": [
@@ -13540,8 +13516,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.3",
@@ -13553,8 +13528,9 @@
         "object_id": "",
         "quotation": "the great Alexander who had founded their city",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "20.4": [
@@ -13570,8 +13546,8 @@
         "lenses": [
           "social"
         ],
-        "class": "near",
-        "why": "quotation too short for a voice; the drafter quotes more"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.4",
@@ -13764,9 +13740,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (6 voice(s))",
-        "voice": "chr:assertion:augustus:sibling-of:octavia-the-younger:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.12",
@@ -13799,8 +13774,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.14",
@@ -13894,8 +13868,7 @@
           "social"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.16",
@@ -13910,8 +13883,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q2ca4231938"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.16",
@@ -14092,8 +14064,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "20.29": [
@@ -14109,9 +14082,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:alexander-helios:child-of:cleopatra:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.29",
@@ -14155,9 +14127,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:augustus:held-position:augustus-q211804:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.29",
@@ -14231,8 +14202,8 @@
         "lenses": [
           "social"
         ],
-        "class": "near",
-        "why": "quotation too short for a voice; the drafter quotes more"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.30",
@@ -14246,9 +14217,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:antonia-major:child-of:octavia-the-younger:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.30",
@@ -14262,9 +14232,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:antonia-minor:child-of:octavia-the-younger:q2ca4231938"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "20.30",
@@ -14428,8 +14397,8 @@
         "lenses": [
           "social"
         ],
-        "class": "near",
-        "why": "matches a fact but does not validate as a bare triple (deferred: undated: died expects a time)"
+        "class": "existing",
+        "why": "the graph holds the fact (1 voice(s))"
       },
       {
         "ref": "20.30",

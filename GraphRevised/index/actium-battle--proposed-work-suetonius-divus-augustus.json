@@ -116,19 +116,20 @@
     "98",
     "99"
   ],
-  "matchedAt": "2026-11-26T05:04:10.830065+00:00",
+  "matchedAt": "2026-11-30T13:46:34.615351+00:00",
   "voices": {
     "added": 8,
     "evidence": 9,
     "toDrafter": 0
   },
   "classes": {
-    "existingVoice": 0,
-    "existing": 17,
-    "near": 20,
+    "existingVoice": 18,
+    "existing": 0,
+    "near": 19,
+    "act": 0,
     "far": 4,
-    "unknownEntity": 84,
-    "newPredicate": 106,
+    "unknownEntity": 92,
+    "newPredicate": 98,
     "setAside": 0
   },
   "triples": {
@@ -179,9 +180,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:octavia-the-younger:child-of:atia:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "4",
@@ -210,9 +210,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:augustus:sibling-of:octavia-the-younger:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "4",
@@ -392,9 +391,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "8",
@@ -425,9 +423,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:augustus:participated-in:battle-of-actium:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "9",
@@ -442,9 +439,8 @@
           "political",
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "9",
@@ -537,9 +533,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (6 voice(s))",
-        "voice": "chr:assertion:mark-antony:held-position:roman-consul:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "10",
@@ -620,9 +615,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "13",
@@ -750,9 +744,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "17",
@@ -767,9 +760,8 @@
           "military",
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "17",
@@ -828,9 +820,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (5 voice(s))",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "17",
@@ -861,8 +852,8 @@
         "lenses": [
           "religious"
         ],
-        "class": "near",
-        "why": "new, both ends within one hop of the event"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "19": [
@@ -1302,9 +1293,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "29": [
@@ -1348,8 +1338,9 @@
         "object_id": "chr:entity:titus-statilius-taurus",
         "quotation": "an amphitheatre by Statilius Taurus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "29",
@@ -1361,8 +1352,9 @@
         "object_id": "chr:entity:marcus-vipsanius-agrippa",
         "quotation": "several other noble edifices by Marcus Agrippa",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "29",
@@ -1374,8 +1366,9 @@
         "object_id": "",
         "quotation": "a temple of Saturn by Munatius Plancus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "30": [
@@ -1712,8 +1705,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'distributedMoneyTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "40",
@@ -1955,8 +1949,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'instituted'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "49",
@@ -2274,9 +2269,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:augustus:sibling-of:octavia-the-younger:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "60": [
@@ -2382,9 +2376,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "60",
@@ -2398,9 +2391,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "60",
@@ -2461,9 +2453,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:marcellus:child-of:octavia-the-younger:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "61",
@@ -2968,9 +2959,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "68": [
@@ -3378,7 +3368,7 @@
       {
         "ref": "89",
         "subject_name": "Augustus",
-        "subject_id": "augustus",
+        "subject_id": "chr:entity:augustus",
         "predicate": "dedicated",
         "new_predicate": true,
         "object_name": "temple to Jupiter Tonans",
@@ -3387,8 +3377,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "90": [
@@ -3532,9 +3523,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (9 voice(s))",
-        "voice": "chr:assertion:augustus:participated-in:battle-of-actium:q080416dc4e"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "95": [
@@ -3721,8 +3711,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "99",
@@ -3736,8 +3727,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bequeathedTo'"
+        "act": "bequest",
+        "class": "unknownEntity",
+        "why": "an act (bequest) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "99",

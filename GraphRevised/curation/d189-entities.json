@@ -1,0 +1,219 @@
+{
+  "description": "D-189 (5): the gods, cult places and person the Actium triples need, PROPOSED for the curator's review (doc 55 §6, §8 Q5). Do not apply until the curator accepts: apply_curation does not read this status. Each Wikidata identity was read at Wikidata on 2026-11-29 with its label, description and classes (the review block, which apply_curation ignores). The LCNAF and Pleiades ids are as Wikidata gives them, still to be checked at id.loc.gov and Pleiades. Gods are kind Deity: a god is worshipped and believed in, never an actor (D-189, D-190: E28 Conceptual Object); a claim that a god acted is a source's attributed belief or imaginative, never asserted. On acceptance: python -m GraphRevised.slices.apply_curation GraphRevised/curation/d189-entities.json; add the accepted ids to the inquiry's candidateEntityIds (a god is never one hop from the battle, so the computed scope will not reach it); the source readings in curation/source-aliases.json take effect once their entity is in the graph; then re-match.",
+  "version": 1,
+  "status": "proposed",
+  "decision": "D-189",
+  "draftedBy": "Claude, 2026-11-29",
+  "approvedBy": null,
+  "identities": [
+    {
+      "id": "chr:entity:apollo",
+      "kind": "Deity",
+      "qid": "Q37340",
+      "review": {
+        "wikidata": "Apollo (Q37340): god in Greek and later Roman mythology",
+        "instanceOf": [
+          "Greek deity (Q22989102)",
+          "solar deity (Q511056)",
+          "Olympian god (Q113103481)",
+          "Roman deity (Q11688446)"
+        ],
+        "why": "The god of Actium: Dio 50.12.7 ('a place sacred to Apollo'), Octavian's dedication 'to Apollo of Actium' (Dio 51.1.2), the Palatine temple.",
+        "usedBy": "Dio, Strabo 7.7.6, Florus, Virgil, Wikipedia; 'Apollo of Actium', 'Apollo Actius', 'Apollo Aktios' by source reading",
+        "lcnafToCheck": "n2014033988",
+        "note": "Wikidata also holds the epithet 'Actius' (Q21547864, an epithet, not a deity); the epithets are kept as names of the one god, not as separate gods."
+      }
+    },
+    {
+      "id": "chr:entity:dionysus",
+      "kind": "Deity",
+      "qid": "Q41680",
+      "review": {
+        "wikidata": "Dionysus (Q41680): ancient Greek god of winemaking and wine",
+        "instanceOf": [
+          "nature deity (Q13405593)",
+          "Greek deity (Q22989102)"
+        ],
+        "why": "Antony hailed as Dionysus Giver of Joy and Beneficent (Plutarch 24.3) and called the New Dionysus (Plutarch 60.3).",
+        "usedBy": "Plutarch, Dio, Holmes, Strabo; 'Dionysos', 'Dionysus Giver of Joy and Beneficent', 'Dionysus incarnate' by source reading",
+        "lcnafToCheck": "no2014014847",
+        "note": "Roman Bacchus (Q645312) and Liber are separate Wikidata items; not merged here."
+      }
+    },
+    {
+      "id": "chr:entity:isis",
+      "kind": "Deity",
+      "qid": "Q79876",
+      "review": {
+        "wikidata": "Isis (Q79876): Egyptian deity",
+        "instanceOf": [
+          "Ancient Egyptian deity (Q146083)"
+        ],
+        "why": "Cleopatra as the New Isis (Plutarch 54.6).",
+        "usedBy": "Plutarch ('New Isis' by reading), Hale, Strabo, Weigall",
+        "lcnafToCheck": "no2015001988"
+      }
+    },
+    {
+      "id": "chr:entity:venus",
+      "kind": "Deity",
+      "qid": "Q47652",
+      "review": {
+        "wikidata": "Venus (Q47652): Roman goddess of love, sexuality, procreation and pleasure",
+        "instanceOf": [
+          "Roman deity (Q11688446)",
+          "fertility deity (Q1470705)",
+          "goddess (Q205985)"
+        ],
+        "why": "Venus Genetrix, Caesar's divine ancestress (Weigall 8.9), with whom Cleopatra was identified (Weigall 9.21, 16.1).",
+        "usedBy": "Weigall ('Venus Genetrix' by reading), Virgil, Florus, Horace, Strabo",
+        "lcnafToCheck": "no2014047547",
+        "note": "Wikidata's 'Venus Genetrix' items are a sculptural type and artworks, not the goddess; the epithet is read as a name of Venus."
+      }
+    },
+    {
+      "id": "chr:entity:neptune",
+      "kind": "Deity",
+      "qid": "Q3954",
+      "review": {
+        "wikidata": "Neptune (Q3954): Roman god of water, particularly the sea, considered equivalent to the Greek Poseidon",
+        "instanceOf": [
+          "water deity (Q1916821)",
+          "Roman deity (Q11688446)"
+        ],
+        "why": "Octavian's Campsite Memorial honours Neptune, Mars and Apollo (Wikipedia).",
+        "usedBy": "Strabo, Virgil, Florus, Wikipedia",
+        "lcnafToCheck": "no2016090199",
+        "note": "Wikidata gives 'Poseidon' as an alias of Neptune, so the scope will read Strabo's Poseidon as Neptune; veto if Poseidon should stand apart. Hale 9.83 'Neptuno' is a Spanish ship at Trafalgar and gets no reading."
+      }
+    },
+    {
+      "id": "chr:entity:serapis",
+      "kind": "Deity",
+      "qid": "Q214554",
+      "review": {
+        "wikidata": "Serapis (Q214554): Graeco-Egyptian god",
+        "instanceOf": [
+          "Ancient Egyptian deity (Q146083)",
+          "Greek deity (Q22989102)"
+        ],
+        "why": "The god of Alexandria, whom Octavian gives as a pretext for pardoning the city (Dio 51.16.4).",
+        "usedBy": "Dio, Weigall, Strabo ('Sarapis', a Wikidata alias)",
+        "lcnafToCheck": "no2017056702"
+      }
+    },
+    {
+      "id": "chr:entity:osiris",
+      "kind": "Deity",
+      "qid": "Q46491",
+      "review": {
+        "wikidata": "Osiris (Q46491): god of the afterlife in Egyptian mythology",
+        "instanceOf": [
+          "Ancient Egyptian deity (Q146083)",
+          "nature deity (Q13405593)",
+          "dying-and-rising deity (Q642405)"
+        ],
+        "why": "Antony wearing the insignia of the Egyptian god Osiris (Hale); his asylum in Egypt (Strabo).",
+        "usedBy": "Hale, Strabo, Virgil",
+        "lcnafToCheck": "no2014052767"
+      }
+    },
+    {
+      "id": "chr:entity:heracles",
+      "kind": "Deity",
+      "qid": "Q122248",
+      "review": {
+        "wikidata": "Heracles (Q122248): divine hero in Greek mythology, son of Zeus and Alcmene",
+        "instanceOf": [
+          "demigod of Greek mythology (Q23015925)"
+        ],
+        "why": "The Antonii claimed descent from Anton, a son of Heracles (Plutarch 4.1, 60.3).",
+        "usedBy": "Plutarch, and 'Hercules' (a Wikidata alias) in Strabo, Velleius, Virgil, Florus, Josephus",
+        "lcnafToCheck": "no2014084680",
+        "note": "Wikidata files Heracles as a demigod; Deity is the nearest kind. The kind never makes him an actor (D-189)."
+      }
+    },
+    {
+      "id": "chr:entity:herod-the-great",
+      "kind": "Person",
+      "qid": "Q51672",
+      "review": {
+        "wikidata": "Herod the Great (Q51672): king of Judea from 37/6 BCE to 4/1 BCE",
+        "instanceOf": [
+          "human (Q5)",
+          "human biblical figure (Q20643955)"
+        ],
+        "why": "Herod's troops go over to Octavian before Actium (Plutarch 71.1); 15 economic triples (gifts, payments, building).",
+        "usedBy": "Plutarch ('Herod the Jew'), Josephus 7.392 to 17.354, Strabo 16.2.34-46, Holmes, Weigall: bare 'Herod' by source reading only",
+        "lcnafToCheck": "n50051417",
+        "note": "Wikidata's only English alias is 'Herod I', so a bare 'Herod' resolves nowhere unless a source reading says so: from Josephus book 18 the name also means Antipas and the Herod of Chalcis."
+      }
+    },
+    {
+      "id": "chr:entity:temple-of-apollo-palatinus",
+      "kind": "Place",
+      "qid": "Q1236860",
+      "review": {
+        "wikidata": "Temple of Apollo Palatinus (Q1236860): ancient Roman temple on the Palatine Hill, Rome",
+        "instanceOf": [
+          "Roman temple (Q867143)",
+          "ancient Roman structure (Q14752696)",
+          "ruins (Q109607)"
+        ],
+        "why": "Octavian's temple of Apollo on the Palatine, which he built (Res Gestae 19.1).",
+        "usedBy": "Res Gestae 19.1, 24.1 (by reading)",
+        "pleiadesToCheck": "257097394"
+      }
+    },
+    {
+      "id": "chr:entity:temple-of-jupiter-optimus-maximus",
+      "kind": "Place",
+      "qid": "Q586468",
+      "shortLabel": "Capitolium",
+      "review": {
+        "wikidata": "Temple of Jupiter Optimus Maximus (Q586468): The poliadic temple of the ancient city of Rome",
+        "instanceOf": [
+          "Roman temple (Q867143)",
+          "archaeological site (Q839954)",
+          "ancient Roman structure (Q14752696)",
+          "temple (Q44539)",
+          "destroyed building or structure (Q19860854)"
+        ],
+        "why": "The Capitolium the Res Gestae restores (20.1).",
+        "usedBy": "Res Gestae ('Capitolium' by reading)",
+        "pleiadesToCheck": "871801169",
+        "note": "'the Capitol' in Florus, Strabo and Velleius can mean the hill (Capitoline Hill, Q34925); it gets no reading."
+      }
+    },
+    {
+      "id": "chr:entity:actian-games",
+      "kind": "Event",
+      "qid": "Q2823603",
+      "label": "Actian Games",
+      "shortLabel": "Actia",
+      "review": {
+        "wikidata": "Actia (Q2823603): Sports and arts festival in Nikopolis (Roman Epirus)",
+        "instanceOf": [
+          "festival (Q132241)",
+          "penteteric competition (Q2992205)"
+        ],
+        "why": "The games Octavian refounded at Nicopolis for the victory (Strabo 7.7.6; Hale 2.35).",
+        "usedBy": "Strabo ('the Actia'), Hale ('the Actian games')",
+        "note": "An Event per D-189 (2): festivals have no kind yet. Wikidata files it as a festival, a penteteric competition."
+      }
+    }
+  ],
+  "localEntities": [
+    {
+      "id": "chr:entity:temple-of-apollo-at-actium",
+      "kind": "Place",
+      "label": "Temple of Apollo at Actium",
+      "description": "The temple of Apollo Actius on the Actium promontory at the mouth of the Gulf of Ambracia (Strabo 7.7.6), enlarged by Octavian after the battle (Hale 2.35). Local: Wikidata holds only the cape (Akri, Q216551, held here as the Actium promontory), not the sanctuary.",
+      "review": {
+        "authority": "Searched Wikidata on 2026-11-29 for 'Temple of Apollo Actius', 'Apollo Aktios', 'Sanctuary of Apollo at Actium' and a full-text search 'Actium Apollo sanctuary': no item for the sanctuary.",
+        "why": "Strabo, Hale and Wikipedia name the temple; Dio 50.12.7's 'sacred to Apollo' is drafted as sacredTo the Actium promontory, which the graph holds.",
+        "usedBy": "Strabo 7.7.6, Hale 2.35, Wikipedia (by reading)"
+      }
+    }
+  ]
+}

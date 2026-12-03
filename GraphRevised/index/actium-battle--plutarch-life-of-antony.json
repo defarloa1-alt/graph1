@@ -376,19 +376,20 @@
     "87.3",
     "87.4"
   ],
-  "matchedAt": "2026-11-25T22:57:34.607575+00:00",
+  "matchedAt": "2026-12-02T20:45:43.279830+00:00",
   "voices": {
     "added": 10,
     "evidence": 12,
     "toDrafter": 1
   },
   "classes": {
-    "existingVoice": 14,
-    "existing": 18,
-    "near": 33,
+    "existingVoice": 35,
+    "existing": 5,
+    "near": 41,
+    "act": 16,
     "far": 3,
-    "unknownEntity": 188,
-    "newPredicate": 212,
+    "unknownEntity": 199,
+    "newPredicate": 185,
     "setAside": 5
   },
   "triples": {
@@ -672,8 +673,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'fundedBy'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "5.1",
@@ -900,9 +902,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:mark-antony:served-under:julius-caesar:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "7.2": [
@@ -985,9 +986,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:mark-antony:served-under:julius-caesar:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "8.3": [
@@ -1018,9 +1018,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:mark-antony:held-position:magister-equitum:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "9.1": [
@@ -1214,8 +1213,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'purchased'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "10.3": [
@@ -1585,12 +1585,35 @@
         "subject_id": "chr:entity:mark-antony",
         "predicate": "appointed",
         "new_predicate": true,
-        "object_name": "many magistrates and many senators",
+        "object_name": "many magistrates",
         "object_id": "",
         "quotation": "he appointed many magistrates and many senators",
         "lenses": [
           "political"
         ],
+        "splitFrom": {
+          "subject_name": "Antony",
+          "object_name": "many magistrates and many senators"
+        },
+        "class": "newPredicate",
+        "why": "no registry predicate 'appointed'"
+      },
+      {
+        "ref": "15.2",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "appointed",
+        "new_predicate": true,
+        "object_name": "many senators",
+        "object_id": "",
+        "quotation": "he appointed many magistrates and many senators",
+        "lenses": [
+          "political"
+        ],
+        "splitFrom": {
+          "subject_name": "Antony",
+          "object_name": "many magistrates and many senators"
+        },
         "class": "newPredicate",
         "why": "no registry predicate 'appointed'"
       },
@@ -1623,9 +1646,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:mark-antony:held-position:roman-consul:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "15.3",
@@ -1753,8 +1775,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:qc67b4f8f98"
+        "why": "this source already voices the fact"
       }
     ],
     "17.1": [
@@ -1920,13 +1941,13 @@
         "predicate": "alliedWith",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:julius-caesar",
         "quotation": "had reaped much advantage from Caesar's friendship",
         "lenses": [
           "social"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       }
     ],
     "18.2": [
@@ -2083,9 +2104,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "19.2": [
@@ -2232,8 +2252,9 @@
           "economic",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'confiscated'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "21.3",
@@ -2350,7 +2371,7 @@
       {
         "ref": "22.1",
         "subject_name": "Caesar",
-        "subject_id": "",
+        "subject_id": "chr:entity:augustus",
         "predicate": "opposed",
         "new_predicate": false,
         "object_name": "Brutus",
@@ -2506,8 +2527,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'promisedPayment'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "23.1",
@@ -2553,8 +2575,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveGiftsTo'"
+        "act": "grant",
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       }
     ],
     "23.3": [
@@ -2614,12 +2637,35 @@
         "subject_id": "chr:entity:mark-antony",
         "predicate": "hailedAs",
         "new_predicate": true,
-        "object_name": "Dionysus Giver of Joy and Beneficent",
+        "object_name": "Dionysus Giver of Joy",
         "object_id": "",
         "quotation": "the people hailing him as Dionysus Giver of Joy and Beneficent",
         "lenses": [
           "religious"
         ],
+        "splitFrom": {
+          "subject_name": "Antony",
+          "object_name": "Dionysus Giver of Joy and Beneficent"
+        },
+        "class": "newPredicate",
+        "why": "no registry predicate 'hailedAs'"
+      },
+      {
+        "ref": "24.3",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "hailedAs",
+        "new_predicate": true,
+        "object_name": "Beneficent",
+        "object_id": "",
+        "quotation": "the people hailing him as Dionysus Giver of Joy and Beneficent",
+        "lenses": [
+          "religious"
+        ],
+        "splitFrom": {
+          "subject_name": "Antony",
+          "object_name": "Dionysus Giver of Joy and Beneficent"
+        },
         "class": "newPredicate",
         "why": "no registry predicate 'hailedAs'"
       }
@@ -2647,15 +2693,41 @@
         "subject_id": "chr:entity:mark-antony",
         "predicate": "bestowedPropertyOn",
         "new_predicate": true,
-        "object_name": "flatterers and scoundrels",
+        "object_name": "flatterers",
         "object_id": "",
         "quotation": "bestowed it on flatterers and scoundrels",
         "lenses": [
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bestowedPropertyOn'"
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Antony",
+          "object_name": "flatterers and scoundrels"
+        },
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "24.4",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "bestowedPropertyOn",
+        "new_predicate": true,
+        "object_name": "scoundrels",
+        "object_id": "",
+        "quotation": "bestowed it on flatterers and scoundrels",
+        "lenses": [
+          "economic",
+          "social"
+        ],
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Antony",
+          "object_name": "flatterers and scoundrels"
+        },
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "24.4",
@@ -2670,8 +2742,9 @@
           "economic",
           "social"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bestowedPropertyOn'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "24.5": [
@@ -2717,8 +2790,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'gaveMoneyTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "24.6": [
@@ -2880,7 +2954,7 @@
         "predicate": "opposed",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:augustus",
         "quotation": "Fulvia his wife was carrying on war at Rome with Caesar",
         "lenses": [
           "military",
@@ -2921,9 +2995,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "28.4",
@@ -2969,8 +3042,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bestowedOn'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "28.6": [
@@ -2986,9 +3060,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "28.7": [],
@@ -3164,8 +3237,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'assignedProvince'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "30.4",
@@ -3179,8 +3253,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'assignedProvince'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "30.4",
@@ -3194,8 +3269,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'assignedProvince'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "31.1": [
@@ -3305,9 +3381,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (4 voice(s))",
-        "voice": "chr:assertion:mark-antony:spouse-of:octavia-the-younger:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "31.3",
@@ -3723,9 +3798,8 @@
         "lenses": [
           "military"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:publius-canidius-crassus:served-under:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "34.6",
@@ -3751,13 +3825,13 @@
         "predicate": "opposed",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:augustus",
         "quotation": "irritated against Caesar by certain calumnies",
         "lenses": [
           "political"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       },
       {
         "ref": "35.1",
@@ -3766,13 +3840,13 @@
         "predicate": "siblingOf",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:augustus",
         "quotation": "to her brother",
         "lenses": [
           "social"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       }
     ],
     "35.2": [
@@ -3821,9 +3895,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "35.4",
@@ -3837,8 +3910,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedTo'"
+        "act": "supply",
+        "class": "act",
+        "why": "an act (supply), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "35.4",
@@ -3852,8 +3926,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedTo'"
+        "act": "supply",
+        "class": "act",
+        "why": "an act (supply), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "35.4",
@@ -3867,8 +3942,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedTo'"
+        "act": "supply",
+        "class": "act",
+        "why": "an act (supply), both ends within one hop of the event: a depicted event"
       }
     ],
     "35.5": [
@@ -3919,8 +3995,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'grantedTerritoryTo'"
+        "act": "grant",
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "36.2",
@@ -4008,14 +4085,59 @@
         "subject_id": "chr:entity:mark-antony",
         "predicate": "granted",
         "new_predicate": true,
-        "object_name": "Larissa, Arethusa, and Hierapolis",
+        "object_name": "Larissa",
         "object_id": "",
         "quotation": "gave him three cities, Larissa, Arethusa, and Hierapolis",
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'granted'"
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Antony",
+          "object_name": "Larissa, Arethusa, and Hierapolis"
+        },
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "37.1",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "granted",
+        "new_predicate": true,
+        "object_name": "Arethusa",
+        "object_id": "",
+        "quotation": "gave him three cities, Larissa, Arethusa, and Hierapolis",
+        "lenses": [
+          "economic"
+        ],
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Antony",
+          "object_name": "Larissa, Arethusa, and Hierapolis"
+        },
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "37.1",
+        "subject_name": "Antony",
+        "subject_id": "chr:entity:mark-antony",
+        "predicate": "granted",
+        "new_predicate": true,
+        "object_name": "Hierapolis",
+        "object_id": "",
+        "quotation": "gave him three cities, Larissa, Arethusa, and Hierapolis",
+        "lenses": [
+          "economic"
+        ],
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Antony",
+          "object_name": "Larissa, Arethusa, and Hierapolis"
+        },
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "37.1",
@@ -4085,12 +4207,35 @@
         "subject_id": "",
         "predicate": "contributedForces",
         "new_predicate": true,
-        "object_name": "six thousand horse and seven thousand foot",
+        "object_name": "six thousand horse",
         "object_id": "",
         "quotation": "furnished six thousand horse and seven thousand foot",
         "lenses": [
           "military"
         ],
+        "splitFrom": {
+          "subject_name": "Artavasdes",
+          "object_name": "six thousand horse and seven thousand foot"
+        },
+        "class": "newPredicate",
+        "why": "no registry predicate 'contributedForces'"
+      },
+      {
+        "ref": "37.3",
+        "subject_name": "Artavasdes",
+        "subject_id": "",
+        "predicate": "contributedForces",
+        "new_predicate": true,
+        "object_name": "seven thousand foot",
+        "object_id": "",
+        "quotation": "furnished six thousand horse and seven thousand foot",
+        "lenses": [
+          "military"
+        ],
+        "splitFrom": {
+          "subject_name": "Artavasdes",
+          "object_name": "six thousand horse and seven thousand foot"
+        },
         "class": "newPredicate",
         "why": "no registry predicate 'contributedForces'"
       },
@@ -4613,8 +4758,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'soldFor'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "45.4",
@@ -4628,8 +4774,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'soldFor'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "45.5": [
@@ -4951,12 +5098,35 @@
         "subject_id": "",
         "predicate": "lostTroops",
         "new_predicate": true,
-        "object_name": "twenty thousand of the infantry and four thousand of the cavalry",
+        "object_name": "twenty thousand of the infantry",
         "object_id": "",
         "quotation": "twenty thousand of the infantry and four thousand of the cavalry had perished",
         "lenses": [
           "military"
         ],
+        "splitFrom": {
+          "subject_name": "Antony's troops",
+          "object_name": "twenty thousand of the infantry and four thousand of the cavalry"
+        },
+        "class": "newPredicate",
+        "why": "no registry predicate 'lostTroops'"
+      },
+      {
+        "ref": "50.1",
+        "subject_name": "Antony's troops",
+        "subject_id": "",
+        "predicate": "lostTroops",
+        "new_predicate": true,
+        "object_name": "four thousand of the cavalry",
+        "object_id": "",
+        "quotation": "twenty thousand of the infantry and four thousand of the cavalry had perished",
+        "lenses": [
+          "military"
+        ],
+        "splitFrom": {
+          "subject_name": "Antony's troops",
+          "object_name": "twenty thousand of the infantry and four thousand of the cavalry"
+        },
         "class": "newPredicate",
         "why": "no registry predicate 'lostTroops'"
       },
@@ -4990,8 +5160,9 @@
           "military",
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'deprivedOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "50.2",
@@ -5018,13 +5189,14 @@
         "predicate": "seized",
         "new_predicate": true,
         "object_name": "Artavasdes",
-        "object_id": "",
+        "object_id": "chr:entity:artavasdes-ii-of-armenia",
         "quotation": "Antony seized him, and took him in chains down to Alexandria",
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'seized'"
+        "act": "seizure",
+        "class": "act",
+        "why": "an act (seizure), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "50.4",
@@ -5039,8 +5211,9 @@
           "political",
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'celebratedTriumphAt'"
+        "act": "triumph",
+        "class": "act",
+        "why": "an act (triumph), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "50.4",
@@ -5081,10 +5254,31 @@
         "subject_id": "",
         "predicate": "locatedBetween",
         "new_predicate": true,
-        "object_name": "Berytus and Sidon",
+        "object_name": "Berytus",
         "object_id": "",
         "quotation": "in a little place between Berytus and Sidon, called White Village",
         "lenses": [],
+        "splitFrom": {
+          "subject_name": "White Village",
+          "object_name": "Berytus and Sidon"
+        },
+        "class": "newPredicate",
+        "why": "no registry predicate 'locatedBetween'"
+      },
+      {
+        "ref": "51.1",
+        "subject_name": "White Village",
+        "subject_id": "",
+        "predicate": "locatedBetween",
+        "new_predicate": true,
+        "object_name": "Sidon",
+        "object_id": "",
+        "quotation": "in a little place between Berytus and Sidon, called White Village",
+        "lenses": [],
+        "splitFrom": {
+          "subject_name": "White Village",
+          "object_name": "Berytus and Sidon"
+        },
         "class": "newPredicate",
         "why": "no registry predicate 'locatedBetween'"
       }
@@ -5209,8 +5403,7 @@
           "political"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:qc67b4f8f98"
+        "why": "this source already voices the fact"
       }
     ],
     "54.2": [
@@ -5226,9 +5419,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "54.3": [],
@@ -5266,7 +5458,7 @@
       {
         "ref": "54.4",
         "subject_name": "Alexander",
-        "subject_id": "",
+        "subject_id": "chr:entity:alexander-helios",
         "predicate": "childOf",
         "new_predicate": false,
         "object_name": "Cleopatra",
@@ -5275,13 +5467,13 @@
         "lenses": [
           "social"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))"
       },
       {
         "ref": "54.4",
         "subject_name": "Alexander",
-        "subject_id": "",
+        "subject_id": "chr:entity:alexander-helios",
         "predicate": "childOf",
         "new_predicate": false,
         "object_name": "Antony",
@@ -5290,13 +5482,13 @@
         "lenses": [
           "social"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))"
       },
       {
         "ref": "54.4",
         "subject_name": "Ptolemy",
-        "subject_id": "",
+        "subject_id": "chr:entity:ptolemy-philadelphus",
         "predicate": "childOf",
         "new_predicate": false,
         "object_name": "Cleopatra",
@@ -5305,13 +5497,13 @@
         "lenses": [
           "social"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "existing",
+        "why": "the graph holds the fact (3 voice(s))"
       },
       {
         "ref": "54.4",
         "subject_name": "Ptolemy",
-        "subject_id": "",
+        "subject_id": "chr:entity:ptolemy-philadelphus",
         "predicate": "childOf",
         "new_predicate": false,
         "object_name": "Antony",
@@ -5320,13 +5512,13 @@
         "lenses": [
           "social"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))"
       },
       {
         "ref": "54.4",
         "subject_name": "Alexander",
-        "subject_id": "",
+        "subject_id": "chr:entity:alexander-helios",
         "predicate": "heldPosition",
         "new_predicate": false,
         "object_name": "King of Kings",
@@ -5335,13 +5527,13 @@
         "lenses": [
           "political"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       },
       {
         "ref": "54.4",
         "subject_name": "Ptolemy",
-        "subject_id": "",
+        "subject_id": "chr:entity:ptolemy-philadelphus",
         "predicate": "heldPosition",
         "new_predicate": false,
         "object_name": "King of Kings",
@@ -5350,38 +5542,128 @@
         "lenses": [
           "political"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       },
       {
         "ref": "54.4",
         "subject_name": "Alexander",
-        "subject_id": "",
+        "subject_id": "chr:entity:alexander-helios",
         "predicate": "allottedTerritory",
         "new_predicate": true,
-        "object_name": "Armenia, Media and Parthia",
-        "object_id": "",
+        "object_name": "Armenia",
+        "object_id": "chr:entity:proposed-place-armenia",
         "quotation": "to Alexander he allotted Armenia, Media and Parthia",
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'allottedTerritory'"
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Alexander",
+          "object_name": "Armenia, Media and Parthia"
+        },
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
+      },
+      {
+        "ref": "54.4",
+        "subject_name": "Alexander",
+        "subject_id": "chr:entity:alexander-helios",
+        "predicate": "allottedTerritory",
+        "new_predicate": true,
+        "object_name": "Media",
+        "object_id": "chr:entity:proposed-place-media",
+        "quotation": "to Alexander he allotted Armenia, Media and Parthia",
+        "lenses": [
+          "political"
+        ],
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Alexander",
+          "object_name": "Armenia, Media and Parthia"
+        },
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
+      },
+      {
+        "ref": "54.4",
+        "subject_name": "Alexander",
+        "subject_id": "chr:entity:alexander-helios",
+        "predicate": "allottedTerritory",
+        "new_predicate": true,
+        "object_name": "Parthia",
+        "object_id": "chr:entity:proposed-place-parthia",
+        "quotation": "to Alexander he allotted Armenia, Media and Parthia",
+        "lenses": [
+          "political"
+        ],
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Alexander",
+          "object_name": "Armenia, Media and Parthia"
+        },
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "54.4",
         "subject_name": "Ptolemy",
-        "subject_id": "",
+        "subject_id": "chr:entity:ptolemy-philadelphus",
         "predicate": "allottedTerritory",
         "new_predicate": true,
-        "object_name": "Phoenicia, Syria, and Cilicia",
-        "object_id": "",
+        "object_name": "Phoenicia",
+        "object_id": "chr:entity:proposed-place-phoenicia",
         "quotation": "to Ptolemy Phoenicia, Syria, and Cilicia",
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'allottedTerritory'"
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Ptolemy",
+          "object_name": "Phoenicia, Syria, and Cilicia"
+        },
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
+      },
+      {
+        "ref": "54.4",
+        "subject_name": "Ptolemy",
+        "subject_id": "chr:entity:ptolemy-philadelphus",
+        "predicate": "allottedTerritory",
+        "new_predicate": true,
+        "object_name": "Syria",
+        "object_id": "chr:entity:proposed-place-syria",
+        "quotation": "to Ptolemy Phoenicia, Syria, and Cilicia",
+        "lenses": [
+          "political"
+        ],
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Ptolemy",
+          "object_name": "Phoenicia, Syria, and Cilicia"
+        },
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
+      },
+      {
+        "ref": "54.4",
+        "subject_name": "Ptolemy",
+        "subject_id": "chr:entity:ptolemy-philadelphus",
+        "predicate": "allottedTerritory",
+        "new_predicate": true,
+        "object_name": "Cilicia",
+        "object_id": "chr:entity:proposed-place-cilicia",
+        "quotation": "to Ptolemy Phoenicia, Syria, and Cilicia",
+        "lenses": [
+          "political"
+        ],
+        "act": "grant",
+        "splitFrom": {
+          "subject_name": "Ptolemy",
+          "object_name": "Phoenicia, Syria, and Cilicia"
+        },
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       }
     ],
     "54.5": [],
@@ -5406,7 +5688,7 @@
       {
         "ref": "55.1",
         "subject_name": "Caesar",
-        "subject_id": "chr:entity:julius-caesar",
+        "subject_id": "chr:entity:augustus",
         "predicate": "opposed",
         "new_predicate": false,
         "object_name": "Antony",
@@ -5415,8 +5697,8 @@
         "lenses": [
           "political"
         ],
-        "class": "near",
-        "why": "new, both ends within one hop of the event"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "55.1",
@@ -5425,7 +5707,7 @@
         "predicate": "opposed",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "chr:entity:julius-caesar",
+        "object_id": "chr:entity:augustus",
         "quotation": "Antony, too, kept sending counter-accusations against Caesar",
         "lenses": [
           "political"
@@ -5436,7 +5718,7 @@
       {
         "ref": "55.1",
         "subject_name": "Caesar",
-        "subject_id": "chr:entity:julius-caesar",
+        "subject_id": "chr:entity:augustus",
         "predicate": "tookTerritoryFrom",
         "new_predicate": true,
         "object_name": "Pompey",
@@ -5446,8 +5728,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookTerritoryFrom'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "55.1",
@@ -5558,8 +5841,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'suppliedTo'"
+        "act": "supply",
+        "class": "act",
+        "why": "an act (supply), both ends within one hop of the event: a depicted event"
       }
     ],
     "56.2": [
@@ -5590,8 +5874,9 @@
         "lenses": [
           "political"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribed'"
+        "act": "payment",
+        "class": "act",
+        "why": "an act (payment), both ends within one hop of the event: a depicted event"
       },
       {
         "ref": "56.2",
@@ -5752,8 +6037,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'taxedAt'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "58.1",
@@ -5767,8 +6053,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'taxedAt'"
+        "act": "levy",
+        "class": "unknownEntity",
+        "why": "an act (levy) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "58.2": [
@@ -5779,7 +6066,7 @@
         "predicate": "defectedTo",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:augustus",
         "quotation": "ran away to Caesar",
         "lenses": [
           "political"
@@ -5794,13 +6081,13 @@
         "predicate": "defectedTo",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:augustus",
         "quotation": "ran away to Caesar",
         "lenses": [
           "political"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       },
       {
         "ref": "58.2",
@@ -5863,8 +6150,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bestowedOn'"
+        "act": "grant",
+        "class": "act",
+        "why": "an act (grant), both ends within one hop of the event: a depicted event"
       }
     ],
     "58.6": [],
@@ -6221,7 +6509,7 @@
       },
       {
         "ref": "61.2",
-        "subject_name": "Amyntas the king of Lycaonia and Galatia",
+        "subject_name": "Amyntas the king of Lycaonia",
         "subject_id": "",
         "predicate": "alliedWith",
         "new_predicate": false,
@@ -6231,6 +6519,29 @@
         "lenses": [
           "military"
         ],
+        "splitFrom": {
+          "subject_name": "Amyntas the king of Lycaonia and Galatia",
+          "object_name": "Antony"
+        },
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "61.2",
+        "subject_name": "Galatia",
+        "subject_id": "",
+        "predicate": "alliedWith",
+        "new_predicate": false,
+        "object_name": "Antony",
+        "object_id": "chr:entity:mark-antony",
+        "quotation": "Amyntas the king of Lycaonia and Galatia",
+        "lenses": [
+          "military"
+        ],
+        "splitFrom": {
+          "subject_name": "Amyntas the king of Lycaonia and Galatia",
+          "object_name": "Antony"
+        },
         "class": "unknownEntity",
         "why": "an end the graph does not hold, or more than one entity by that name"
       },
@@ -6252,7 +6563,7 @@
       {
         "ref": "61.2",
         "subject_name": "Caesar",
-        "subject_id": "",
+        "subject_id": "chr:entity:augustus",
         "predicate": "hadStrength",
         "new_predicate": false,
         "object_name": "",
@@ -6261,13 +6572,13 @@
         "lenses": [
           "military"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       },
       {
         "ref": "61.2",
         "subject_name": "Caesar",
-        "subject_id": "",
+        "subject_id": "chr:entity:augustus",
         "predicate": "hadStrength",
         "new_predicate": false,
         "object_name": "",
@@ -6276,13 +6587,13 @@
         "lenses": [
           "military"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       },
       {
         "ref": "61.2",
         "subject_name": "Caesar",
-        "subject_id": "",
+        "subject_id": "chr:entity:augustus",
         "predicate": "opposed",
         "new_predicate": false,
         "object_name": "Antony",
@@ -6291,8 +6602,8 @@
         "lenses": [
           "military"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "61.3": [
@@ -6436,8 +6747,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:mark-antony:commanded:antony-fleet-at-actium:qc67b4f8f98"
+        "why": "this source already voices the fact"
       }
     ],
     "63.2": [
@@ -6448,7 +6758,7 @@
         "predicate": "defectedTo",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "chr:entity:julius-caesar",
+        "object_id": "chr:entity:augustus",
         "quotation": "went over to Caesar",
         "lenses": [
           "social"
@@ -6465,7 +6775,7 @@
         "predicate": "defectedTo",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "chr:entity:julius-caesar",
+        "object_id": "chr:entity:augustus",
         "quotation": "Amyntas and Deiotarus went over to Caesar",
         "lenses": [
           "social"
@@ -6480,7 +6790,7 @@
         "predicate": "defectedTo",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "chr:entity:julius-caesar",
+        "object_id": "chr:entity:augustus",
         "quotation": "Amyntas and Deiotarus went over to Caesar",
         "lenses": [
           "social"
@@ -6602,8 +6912,7 @@
           "military"
         ],
         "class": "existingVoice",
-        "why": "this source already voices the fact",
-        "voice": "chr:assertion:publius-canidius-crassus:commanded:antony-army-at-actium:qc67b4f8f98"
+        "why": "this source already voices the fact"
       },
       {
         "ref": "65.2",
@@ -6814,7 +7123,7 @@
         "predicate": "defectedTo",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:augustus",
         "quotation": "was the first of Antony's freedmen to go over to Caesar",
         "lenses": [
           "social"
@@ -6831,13 +7140,13 @@
         "predicate": "opposed",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:augustus",
         "quotation": "his fleet held out for a long time against Caesar",
         "lenses": [
           "military"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       },
       {
         "ref": "68.1",
@@ -6846,13 +7155,13 @@
         "predicate": "surrenderedTo",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:augustus",
         "quotation": "did it reluctantly, and at the tenth hour, give up the struggle",
         "lenses": [
           "military"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "near",
+        "why": "new, both ends within one hop of the event"
       }
     ],
     "68.2": [
@@ -7004,10 +7313,31 @@
         "subject_id": "",
         "predicate": "boundaryBetween",
         "new_predicate": true,
-        "object_name": "Asia and Libya",
+        "object_name": "Asia",
         "object_id": "",
         "quotation": "is considered to be the boundary between Asia and Libya",
         "lenses": [],
+        "splitFrom": {
+          "subject_name": "The isthmus",
+          "object_name": "Asia and Libya"
+        },
+        "class": "newPredicate",
+        "why": "no registry predicate 'boundaryBetween'"
+      },
+      {
+        "ref": "69.2",
+        "subject_name": "The isthmus",
+        "subject_id": "",
+        "predicate": "boundaryBetween",
+        "new_predicate": true,
+        "object_name": "Libya",
+        "object_id": "",
+        "quotation": "is considered to be the boundary between Asia and Libya",
+        "lenses": [],
+        "splitFrom": {
+          "subject_name": "The isthmus",
+          "object_name": "Asia and Libya"
+        },
         "class": "newPredicate",
         "why": "no registry predicate 'boundaryBetween'"
       }
@@ -7119,9 +7449,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "71.2",
@@ -7279,7 +7608,7 @@
       {
         "ref": "74.1",
         "subject_name": "Caesar",
-        "subject_id": "",
+        "subject_id": "chr:entity:augustus",
         "predicate": "opposed",
         "new_predicate": false,
         "object_name": "Antony",
@@ -7288,8 +7617,8 @@
         "lenses": [
           "military"
         ],
-        "class": "unknownEntity",
-        "why": "an end the graph does not hold, or more than one entity by that name"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "74.2": [],
@@ -7307,8 +7636,9 @@
           "social",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rewarded'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "74.3",
@@ -7317,7 +7647,7 @@
         "predicate": "defectedTo",
         "new_predicate": false,
         "object_name": "Caesar",
-        "object_id": "",
+        "object_id": "chr:entity:augustus",
         "quotation": "deserted to Caesar",
         "lenses": [
           "military",
@@ -7464,8 +7794,8 @@
         "object_id": "",
         "quotation": "Scarcely was he dead, when Proculeius came from Caesar",
         "lenses": [],
-        "class": "near",
-        "why": "matches a fact but does not validate as a bare triple (deferred: undated: died expects a time)"
+        "class": "existing",
+        "why": "the graph holds the fact (2 voice(s))"
       }
     ],
     "78.2": [
@@ -7481,9 +7811,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "78.2",
@@ -7533,8 +7862,9 @@
         "object_id": "",
         "quotation": "because of Alexander, their founder",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "80.1",
@@ -7599,9 +7929,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "81.1",
@@ -7632,9 +7961,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:caesarion:child-of:cleopatra:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "81.2",
@@ -7782,9 +8110,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:cleopatra:spouse-of:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "85.1": [],
@@ -7856,8 +8183,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'paidTo'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "87.1": [
@@ -7873,13 +8201,31 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:marcus-antonius-antyllus:child-of:mark-antony:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "87.1",
-        "subject_name": "Cleopatra, the daughter of Cleopatra",
+        "subject_name": "Cleopatra",
+        "subject_id": "chr:entity:cleopatra",
+        "predicate": "spouseOf",
+        "new_predicate": false,
+        "object_name": "Juba",
+        "object_id": "",
+        "quotation": "Cleopatra, the daughter of Cleopatra, Octavia gave in marriage to Juba",
+        "lenses": [
+          "social"
+        ],
+        "splitFrom": {
+          "subject_name": "Cleopatra, the daughter of Cleopatra",
+          "object_name": "Juba"
+        },
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "87.1",
+        "subject_name": "the daughter of Cleopatra",
         "subject_id": "",
         "predicate": "spouseOf",
         "new_predicate": false,
@@ -7889,12 +8235,16 @@
         "lenses": [
           "social"
         ],
+        "splitFrom": {
+          "subject_name": "Cleopatra, the daughter of Cleopatra",
+          "object_name": "Juba"
+        },
         "class": "unknownEntity",
         "why": "an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "87.1",
-        "subject_name": "Antony, the son of Fulvia",
+        "subject_name": "Antony",
         "subject_id": "",
         "predicate": "childOf",
         "new_predicate": false,
@@ -7904,6 +8254,29 @@
         "lenses": [
           "social"
         ],
+        "splitFrom": {
+          "subject_name": "Antony, the son of Fulvia",
+          "object_name": "Fulvia"
+        },
+        "class": "unknownEntity",
+        "why": "an end the graph does not hold, or more than one entity by that name"
+      },
+      {
+        "ref": "87.1",
+        "subject_name": "the son of Fulvia",
+        "subject_id": "",
+        "predicate": "childOf",
+        "new_predicate": false,
+        "object_name": "Fulvia",
+        "object_id": "",
+        "quotation": "Antony, the son of Fulvia",
+        "lenses": [
+          "social"
+        ],
+        "splitFrom": {
+          "subject_name": "Antony, the son of Fulvia",
+          "object_name": "Fulvia"
+        },
         "class": "unknownEntity",
         "why": "an end the graph does not hold, or more than one entity by that name"
       }
@@ -7921,9 +8294,8 @@
         "lenses": [
           "social"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (2 voice(s))",
-        "voice": "chr:assertion:marcellus:child-of:octavia-the-younger:qc67b4f8f98"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "87.2",

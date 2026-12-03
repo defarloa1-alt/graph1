@@ -940,19 +940,20 @@
     "2.34.65",
     "2.34.66"
   ],
-  "matchedAt": "2026-11-26T05:40:04.267831+00:00",
+  "matchedAt": "2026-11-30T13:46:20.026000+00:00",
   "voices": {
     "added": 3,
     "evidence": 0,
     "toDrafter": 0
   },
   "classes": {
-    "existingVoice": 0,
-    "existing": 3,
+    "existingVoice": 3,
+    "existing": 0,
     "near": 12,
+    "act": 0,
     "far": 1,
-    "unknownEntity": 515,
-    "newPredicate": 515,
+    "unknownEntity": 555,
+    "newPredicate": 475,
     "setAside": 34
   },
   "triples": {
@@ -1060,8 +1061,9 @@
         "object_id": "",
         "quotation": "having been built by Iulus",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'builtBy'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.1.4",
@@ -1177,8 +1179,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.1.12": [
@@ -1391,8 +1394,9 @@
         "object_id": "",
         "quotation": "Ancus, the builder, to give the city a colony to expand it",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.2.4",
@@ -1404,8 +1408,9 @@
         "object_id": "",
         "quotation": "a bridge to unite it, and a wall to protect it",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.2.4",
@@ -1417,8 +1422,9 @@
         "object_id": "",
         "quotation": "a bridge to unite it, and a wall to protect it",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.2.5": [
@@ -1514,8 +1520,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.3.1",
@@ -2177,8 +2184,9 @@
           "religious",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'vowedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.6.9": [
@@ -2195,8 +2203,9 @@
           "religious",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.6.9",
@@ -2490,8 +2499,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'invoked'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.7.13",
@@ -3357,8 +3367,9 @@
         "object_id": "",
         "quotation": "Tarentum, built by the Lacedaemonians",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.13.2",
@@ -5142,8 +5153,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicated'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.20.5": [
@@ -5624,8 +5636,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'ravaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.22.32",
@@ -5639,8 +5652,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'ravaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.22.32",
@@ -6469,8 +6483,9 @@
         "object_id": "",
         "quotation": "Lysimachia, which had been founded by his ancestors on the coast of Thrace",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.24.7",
@@ -8022,8 +8037,9 @@
         "lenses": [
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'ravaged'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.33.16": [
@@ -8507,8 +8523,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.36.5": [
@@ -8525,8 +8542,9 @@
           "political",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'bribed'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.36.6": [],
@@ -8630,8 +8648,9 @@
           "military",
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.36.12": [],
@@ -8696,8 +8715,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'foundedBy'"
+        "act": "founding",
+        "class": "unknownEntity",
+        "why": "an act (founding) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "1.36.15": [
@@ -9787,8 +9807,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'rewarded'"
+        "act": "payment",
+        "class": "unknownEntity",
+        "why": "an act (payment) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.40.28",
@@ -9802,8 +9823,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sentGiftsTo'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.40.28",
@@ -10693,8 +10715,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'dedicatedTo'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "1.44.2",
@@ -13736,8 +13759,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'putUpForAuction'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.9.27",
@@ -13751,8 +13775,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'putUpForAuction'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.9.27",
@@ -13766,8 +13791,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'putUpForAuction'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.9.27",
@@ -13781,8 +13807,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'putUpForAuction'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.9.28": [
@@ -15145,8 +15172,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'tookPossessionOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.13.22": [
@@ -15245,8 +15273,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'deprivedOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.13.26": [
@@ -15545,8 +15574,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'plundered'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.13.41",
@@ -15561,8 +15591,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'laidWaste'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.13.42": [],
@@ -16556,8 +16587,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'assignedLand'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.16.2",
@@ -16604,9 +16636,8 @@
           "military",
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (10 voice(s))",
-        "voice": "chr:assertion:augustus:opposed:mark-antony:q63bd30423b"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "2.16.3",
@@ -16636,9 +16667,8 @@
         "lenses": [
           "political"
         ],
-        "class": "existing",
-        "why": "the graph holds the fact (3 voice(s))",
-        "voice": "chr:assertion:augustus:allied-with:mark-antony:q63bd30423b"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       },
       {
         "ref": "2.16.3",
@@ -17048,8 +17078,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificedTo'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.18.4": [
@@ -17082,8 +17113,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'purchased'"
+        "act": "trade",
+        "class": "unknownEntity",
+        "why": "an act (trade) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.18.6": [],
@@ -17501,9 +17533,8 @@
         "object_id": "chr:entity:type-purple",
         "quotation": "in her golden vessel with purple sails",
         "lenses": [],
-        "class": "existing",
-        "why": "the graph holds the fact (1 voice(s))",
-        "voice": "chr:assertion:proposed-object-purple-sails-of-cleopatra-s-royal-ship-at-actium:had-colour:type-purple:q63bd30423b"
+        "class": "existingVoice",
+        "why": "this source already voices the fact"
       }
     ],
     "2.21.9": [],
@@ -17635,8 +17666,9 @@
           "economic",
           "military"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'deprivedOf'"
+        "act": "seizure",
+        "class": "unknownEntity",
+        "why": "an act (seizure) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.25.11",
@@ -17702,8 +17734,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'sacrificed'"
+        "act": "sacrifice",
+        "class": "unknownEntity",
+        "why": "an act (sacrifice) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.26.15",
@@ -17717,8 +17750,9 @@
         "lenses": [
           "religious"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'madeVow'"
+        "act": "dedication",
+        "class": "unknownEntity",
+        "why": "an act (dedication) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.26.16": [],
@@ -17836,8 +17870,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'allottedSpoil'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.30.25": [
@@ -17853,8 +17888,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'allottedSpoil'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.30.25",
@@ -17868,8 +17904,9 @@
         "lenses": [
           "economic"
         ],
-        "class": "newPredicate",
-        "why": "no registry predicate 'allottedSpoil'"
+        "act": "grant",
+        "class": "unknownEntity",
+        "why": "an act (grant) with an end the graph does not hold, or more than one entity by that name"
       },
       {
         "ref": "2.30.25",
@@ -17928,8 +17965,9 @@
         "object_id": "",
         "quotation": "He built bridges at Borma and Gesoriacum",
         "lenses": [],
-        "class": "newPredicate",
-        "why": "no registry predicate 'built'"
+        "act": "building",
+        "class": "unknownEntity",
+        "why": "an act (building) with an end the graph does not hold, or more than one entity by that name"
       }
     ],
     "2.30.27": [
